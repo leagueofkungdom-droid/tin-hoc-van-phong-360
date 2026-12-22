@@ -54,7 +54,7 @@ def sync_office(guides):
             raise ValueError("Missing note: "+g["id"])
         page = re.sub(r'<p class="quality-example">.*?</p>', '', page, flags=re.S)
         page = page.replace(note, '<p class="quality-example"><strong>Ví dụ:</strong> '+escape(g["example"])+'</p>'+note, 1)
-        page = re.sub(r\'(<[^>]+id="guideKey"[^>]*>).*?(</[^>]+>)\', lambda m: m[1]+escape(g.get("key", ""))+m[2], page, count=1, flags=re.S)
+        page = re.sub(r'(<[^>]+id="guideKey"[^>]*>).*?(</[^>]+>)', lambda m: m[1]+escape(g.get("key", ""))+m[2], page, count=1, flags=re.S)
         path.write_text(page, encoding="utf-8")
     print(f"Synchronized {len(guides)} office pages")
 
