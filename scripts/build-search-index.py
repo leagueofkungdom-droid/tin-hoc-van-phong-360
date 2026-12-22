@@ -38,7 +38,12 @@ def update_sitemap(urls):
 def sync_office(guides):
     for g in guides:
         path = ROOT / (g["id"] + ".html")
-        page = path.read_text(encoding="utf-8")
+        if not path.exists():
+            title = escape(g["title"])
+            key = escape(g.get("key", ""))
+            page = f'<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} – Tra Cứu 360</title><link rel="canonical" href="{BASE}{g["id"]}.html"><style>body{{font:17px/1.7 system-ui;max-width:800px;margin:auto;padding:24px;color:#18334e}}a{{color:#1769aa}}</style></head><body><a href="tin-hoc.html">← Tin học văn phòng</a><h1>{title}</h1><p id="guideKey">{key}</p><h2>Các bước thực hiện</h2><ol></ol><div class="note"></div></body></html>'
+        else:
+            page = path.read_text(encoding="utf-8")
         steps = "<h2>Các bước thực hiện</h2><ol>" + "".join("<li>"+escape(t)+"</li>" for t in g["steps"]) + "</ol>"
         page, n = re.subn(r"<h2>Các bước thực hiện</h2>\s*<ol>.*?</ol>", lambda m: steps, page, count=1, flags=re.S)
         if n != 1:
@@ -49,6 +54,7 @@ def sync_office(guides):
             raise ValueError("Missing note: "+g["id"])
         page = re.sub(r'<p class="quality-example">.*?</p>', '', page, flags=re.S)
         page = page.replace(note, '<p class="quality-example"><strong>Ví dụ:</strong> '+escape(g["example"])+'</p>'+note, 1)
+        page = re.sub(r\'(<[^>]+id="guideKey"[^>]*>).*?(</[^>]+>)\', lambda m: m[1]+escape(g.get("key", ""))+m[2], page, count=1, flags=re.S)
         path.write_text(page, encoding="utf-8")
     print(f"Synchronized {len(guides)} office pages")
 
@@ -64,7 +70,7 @@ def build():
     rows = [{"id": g["id"], "domain": "tin-hoc", "category": g["cat"],
              "title": g["title"], "keywords": " ".join(str(g.get(k, "")) for k in ("aliases", "key", "group")),
              "summary": g.get("when", ""), "url": "tin-hoc.html?q=" + quote(g["title"], safe="")} for g in guides]
-    urls = ["", "tin-hoc.html"]
+    urls = ["", "tin-hoc.html"] + [g["id"]+".html" for g in guides]
     for path in sorted((ROOT / "data/articles").glob("*.json")):
         a = json.loads(path.read_text(encoding="utf-8"))
         if a["id"] != path.stem or not re.fullmatch(r"[a-z0-9-]+", a["id"]):
