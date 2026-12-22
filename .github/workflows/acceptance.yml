@@ -32,11 +32,11 @@ jobs:
             const source=fs.readFileSync('tin-hoc.html','utf8');
             const start=source.indexOf('const guides=')+13;
             const guides=JSON.parse(source.slice(start,source.indexOf('];',start)+1));
-            assert(guides.length>=605); assert.equal(new Set(guides.map(g=>g.id)).size,guides.length);
+            assert(guides.length>=682); assert.equal(new Set(guides.map(g=>g.id)).size,guides.length);
             const index=JSON.parse(fs.readFileSync('data/search-index.json','utf8'));
             assert.equal(index.filter(x=>x.domain==='tin-hoc').length,guides.length);
             const sitemap=fs.readFileSync('sitemap.xml','utf8');
-            for(const g of guides){assert(g.steps.length&&g.note&&g.example);assert(fs.existsSync(g.id+'.html'));const html=fs.readFileSync(g.id+'.html','utf8');assert(html.includes('data-guide-id="'+g.id+'"'));assert(html.includes('id="saveGuide"'));assert(sitemap.includes('/'+g.id+'.html'));assert(fs.readFileSync(g.cat.toLowerCase()+'.html','utf8').includes('href="'+g.id+'.html"'))}
+            for(const g of guides){assert(g.steps.length&&g.note&&g.example);assert(fs.existsSync(g.id+'.html'));const html=fs.readFileSync(g.id+'.html','utf8');assert(html.includes('data-guide-id="'+g.id+'"'));assert(html.includes('id="saveGuide"'));assert(sitemap.includes('/'+g.id+'.html'));assert(fs.readFileSync(g.cat.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/[^a-z0-9]+/g,'-')+'.html','utf8').includes('href="'+g.id+'.html"'))}
             for(const x of index){const p=decodeURIComponent(x.url.split('?')[0]);assert(fs.existsSync(p),p)}
             for(const width of [390,1280]){
               const context=await browser.newContext({viewport:{width,height:844},permissions:['clipboard-read','clipboard-write']});
@@ -59,6 +59,14 @@ jobs:
               await page.locator('#close').click();
               await page.goto(base+'excel-tinh-tong-bang-sum.html');
               assert(await page.locator('#saveGuide').textContent().then(t=>t.includes('Đã lưu')));
+              await page.goto(base+'sheets-query.html');
+              assert(await page.locator('h1').textContent().then(t=>t.includes('QUERY')));
+              assert(await page.locator('a[href="https://support.google.com/docs/table/25273"]').count());
+              await page.goto(base+'tin-hoc.html');
+              await page.locator('#cats [data-cat="Sheets"]').click();
+              await page.locator('#q').fill('QUERY');
+              await page.locator('#go').click();
+              await page.locator('[data-open="sheets-query"]').first().waitFor();
               await page.goto(base+'excel-filter.html');
               await page.locator('#copyKey').click();
               await page.waitForFunction(()=>document.querySelector('#copyKey').textContent==='Đã sao chép');
