@@ -28,16 +28,154 @@
 .quick-steps .note,.quick-steps .example{margin:8px 0;font-size:14px;max-width:82ch}
 .quick-steps .example{background:#f0f6fc}
 @media(max-width:500px){.suggestion-option{gap:7px;padding:10px;align-items:flex-start;font-size:14px}.suggestion-option .suggest-app{min-width:67px;padding-top:3px}.ranked .card:first-child{padding:15px}.quick-steps li{font-size:15px}}
+
+header{padding:25px 0 8px;background:var(--navy)}
+header h1{margin:0 0 8px}header p{margin:0}
+.search-shell{background:var(--navy);padding:12px 0 20px;position:sticky;top:0;z-index:20}
+.search-shell .search{box-shadow:0 2px 9px #102a4525}
+.search{align-items:center}
+#q{font-size:16px;min-height:44px}
+#go,#clearQuery{min-height:44px}
+#clearQuery{padding:6px 10px;color:var(--muted);border:0}
+#clearQuery[hidden],#moreBox[hidden],#suggestions[hidden]{display:none}
+#autocomplete{z-index:21;overscroll-behavior:contain;touch-action:pan-y}
+#cats{margin-top:0}
+#advancedFilters{margin:10px 0 4px}
+#filterLabel,#moreQuick>summary{font-weight:bold;color:var(--blue);cursor:pointer;padding:9px 0;min-height:44px}
+#moreBox{text-align:center;margin:16px auto 0}
+#moreResults{min-height:44px}
+#count,.card{scroll-margin-top:110px}
+.card{min-width:0;overflow-wrap:anywhere}
+.key{user-select:text}
+button{touch-action:manipulation}
+.quick button{line-height:1.35}
+@media(min-width:601px){
+ #moreQuick>summary,#filterLabel{display:none}
+ #moreQuick .quick{margin-top:0}
+}
+@media(max-width:600px){
+ .wrap{padding-left:13px;padding-right:13px}
+ header{padding:16px 0 5px}
+ header h1{font-size:clamp(22px,6vw,30px);line-height:1.18}
+ header p{font-size:14px;line-height:1.4}
+ .search-shell{padding:8px 0 10px}
+ .search{gap:4px;padding:4px}
+ .search input{padding:8px;min-height:44px}
+ #go{padding:8px 14px}#clearQuery{padding:8px;min-width:38px}
+ #autocomplete{max-height:min(240px,38dvh)}
+ .suggestion-option{min-height:48px;font-size:14px;padding:10px}
+ main{padding-top:13px!important;padding-bottom:24px!important}
+ #cats{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+ #cats button{min-height:44px;font-size:14px;padding:6px 10px;flex:1 0 auto}
+ .quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:7px 0}
+ .quick button{min-height:45px;border-radius:9px;white-space:normal;text-align:left}
+ #quick>b{font-size:14px}#filterLabel,#moreQuick>summary{font-size:14px}
+ #moreQuick{margin-top:0}
+ #advancedFilters{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:8px 0}
+ #types{gap:6px;margin:2px 0 8px}
+ #types button{min-height:44px;font-size:14px;padding:6px 10px}
+ #count{margin:9px 0;font-size:13px;line-height:1.5}
+ #count,.card{scroll-margin-top:76px}
+ .grid{grid-template-columns:minmax(0,1fr);gap:10px}
+ .card{padding:14px;min-height:0}
+ .actions{gap:8px}.actions button{min-height:44px;padding:8px 13px}.actions button.primary{flex:1}
+ .ranked .card:first-child{padding:14px;grid-column:auto}
+ .quick-steps summary{min-height:44px;font-size:16px}
+ .quick-steps ol{padding-left:21px}
+ .quick-steps li{font-size:16px;line-height:1.6;margin-bottom:8px}
+ dialog{width:calc(100% - 16px);max-width:calc(100% - 16px);max-height:calc(100dvh - 16px);padding:14px;overflow:auto;overscroll-behavior:contain}
+ dialog .close{position:sticky;top:0;z-index:2;background:white}
+ dialog h2{font-size:20px;overflow-wrap:anywhere}
+ dialog button{min-height:44px}
+ footer{font-size:13px;line-height:1.55}
+}
+.teaching-diagram{margin:14px 0;padding:12px;border:1px solid #ccdce9;border-radius:10px;background:#f7fafc;max-width:660px;overflow-wrap:anywhere;color:var(--ink)}
+.teaching-diagram figcaption{font-weight:700;font-size:14px;margin-bottom:10px;color:#23496e}
+.diagram-caption,.mini-caption{font-size:13px;margin:10px 0 0;color:#435d75;line-height:1.45}
+.diagram-pair,.diagram-pages,.diagram-flow{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap}
+.diagram-pair{flex-wrap:nowrap;align-items:stretch}
+.diagram-block{flex:1 1 0;min-width:0;border:1px solid #d3e1ed;border-radius:7px;background:white;padding:8px;font-size:13px}
+.diagram-block>b{display:block;margin:0 0 7px;font-size:13px}
+.diagram-page{width:89px;min-height:116px;border:1px solid #a7bdd0;padding:6px 5px 3px;background:white;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;flex-shrink:0;font-size:12px;text-align:center}
+.diagram-page.landscape{width:116px;min-height:89px}
+.diagram-page.accent{border:2px solid #1769aa;background:#eef7ff}
+.page-num{font-size:12px;font-weight:bold;color:var(--blue)}
+.paper-lines,.fake-lines{width:80%;height:30px;display:block;background:repeating-linear-gradient(to bottom, #b5c6d5 0, #b5c6d5 2px, transparent 2px, transparent 8px)}
+.section-cut{border-left:2px dashed #7293ad;min-height:70px;display:flex;align-items:center;padding-left:5px;font-size:11px;color:#52667b;max-width:44px}
+.extra-page{border:1px dashed #ad6a20;background:#fff6e8}
+.paragraph-mark{font-size:20px;color:#ad6a20;line-height:1.1}
+.diagram-flow{margin-top:10px;justify-content:flex-start;gap:5px;line-height:1.3}
+.flow-step{border:1px solid #bcd3e6;background:#fff;border-radius:6px;padding:6px 8px;font-size:12px;font-weight:bold;color:#23496e;max-width:100%}
+.flow-arrow{font-size:17px;color:#52667b;align-self:center;flex:0 0 auto}
+.diagram-line,.toc-line{margin:5px 0;font-size:12px;line-height:1.3;display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.indent{padding-left:8px}
+.style-label{background:#e3eef7;padding:2px 4px;color:#23496e;font-size:10px;font-weight:bold}
+.toc-line{justify-content:space-between;border-bottom:1px dotted #b7c4d1}
+.mini-sheet{border-collapse:collapse;width:100%;font-size:12px;line-height:1.3;table-layout:fixed;background:white}
+.mini-sheet th,.mini-sheet td{border:1px solid #cad8e3;padding:6px 4px;text-align:center;overflow-wrap:anywhere}
+.mini-sheet th{background:#eaf0f5;color:#23496e}
+.diagram-table-wrap{max-width:380px;margin:auto}
+.frozen{background:#dcefe7}
+.frozen-bottom{border-bottom:3px solid #287a58!important}
+.frozen-right{border-right:3px solid #287a58!important}
+.selected-cell{outline:2px solid #1769aa;outline-offset:-2px;font-weight:bold;background:#eff7ff;color:#1769aa}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;margin:8px 0 0}
+.legend-frozen:before,.legend-selected:before{content:"";display:inline-block;width:12px;height:12px;margin-right:5px;vertical-align:-1px;background:#dcefe7;border:1px solid #287a58}
+.legend-selected:before{background:#eff7ff;border:2px solid #1769aa}
+.print-demo{display:flex;gap:4px;justify-content:center;padding:10px 0}
+.print-sheet{border:1px solid #9eb4c7;background:#fff;flex:1;display:flex;gap:1px;padding:10px 4px 22px;min-width:0}
+.print-sheet span{font-size:10px;flex:1;background:#dcefe7;text-align:center;min-width:0}
+.print-sheet.fitted{max-width:190px;border:2px solid #287a58}
+.mini-list{border:1px solid #c8d6e2;background:#fff;display:grid;font-size:12px;line-height:1.3}
+.mini-list span{padding:5px 6px;border-bottom:1px solid #dce5ec}.mini-list span:last-child{border:0}
+.picked,.lookup-row{background:#dcefe7;font-weight:bold}
+.dropdown-demo{display:flex;justify-content:space-between;background:#fff;border:1px solid #1769aa;padding:5px 6px;font-size:12px}
+.dropdown-arrow{color:#1769aa}
+.duplicate-row{background:#fff2df;text-decoration:line-through}
+.result-demo{border:2px solid #287a58;border-radius:4px;color:#246345;background:#dcefe7;font-weight:bold;text-align:center;padding:15px 5px;font-size:16px}
+.diagram-formula{font:12px/1.45 monospace;padding:8px;margin-top:10px;background:#e8f1f8;overflow-wrap:anywhere;border-radius:5px}
+.speaker-screen{display:grid;grid-template-columns:2fr 1fr;gap:4px;background:#edf1f4;padding:4px;border:1px solid #b3c3d1}
+.slide-demo{border:1px solid #a7bdd0;background:white;aspect-ratio:16/9;min-height:54px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;padding:5px;text-align:center;font-size:11px;color:#23496e;position:relative;line-height:1.25}
+.slide-demo p{font-size:10px;margin:1px 0}
+.slide-demo .fake-lines{height:20px}
+.next-slide{font-size:10px}
+.speaker-notes{grid-column:1/-1;background:#fff6dc;font-size:11px;padding:5px;border-radius:3px}
+.not-yet{opacity:.4}
+.slide-twins{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.demo-logo{font-size:8px;align-self:flex-end;font-weight:bold;border:1px solid #1769aa;color:#1769aa;padding:2px}
+.file-demo{padding:12px 4px 8px;border:1px solid #9dafc1;border-radius:7px;font-size:19px;color:#23496e;font-weight:bold;text-align:center;background:#e9f2fb}
+.file-demo span{font-size:11px;display:block;margin-top:5px;color:var(--ink);font-weight:normal}
+.folder-demo{background:#fff1d6;border-color:#deb873;font-size:14px;color:#815716}
+.capture-demo{border:1px solid #a7bdd0;max-width:320px;margin:auto;background:white;border-radius:6px;overflow:hidden}
+.capture-header{font-size:11px;background:#dfeaf3;padding:6px;color:#23496e}
+.capture-content{min-height:116px;position:relative;padding:12px}
+.capture-lines{height:30px;background:repeating-linear-gradient(to bottom,#aebfce 0,#aebfce 2px,transparent 2px,transparent 8px);margin:6px 0}
+.capture-region{position:absolute;inset:23% 18% 20% 19%;border:2px dashed #1769aa;background:#e9f4ffde;display:flex;align-items:center;justify-content:center;color:#23496e;font-size:12px;text-align:center}
+.input-demo{border:1px solid #bbcedf;border-radius:5px;overflow:hidden;display:flex;flex-direction:column;font-size:14px;background:white}
+.input-demo span:first-child{background:#e6edf4;padding:4px;font-weight:bold;font-size:12px}
+.input-demo span:last-child{padding:12px 5px;text-align:center}
+@media(max-width:460px){
+ .teaching-diagram{padding:9px}
+ .diagram-pair{gap:5px}.diagram-block{padding:5px}.diagram-block>b{font-size:12px}
+ .diagram-page{width:65px;min-height:90px;font-size:11px;padding:4px 2px;gap:4px}
+ .diagram-page.landscape{width:85px;min-height:65px}.section-cut{max-width:27px;padding-left:2px;font-size:9px;min-height:52px}
+ .diagram-pages{gap:4px}
+ .slide-demo{font-size:10px;min-height:46px}
+ .speaker-screen{grid-template-columns:1fr}.next-slide{display:flex}
+ .slide-twins{grid-template-columns:1fr}
+ .mini-sheet th,.mini-sheet td{padding:5px 2px;font-size:11px}
+ .flow-step{font-size:11px;padding:5px}
+ .print-sheet{padding-left:2px;padding-right:2px}
+}
 </style></head><body>
-<header><div class="wrap"><div>HỌC NHANH · LÀM ĐƯỢC NGAY</div><h1>TIN HỌC VĂN PHÒNG 360</h1><p>Gõ vài từ khóa hoặc mô tả vấn đề bằng lời của bạn. Có thể gõ không dấu.</p>
-<div id="searchArea" class="search-area"><div class="search"><input id="q" type="search" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" aria-controls="autocomplete" autocomplete="off" spellcheck="false" maxlength="240" placeholder="Ví dụ: in Excel bị mất cột" aria-label="Tìm kiếm hướng dẫn"><button type="button" class="primary" id="go">Tìm</button></div><div id="autocomplete" role="listbox" aria-label="Gợi ý tìm kiếm" hidden></div></div></div></header>
-<main class="wrap"><div id="suggestions"><b>Tra cứu nhanh</b><div class="quick" id="quick"><button data-q="đánh số trang từ trang 3 Word">Đánh số trang Word</button><button data-q="xóa trang trắng Word">Xóa trang trắng</button><button data-q="căn lề giấy Word">Căn lề Word</button><button data-q="cố định hàng">Cố định hàng Excel</button><button data-q="xóa dữ liệu trùng">Xóa dữ liệu trùng</button><button data-q="in excel vừa một trang">In vừa một trang</button><button data-q="chiếu slide xem lời nhắc riêng laptop PowerPoint">Chiếu kèm lời nhắc</button><button data-q="xuất PowerPoint thành PDF">PowerPoint sang PDF</button><button data-q="chụp màn hình">Chụp màn hình</button><button data-q="giải nén file zip Windows">Giải nén ZIP</button><button data-q="sửa lỗi gõ tiếng Việt Windows">Lỗi gõ tiếng Việt</button></div>
-</div><div class="filters" id="cats"><button class="active" data-cat="Tất cả">Tất cả</button><button data-cat="Word">Word</button><button data-cat="Excel">Excel</button><button data-cat="PowerPoint">PowerPoint</button><button data-cat="Windows">Windows</button></div>
-<div class="filters" id="types"><button class="active" data-type="Tất cả">Tất cả hướng dẫn</button><button data-type="Phím tắt">Phím tắt</button><button data-type="Thủ thuật">Thủ thuật</button><button data-type="Công thức">Công thức</button><button data-type="Đã lưu">♥ Đã lưu</button></div>
+<header><div class="wrap"><h1>TIN HỌC VĂN PHÒNG 360</h1><p>Gõ vài từ khóa hoặc mô tả vấn đề bằng lời của bạn. Có thể gõ không dấu.</p>
+</div></header><div class="search-shell"><div class="wrap"><div id="searchArea" class="search-area"><div class="search"><input id="q" type="search" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" aria-controls="autocomplete" autocomplete="off" spellcheck="false" maxlength="240" placeholder="Ví dụ: in Excel bị mất cột" aria-label="Tìm kiếm hướng dẫn"><button id="clearQuery" type="button" aria-label="Xóa câu tìm kiếm" title="Xóa câu tìm kiếm" hidden>✕</button><button type="button" class="primary" id="go">Tìm</button></div><div id="autocomplete" role="listbox" aria-label="Gợi ý tìm kiếm" hidden></div></div></div></div>
+<main class="wrap"><div class="filters" id="cats"><button class="active" data-cat="Tất cả">Tất cả</button><button data-cat="Word">Word</button><button data-cat="Excel">Excel</button><button data-cat="PowerPoint">PowerPoint</button><button data-cat="Windows">Windows</button></div>
+<div id="suggestions"><div id="quick"><b>Tra cứu nhanh</b><div class="quick"><button data-q="đánh số trang từ trang 3 Word">Đánh số trang Word</button><button data-q="in excel vừa một trang">In vừa một trang</button><button data-q="chiếu slide xem lời nhắc riêng laptop PowerPoint">Chiếu kèm lời nhắc</button><button data-q="sửa lỗi gõ tiếng Việt Windows">Lỗi gõ tiếng Việt</button></div><details id="moreQuick" open><summary>Thêm gợi ý</summary><div class="quick"><button data-q="xóa trang trắng Word">Xóa trang trắng</button><button data-q="căn lề giấy Word">Căn lề Word</button><button data-q="cố định hàng">Cố định hàng Excel</button><button data-q="xóa dữ liệu trùng">Xóa dữ liệu trùng</button><button data-q="xuất PowerPoint thành PDF">PowerPoint sang PDF</button><button data-q="chụp màn hình">Chụp màn hình</button><button data-q="giải nén file zip Windows">Giải nén ZIP</button></div></details></div></div><details id="advancedFilters" open><summary id="filterLabel">Bộ lọc hướng dẫn</summary><div class="filters" id="types"><button class="active" data-type="Tất cả">Tất cả hướng dẫn</button><button data-type="Phím tắt">Phím tắt</button><button data-type="Thủ thuật">Thủ thuật</button><button data-type="Công thức">Công thức</button><button data-type="Đã lưu">♥ Đã lưu</button></div>
 <div id="wordGroups" hidden><label for="wordGroup">Nhóm công việc Word</label><select id="wordGroup"><option value="Tất cả">Tất cả nhóm</option><option value="Soạn thảo">Soạn thảo (9)</option><option value="Định dạng chữ và đoạn">Định dạng chữ và đoạn (12)</option><option value="Trang, mục lục và in">Trang, mục lục và in (12)</option><option value="Bảng, hình ảnh">Bảng, hình ảnh (8)</option><option value="Rà soát và lưu tệp">Rà soát và lưu tệp (9)</option></select></div>
 <div id="powerpointGroups" hidden><label for="powerpointGroup">Nhóm công việc PowerPoint</label><select id="powerpointGroup"><option value="Tất cả">Tất cả nhóm</option><option value="Tạo và sắp xếp slide">Tạo và sắp xếp slide (8)</option><option value="Trình bày và định dạng">Trình bày và định dạng (10)</option><option value="Hình ảnh, bảng và video">Hình ảnh, bảng và video (9)</option><option value="Hiệu ứng và trình chiếu">Hiệu ứng và trình chiếu (9)</option><option value="Lưu, xuất và in">Lưu, xuất và in (7)</option></select></div>
 <div id="windowsGroups" hidden><label for="windowsGroup">Nhóm công việc Windows</label><select id="windowsGroup"><option value="Tất cả">Tất cả nhóm</option><option value="Tệp và thư mục">Tệp và thư mục (12)</option><option value="Thao tác nhanh và cửa sổ">Thao tác nhanh và cửa sổ (9)</option><option value="Ảnh màn hình và nhập liệu">Ảnh màn hình và nhập liệu (7)</option><option value="Thiết bị, mạng và in ấn">Thiết bị, mạng và in ấn (9)</option><option value="Xử lý lỗi và bảo vệ dữ liệu">Xử lý lỗi và bảo vệ dữ liệu (8)</option></select></div>
-<div id="count" aria-live="polite"></div><section id="results" class="grid"></section></main>
+</details><div id="count" aria-live="polite"></div><section id="results" class="grid"></section><div id="moreBox" hidden><button class="primary" id="moreResults" type="button">Xem thêm hướng dẫn</button></div></main>
 <dialog id="detail" aria-labelledby="detailTitle"></dialog>
 <footer><div class="wrap"><b>TIN HỌC VĂN PHÒNG 360</b><p>Hướng dẫn cho Word, Excel và PowerPoint bản máy tính trên Windows (ưu tiên Office 2016, 2019, 2021 và Microsoft 365). Tên nút tiếng Anh được ghi kèm nghĩa tiếng Việt khi cần. Thao tác có thể khác đôi chút theo phiên bản hoặc ngôn ngữ cài đặt. Windows: ưu tiên Windows 11, có ghi chú thao tác cho Windows 10 khi khác nhau.</p><p>Công thức Excel dùng dấu phẩy phân cách đối số. Nếu cài đặt vùng yêu cầu, hãy dùng dấu chấm phẩy thay thế.</p><p>Bài yêu thích được lưu trên trình duyệt của thiết bị này, không cần đăng nhập.</p></div></footer>
 <script>
@@ -209,6 +347,9 @@ function search(pool,q){
  }
  return result.map(r=>r.d.g);
 }
+const teachingDiagrams={"word-danh-so-trang-bat-dau-tu-trang-3":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"diagram-pages\"><div class=\"diagram-page \"><b>Bìa</b><span class=\"paper-lines\"></span><span class=\"page-num\">—</span></div><div class=\"diagram-page \"><b>Mục lục</b><span class=\"paper-lines\"></span><span class=\"page-num\">—</span></div><div class=\"section-cut\"><span>Ngắt phần</span></div><div class=\"diagram-page accent\"><b>Nội dung</b><span class=\"paper-lines\"></span><span class=\"page-num\">1</span></div></div><div class=\"diagram-flow\"><span class=\"flow-step\">Section Break</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Tắt Link to Previous</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Start at: 1</span></div><p class=\"diagram-caption\">Trang thứ 3 bắt đầu từ số 1; bìa và mục lục không có số.</p></figure>","word-xoa-trang-trang-thua":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"diagram-pages\"><div class=\"diagram-page \"><b>Nội dung</b><span class=\"paper-lines\"></span><span class=\"page-num\">2</span></div><div class=\"diagram-page extra-page\"><b>Trang thừa</b><span class=\"paragraph-mark\">¶<br>¶<br>¶</span><span class=\"page-num\">3</span></div><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><div class=\"diagram-page accent\"><b>Nội dung</b><span class=\"paper-lines\"></span><span class=\"page-num\">2</span></div></div><div class=\"diagram-flow\"><span class=\"flow-step\">Ctrl + Shift + 8</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Kiểm tra dấu ¶</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Xóa dấu trống thừa</span></div><p class=\"diagram-caption\">Chỉ xóa dấu ¶ trống hoặc ngắt trang thừa đã xác định. Không xóa Section Break tùy tiện.</p></figure>","word-xoay-rieng-mot-trang-sang-ngang":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"diagram-pages\"><div class=\"diagram-page \"><b>Trang dọc</b><span class=\"paper-lines\"></span><span class=\"page-num\">3</span></div><div class=\"section-cut\"><span>Ngắt phần</span></div><div class=\"diagram-page landscape accent\"><b>Bảng ngang</b><span class=\"paper-lines\"></span><span class=\"page-num\">4</span></div><div class=\"section-cut\"><span>Ngắt phần</span></div><div class=\"diagram-page \"><b>Trang dọc</b><span class=\"paper-lines\"></span><span class=\"page-num\">5</span></div></div><div class=\"diagram-flow\"><span class=\"flow-step\">Section Break</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Chọn phần giữa</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Landscape</span></div><p class=\"diagram-caption\">Tách phần cần xoay ở cả hai phía nếu còn nội dung sau; hai trang còn lại vẫn dọc.</p></figure>","word-tao-muc-luc-tu-dong":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"diagram-pair\"><div class=\"diagram-block\"><b>Trong tài liệu</b><p class=\"diagram-line\"><span class=\"style-label\">Heading 1</span> Chương 1</p><p class=\"diagram-line indent\"><span class=\"style-label\">Heading 2</span> 1.1. Khái niệm</p><p class=\"diagram-line\"><span class=\"style-label\">Heading 1</span> Chương 2</p></div><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><div class=\"diagram-block\"><b>Mục lục tự động</b><p class=\"toc-line\"><span>Chương 1</span><span>1</span></p><p class=\"toc-line indent\"><span>1.1. Khái niệm</span><span>2</span></p><p class=\"toc-line\"><span>Chương 2</span><span>5</span></p></div></div><div class=\"diagram-flow\"><span class=\"flow-step\">Heading 1, 2</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Automatic Table</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Update Table</span></div><p class=\"diagram-caption\">Word lấy tiêu đề và số trang từ các kiểu Heading; số trang trên hình là ví dụ.</p></figure>","excel-co-dinh-hang-va-cot-khi-cuon":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"diagram-table-wrap\"><table class=\"mini-sheet\"><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><th>1</th><td class=\"frozen\">Mã</td><td class=\"frozen\">Họ tên</td><td class=\"frozen\">Điểm</td></tr><tr><th>2</th><td class=\"frozen frozen-bottom frozen-right\">01</td><td class=\"frozen frozen-bottom\">An</td><td class=\"frozen frozen-bottom\">8</td></tr><tr><th>3</th><td class=\"frozen frozen-right\">02</td><td class=\"selected-cell\">B3</td><td>7</td></tr><tr><th>4</th><td class=\"frozen frozen-right\">03</td><td>Chi</td><td>9</td></tr></tbody></table><p class=\"legend\"><span class=\"legend-frozen\">Vùng cố định</span><span class=\"legend-selected\">Ô đang chọn</span></p></div><div class=\"diagram-flow\"><span class=\"flow-step\">Chọn B3</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">View</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Freeze Panes</span></div><p class=\"diagram-caption\">Chọn B3 rồi thực hiện Freeze Panes để giữ hai hàng đầu và cột A.</p></figure>","excel-in-bang-excel-vua-mot-trang-giay":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"diagram-pair\"><div class=\"diagram-block\"><b>Trước: bảng chia cột</b><div class=\"print-demo split-print\"><span class=\"print-sheet\"><span>A</span><span>B</span><span>C</span></span><span class=\"print-sheet\"><span>D</span><span>E</span></span></div></div><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><div class=\"diagram-block\"><b>Sau: đủ các cột</b><div class=\"print-demo\"><span class=\"print-sheet fitted\"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></span></div></div></div><div class=\"diagram-flow\"><span class=\"flow-step\">File → Print</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Scaling</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Fit All Columns on One Page</span></div><p class=\"diagram-caption\">Đủ cột theo chiều ngang; bảng dài vẫn có thể in trên nhiều trang.</p></figure>","excel-tao-danh-sach-xo-xuong":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"diagram-pair\"><div class=\"diagram-block\"><b>Nguồn H2:H5</b><div class=\"mini-list\"><span>Đạt</span><span>Chưa đạt</span><span>Chờ xử lý</span><span>Khác</span></div></div><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><div class=\"diagram-block\"><b>Ô cần nhập</b><div class=\"dropdown-demo\"><span>Đạt</span><span class=\"dropdown-arrow\">▾</span></div><div class=\"mini-list\"><span class=\"picked\">Đạt</span><span>Chưa đạt</span><span>Chờ xử lý</span><span>Khác</span></div></div></div><div class=\"diagram-flow\"><span class=\"flow-step\">Data Validation</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Allow: List</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Source: =$H$2:$H$5</span></div><p class=\"diagram-caption\">Ví dụ tạo bốn lựa chọn; nguồn nằm tại các ô H2 đến H5.</p></figure>","excel-xoa-du-lieu-trung-lap":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"diagram-pair\"><div class=\"diagram-block\"><b>Trước</b><table class=\"mini-sheet\"><tr><th>Mã</th><th>Tên</th></tr><tr><td>01</td><td>An</td></tr><tr class=\"duplicate-row\"><td>01</td><td>An</td></tr><tr><td>02</td><td>Bình</td></tr></table></div><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><div class=\"diagram-block\"><b>Sau</b><table class=\"mini-sheet\"><tr><th>Mã</th><th>Tên</th></tr><tr><td>01</td><td>An</td></tr><tr><td>02</td><td>Bình</td></tr></table></div></div><div class=\"diagram-flow\"><span class=\"flow-step\">Data</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Remove Duplicates</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Chọn cột Mã</span></div><p class=\"diagram-caption\">Nếu xác định trùng theo mã, dòng đầu tiên của mỗi mã được giữ lại. Sao lưu trước khi xóa.</p></figure>","excel-tra-cuu-du-lieu-bang-vlookup":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"diagram-pair\"><div class=\"diagram-block\"><b>Bảng A2:C4</b><table class=\"mini-sheet\"><tr><th>A<br>Mã</th><th>B<br>Tên</th><th>C<br>Điểm</th></tr><tr><td>01</td><td>An</td><td>8</td></tr><tr class=\"lookup-row\"><td>02</td><td>Bình</td><td>7</td></tr><tr><td>03</td><td>Chi</td><td>9</td></tr></table></div><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><div class=\"diagram-block\"><b>E2 = 02</b><div class=\"result-demo\">Bình</div><p class=\"mini-caption\">Trả về cột thứ 2</p></div></div><div class=\"diagram-formula\">=VLOOKUP(E2,$A$2:$C$4,2,FALSE)</div><p class=\"diagram-caption\">Mã 02 được tìm trong cột đầu của vùng; đối số 2 trả về tên ở cột thứ hai.</p></figure>","powerpoint-chieu-slide-cho-khan-gia-xem-loi-nhac-rieng-tren-laptop":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"diagram-pair\"><div class=\"diagram-block\"><b>Laptop người báo cáo</b><div class=\"speaker-screen\"><div class=\"slide-demo\"><span>Slide hiện tại</span><span class=\"fake-lines\"></span></div><div class=\"slide-demo next-slide\">Slide sau</div><div class=\"speaker-notes\">Ghi chú riêng</div></div></div><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><div class=\"diagram-block\"><b>Màn hình khán giả</b><div class=\"slide-demo audience\"><span>Slide hiện tại</span><span class=\"fake-lines\"></span></div></div></div><div class=\"diagram-flow\"><span class=\"flow-step\">Windows + P: Extend</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Use Presenter View</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">F5</span></div><p class=\"diagram-caption\">Người báo cáo thấy lời nhắc riêng; khán giả chỉ thấy slide. Kiểm tra cả hai màn hình trước khi chiếu.</p></figure>","powerpoint-tao-hieu-ung-hien-chu-hoac-hinh-trong-slide":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"diagram-pair\"><div class=\"diagram-block\"><b>Lần bấm 1</b><div class=\"slide-demo\"><p>• Ý thứ nhất</p><p class=\"not-yet\">• Ý thứ hai</p></div></div><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><div class=\"diagram-block\"><b>Lần bấm 2</b><div class=\"slide-demo\"><p>• Ý thứ nhất</p><p>• Ý thứ hai</p></div></div></div><div class=\"diagram-flow\"><span class=\"flow-step\">Animations</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Appear hoặc Fade</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Start: On Click</span></div><p class=\"diagram-caption\">Minh họa thứ tự xuất hiện khi thiết lập để từng ý hiện theo lần bấm.</p></figure>","powerpoint-dung-slide-master-de-thong-nhat-logo-font-va-bo-cuc":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"diagram-pair\"><div class=\"diagram-block\"><b>Slide Master</b><div class=\"slide-demo\"><span>Mẫu chung</span><span class=\"fake-lines\"></span><span class=\"demo-logo\">LOGO</span></div></div><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><div class=\"diagram-block\"><b>Slide dùng mẫu</b><div class=\"slide-twins\"><div class=\"slide-demo\"><span>Slide 1</span><span class=\"demo-logo\">LOGO</span></div><div class=\"slide-demo\"><span>Slide 2</span><span class=\"demo-logo\">LOGO</span></div></div></div></div><div class=\"diagram-flow\"><span class=\"flow-step\">View</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Slide Master</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Close Master View</span></div><p class=\"diagram-caption\">Các slide sử dụng cùng master/layout có thể kế thừa vị trí logo và kiểu trình bày.</p></figure>","windows-giai-nen-file-zip":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"diagram-pair\"><div class=\"diagram-block\"><b>Tệp nén</b><div class=\"file-demo zip-demo\">ZIP<span>ban_cap_nhat.zip</span></div></div><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><div class=\"diagram-block\"><b>Thư mục giải nén</b><div class=\"file-demo folder-demo\">THƯ MỤC<span>index.html</span></div></div></div><div class=\"diagram-flow\"><span class=\"flow-step\">Nhấp phải file ZIP</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Extract All</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Extract</span></div><p class=\"diagram-caption\">Giải nén trước, sau đó mở thư mục đích để lấy tệp bên trong.</p></figure>","windows-chup-mot-vung-man-hinh":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"capture-demo\"><div class=\"capture-header\">Màn hình đang mở</div><div class=\"capture-content\"><div class=\"capture-lines\"></div><div class=\"capture-region\"><b>Vùng được chọn</b></div><div class=\"capture-lines\"></div></div></div><div class=\"diagram-flow\"><span class=\"flow-step\">Windows + Shift + S</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Kéo vùng cần chụp</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Ctrl + V</span></div><p class=\"diagram-caption\">Chụp phần cần thiết của màn hình, sau đó dán vào ứng dụng cần dùng.</p></figure>","windows-sua-loi-go-tieng-viet-khong-ra-dau-hoac-ra-ky-tu-la":"<figure class=\"teaching-diagram\"><figcaption>Minh họa</figcaption><div class=\"diagram-pair\"><div class=\"diagram-block\"><b>Đang để tiếng Anh</b><div class=\"input-demo\"><span>ENG</span><span>tieng Viet</span></div></div><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><div class=\"diagram-block\"><b>Kiểu gõ tiếng Việt</b><div class=\"input-demo\"><span>VIE</span><span>tiếng Việt</span></div></div></div><div class=\"diagram-flow\"><span class=\"flow-step\">Windows + Space</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Chọn đúng kiểu nhập</span><span class=\"flow-arrow\" aria-hidden=\"true\">→</span><span class=\"flow-step\">Thử trong Notepad</span></div><p class=\"diagram-caption\">Nếu dùng UniKey, kiểm tra chế độ V và Telex/VNI. Chỉ giữ một bộ gõ đang hoạt động.</p></figure>"};
+const smallScreen=typeof matchMedia==="function"?matchMedia("(max-width:600px)"):null;
+let visibleLimit=12,listContext="";
 let lastResults=[],suggestionList=[],suggestionIndex=-1,composing=false,allowSuggestions=false;
 const input=$("q");
 function hideAutocomplete(){
@@ -237,7 +378,7 @@ function submitSearch(){
   allowSuggestions=false;hideAutocomplete();
   query=input.value;render();
   if(typeof matchMedia==="function"&&matchMedia("(pointer:coarse)").matches)input.blur?.();
-  $("count").scrollIntoView?.({block:"nearest",behavior:"smooth"});
+  $("count").scrollIntoView?.({block:smallScreen?.matches?"start":"nearest",behavior:"smooth"});
 }
 function selectSuggestion(i){
   const g=suggestionList[i];if(!g)return;
@@ -245,8 +386,9 @@ function selectSuggestion(i){
   input.value=query=g.title;
   submitSearch();
 }
+function illustration(g){return teachingDiagrams[g.id]||""}
 function displaySteps(g,isOpen){
-  return `<details class="quick-steps"${isOpen?" open":""}><summary>Các bước thực hiện</summary><ol>${g.steps.map(step=>`<li>${esc(step)}</li>`).join("")}</ol>${g.example?`<div class="example"><b>Ví dụ:</b> ${esc(g.example)}</div>`:""}${g.note?`<div class="note"><b>Lưu ý:</b> ${esc(g.note)}</div>`:""}</details>`;
+  return `<details class="quick-steps"${isOpen?" open":""}><summary>Các bước thực hiện</summary><ol>${g.steps.map(step=>`<li>${esc(step)}</li>`).join("")}</ol>${illustration(g)}${g.example?`<div class="example"><b>Ví dụ:</b> ${esc(g.example)}</div>`:""}${g.note?`<div class="note"><b>Lưu ý:</b> ${esc(g.note)}</div>`:""}</details>`;
 }
 function render(){
   const q=clean(query);
@@ -255,16 +397,23 @@ function render(){
   $("windowsGroups").hidden=category!=="Windows";
   const pool=docs.filter(({g})=>(category==="Tất cả"||g.cat===category)&&(!["Word","PowerPoint","Windows"].includes(category)||group==="Tất cả"||g.group===group)&&(type==="Tất cả"||(type==="Đã lưu"?favorites.includes(g.id):matchesType(g,norm(type)))));
   const list=search(pool,q);lastResults=list;
+  const stateKey=JSON.stringify([q,category,type,group]);
+  if(stateKey!==listContext){visibleLimit=12;listContext=stateKey}
+  const shown=smallScreen?.matches ? list.slice(0,visibleLimit) : list;
+  $("moreBox").hidden=shown.length>=list.length;
+  $("moreResults").textContent="Xem thêm "+Math.min(12,Math.max(0,list.length-shown.length))+" hướng dẫn";
+  $("clearQuery").hidden=!query;
+  $("filterLabel").textContent=type==="Tất cả"&&group==="Tất cả"?"Bộ lọc hướng dẫn":"Bộ lọc · "+[type,group].filter(x=>x!=="Tất cả").join(" · ");
   const ranked=q&&prepare(q).keys.length>0;
   $("suggestions").hidden=!!q;
   const specific=ranked&&!["in","cong thuc","phim tat","thu thuat"].includes(prepare(q).seq.join(" "));
   $("results").classList.toggle("ranked",!!specific);
   $("count").textContent=ranked&&list.length?list.length+" hướng dẫn · Xếp theo mức độ liên quan":list.length+" / "+guides.length+" hướng dẫn";
-  $("results").innerHTML=list.length?list.map((g,i)=>`<article class="card"><div class="tag">${esc(g.cat)} · ${esc(g.type)}</div><h3>${esc(g.title)}</h3>${g.when?`<p class="desc">${esc(g.when)}</p>`:""}${g.key?`<div class="key">${esc(g.key)}</div>`:""}${q?displaySteps(g,!!specific&&i===0):""}<div class="actions"><button class="primary" data-open="${g.id}">${q?"Xem chi tiết":"Xem hướng dẫn"}</button><button data-fav="${g.id}" aria-pressed="${favorites.includes(g.id)}">${favorites.includes(g.id)?"♥ Đã lưu":"♡ Lưu"}</button></div></article>`).join(""):`<div class="empty">Chưa tìm thấy hướng dẫn phù hợp. Thử mô tả ngắn hơn, chẳng hạn “mất cột khi in”.<p>${q&&pool.length<guides.length?'<button class="primary" id="widen">Tìm trong tất cả hướng dẫn</button> ':''}<button id="reset">Xóa bộ lọc và tìm kiếm</button></p></div>`
+  $("results").innerHTML=list.length?shown.map((g,i)=>`<article class="card"><div class="tag">${esc(g.cat)} · ${esc(g.type)}</div><h3>${esc(g.title)}</h3>${g.when?`<p class="desc">${esc(g.when)}</p>`:""}${g.key?`<div class="key">${esc(g.key)}</div>`:""}${q?displaySteps(g,!!specific&&i===0):""}<div class="actions"><button class="primary" data-open="${g.id}">${q?"Xem chi tiết":"Xem hướng dẫn"}</button><button data-fav="${g.id}" aria-pressed="${favorites.includes(g.id)}">${favorites.includes(g.id)?"♥ Đã lưu":"♡ Lưu"}</button></div></article>`).join(""):`<div class="empty">Chưa tìm thấy hướng dẫn phù hợp. Thử mô tả ngắn hơn, chẳng hạn “mất cột khi in”.<p>${q&&pool.length<guides.length?'<button class="primary" id="widen">Tìm trong tất cả hướng dẫn</button> ':''}<button id="reset">Xóa bộ lọc và tìm kiếm</button></p></div>`
   updateAutocomplete();
 }
 function toggle(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];try{localStorage.setItem("thvp360-favorites-v3",JSON.stringify(favorites))}catch(e){}}
-function show(id){const g=guides.find(x=>x.id===id);if(!g)return;const d=$("detail");d.innerHTML=`<button class="close" id="close">Đóng ✕</button><div class="tag">${esc(g.cat)} · ${esc(g.type)}</div><h2 id="detailTitle">${esc(g.title)}</h2>${g.when?`<p>${esc(g.when)}</p>`:""}${g.key?`<div class="key">${esc(g.key)}</div><p><button id="copy">Sao chép</button></p>`:""}<h3>Các bước thực hiện</h3><ol>${g.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>${g.example?`<div class="example"><b>Ví dụ:</b> ${esc(g.example)}</div>`:""}${g.note?`<div class="note"><b>${g.example?"Lưu ý:":"Ví dụ / lưu ý:"}</b> ${esc(g.note)}</div>`:""}${g.source?`<p><a class="source" href="${esc(g.source)}" target="_blank" rel="noopener noreferrer">Hướng dẫn tham khảo của Microsoft</a></p>`:""}<p><button id="save">${favorites.includes(id)?"♥ Đã lưu":"♡ Lưu yêu thích"}</button></p>`;if(!d.open)d.showModal();$("close").onclick=()=>d.close();$("save").onclick=()=>{toggle(id);show(id);render()};if($("copy"))$("copy").onclick=async()=>{try{await navigator.clipboard.writeText(g.key);$("copy").textContent="Đã sao chép"}catch(e){$("copy").textContent="Hãy bôi đen và sao chép thủ công"}}}
+function show(id){const g=guides.find(x=>x.id===id);if(!g)return;const d=$("detail");d.innerHTML=`<button class="close" id="close">Đóng ✕</button><div class="tag">${esc(g.cat)} · ${esc(g.type)}</div><h2 id="detailTitle">${esc(g.title)}</h2>${g.when?`<p>${esc(g.when)}</p>`:""}${g.key?`<div class="key">${esc(g.key)}</div><p><button id="copy">Sao chép</button></p>`:""}<h3>Các bước thực hiện</h3><ol>${g.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>${illustration(g)}${g.example?`<div class="example"><b>Ví dụ:</b> ${esc(g.example)}</div>`:""}${g.note?`<div class="note"><b>${g.example?"Lưu ý:":"Ví dụ / lưu ý:"}</b> ${esc(g.note)}</div>`:""}${g.source?`<p><a class="source" href="${esc(g.source)}" target="_blank" rel="noopener noreferrer">Hướng dẫn tham khảo của Microsoft</a></p>`:""}<p><button id="save">${favorites.includes(id)?"♥ Đã lưu":"♡ Lưu yêu thích"}</button></p>`;if(!d.open)d.showModal();$("close").onclick=()=>d.close();$("save").onclick=()=>{toggle(id);show(id);render()};if($("copy"))$("copy").onclick=async()=>{try{await navigator.clipboard.writeText(g.key);$("copy").textContent="Đã sao chép"}catch(e){$("copy").textContent="Hãy bôi đen và sao chép thủ công"}}}
 $("results").onclick=e=>{const o=e.target.closest("[data-open]"),f=e.target.closest("[data-fav]");if(e.target.closest("#widen")){const keep=query;resetAll();$("q").value=query=keep;render();return}if(e.target.closest("#reset")){resetAll();return}if(o)show(o.dataset.open);if(f){toggle(f.dataset.fav);render()}};
 function resetGroups(){group="Tất cả";$("wordGroup").value=group;$("powerpointGroup").value=group;$("windowsGroup").value=group}
 function resetAll(){allowSuggestions=false;hideAutocomplete();category=type="Tất cả";resetGroups();$("q").value=query="";setFilter("cats","cat",category);setFilter("types","type",type);render()}
@@ -280,6 +429,15 @@ input.oncompositionend=()=>{composing=false;query=input.value;allowSuggestions=t
 input.onfocus=()=>{allowSuggestions=true;updateAutocomplete()};
 input.onblur=()=>{allowSuggestions=false;hideAutocomplete()};
 $("go").onclick=submitSearch;
+$("clearQuery").onclick=()=>{input.value=query="";allowSuggestions=false;hideAutocomplete();render();input.focus?.()};
+$("moreResults").onclick=()=>{visibleLimit+=12;render()};
+function applyScreen(){
+  if(!smallScreen)return;
+  $("moreQuick").open=!smallScreen.matches;
+  $("advancedFilters").open=!smallScreen.matches;
+  visibleLimit=12;render();
+}
+smallScreen?.addEventListener?.("change",applyScreen);
 input.onkeydown=e=>{
   if(e.isComposing||composing||e.keyCode===229)return;
   if(e.key==="ArrowDown"||e.key==="ArrowUp"){
@@ -297,5 +455,5 @@ $("autocomplete").onpointerdown=e=>{if(e.target.closest("[data-suggest]"))e.prev
 $("autocomplete").onmousedown=e=>e.preventDefault();
 $("autocomplete").onclick=e=>{const opt=e.target.closest("[data-suggest]");if(opt){selectSuggestion(Number(opt.dataset.suggest));input.blur?.()}};
 $("quick").onclick=e=>{allowSuggestions=false;hideAutocomplete();const b=e.target.closest("[data-q]");if(!b)return;category=type="Tất cả";resetGroups();setFilter("cats","cat",category);setFilter("types","type",type);$("q").value=query=b.dataset.q;render()};
-setFilter("cats","cat",category);setFilter("types","type",type);render();
+setFilter("cats","cat",category);setFilter("types","type",type);applyScreen();render();
 </script></body></html>
