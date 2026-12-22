@@ -35,12 +35,32 @@ def update_sitemap(urls):
     ET.indent(tree)
     tree.write(path, encoding="utf-8", xml_declaration=True)
 
+def sync_office(guides):
+    for g in guides:
+        path = ROOT / (g["id"] + ".html")
+        page = path.read_text(encoding="utf-8")
+        steps = "<h2>Các bước thực hiện</h2><ol>" + "".join("<li>"+escape(t)+"</li>" for t in g["steps"]) + "</ol>"
+        page, n = re.subn(r"<h2>Các bước thực hiện</h2>\s*<ol>.*?</ol>", lambda m: steps, page, count=1, flags=re.S)
+        if n != 1:
+            raise ValueError("Missing steps: "+g["id"])
+        note = '<div class="note"><strong>Lưu ý:</strong> '+escape(g["note"])+'</div>'
+        page, n = re.subn(r'<div class="note">.*?</div>', lambda m: note, page, count=1, flags=re.S)
+        if n != 1:
+            raise ValueError("Missing note: "+g["id"])
+        page = re.sub(r'<p class="quality-example">.*?</p>', '', page, flags=re.S)
+        page = page.replace(note, '<p class="quality-example"><strong>Ví dụ:</strong> '+escape(g["example"])+'</p>'+note, 1)
+        path.write_text(page, encoding="utf-8")
+    print(f"Synchronized {len(guides)} office pages")
+
 def build():
     html = (ROOT / "tin-hoc.html").read_text(encoding="utf-8")
     match = re.search(r"const guides\s*=\s*", html)
     if not match:
         raise ValueError("Missing office dataset")
     guides, _ = json.JSONDecoder().raw_decode(html[match.end():])
+    if any(not g.get(k) for g in guides for k in ("steps", "note", "example")):
+        raise ValueError("Incomplete office guide")
+    sync_office(guides)
     rows = [{"id": g["id"], "domain": "tin-hoc", "category": g["cat"],
              "title": g["title"], "keywords": " ".join(str(g.get(k, "")) for k in ("aliases", "key", "group")),
              "summary": g.get("when", ""), "url": "tin-hoc.html?q=" + quote(g["title"], safe="")} for g in guides]
