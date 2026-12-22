@@ -45,7 +45,8 @@ def guide_page(g, guides):
     related = [x for x in guides if x["cat"] == cat and x["id"] != gid and x.get("group") == g.get("group")][:4]
     links = "".join('<li><a href="'+e(x["id"])+'.html">'+e(x["title"])+"</a></li>" for x in related)
     source = g.get("source", "")
-    src = '<p>Nguồn tham khảo: <a href="'+e(source)+'" rel="noopener noreferrer">Tài liệu chính thức</a></p>' if isinstance(source,str) and source.startswith("https://") else ""
+    label = "Tài liệu tổng quan chính thức" if g.get("sourceKind") == "general" else "Tài liệu tham khảo"
+    src = '<p>Nguồn: <a href="'+e(source)+'" rel="noopener noreferrer">'+e(label)+'</a></p>' if isinstance(source,str) and source.startswith("https://") else ""
     keyrow = '<div class="key-row"><code id="guideKey">'+key+'</code><button id="copyKey" type="button" hidden>Sao chép</button></div>' if key else ""
     return f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} – {e(cat)} | Tra Cứu 365</title><meta name="description" content="{e(g.get('when') or g['title'])}"><link rel="canonical" href="{BASE}{gid}.html"><link rel="icon" href="tracuu360-icon.svg"><link rel="stylesheet" href="huong-dan.css"></head><body>
 <header class="article-top"><div class="wrap"><a class="site-brand" href="./">TRA CỨU 365</a><a class="home-action" href="tin-hoc.html">Tìm hướng dẫn khác</a></div></header>
@@ -79,10 +80,12 @@ def build():
     if not match:
         raise ValueError("Missing office dataset")
     guides, _ = json.JSONDecoder().raw_decode(html[match.end():])
-    if any(not g.get(k) for g in guides for k in ("id", "cat", "type", "title", "steps", "note", "example")) or any(not re.fullmatch(r"[a-z0-9-]+", g["id"]) for g in guides):
+    if any(not g.get(k) for g in guides for k in ("id", "cat", "type", "title", "steps", "note", "example", "when", "aliases", "group", "source")) or any(not re.fullmatch(r"[a-z0-9-]+", g["id"]) for g in guides):
         raise ValueError("Incomplete office guide")
     if len({g["id"] for g in guides}) != len(guides):
         raise ValueError("Duplicate office guide ID")
+    if any(not isinstance(g["steps"], list) or any(not isinstance(t,str) or not t.strip() for t in g["steps"]) or not g["source"].startswith("https://") for g in guides):
+        raise ValueError("Invalid guide steps or reference")
     sync_office(guides)
     rows = [{"id": g["id"], "domain": "tin-hoc", "category": g["cat"],
              "title": g["title"], "keywords": " ".join(str(g.get(k, "")) for k in ("aliases", "key", "group")),
