@@ -1,0 +1,33 @@
+{
+  "id": "kinh-dich-la-gi",
+  "domain": "kinh-dich",
+  "category": "Kinh Dịch",
+  "title": "Kinh Dịch là gì?",
+  "summary": "Kinh Dịch là một tác phẩm kinh điển Trung Hoa cổ đại, sử dụng hệ thống 64 quẻ để diễn giải sự biến đổi. Tác phẩm có lịch sử gắn với bói toán và tư tưởng triết học.",
+  "keywords": [
+    "kinh dich",
+    "chu dich",
+    "64 que",
+    "bat quai",
+    "am duong"
+  ],
+  "knowledgeType": "traditional",
+  "sections": [
+    {
+      "heading": "Cấu trúc cơ bản",
+      "text": "Mỗi quẻ gồm sáu hào, được biểu diễn bằng nét liền hoặc nét đứt. Tám quái gồm ba hào; kết hợp hai quái tạo thành 64 quẻ."
+    },
+    {
+      "heading": "Cách tiếp cận",
+      "text": "Có thể nghiên cứu Kinh Dịch dưới góc độ lịch sử tư tưởng, văn hóa và triết học. Không nên xem việc gieo quẻ là phương pháp dự báo đã được khoa học xác nhận."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Encyclopaedia Britannica – Yijing",
+      "url": "https://www.britannica.com/topic/Yijing"
+    }
+  ],
+  "updated": "2026-12-22",
+  "related": []
+}
