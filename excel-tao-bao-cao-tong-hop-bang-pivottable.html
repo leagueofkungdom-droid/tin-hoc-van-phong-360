@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tạo báo cáo tổng hợp bằng PivotTable – Excel | Tin học Văn phòng 360</title>
+<meta name="description" content="Tạo báo cáo tổng hợp bằng PivotTable – Excel. Chọn ô trong bảng dữ liệu. Insert → PivotTable.">
+<link rel="canonical" href="https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/excel/excel-tao-bao-cao-tong-hop-bang-pivottable.html">
+<link rel="stylesheet" href="../huong-dan.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/"},{"@type":"ListItem","position":2,"name":"Excel","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/excel/"},{"@type":"ListItem","position":3,"name":"Tạo báo cáo tổng hợp bằng PivotTable","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/excel/excel-tao-bao-cao-tong-hop-bang-pivottable.html"}]}</script>
+</head><body>
+<header class="article-top"><div class="wrap"><a class="site-brand" href="../">TIN HỌC VĂN PHÒNG 360</a><a class="home-action" href="../">Tìm hướng dẫn khác</a></div></header>
+<main class="article-main">
+<nav class="crumbs" aria-label="Đường dẫn"><a href="../">Trang chủ</a><span aria-hidden="true">›</span><a href="./">Excel</a><span aria-hidden="true">›</span><span aria-current="page">Tạo báo cáo tổng hợp bằng PivotTable</span></nav><article class="article-body">
+<div class="tag">Excel · Thủ thuật</div>
+<h1>Tạo báo cáo tổng hợp bằng PivotTable</h1>
+
+<h2>Các bước thực hiện</h2><ol><li>Chọn ô trong bảng dữ liệu</li><li>Insert → PivotTable</li><li>Kiểm tra nguồn rồi chọn New Worksheet</li><li>Kéo trường phân nhóm vào Rows</li><li>Kéo số liệu vào Values</li><li>Kiểm tra Sum hoặc Count</li></ol>
+<div class="note"><strong>Lưu ý:</strong> Ví dụ tổng doanh thu theo phòng ban. Khi nguồn thay đổi, Refresh. Table giúp nguồn tự mở rộng.</div>
+<div class="article-actions"><button type="button" id="saveGuide" aria-pressed="false" hidden>♡ Lưu yêu thích</button><a class="article-btn" href="../">Tra cứu vấn đề khác</a></div>
+<section><h2>Hướng dẫn liên quan</h2><ul class="related-list"><li><a href="../excel/excel-nhom-du-lieu-ngay-theo-thang-va-nam-trong-pivottable.html">Nhóm dữ liệu ngày theo tháng và năm trong PivotTable</a></li><li><a href="../excel/excel-tao-bieu-do-tu-bang-du-lieu.html">Tạo biểu đồ từ bảng dữ liệu</a></li></ul></section>
+<p><a class="article-link" href="./">Xem tất cả hướng dẫn Excel</a></p></article><footer class="article-foot"><b>Tin học Văn phòng 360</b><p>Tra cứu miễn phí bằng tiếng Việt, dành cho các phiên bản Word, Excel và PowerPoint trên máy tính Windows (ưu tiên Office 2016, 2019, 2021 và Microsoft 365). Hướng dẫn Windows ưu tiên Windows 11, có ghi chú cho Windows 10 khi cần. Các nút có thể khác đôi chút theo phiên bản và ngôn ngữ cài đặt.</p><p>Công thức Excel dùng dấu phẩy phân cách đối số; nếu cài đặt vùng yêu cầu, dùng dấu chấm phẩy.</p></footer>
+</main><script>
+"use strict";
+const gid="excel-tao-bao-cao-tong-hop-bang-pivottable", storageKey="thvp360-favorites-v3";
+const save=document.getElementById("saveGuide");save.hidden=false;
+function readSaved(){try{const a=JSON.parse(localStorage.getItem(storageKey)||"[]");return Array.isArray(a)?a:[]}catch(e){return []}}
+function paint(){const on=readSaved().includes(gid);save.textContent=on?"♥ Đã lưu":"♡ Lưu yêu thích";save.setAttribute("aria-pressed",String(on))}
+save.onclick=()=>{const a=readSaved(),next=a.includes(gid)?a.filter(x=>x!==gid):[...a,gid];try{localStorage.setItem(storageKey,JSON.stringify(next));paint()}catch(e){save.textContent="Không thể lưu trên trình duyệt này"}};
+paint();
+const copy=document.getElementById("copyKey");if(copy){copy.hidden=false;copy.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById("guideKey").textContent);copy.textContent="Đã sao chép"}catch(e){copy.textContent="Hãy chọn và sao chép thủ công"}}}
+</script></body></html>
