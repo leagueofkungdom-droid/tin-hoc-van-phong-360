@@ -12,7 +12,7 @@ def static_page(a):
     url = "articles/" + a["id"] + ".html"
     body = "".join("<h2>"+e(s["heading"])+"</h2><p>"+e(s["text"])+"</p>" for s in a["sections"])
     sources = "".join("<li>"+e(s["title"])+"</li>" for s in a.get("sources", []))
-    page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(a['title'])} – Tra Cứu 360</title><meta name="description" content="{e(a['summary'])}"><link rel="canonical" href="{BASE+url}"><link rel="icon" href="../tracuu360-icon.svg"><style>body{{font:17px/1.7 system-ui;color:#18334e;background:#f4f7fa;margin:0}}main{{max-width:800px;margin:auto;padding:24px;background:white}}p{{white-space:pre-line}}a{{color:#1769aa}}</style></head><body><main><a href="../tracuu360.html">← Tra Cứu 360</a><p>{e(a['category'])}</p><h1>{e(a['title'])}</h1><p><strong>{e(a['summary'])}</strong></p>{body}<h2>Nguồn tham khảo</h2><ul>{sources}</ul><p>Cập nhật: {e(a['updated'])}</p><a href="../article.html?id={e(a['id'])}">Xem bản đầy đủ và liên kết nguồn</a></main></body></html>"""
+    page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(a['title'])} – Tra Cứu 360</title><meta name="description" content="{e(a['summary'])}"><link rel="canonical" href="{BASE+url}"><link rel="icon" href="../tracuu360-icon.svg"><style>body{{font:17px/1.7 system-ui;color:#18334e;background:#f4f7fa;margin:0}}main{{max-width:800px;margin:auto;padding:24px;background:white}}p{{white-space:pre-line}}a{{color:#1769aa}}</style></head><body><main><a href="../">← Tra Cứu 360</a><p>{e(a['category'])}</p><h1>{e(a['title'])}</h1><p><strong>{e(a['summary'])}</strong></p>{body}<h2>Nguồn tham khảo</h2><ul>{sources}</ul><p>Cập nhật: {e(a['updated'])}</p><a href="../article.html?id={e(a['id'])}">Xem bản đầy đủ và liên kết nguồn</a></main></body></html>"""
     target = ROOT / url
     target.parent.mkdir(exist_ok=True)
     target.write_text(page, encoding="utf-8")
@@ -36,15 +36,15 @@ def update_sitemap(urls):
     tree.write(path, encoding="utf-8", xml_declaration=True)
 
 def build():
-    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    html = (ROOT / "tin-hoc.html").read_text(encoding="utf-8")
     match = re.search(r"const guides\s*=\s*", html)
     if not match:
         raise ValueError("Missing office dataset")
     guides, _ = json.JSONDecoder().raw_decode(html[match.end():])
     rows = [{"id": g["id"], "domain": "tin-hoc", "category": g["cat"],
              "title": g["title"], "keywords": " ".join(str(g.get(k, "")) for k in ("aliases", "key", "group")),
-             "summary": g.get("when", ""), "url": "index.html?q=" + quote(g["title"], safe="")} for g in guides]
-    urls = ["tracuu360.html"]
+             "summary": g.get("when", ""), "url": "tin-hoc.html?q=" + quote(g["title"], safe="")} for g in guides]
+    urls = ["", "tin-hoc.html"]
     for path in sorted((ROOT / "data/articles").glob("*.json")):
         a = json.loads(path.read_text(encoding="utf-8"))
         if a["id"] != path.stem or not re.fullmatch(r"[a-z0-9-]+", a["id"]):
