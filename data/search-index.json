@@ -562,7 +562,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Đếm ô chứa số bằng COUNT",
-    "keywords": " =COUNT(B2:B6) ",
+    "keywords": " =COUNT(B2:B5) ",
     "summary": "",
     "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20%C3%B4%20ch%E1%BB%A9a%20s%E1%BB%91%20b%E1%BA%B1ng%20COUNT"
   },
@@ -571,7 +571,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Đếm ô không trống bằng COUNTA",
-    "keywords": " =COUNTA(A2:A6) ",
+    "keywords": " =COUNTA(B2:B5) ",
     "summary": "",
     "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20%C3%B4%20kh%C3%B4ng%20tr%E1%BB%91ng%20b%E1%BA%B1ng%20COUNTA"
   },
@@ -580,7 +580,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Đếm theo một điều kiện bằng COUNTIF",
-    "keywords": " =COUNTIF(B2:B10,\"Đạt\") ",
+    "keywords": " =COUNTIF(C2:C10,\">=5\") ",
     "summary": "",
     "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20theo%20m%E1%BB%99t%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20COUNTIF"
   },
@@ -589,7 +589,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tính tổng theo một điều kiện bằng SUMIF",
-    "keywords": " =SUMIF(A2:A6,\"Kế toán\",B2:B6) ",
+    "keywords": " =SUMIF(A2:A10,\"Kế toán\",B2:B10) ",
     "summary": "",
     "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%95ng%20theo%20m%E1%BB%99t%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20SUMIF"
   },
@@ -607,7 +607,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Kết hợp IF với AND",
-    "keywords": " =IF(AND(B2>=5,C2>=80%),\"Đạt\",\"Không đạt\") ",
+    "keywords": " =IF(AND(B2>=5,C2>=5),\"Đạt\",\"Không đạt\") ",
     "summary": "",
     "url": "tin-hoc.html?q=K%E1%BA%BFt%20h%E1%BB%A3p%20IF%20v%E1%BB%9Bi%20AND"
   },
@@ -634,7 +634,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Lấy ký tự bên trái bằng LEFT",
-    "keywords": " =LEFT(A2,3) ",
+    "keywords": " =LEFT(A2,2) ",
     "summary": "",
     "url": "tin-hoc.html?q=L%E1%BA%A5y%20k%C3%BD%20t%E1%BB%B1%20b%C3%AAn%20tr%C3%A1i%20b%E1%BA%B1ng%20LEFT"
   },
