@@ -2,11 +2,15 @@ import json
 from html import escape
 import xml.etree.ElementTree as ET
 import re
+import unicodedata
 from pathlib import Path
 from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://tracuu365.github.io/"
+def cat_slug(cat):
+    return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD",cat.lower().replace("đ","d")).encode("ascii","ignore").decode()).strip("-")
+
 def static_page(a):
     e = lambda v: escape(str(v), quote=True)
     url = "articles/" + a["id"] + ".html"
@@ -22,16 +26,10 @@ def update_sitemap(urls):
     path = ROOT / "sitemap.xml"
     ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
     ET.register_namespace("", ns)
-    tree = ET.parse(path)
-    root = tree.getroot()
-    for node in list(root):
-        loc = node.find(f"{{{ns}}}loc")
-        if loc is not None and loc.text.startswith(BASE+"article.html?id="):
-            root.remove(node)
-    existing = {n.text for n in root.iter(f"{{{ns}}}loc")}
+    root = ET.Element(f"{{{ns}}}urlset")
+    tree = ET.ElementTree(root)
     for url in sorted(set(urls)):
-        if BASE+url not in existing:
-            ET.SubElement(ET.SubElement(root, f"{{{ns}}}url"), f"{{{ns}}}loc").text = BASE+url
+        ET.SubElement(ET.SubElement(root, f"{{{ns}}}url"), f"{{{ns}}}loc").text = BASE+url
     ET.indent(tree)
     tree.write(path, encoding="utf-8", xml_declaration=True)
 
@@ -41,7 +39,7 @@ def guide_page(g, guides):
     cat = g["cat"]
     title = e(g["title"])
     gid = g["id"]
-    cat_url = cat.lower() + ".html"
+    cat_url = cat_slug(cat) + ".html"
     key = e(g.get("key", ""))
     steps = "".join("<li>"+e(t)+"</li>" for t in g["steps"])
     related = [x for x in guides if x["cat"] == cat and x["id"] != gid and x.get("group") == g.get("group")][:4]
@@ -59,7 +57,8 @@ def guide_page(g, guides):
 def sync_office(guides):
     for g in guides:
         (ROOT / (g["id"] + ".html")).write_text(guide_page(g, guides), encoding="utf-8")
-    for cat in ("Word","Excel","PowerPoint","Windows"):
+    categories = list(dict.fromkeys(g["cat"] for g in guides))
+    for cat in categories:
         items = [g for g in guides if g["cat"] == cat]
         e = lambda x: escape(str(x), quote=True)
         groups = {}
@@ -69,10 +68,10 @@ def sync_office(guides):
         for name, rows in groups.items():
             links = "".join('<li><a href="'+e(g["id"])+'.html">'+e(g["title"])+'<span class="listing-type">'+e(g["type"])+'</span></a></li>' for g in rows)
             sections.append('<section><h2>'+e(name)+' ('+str(len(rows))+')</h2><ul class="listing">'+links+'</ul></section>')
-        nav = " ".join('<a href="'+k.lower()+'.html"'+(' aria-current="page"' if k==cat else '')+'>'+k+'</a>' for k in ("Word","Excel","PowerPoint","Windows"))
-        page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hướng dẫn {cat} | Tra Cứu 365</title><meta name="description" content="{len(items)} hướng dẫn {cat} bằng tiếng Việt."><link rel="canonical" href="{BASE}{cat.lower()}.html"><link rel="stylesheet" href="huong-dan.css"><link rel="icon" href="tracuu360-icon.svg"></head><body><header class="article-top"><div class="wrap"><a class="site-brand" href="./">TRA CỨU 365</a><a class="home-action" href="tin-hoc.html">Tìm hướng dẫn khác</a></div></header><main class="article-main"><nav class="crumbs"><a href="./">Trang chủ</a> › <a href="tin-hoc.html">Tin học</a> › {cat}</nav><div class="category-body"><h1>Hướng dẫn {cat}</h1><p>{len(items)} hướng dẫn từng bước bằng tiếng Việt.</p><nav class="category-links" aria-label="Danh mục">{nav}</nav>{''.join(sections)}</div></main></body></html>"""
-        (ROOT / (cat.lower()+".html")).write_text(page,encoding="utf-8")
-    print(f"Synchronized {len(guides)} office pages and 4 category pages")
+        nav = " ".join('<a href="'+cat_slug(k)+'.html"'+(' aria-current="page"' if k==cat else '')+'>'+k+'</a>' for k in categories)
+        page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hướng dẫn {cat} | Tra Cứu 365</title><meta name="description" content="{len(items)} hướng dẫn {cat} bằng tiếng Việt."><link rel="canonical" href="{BASE}{cat_slug(cat)}.html"><link rel="stylesheet" href="huong-dan.css"><link rel="icon" href="tracuu360-icon.svg"></head><body><header class="article-top"><div class="wrap"><a class="site-brand" href="./">TRA CỨU 365</a><a class="home-action" href="tin-hoc.html">Tìm hướng dẫn khác</a></div></header><main class="article-main"><nav class="crumbs"><a href="./">Trang chủ</a> › <a href="tin-hoc.html">Tin học</a> › {cat}</nav><div class="category-body"><h1>Hướng dẫn {cat}</h1><p>{len(items)} hướng dẫn từng bước bằng tiếng Việt.</p><nav class="category-links" aria-label="Danh mục">{nav}</nav>{''.join(sections)}</div></main></body></html>"""
+        (ROOT / (cat_slug(cat)+".html")).write_text(page,encoding="utf-8")
+    print(f"Synchronized {len(guides)} office pages and {len(categories)} category pages")
 
 def build():
     html = (ROOT / "tin-hoc.html").read_text(encoding="utf-8")
@@ -88,7 +87,7 @@ def build():
     rows = [{"id": g["id"], "domain": "tin-hoc", "category": g["cat"],
              "title": g["title"], "keywords": " ".join(str(g.get(k, "")) for k in ("aliases", "key", "group")),
              "summary": g.get("when", ""), "url": "tin-hoc.html?q=" + quote(g["title"], safe="")} for g in guides]
-    urls = ["", "tin-hoc.html"] + [g["id"]+".html" for g in guides]
+    urls = ["", "tin-hoc.html"] + [g["id"]+".html" for g in guides] + [cat_slug(cat)+".html" for cat in {g["cat"] for g in guides}]
     for path in sorted((ROOT / "data/articles").glob("*.json")):
         a = json.loads(path.read_text(encoding="utf-8"))
         if a["id"] != path.stem or not re.fullmatch(r"[a-z0-9-]+", a["id"]):
