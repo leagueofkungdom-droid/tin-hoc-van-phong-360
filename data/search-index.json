@@ -2700,6 +2700,636 @@
     "url": "tin-hoc.html?q=Ch%C3%A9p%20%E1%BA%A3nh%20t%E1%BB%AB%20%C4%91i%E1%BB%87n%20tho%E1%BA%A1i%20Android%20v%C3%A0o%20m%C3%A1y%20t%C3%ADnh%20b%E1%BA%B1ng%20c%C3%A1p%20USB"
   },
   {
+    "id": "excel-filter",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Lọc dữ liệu bằng FILTER",
+    "keywords": "filter =FILTER(A2:C100,C2:C100=\"Đạt\",\"Không có\") Hàm nâng cao",
+    "summary": "Lọc các hàng có cột C bằng Đạt.",
+    "url": "tin-hoc.html?q=L%E1%BB%8Dc%20d%E1%BB%AF%20li%E1%BB%87u%20b%E1%BA%B1ng%20FILTER"
+  },
+  {
+    "id": "excel-unique",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Lấy danh sách duy nhất bằng UNIQUE",
+    "keywords": "unique =UNIQUE(A2:A100) Hàm nâng cao",
+    "summary": "Tạo danh sách phòng ban không lặp.",
+    "url": "tin-hoc.html?q=L%E1%BA%A5y%20danh%20s%C3%A1ch%20duy%20nh%E1%BA%A5t%20b%E1%BA%B1ng%20UNIQUE"
+  },
+  {
+    "id": "excel-sort",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Sắp xếp mảng bằng SORT",
+    "keywords": "sort =SORT(A2:C100,3,-1) Hàm nâng cao",
+    "summary": "Sắp xếp theo cột thứ ba giảm dần.",
+    "url": "tin-hoc.html?q=S%E1%BA%AFp%20x%E1%BA%BFp%20m%E1%BA%A3ng%20b%E1%BA%B1ng%20SORT"
+  },
+  {
+    "id": "excel-sortby",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Sắp xếp theo cột khác bằng SORTBY",
+    "keywords": "sortby =SORTBY(A2:B100,C2:C100,-1) Hàm nâng cao",
+    "summary": "Sắp xếp tên và mã theo điểm ở cột C giảm dần.",
+    "url": "tin-hoc.html?q=S%E1%BA%AFp%20x%E1%BA%BFp%20theo%20c%E1%BB%99t%20kh%C3%A1c%20b%E1%BA%B1ng%20SORTBY"
+  },
+  {
+    "id": "excel-sequence",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tạo dãy số bằng SEQUENCE",
+    "keywords": "sequence =SEQUENCE(12,1,1,1) Hàm nâng cao",
+    "summary": "Tạo dãy số từ 1 đến 12 theo cột.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20d%C3%A3y%20s%E1%BB%91%20b%E1%BA%B1ng%20SEQUENCE"
+  },
+  {
+    "id": "excel-take",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Lấy các hàng đầu bằng TAKE",
+    "keywords": "take =TAKE(A2:C100,5) Hàm nâng cao",
+    "summary": "Lấy năm hàng đầu tiên.",
+    "url": "tin-hoc.html?q=L%E1%BA%A5y%20c%C3%A1c%20h%C3%A0ng%20%C4%91%E1%BA%A7u%20b%E1%BA%B1ng%20TAKE"
+  },
+  {
+    "id": "excel-drop",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Bỏ các hàng đầu bằng DROP",
+    "keywords": "drop =DROP(A2:C100,2) Hàm nâng cao",
+    "summary": "Bỏ hai hàng đầu của vùng dữ liệu.",
+    "url": "tin-hoc.html?q=B%E1%BB%8F%20c%C3%A1c%20h%C3%A0ng%20%C4%91%E1%BA%A7u%20b%E1%BA%B1ng%20DROP"
+  },
+  {
+    "id": "excel-vstack",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Ghép bảng theo chiều dọc bằng VSTACK",
+    "keywords": "vstack =VSTACK(A2:C10,E2:G10) Hàm nâng cao",
+    "summary": "Nối hai bảng có ba cột.",
+    "url": "tin-hoc.html?q=Gh%C3%A9p%20b%E1%BA%A3ng%20theo%20chi%E1%BB%81u%20d%E1%BB%8Dc%20b%E1%BA%B1ng%20VSTACK"
+  },
+  {
+    "id": "excel-hstack",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Ghép bảng theo chiều ngang bằng HSTACK",
+    "keywords": "hstack =HSTACK(A2:B10,D2:E10) Hàm nâng cao",
+    "summary": "Ghép hai vùng thành bảng bốn cột.",
+    "url": "tin-hoc.html?q=Gh%C3%A9p%20b%E1%BA%A3ng%20theo%20chi%E1%BB%81u%20ngang%20b%E1%BA%B1ng%20HSTACK"
+  },
+  {
+    "id": "excel-tocol",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Chuyển mảng thành một cột bằng TOCOL",
+    "keywords": "tocol =TOCOL(A2:C10,1) Hàm nâng cao",
+    "summary": "Gom dữ liệu thành một cột và bỏ ô trống.",
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20m%E1%BA%A3ng%20th%C3%A0nh%20m%E1%BB%99t%20c%E1%BB%99t%20b%E1%BA%B1ng%20TOCOL"
+  },
+  {
+    "id": "excel-xmatch",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tìm vị trí bằng XMATCH",
+    "keywords": "xmatch =XMATCH(E2,A2:A100,0) Hàm nâng cao",
+    "summary": "Tìm vị trí tương đối của mã E2 trong danh sách.",
+    "url": "tin-hoc.html?q=T%C3%ACm%20v%E1%BB%8B%20tr%C3%AD%20b%E1%BA%B1ng%20XMATCH"
+  },
+  {
+    "id": "excel-textjoin",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Ghép chuỗi có dấu phân cách bằng TEXTJOIN",
+    "keywords": "textjoin =TEXTJOIN(\", \",TRUE,A2:C2) Hàm nâng cao",
+    "summary": "Ghép ba ô bằng dấu phẩy và bỏ ô trống.",
+    "url": "tin-hoc.html?q=Gh%C3%A9p%20chu%E1%BB%97i%20c%C3%B3%20d%E1%BA%A5u%20ph%C3%A2n%20c%C3%A1ch%20b%E1%BA%B1ng%20TEXTJOIN"
+  },
+  {
+    "id": "excel-textbefore",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Lấy phần trước dấu phân cách bằng TEXTBEFORE",
+    "keywords": "textbefore =TEXTBEFORE(A2,\"-\") Hàm nâng cao",
+    "summary": "Với A2 là NB-001, kết quả NB.",
+    "url": "tin-hoc.html?q=L%E1%BA%A5y%20ph%E1%BA%A7n%20tr%C6%B0%E1%BB%9Bc%20d%E1%BA%A5u%20ph%C3%A2n%20c%C3%A1ch%20b%E1%BA%B1ng%20TEXTBEFORE"
+  },
+  {
+    "id": "excel-textafter",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Lấy phần sau dấu phân cách bằng TEXTAFTER",
+    "keywords": "textafter =TEXTAFTER(A2,\"-\") Hàm nâng cao",
+    "summary": "Với A2 là NB-001, kết quả 001 dạng văn bản.",
+    "url": "tin-hoc.html?q=L%E1%BA%A5y%20ph%E1%BA%A7n%20sau%20d%E1%BA%A5u%20ph%C3%A2n%20c%C3%A1ch%20b%E1%BA%B1ng%20TEXTAFTER"
+  },
+  {
+    "id": "excel-textsplit",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tách chuỗi bằng TEXTSPLIT",
+    "keywords": "textsplit =TEXTSPLIT(A2,\";\") Hàm nâng cao",
+    "summary": "Với A2 là A;B;C, kết quả tràn sang ba cột.",
+    "url": "tin-hoc.html?q=T%C3%A1ch%20chu%E1%BB%97i%20b%E1%BA%B1ng%20TEXTSPLIT"
+  },
+  {
+    "id": "excel-sumproduct",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tính tổng tích bằng SUMPRODUCT",
+    "keywords": "sumproduct =SUMPRODUCT(B2:B10,C2:C10) Hàm nâng cao",
+    "summary": "Tính tổng thành tiền từ số lượng và đơn giá.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%95ng%20t%C3%ADch%20b%E1%BA%B1ng%20SUMPRODUCT"
+  },
+  {
+    "id": "excel-median",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tính trung vị bằng MEDIAN",
+    "keywords": "median =MEDIAN(A2:A10) Hàm nâng cao",
+    "summary": "Với 1, 2, 100, trung vị là 2.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20trung%20v%E1%BB%8B%20b%E1%BA%B1ng%20MEDIAN"
+  },
+  {
+    "id": "excel-stdev-s",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tính độ lệch chuẩn mẫu bằng STDEV.S",
+    "keywords": "stdev-s =STDEV.S(A2:A10) Hàm nâng cao",
+    "summary": "Tính độ lệch chuẩn của mẫu số liệu.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20%C4%91%E1%BB%99%20l%E1%BB%87ch%20chu%E1%BA%A9n%20m%E1%BA%ABu%20b%E1%BA%B1ng%20STDEV.S"
+  },
+  {
+    "id": "excel-eomonth",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tìm ngày cuối tháng bằng EOMONTH",
+    "keywords": "eomonth =EOMONTH(A2,0) Hàm nâng cao",
+    "summary": "Nếu A2 là 15/02/2024, kết quả 29/02/2024.",
+    "url": "tin-hoc.html?q=T%C3%ACm%20ng%C3%A0y%20cu%E1%BB%91i%20th%C3%A1ng%20b%E1%BA%B1ng%20EOMONTH"
+  },
+  {
+    "id": "excel-edate",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tính ngày sau một số tháng bằng EDATE",
+    "keywords": "edate =EDATE(A2,3) Hàm nâng cao",
+    "summary": "Nếu A2 là 15/01/2026, kết quả 15/04/2026.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20ng%C3%A0y%20sau%20m%E1%BB%99t%20s%E1%BB%91%20th%C3%A1ng%20b%E1%BA%B1ng%20EDATE"
+  },
+  {
+    "id": "excel-abs",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Lấy giá trị tuyệt đối bằng ABS",
+    "keywords": "abs =ABS(A2) Hàm Excel",
+    "summary": "A2 = -15 cho kết quả 15.",
+    "url": "tin-hoc.html?q=L%E1%BA%A5y%20gi%C3%A1%20tr%E1%BB%8B%20tuy%E1%BB%87t%20%C4%91%E1%BB%91i%20b%E1%BA%B1ng%20ABS"
+  },
+  {
+    "id": "excel-mod",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tính số dư bằng MOD",
+    "keywords": "mod =MOD(A2,7) Hàm Excel",
+    "summary": "A2 = 17 cho kết quả 3.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20s%E1%BB%91%20d%C6%B0%20b%E1%BA%B1ng%20MOD"
+  },
+  {
+    "id": "excel-quotient",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Lấy phần nguyên của phép chia bằng QUOTIENT",
+    "keywords": "quotient =QUOTIENT(A2,7) Hàm Excel",
+    "summary": "A2 = 17 cho kết quả 2.",
+    "url": "tin-hoc.html?q=L%E1%BA%A5y%20ph%E1%BA%A7n%20nguy%C3%AAn%20c%E1%BB%A7a%20ph%C3%A9p%20chia%20b%E1%BA%B1ng%20QUOTIENT"
+  },
+  {
+    "id": "excel-roundup",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Làm tròn ra xa số 0 bằng ROUNDUP",
+    "keywords": "roundup =ROUNDUP(A2,1) Hàm Excel",
+    "summary": "A2 = 2,31 cho kết quả 2,4.",
+    "url": "tin-hoc.html?q=L%C3%A0m%20tr%C3%B2n%20ra%20xa%20s%E1%BB%91%200%20b%E1%BA%B1ng%20ROUNDUP"
+  },
+  {
+    "id": "excel-rounddown",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Làm tròn về phía số 0 bằng ROUNDDOWN",
+    "keywords": "rounddown =ROUNDDOWN(A2,1) Hàm Excel",
+    "summary": "A2 = 2,39 cho kết quả 2,3.",
+    "url": "tin-hoc.html?q=L%C3%A0m%20tr%C3%B2n%20v%E1%BB%81%20ph%C3%ADa%20s%E1%BB%91%200%20b%E1%BA%B1ng%20ROUNDDOWN"
+  },
+  {
+    "id": "excel-mround",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Làm tròn đến bội số bằng MROUND",
+    "keywords": "mround =MROUND(A2,5) Hàm Excel",
+    "summary": "A2 = 17 cho kết quả 15.",
+    "url": "tin-hoc.html?q=L%C3%A0m%20tr%C3%B2n%20%C4%91%E1%BA%BFn%20b%E1%BB%99i%20s%E1%BB%91%20b%E1%BA%B1ng%20MROUND"
+  },
+  {
+    "id": "excel-ceiling-math",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Làm tròn lên bội số bằng CEILING.MATH",
+    "keywords": "ceiling-math =CEILING.MATH(A2,5) Hàm Excel",
+    "summary": "A2 = 17 cho kết quả 20.",
+    "url": "tin-hoc.html?q=L%C3%A0m%20tr%C3%B2n%20l%C3%AAn%20b%E1%BB%99i%20s%E1%BB%91%20b%E1%BA%B1ng%20CEILING.MATH"
+  },
+  {
+    "id": "excel-floor-math",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Làm tròn xuống bội số bằng FLOOR.MATH",
+    "keywords": "floor-math =FLOOR.MATH(A2,5) Hàm Excel",
+    "summary": "A2 = 17 cho kết quả 15.",
+    "url": "tin-hoc.html?q=L%C3%A0m%20tr%C3%B2n%20xu%E1%BB%91ng%20b%E1%BB%99i%20s%E1%BB%91%20b%E1%BA%B1ng%20FLOOR.MATH"
+  },
+  {
+    "id": "excel-int",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Lấy số nguyên nhỏ hơn hoặc bằng bằng INT",
+    "keywords": "int =INT(A2) Hàm Excel",
+    "summary": "A2 = -2,3 cho kết quả -3.",
+    "url": "tin-hoc.html?q=L%E1%BA%A5y%20s%E1%BB%91%20nguy%C3%AAn%20nh%E1%BB%8F%20h%C6%A1n%20ho%E1%BA%B7c%20b%E1%BA%B1ng%20b%E1%BA%B1ng%20INT"
+  },
+  {
+    "id": "excel-trunc",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Cắt phần thập phân bằng TRUNC",
+    "keywords": "trunc =TRUNC(A2,2) Hàm Excel",
+    "summary": "A2 = 3,149 cho kết quả 3,14.",
+    "url": "tin-hoc.html?q=C%E1%BA%AFt%20ph%E1%BA%A7n%20th%E1%BA%ADp%20ph%C3%A2n%20b%E1%BA%B1ng%20TRUNC"
+  },
+  {
+    "id": "excel-power",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tính lũy thừa bằng POWER",
+    "keywords": "power =POWER(A2,2) Hàm Excel",
+    "summary": "A2 = 5 cho kết quả 25.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20l%C5%A9y%20th%E1%BB%ABa%20b%E1%BA%B1ng%20POWER"
+  },
+  {
+    "id": "excel-sqrt",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tính căn bậc hai bằng SQRT",
+    "keywords": "sqrt =SQRT(A2) Hàm Excel",
+    "summary": "A2 = 81 cho kết quả 9.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20c%C4%83n%20b%E1%BA%ADc%20hai%20b%E1%BA%B1ng%20SQRT"
+  },
+  {
+    "id": "excel-product",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Nhân nhiều số bằng PRODUCT",
+    "keywords": "product =PRODUCT(A2:C2) Hàm Excel",
+    "summary": "Ba ô chứa 2, 3, 4 cho kết quả 24.",
+    "url": "tin-hoc.html?q=Nh%C3%A2n%20nhi%E1%BB%81u%20s%E1%BB%91%20b%E1%BA%B1ng%20PRODUCT"
+  },
+  {
+    "id": "excel-gcd",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tìm ước chung lớn nhất bằng GCD",
+    "keywords": "gcd =GCD(A2,B2) Hàm Excel",
+    "summary": "12 và 18 cho kết quả 6.",
+    "url": "tin-hoc.html?q=T%C3%ACm%20%C6%B0%E1%BB%9Bc%20chung%20l%E1%BB%9Bn%20nh%E1%BA%A5t%20b%E1%BA%B1ng%20GCD"
+  },
+  {
+    "id": "excel-lcm",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tìm bội chung nhỏ nhất bằng LCM",
+    "keywords": "lcm =LCM(A2,B2) Hàm Excel",
+    "summary": "4 và 6 cho kết quả 12.",
+    "url": "tin-hoc.html?q=T%C3%ACm%20b%E1%BB%99i%20chung%20nh%E1%BB%8F%20nh%E1%BA%A5t%20b%E1%BA%B1ng%20LCM"
+  },
+  {
+    "id": "excel-large",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tìm giá trị lớn thứ k bằng LARGE",
+    "keywords": "large =LARGE(A2:A10,2) Hàm Excel",
+    "summary": "Tìm điểm cao thứ hai trong vùng.",
+    "url": "tin-hoc.html?q=T%C3%ACm%20gi%C3%A1%20tr%E1%BB%8B%20l%E1%BB%9Bn%20th%E1%BB%A9%20k%20b%E1%BA%B1ng%20LARGE"
+  },
+  {
+    "id": "excel-small",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tìm giá trị nhỏ thứ k bằng SMALL",
+    "keywords": "small =SMALL(A2:A10,2) Hàm Excel",
+    "summary": "Tìm điểm thấp thứ hai trong vùng.",
+    "url": "tin-hoc.html?q=T%C3%ACm%20gi%C3%A1%20tr%E1%BB%8B%20nh%E1%BB%8F%20th%E1%BB%A9%20k%20b%E1%BA%B1ng%20SMALL"
+  },
+  {
+    "id": "excel-mode-sngl",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tìm giá trị xuất hiện nhiều nhất bằng MODE.SNGL",
+    "keywords": "mode-sngl =MODE.SNGL(A2:A10) Hàm Excel",
+    "summary": "Dãy 1, 2, 2, 3 cho kết quả 2.",
+    "url": "tin-hoc.html?q=T%C3%ACm%20gi%C3%A1%20tr%E1%BB%8B%20xu%E1%BA%A5t%20hi%E1%BB%87n%20nhi%E1%BB%81u%20nh%E1%BA%A5t%20b%E1%BA%B1ng%20MODE.SNGL"
+  },
+  {
+    "id": "excel-percentile-inc",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tính phân vị bằng PERCENTILE.INC",
+    "keywords": "percentile-inc =PERCENTILE.INC(A2:A100,0.9) Hàm Excel",
+    "summary": "Tính phân vị 90 của dãy số.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20ph%C3%A2n%20v%E1%BB%8B%20b%E1%BA%B1ng%20PERCENTILE.INC"
+  },
+  {
+    "id": "excel-quartile-inc",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tính tứ phân vị bằng QUARTILE.INC",
+    "keywords": "quartile-inc =QUARTILE.INC(A2:A100,1) Hàm Excel",
+    "summary": "Tính tứ phân vị thứ nhất.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%A9%20ph%C3%A2n%20v%E1%BB%8B%20b%E1%BA%B1ng%20QUARTILE.INC"
+  },
+  {
+    "id": "excel-var-s",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tính phương sai mẫu bằng VAR.S",
+    "keywords": "var-s =VAR.S(A2:A10) Hàm Excel",
+    "summary": "Dãy 1, 2, 3 có phương sai mẫu bằng 1.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20ph%C6%B0%C6%A1ng%20sai%20m%E1%BA%ABu%20b%E1%BA%B1ng%20VAR.S"
+  },
+  {
+    "id": "excel-correl",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tính tương quan Pearson bằng CORREL",
+    "keywords": "correl =CORREL(A2:A20,B2:B20) Hàm Excel",
+    "summary": "Tính tương quan giữa hai dãy số ghép cặp.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20t%C6%B0%C6%A1ng%20quan%20Pearson%20b%E1%BA%B1ng%20CORREL"
+  },
+  {
+    "id": "excel-averageifs",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tính trung bình theo nhiều điều kiện bằng AVERAGEIFS",
+    "keywords": "averageifs =AVERAGEIFS(C2:C100,A2:A100,\"Khoa A\",B2:B100,\"Đạt\") Hàm Excel",
+    "summary": "Tính trung bình cột C của Khoa A có trạng thái Đạt.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20trung%20b%C3%ACnh%20theo%20nhi%E1%BB%81u%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20AVERAGEIFS"
+  },
+  {
+    "id": "excel-maxifs",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tìm giá trị lớn nhất theo điều kiện bằng MAXIFS",
+    "keywords": "maxifs =MAXIFS(B2:B100,A2:A100,\"Khoa A\") Hàm Excel",
+    "summary": "Tìm điểm cao nhất của Khoa A.",
+    "url": "tin-hoc.html?q=T%C3%ACm%20gi%C3%A1%20tr%E1%BB%8B%20l%E1%BB%9Bn%20nh%E1%BA%A5t%20theo%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20MAXIFS"
+  },
+  {
+    "id": "excel-minifs",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tìm giá trị nhỏ nhất theo điều kiện bằng MINIFS",
+    "keywords": "minifs =MINIFS(B2:B100,A2:A100,\"Khoa A\") Hàm Excel",
+    "summary": "Tìm điểm thấp nhất của Khoa A.",
+    "url": "tin-hoc.html?q=T%C3%ACm%20gi%C3%A1%20tr%E1%BB%8B%20nh%E1%BB%8F%20nh%E1%BA%A5t%20theo%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20MINIFS"
+  },
+  {
+    "id": "excel-countblank",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Đếm ô trống bằng COUNTBLANK",
+    "keywords": "countblank =COUNTBLANK(A2:A100) Hàm Excel",
+    "summary": "Đếm số ô chưa có dữ liệu.",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20%C3%B4%20tr%E1%BB%91ng%20b%E1%BA%B1ng%20COUNTBLANK"
+  },
+  {
+    "id": "excel-isnumber",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Kiểm tra ô có chứa số bằng ISNUMBER",
+    "keywords": "isnumber =ISNUMBER(A2) Hàm Excel",
+    "summary": "Số 123 trả TRUE, văn bản \"123\" trả FALSE.",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20%C3%B4%20c%C3%B3%20ch%E1%BB%A9a%20s%E1%BB%91%20b%E1%BA%B1ng%20ISNUMBER"
+  },
+  {
+    "id": "excel-istext",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Kiểm tra dữ liệu văn bản bằng ISTEXT",
+    "keywords": "istext =ISTEXT(A2) Hàm Excel",
+    "summary": "Văn bản ABC trả TRUE.",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20d%E1%BB%AF%20li%E1%BB%87u%20v%C4%83n%20b%E1%BA%A3n%20b%E1%BA%B1ng%20ISTEXT"
+  },
+  {
+    "id": "excel-isblank",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Kiểm tra ô thực sự trống bằng ISBLANK",
+    "keywords": "isblank =ISBLANK(A2) Hàm Excel",
+    "summary": "Ô chưa nhập gì trả TRUE.",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20%C3%B4%20th%E1%BB%B1c%20s%E1%BB%B1%20tr%E1%BB%91ng%20b%E1%BA%B1ng%20ISBLANK"
+  },
+  {
+    "id": "excel-ifna",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Xử lý riêng lỗi #N/A bằng IFNA",
+    "keywords": "ifna =IFNA(VLOOKUP(E2,A2:B100,2,FALSE),\"Không thấy\") Hàm Excel",
+    "summary": "Hiện Không thấy khi mã không tồn tại.",
+    "url": "tin-hoc.html?q=X%E1%BB%AD%20l%C3%BD%20ri%C3%AAng%20l%E1%BB%97i%20%23N%2FA%20b%E1%BA%B1ng%20IFNA"
+  },
+  {
+    "id": "excel-exact",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "So sánh chuỗi phân biệt hoa thường bằng EXACT",
+    "keywords": "exact =EXACT(A2,B2) Hàm Excel",
+    "summary": "ABC và abc cho FALSE.",
+    "url": "tin-hoc.html?q=So%20s%C3%A1nh%20chu%E1%BB%97i%20ph%C3%A2n%20bi%E1%BB%87t%20hoa%20th%C6%B0%E1%BB%9Dng%20b%E1%BA%B1ng%20EXACT"
+  },
+  {
+    "id": "excel-find",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tìm vị trí ký tự phân biệt hoa thường bằng FIND",
+    "keywords": "find =FIND(\"-\",A2) Hàm Excel",
+    "summary": "NB-001 cho kết quả 3.",
+    "url": "tin-hoc.html?q=T%C3%ACm%20v%E1%BB%8B%20tr%C3%AD%20k%C3%BD%20t%E1%BB%B1%20ph%C3%A2n%20bi%E1%BB%87t%20hoa%20th%C6%B0%E1%BB%9Dng%20b%E1%BA%B1ng%20FIND"
+  },
+  {
+    "id": "excel-search",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tìm vị trí chuỗi không phân biệt hoa thường bằng SEARCH",
+    "keywords": "search =SEARCH(\"abc\",A2) Hàm Excel",
+    "summary": "XXABC cho kết quả 3.",
+    "url": "tin-hoc.html?q=T%C3%ACm%20v%E1%BB%8B%20tr%C3%AD%20chu%E1%BB%97i%20kh%C3%B4ng%20ph%C3%A2n%20bi%E1%BB%87t%20hoa%20th%C6%B0%E1%BB%9Dng%20b%E1%BA%B1ng%20SEARCH"
+  },
+  {
+    "id": "excel-substitute",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Thay chuỗi cụ thể bằng SUBSTITUTE",
+    "keywords": "substitute =SUBSTITUTE(A2,\"-\",\"\") Hàm Excel",
+    "summary": "NB-001 thành NB001.",
+    "url": "tin-hoc.html?q=Thay%20chu%E1%BB%97i%20c%E1%BB%A5%20th%E1%BB%83%20b%E1%BA%B1ng%20SUBSTITUTE"
+  },
+  {
+    "id": "excel-replace",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Thay ký tự theo vị trí bằng REPLACE",
+    "keywords": "replace =REPLACE(A2,1,2,\"HN\") Hàm Excel",
+    "summary": "NB001 thành HN001.",
+    "url": "tin-hoc.html?q=Thay%20k%C3%BD%20t%E1%BB%B1%20theo%20v%E1%BB%8B%20tr%C3%AD%20b%E1%BA%B1ng%20REPLACE"
+  },
+  {
+    "id": "excel-clean",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Loại bỏ ký tự điều khiển bằng CLEAN",
+    "keywords": "clean =CLEAN(A2) Hàm Excel",
+    "summary": "Làm sạch ký tự điều khiển ASCII trong dữ liệu nhập.",
+    "url": "tin-hoc.html?q=Lo%E1%BA%A1i%20b%E1%BB%8F%20k%C3%BD%20t%E1%BB%B1%20%C4%91i%E1%BB%81u%20khi%E1%BB%83n%20b%E1%BA%B1ng%20CLEAN"
+  },
+  {
+    "id": "excel-rept",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Lặp chuỗi bằng REPT",
+    "keywords": "rept =REPT(\"*\",5) Hàm Excel",
+    "summary": "Kết quả *****.",
+    "url": "tin-hoc.html?q=L%E1%BA%B7p%20chu%E1%BB%97i%20b%E1%BA%B1ng%20REPT"
+  },
+  {
+    "id": "excel-value",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Chuyển văn bản số bằng VALUE",
+    "keywords": "value =VALUE(A2) Hàm Excel",
+    "summary": "Văn bản 123 thành số 123.",
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20v%C4%83n%20b%E1%BA%A3n%20s%E1%BB%91%20b%E1%BA%B1ng%20VALUE"
+  },
+  {
+    "id": "excel-numbervalue",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Chuyển số văn bản theo dấu phân cách bằng NUMBERVALUE",
+    "keywords": "numbervalue =NUMBERVALUE(A2,\",\",\".\") Hàm Excel",
+    "summary": "Văn bản 1.234,56 thành số 1234,56.",
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20s%E1%BB%91%20v%C4%83n%20b%E1%BA%A3n%20theo%20d%E1%BA%A5u%20ph%C3%A2n%20c%C3%A1ch%20b%E1%BA%B1ng%20NUMBERVALUE"
+  },
+  {
+    "id": "excel-text",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Định dạng số thành chuỗi bằng TEXT",
+    "keywords": "text =TEXT(A2,\"00000\") Hàm Excel",
+    "summary": "Số 23 thành chuỗi 00023.",
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%8Bnh%20d%E1%BA%A1ng%20s%E1%BB%91%20th%C3%A0nh%20chu%E1%BB%97i%20b%E1%BA%B1ng%20TEXT"
+  },
+  {
+    "id": "excel-weekday",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Xác định thứ trong tuần bằng WEEKDAY",
+    "keywords": "weekday =WEEKDAY(A2,2) Hàm Excel",
+    "summary": "Ngày thứ Hai trả 1, Chủ nhật trả 7.",
+    "url": "tin-hoc.html?q=X%C3%A1c%20%C4%91%E1%BB%8Bnh%20th%E1%BB%A9%20trong%20tu%E1%BA%A7n%20b%E1%BA%B1ng%20WEEKDAY"
+  },
+  {
+    "id": "excel-isoweeknum",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tính số tuần ISO bằng ISOWEEKNUM",
+    "keywords": "isoweeknum =ISOWEEKNUM(A2) Hàm Excel",
+    "summary": "Ngày 04/01/2027 thuộc tuần ISO 1.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20s%E1%BB%91%20tu%E1%BA%A7n%20ISO%20b%E1%BA%B1ng%20ISOWEEKNUM"
+  },
+  {
+    "id": "excel-workday",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tính hạn theo ngày làm việc bằng WORKDAY",
+    "keywords": "workday =WORKDAY(A2,10,$H$2:$H$10) Hàm Excel",
+    "summary": "Tính ngày sau 10 ngày làm việc, loại trừ ngày lễ trong H2:H10.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20h%E1%BA%A1n%20theo%20ng%C3%A0y%20l%C3%A0m%20vi%E1%BB%87c%20b%E1%BA%B1ng%20WORKDAY"
+  },
+  {
+    "id": "excel-networkdays-intl",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Đếm ngày làm việc với lịch nghỉ tùy chỉnh",
+    "keywords": "networkdays-intl =NETWORKDAYS.INTL(A2,B2,11) Hàm Excel",
+    "summary": "Đếm ngày làm việc khi chỉ nghỉ Chủ nhật.",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20ng%C3%A0y%20l%C3%A0m%20vi%E1%BB%87c%20v%E1%BB%9Bi%20l%E1%BB%8Bch%20ngh%E1%BB%89%20t%C3%B9y%20ch%E1%BB%89nh"
+  },
+  {
+    "id": "excel-day",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Lấy ngày trong tháng bằng DAY",
+    "keywords": "day =DAY(A2) Hàm Excel",
+    "summary": "Ngày 15/03/2026 cho kết quả 15.",
+    "url": "tin-hoc.html?q=L%E1%BA%A5y%20ng%C3%A0y%20trong%20th%C3%A1ng%20b%E1%BA%B1ng%20DAY"
+  },
+  {
+    "id": "excel-hour",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Lấy giờ từ giá trị thời gian bằng HOUR",
+    "keywords": "hour =HOUR(A2) Hàm Excel",
+    "summary": "14:35 cho kết quả 14.",
+    "url": "tin-hoc.html?q=L%E1%BA%A5y%20gi%E1%BB%9D%20t%E1%BB%AB%20gi%C3%A1%20tr%E1%BB%8B%20th%E1%BB%9Di%20gian%20b%E1%BA%B1ng%20HOUR"
+  },
+  {
+    "id": "excel-time",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tạo giá trị thời gian bằng TIME",
+    "keywords": "time =TIME(14,30,0) Hàm Excel",
+    "summary": "Kết quả 14:30 khi định dạng giờ.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20gi%C3%A1%20tr%E1%BB%8B%20th%E1%BB%9Di%20gian%20b%E1%BA%B1ng%20TIME"
+  },
+  {
+    "id": "excel-now",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Lấy ngày và giờ hiện tại bằng NOW",
+    "keywords": "now =NOW() Hàm Excel",
+    "summary": "Hiển thị ngày giờ khi bảng tính được tính lại.",
+    "url": "tin-hoc.html?q=L%E1%BA%A5y%20ng%C3%A0y%20v%C3%A0%20gi%E1%BB%9D%20hi%E1%BB%87n%20t%E1%BA%A1i%20b%E1%BA%B1ng%20NOW"
+  },
+  {
+    "id": "excel-rand",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tạo số ngẫu nhiên bằng RAND",
+    "keywords": "rand =RAND() Hàm Excel",
+    "summary": "Tạo số từ 0 đến nhỏ hơn 1.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20s%E1%BB%91%20ng%E1%BA%ABu%20nhi%C3%AAn%20b%E1%BA%B1ng%20RAND"
+  },
+  {
+    "id": "excel-randbetween",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tạo số nguyên ngẫu nhiên bằng RANDBETWEEN",
+    "keywords": "randbetween =RANDBETWEEN(1,100) Hàm Excel",
+    "summary": "Tạo số nguyên từ 1 đến 100, kể cả hai đầu.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20s%E1%BB%91%20nguy%C3%AAn%20ng%E1%BA%ABu%20nhi%C3%AAn%20b%E1%BA%B1ng%20RANDBETWEEN"
+  },
+  {
     "id": "kinh-dich-la-gi",
     "domain": "kinh-dich",
     "category": "Kinh Dịch",
