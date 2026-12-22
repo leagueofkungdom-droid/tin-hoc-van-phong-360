@@ -22,12 +22,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python scripts/build-search-index.py
-      - name: Commit generated index
+      - name: Regenerate and publish against latest main
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/search-index.json sitemap.xml articles/
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Regenerate search index"
-          git push origin HEAD:main
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/build-search-index.py
+            git add data/search-index.json sitemap.xml articles/
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Regenerate search index"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
