@@ -454,7 +454,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Định dạng số, tiền tệ và phần trăm",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=%C4%90%E1%BB%8Bnh%20d%E1%BA%A1ng%20s%E1%BB%91%2C%20ti%E1%BB%81n%20t%E1%BB%87%20v%C3%A0%20ph%E1%BA%A7n%20tr%C4%83m"
   },
@@ -463,7 +463,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Xuống dòng trong cùng một ô",
-    "keywords": " Alt + Enter ",
+    "keywords": " Alt + Enter Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=Xu%E1%BB%91ng%20d%C3%B2ng%20trong%20c%C3%B9ng%20m%E1%BB%99t%20%C3%B4"
   },
@@ -472,7 +472,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Gộp ô và căn giữa nội dung",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=G%E1%BB%99p%20%C3%B4%20v%C3%A0%20c%C4%83n%20gi%E1%BB%AFa%20n%E1%BB%99i%20dung"
   },
@@ -481,7 +481,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tự động điều chỉnh độ rộng cột",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=T%E1%BB%B1%20%C4%91%E1%BB%99ng%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20%C4%91%E1%BB%99%20r%E1%BB%99ng%20c%E1%BB%99t"
   },
@@ -490,7 +490,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Chuyển vùng dữ liệu thành Table",
-    "keywords": " Ctrl + T ",
+    "keywords": " Ctrl + T Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20v%C3%B9ng%20d%E1%BB%AF%20li%E1%BB%87u%20th%C3%A0nh%20Table"
   },
@@ -499,7 +499,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Cố định hàng và cột khi cuộn",
-    "keywords": "khoa dong tieu de giu hang dau freeze panes  ",
+    "keywords": "khoa dong tieu de giu hang dau freeze panes  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=C%E1%BB%91%20%C4%91%E1%BB%8Bnh%20h%C3%A0ng%20v%C3%A0%20c%E1%BB%99t%20khi%20cu%E1%BB%99n"
   },
@@ -508,7 +508,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tạo danh sách xổ xuống",
-    "keywords": "tao dropdown chon tu danh sach  ",
+    "keywords": "tao dropdown chon tu danh sach  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=T%E1%BA%A1o%20danh%20s%C3%A1ch%20x%E1%BB%95%20xu%E1%BB%91ng"
   },
@@ -517,7 +517,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Xóa các dòng trống an toàn",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=X%C3%B3a%20c%C3%A1c%20d%C3%B2ng%20tr%E1%BB%91ng%20an%20to%C3%A0n"
   },
@@ -526,7 +526,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tìm và thay thế dữ liệu",
-    "keywords": " Ctrl + H ",
+    "keywords": " Ctrl + H Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=T%C3%ACm%20v%C3%A0%20thay%20th%E1%BA%BF%20d%E1%BB%AF%20li%E1%BB%87u"
   },
@@ -535,7 +535,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Sắp xếp dữ liệu tăng dần hoặc giảm dần",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=S%E1%BA%AFp%20x%E1%BA%BFp%20d%E1%BB%AF%20li%E1%BB%87u%20t%C4%83ng%20d%E1%BA%A7n%20ho%E1%BA%B7c%20gi%E1%BA%A3m%20d%E1%BA%A7n"
   },
@@ -544,7 +544,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tính tổng bằng SUM",
-    "keywords": " =SUM(B2:B5) ",
+    "keywords": " =SUM(B2:B5) Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%95ng%20b%E1%BA%B1ng%20SUM"
   },
@@ -553,7 +553,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tính trung bình bằng AVERAGE",
-    "keywords": " =AVERAGE(B2:B5) ",
+    "keywords": " =AVERAGE(B2:B5) Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=T%C3%ADnh%20trung%20b%C3%ACnh%20b%E1%BA%B1ng%20AVERAGE"
   },
@@ -562,7 +562,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Đếm ô chứa số bằng COUNT",
-    "keywords": " =COUNT(B2:B5) ",
+    "keywords": " =COUNT(B2:B5) Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20%C3%B4%20ch%E1%BB%A9a%20s%E1%BB%91%20b%E1%BA%B1ng%20COUNT"
   },
@@ -571,7 +571,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Đếm ô không trống bằng COUNTA",
-    "keywords": " =COUNTA(B2:B5) ",
+    "keywords": " =COUNTA(B2:B5) Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20%C3%B4%20kh%C3%B4ng%20tr%E1%BB%91ng%20b%E1%BA%B1ng%20COUNTA"
   },
@@ -580,7 +580,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Đếm theo một điều kiện bằng COUNTIF",
-    "keywords": " =COUNTIF(C2:C10,\">=5\") ",
+    "keywords": " =COUNTIF(C2:C10,\">=5\") Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20theo%20m%E1%BB%99t%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20COUNTIF"
   },
@@ -589,7 +589,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tính tổng theo một điều kiện bằng SUMIF",
-    "keywords": " =SUMIF(A2:A10,\"Kế toán\",B2:B10) ",
+    "keywords": " =SUMIF(A2:A10,\"Kế toán\",B2:B10) Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%95ng%20theo%20m%E1%BB%99t%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20SUMIF"
   },
@@ -598,7 +598,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Kiểm tra điều kiện bằng IF",
-    "keywords": " =IF(B2>=5,\"Đạt\",\"Không đạt\") ",
+    "keywords": " =IF(B2>=5,\"Đạt\",\"Không đạt\") Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20IF"
   },
@@ -607,7 +607,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Kết hợp IF với AND",
-    "keywords": " =IF(AND(B2>=5,C2>=5),\"Đạt\",\"Không đạt\") ",
+    "keywords": " =IF(AND(B2>=5,C2>=5),\"Đạt\",\"Không đạt\") Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=K%E1%BA%BFt%20h%E1%BB%A3p%20IF%20v%E1%BB%9Bi%20AND"
   },
@@ -616,7 +616,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Xử lý lỗi bằng IFERROR",
-    "keywords": " =IFERROR(A2/B2,0) ",
+    "keywords": " =IFERROR(A2/B2,0) Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=X%E1%BB%AD%20l%C3%BD%20l%E1%BB%97i%20b%E1%BA%B1ng%20IFERROR"
   },
@@ -625,7 +625,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tra cứu dữ liệu bằng VLOOKUP",
-    "keywords": " =VLOOKUP(E2,$A$2:$C$4,2,FALSE) ",
+    "keywords": " =VLOOKUP(E2,$A$2:$C$4,2,FALSE) Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=Tra%20c%E1%BB%A9u%20d%E1%BB%AF%20li%E1%BB%87u%20b%E1%BA%B1ng%20VLOOKUP"
   },
@@ -634,7 +634,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Lấy ký tự bên trái bằng LEFT",
-    "keywords": " =LEFT(A2,2) ",
+    "keywords": " =LEFT(A2,2) Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=L%E1%BA%A5y%20k%C3%BD%20t%E1%BB%B1%20b%C3%AAn%20tr%C3%A1i%20b%E1%BA%B1ng%20LEFT"
   },
@@ -643,7 +643,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Ghép nội dung bằng dấu & hoặc CONCATENATE",
-    "keywords": " =A2&\" \"&B2 ",
+    "keywords": " =A2&\" \"&B2 Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=Gh%C3%A9p%20n%E1%BB%99i%20dung%20b%E1%BA%B1ng%20d%E1%BA%A5u%20%26%20ho%E1%BA%B7c%20CONCATENATE"
   },
@@ -652,7 +652,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Lọc dữ liệu theo tên, phòng ban hoặc điều kiện",
-    "keywords": " Ctrl + Shift + L ",
+    "keywords": " Ctrl + Shift + L Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=L%E1%BB%8Dc%20d%E1%BB%AF%20li%E1%BB%87u%20theo%20t%C3%AAn%2C%20ph%C3%B2ng%20ban%20ho%E1%BA%B7c%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n"
   },
@@ -661,7 +661,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Lọc dữ liệu theo nhiều điều kiện",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=L%E1%BB%8Dc%20d%E1%BB%AF%20li%E1%BB%87u%20theo%20nhi%E1%BB%81u%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n"
   },
@@ -670,7 +670,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Xóa dữ liệu trùng lặp",
-    "keywords": "loc trung xoa trung remove duplicates  ",
+    "keywords": "loc trung xoa trung remove duplicates  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=X%C3%B3a%20d%E1%BB%AF%20li%E1%BB%87u%20tr%C3%B9ng%20l%E1%BA%B7p"
   },
@@ -679,7 +679,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tách dữ liệu thành nhiều cột bằng Text to Columns",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=T%C3%A1ch%20d%E1%BB%AF%20li%E1%BB%87u%20th%C3%A0nh%20nhi%E1%BB%81u%20c%E1%BB%99t%20b%E1%BA%B1ng%20Text%20to%20Columns"
   },
@@ -688,7 +688,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tách mã theo dấu phân cách",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=T%C3%A1ch%20m%C3%A3%20theo%20d%E1%BA%A5u%20ph%C3%A2n%20c%C3%A1ch"
   },
@@ -697,7 +697,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tìm các ô trống trong bảng",
-    "keywords": " Ctrl + G ",
+    "keywords": " Ctrl + G Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=T%C3%ACm%20c%C3%A1c%20%C3%B4%20tr%E1%BB%91ng%20trong%20b%E1%BA%A3ng"
   },
@@ -706,7 +706,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Chuyển số lưu dạng văn bản thành số",
-    "keywords": "loi khong tinh duoc cong thuc sum so dang text  ",
+    "keywords": "loi khong tinh duoc cong thuc sum so dang text  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20s%E1%BB%91%20l%C6%B0u%20d%E1%BA%A1ng%20v%C4%83n%20b%E1%BA%A3n%20th%C3%A0nh%20s%E1%BB%91"
   },
@@ -715,7 +715,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Sửa lỗi ngày tháng không được Excel nhận dạng",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20ng%C3%A0y%20th%C3%A1ng%20kh%C3%B4ng%20%C4%91%C6%B0%E1%BB%A3c%20Excel%20nh%E1%BA%ADn%20d%E1%BA%A1ng"
   },
@@ -724,7 +724,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tra cứu và ghép dữ liệu từ bảng khác",
-    "keywords": " =VLOOKUP(A2,$E$2:$F$100,2,FALSE) ",
+    "keywords": " =VLOOKUP(A2,$E$2:$F$100,2,FALSE) Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=Tra%20c%E1%BB%A9u%20v%C3%A0%20gh%C3%A9p%20d%E1%BB%AF%20li%E1%BB%87u%20t%E1%BB%AB%20b%E1%BA%A3ng%20kh%C3%A1c"
   },
@@ -733,7 +733,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Lọc dữ liệu theo màu ô",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=L%E1%BB%8Dc%20d%E1%BB%AF%20li%E1%BB%87u%20theo%20m%C3%A0u%20%C3%B4"
   },
@@ -742,7 +742,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Thiết lập khổ giấy A4 và căn lề",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=Thi%E1%BA%BFt%20l%E1%BA%ADp%20kh%E1%BB%95%20gi%E1%BA%A5y%20A4%20v%C3%A0%20c%C4%83n%20l%E1%BB%81"
   },
@@ -751,7 +751,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "In bảng Excel vừa một trang giấy",
-    "keywords": "in excel vua mot trang a4 in het bang khong bi cat  ",
+    "keywords": "in excel vua mot trang a4 in het bang khong bi cat  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=In%20b%E1%BA%A3ng%20Excel%20v%E1%BB%ABa%20m%E1%BB%99t%20trang%20gi%E1%BA%A5y"
   },
@@ -760,7 +760,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Lặp lại hàng tiêu đề trên mỗi trang in",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=L%E1%BA%B7p%20l%E1%BA%A1i%20h%C3%A0ng%20ti%C3%AAu%20%C4%91%E1%BB%81%20tr%C3%AAn%20m%E1%BB%97i%20trang%20in"
   },
@@ -769,7 +769,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Thiết lập và xóa vùng in",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=Thi%E1%BA%BFt%20l%E1%BA%ADp%20v%C3%A0%20x%C3%B3a%20v%C3%B9ng%20in"
   },
@@ -778,7 +778,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Xóa khoảng trắng thừa bằng TRIM",
-    "keywords": " =TRIM(A2) ",
+    "keywords": " =TRIM(A2) Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=X%C3%B3a%20kho%E1%BA%A3ng%20tr%E1%BA%AFng%20th%E1%BB%ABa%20b%E1%BA%B1ng%20TRIM"
   },
@@ -787,7 +787,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Định dạng ngày tháng trong Excel",
-    "keywords": " Ctrl + 1 ",
+    "keywords": " Ctrl + 1 Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=%C4%90%E1%BB%8Bnh%20d%E1%BA%A1ng%20ng%C3%A0y%20th%C3%A1ng%20trong%20Excel"
   },
@@ -796,7 +796,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Đánh số thứ tự tự động",
-    "keywords": " =ROW()-1 ",
+    "keywords": " =ROW()-1 Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20th%E1%BB%A9%20t%E1%BB%B1%20t%E1%BB%B1%20%C4%91%E1%BB%99ng"
   },
@@ -805,7 +805,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tạo báo cáo tổng hợp bằng PivotTable",
-    "keywords": "thong ke tong hop pivot table  ",
+    "keywords": "thong ke tong hop pivot table  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=T%E1%BA%A1o%20b%C3%A1o%20c%C3%A1o%20t%E1%BB%95ng%20h%E1%BB%A3p%20b%E1%BA%B1ng%20PivotTable"
   },
@@ -814,7 +814,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Nhóm dữ liệu ngày theo tháng và năm trong PivotTable",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=Nh%C3%B3m%20d%E1%BB%AF%20li%E1%BB%87u%20ng%C3%A0y%20theo%20th%C3%A1ng%20v%C3%A0%20n%C4%83m%20trong%20PivotTable"
   },
@@ -823,7 +823,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tạo biểu đồ từ bảng dữ liệu",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=T%E1%BA%A1o%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20t%E1%BB%AB%20b%E1%BA%A3ng%20d%E1%BB%AF%20li%E1%BB%87u"
   },
@@ -832,7 +832,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tính tỷ lệ phần trăm và tốc độ tăng trưởng",
-    "keywords": " =(C2-B2)/B2 ",
+    "keywords": " =(C2-B2)/B2 Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%B7%20l%E1%BB%87%20ph%E1%BA%A7n%20tr%C4%83m%20v%C3%A0%20t%E1%BB%91c%20%C4%91%E1%BB%99%20t%C4%83ng%20tr%C6%B0%E1%BB%9Fng"
   },
@@ -841,7 +841,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tính tổng theo nhiều điều kiện bằng SUMIFS",
-    "keywords": " =SUMIFS(D2:D100,A2:A100,\"Kế toán\",B2:B100,\">=\"&DATE(2026,1,1),B2:B100,\"<\"&DATE(2026,2,1)) ",
+    "keywords": " =SUMIFS(D2:D100,A2:A100,\"Kế toán\",B2:B100,\">=\"&DATE(2026,1,1),B2:B100,\"<\"&DATE(2026,2,1)) Công thức Excel",
     "summary": "",
     "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%95ng%20theo%20nhi%E1%BB%81u%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20SUMIFS"
   },
@@ -850,7 +850,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tô màu cảnh báo bằng Conditional Formatting",
-    "keywords": "  ",
+    "keywords": "  Thao tác Excel",
     "summary": "",
     "url": "tin-hoc.html?q=T%C3%B4%20m%C3%A0u%20c%E1%BA%A3nh%20b%C3%A1o%20b%E1%BA%B1ng%20Conditional%20Formatting"
   },
@@ -1921,7 +1921,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Sửa lỗi ô Excel hiện dấu ####",
-    "keywords": "excel toàn dấu thăng ô hiện #### số bị ### excel dấu hàng rào  ",
+    "keywords": "excel toàn dấu thăng ô hiện #### số bị ### excel dấu hàng rào  Thao tác Excel",
     "summary": "Khi ô chỉ hiện các dấu thăng thay vì số hay ngày tháng.",
     "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%C3%B4%20Excel%20hi%E1%BB%87n%20d%E1%BA%A5u%20%23%23%23%23"
   },
@@ -1930,7 +1930,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Sửa lỗi #VALUE! trong công thức Excel",
-    "keywords": "lỗi value #value excel cộng số ra value giá trị sai kiểu  ",
+    "keywords": "lỗi value #value excel cộng số ra value giá trị sai kiểu  Thao tác Excel",
     "summary": "Khi công thức tính hiện #VALUE! vì kiểu dữ liệu không phù hợp.",
     "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23VALUE%21%20trong%20c%C3%B4ng%20th%E1%BB%A9c%20Excel"
   },
@@ -1939,7 +1939,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Sửa lỗi #N/A khi dò tìm dữ liệu",
-    "keywords": "#na #n/a vlookup không tìm thấy dò mã bị lỗi n a  ",
+    "keywords": "#na #n/a vlookup không tìm thấy dò mã bị lỗi n a  Thao tác Excel",
     "summary": "Khi VLOOKUP hoặc hàm tra cứu không tìm thấy giá trị.",
     "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23N%2FA%20khi%20d%C3%B2%20t%C3%ACm%20d%E1%BB%AF%20li%E1%BB%87u"
   },
@@ -1948,7 +1948,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Sửa lỗi #REF! do mất vùng tham chiếu",
-    "keywords": "#ref excel ref error xóa cột công thức hỏng tham chiếu bị mất  ",
+    "keywords": "#ref excel ref error xóa cột công thức hỏng tham chiếu bị mất  Thao tác Excel",
     "summary": "Khi công thức bị lỗi sau khi xóa hàng, cột hoặc ô tham chiếu.",
     "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23REF%21%20do%20m%E1%BA%A5t%20v%C3%B9ng%20tham%20chi%E1%BA%BFu"
   },
@@ -1957,7 +1957,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Sửa lỗi #DIV/0! khi chia cho 0",
-    "keywords": "#div/0 chia cho 0 lỗi mẫu số chia ô trống  ",
+    "keywords": "#div/0 chia cho 0 lỗi mẫu số chia ô trống  Thao tác Excel",
     "summary": "Khi công thức chia cho ô trống hoặc giá trị 0.",
     "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23DIV%2F0%21%20khi%20chia%20cho%200"
   },
@@ -1966,7 +1966,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Sửa lỗi #NAME? trong công thức",
-    "keywords": "#name sai tên hàm excel excel không nhận hàm unrecognized name  ",
+    "keywords": "#name sai tên hàm excel excel không nhận hàm unrecognized name  Thao tác Excel",
     "summary": "Khi Excel không nhận tên hàm, tên vùng hoặc chữ trong công thức.",
     "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23NAME%3F%20trong%20c%C3%B4ng%20th%E1%BB%A9c"
   },
@@ -1975,7 +1975,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Sửa công thức không tự cập nhật kết quả",
-    "keywords": "excel không tự tính sum không cập nhật phải bấm f9 calculation manual  ",
+    "keywords": "excel không tự tính sum không cập nhật phải bấm f9 calculation manual  Thao tác Excel",
     "summary": "Khi thay số nguồn nhưng ô công thức vẫn giữ kết quả cũ.",
     "url": "tin-hoc.html?q=S%E1%BB%ADa%20c%C3%B4ng%20th%E1%BB%A9c%20kh%C3%B4ng%20t%E1%BB%B1%20c%E1%BA%ADp%20nh%E1%BA%ADt%20k%E1%BA%BFt%20qu%E1%BA%A3"
   },
@@ -1984,7 +1984,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Sửa lỗi Excel hiện công thức thay vì kết quả",
-    "keywords": "excel hiện nguyên công thức không ra kết quả hiện dấu bằng show formulas ô công thức kiểu text  ",
+    "keywords": "excel hiện nguyên công thức không ra kết quả hiện dấu bằng show formulas ô công thức kiểu text  Thao tác Excel",
     "summary": "Khi ô hiển thị =SUM(...) như văn bản.",
     "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20Excel%20hi%E1%BB%87n%20c%C3%B4ng%20th%E1%BB%A9c%20thay%20v%C3%AC%20k%E1%BA%BFt%20qu%E1%BA%A3"
   },
@@ -1993,7 +1993,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Cố định địa chỉ ô bằng dấu $",
-    "keywords": "khóa địa chỉ ô cố định công thức dấu đô la absolute reference F4 ",
+    "keywords": "khóa địa chỉ ô cố định công thức dấu đô la absolute reference F4 Thao tác Excel",
     "summary": "Khi kéo công thức xuống nhưng cần giữ một ô hoặc vùng cố định.",
     "url": "tin-hoc.html?q=C%E1%BB%91%20%C4%91%E1%BB%8Bnh%20%C4%91%E1%BB%8Ba%20ch%E1%BB%89%20%C3%B4%20b%E1%BA%B1ng%20d%E1%BA%A5u%20%24"
   },
@@ -2002,7 +2002,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Dán kết quả công thức thành giá trị thường",
-    "keywords": "dán giá trị paste values sao chép không công thức chuyển công thức thành số  ",
+    "keywords": "dán giá trị paste values sao chép không công thức chuyển công thức thành số  Thao tác Excel",
     "summary": "Khi cần gửi số liệu mà không mang theo công thức hoặc liên kết nguồn.",
     "url": "tin-hoc.html?q=D%C3%A1n%20k%E1%BA%BFt%20qu%E1%BA%A3%20c%C3%B4ng%20th%E1%BB%A9c%20th%C3%A0nh%20gi%C3%A1%20tr%E1%BB%8B%20th%C6%B0%E1%BB%9Dng"
   },
@@ -2011,7 +2011,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Điền công thức nhanh xuống nhiều hàng",
-    "keywords": "kéo công thức hàng loạt fill down đổ công thức cả cột copy công thức xuống Ctrl + D ",
+    "keywords": "kéo công thức hàng loạt fill down đổ công thức cả cột copy công thức xuống Ctrl + D Thao tác Excel",
     "summary": "Khi có công thức ở đầu cột và muốn áp dụng cho các dòng còn lại.",
     "url": "tin-hoc.html?q=%C4%90i%E1%BB%81n%20c%C3%B4ng%20th%E1%BB%A9c%20nhanh%20xu%E1%BB%91ng%20nhi%E1%BB%81u%20h%C3%A0ng"
   },
@@ -2020,7 +2020,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Đổi hàng thành cột bằng Transpose",
-    "keywords": "đổi hàng cột chuyển ngang sang dọc transpose xoay bảng số liệu  ",
+    "keywords": "đổi hàng cột chuyển ngang sang dọc transpose xoay bảng số liệu  Thao tác Excel",
     "summary": "Khi dữ liệu nằm ngang nhưng cần chuyển thành danh sách dọc.",
     "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20h%C3%A0ng%20th%C3%A0nh%20c%E1%BB%99t%20b%E1%BA%B1ng%20Transpose"
   },
@@ -2029,7 +2029,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Giữ số 0 ở đầu mã, số điện thoại",
-    "keywords": "mất số 0 đầu số điện thoại mất 0 mã 001 bị thành 1 text format  ",
+    "keywords": "mất số 0 đầu số điện thoại mất 0 mã 001 bị thành 1 text format  Thao tác Excel",
     "summary": "Khi nhập 00123 hoặc số điện thoại nhưng Excel tự bỏ số 0 đầu.",
     "url": "tin-hoc.html?q=Gi%E1%BB%AF%20s%E1%BB%91%200%20%E1%BB%9F%20%C4%91%E1%BA%A7u%20m%C3%A3%2C%20s%E1%BB%91%20%C4%91i%E1%BB%87n%20tho%E1%BA%A1i"
   },
@@ -2038,7 +2038,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Ẩn và hiện lại hàng hoặc cột Excel",
-    "keywords": "mất cột hiện cột bị ẩn ẩn hàng unhide rows columns  ",
+    "keywords": "mất cột hiện cột bị ẩn ẩn hàng unhide rows columns  Thao tác Excel",
     "summary": "Khi muốn thu gọn bảng hoặc không thấy một số hàng/cột.",
     "url": "tin-hoc.html?q=%E1%BA%A8n%20v%C3%A0%20hi%E1%BB%87n%20l%E1%BA%A1i%20h%C3%A0ng%20ho%E1%BA%B7c%20c%E1%BB%99t%20Excel"
   },
@@ -2047,7 +2047,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Chèn hoặc xóa hàng, cột trong Excel",
-    "keywords": "thêm dòng excel chèn cột delete row xóa hàng cột  ",
+    "keywords": "thêm dòng excel chèn cột delete row xóa hàng cột  Thao tác Excel",
     "summary": "Khi cần bổ sung hoặc loại bỏ hàng/cột dữ liệu.",
     "url": "tin-hoc.html?q=Ch%C3%A8n%20ho%E1%BA%B7c%20x%C3%B3a%20h%C3%A0ng%2C%20c%E1%BB%99t%20trong%20Excel"
   },
@@ -2056,7 +2056,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Đổi tên và sao chép một sheet Excel",
-    "keywords": "copy sheet đổi tên tab excel nhân bản worksheet move or copy  ",
+    "keywords": "copy sheet đổi tên tab excel nhân bản worksheet move or copy  Thao tác Excel",
     "summary": "Khi muốn tổ chức các tháng hoặc tạo bảng mẫu tương tự.",
     "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20t%C3%AAn%20v%C3%A0%20sao%20ch%C3%A9p%20m%E1%BB%99t%20sheet%20Excel"
   },
@@ -2065,7 +2065,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Khóa vùng dữ liệu để tránh sửa nhầm trong Excel",
-    "keywords": "khóa ô excel bảo vệ sheet protect sheet không cho sửa công thức  ",
+    "keywords": "khóa ô excel bảo vệ sheet protect sheet không cho sửa công thức  Thao tác Excel",
     "summary": "Khi muốn người nhập chỉ được sửa các ô đã quy định.",
     "url": "tin-hoc.html?q=Kh%C3%B3a%20v%C3%B9ng%20d%E1%BB%AF%20li%E1%BB%87u%20%C4%91%E1%BB%83%20tr%C3%A1nh%20s%E1%BB%ADa%20nh%E1%BA%A7m%20trong%20Excel"
   },
@@ -2074,7 +2074,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tô màu dữ liệu trùng để kiểm tra trước khi xóa",
-    "keywords": "tô đỏ tên trùng highlight duplicate phát hiện trùng lặp đánh dấu mã lặp  ",
+    "keywords": "tô đỏ tên trùng highlight duplicate phát hiện trùng lặp đánh dấu mã lặp  Thao tác Excel",
     "summary": "Khi cần phát hiện mã hoặc tên bị lặp mà chưa muốn xóa.",
     "url": "tin-hoc.html?q=T%C3%B4%20m%C3%A0u%20d%E1%BB%AF%20li%E1%BB%87u%20tr%C3%B9ng%20%C4%91%E1%BB%83%20ki%E1%BB%83m%20tra%20tr%C6%B0%E1%BB%9Bc%20khi%20x%C3%B3a"
   },
@@ -2083,7 +2083,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Đếm theo nhiều điều kiện bằng COUNTIFS",
-    "keywords": "countifs đếm theo giới và điểm đếm nhiều điều kiện đếm thỏa cả hai =COUNTIFS(A2:A10,\"Nữ\",B2:B10,\">=5\") ",
+    "keywords": "countifs đếm theo giới và điểm đếm nhiều điều kiện đếm thỏa cả hai =COUNTIFS(A2:A10,\"Nữ\",B2:B10,\">=5\") Công thức Excel",
     "summary": "Khi cần đếm dòng thỏa đồng thời từ hai tiêu chí trở lên.",
     "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20theo%20nhi%E1%BB%81u%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20COUNTIFS"
   },
@@ -2092,7 +2092,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tính trung bình theo điều kiện bằng AVERAGEIF",
-    "keywords": "averageif trung bình theo nhóm trung bình có điều kiện =AVERAGEIF(A2:A10,\"A\",B2:B10) ",
+    "keywords": "averageif trung bình theo nhóm trung bình có điều kiện =AVERAGEIF(A2:A10,\"A\",B2:B10) Công thức Excel",
     "summary": "Khi muốn tính trung bình của riêng một nhóm.",
     "url": "tin-hoc.html?q=T%C3%ADnh%20trung%20b%C3%ACnh%20theo%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20AVERAGEIF"
   },
@@ -2101,7 +2101,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tìm giá trị lớn nhất và nhỏ nhất bằng MAX, MIN",
-    "keywords": "max min điểm cao nhất giá nhỏ nhất tìm cực trị =MAX(B2:B10) / =MIN(B2:B10) ",
+    "keywords": "max min điểm cao nhất giá nhỏ nhất tìm cực trị =MAX(B2:B10) / =MIN(B2:B10) Công thức Excel",
     "summary": "Khi cần tìm điểm cao nhất, thấp nhất hoặc giá trị cực trị.",
     "url": "tin-hoc.html?q=T%C3%ACm%20gi%C3%A1%20tr%E1%BB%8B%20l%E1%BB%9Bn%20nh%E1%BA%A5t%20v%C3%A0%20nh%E1%BB%8F%20nh%E1%BA%A5t%20b%E1%BA%B1ng%20MAX%2C%20MIN"
   },
@@ -2110,7 +2110,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Làm tròn số bằng ROUND",
-    "keywords": "round làm tròn 2 số làm tròn tiền làm tròn số thập phân =ROUND(B2,2) ",
+    "keywords": "round làm tròn 2 số làm tròn tiền làm tròn số thập phân =ROUND(B2,2) Công thức Excel",
     "summary": "Khi muốn làm tròn giá trị thực của kết quả.",
     "url": "tin-hoc.html?q=L%C3%A0m%20tr%C3%B2n%20s%E1%BB%91%20b%E1%BA%B1ng%20ROUND"
   },
@@ -2119,7 +2119,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tính tuổi tròn năm từ ngày sinh",
-    "keywords": "tính tuổi excel ngày sinh ra tuổi datedif năm tuổi theo ngày =DATEDIF(A2,TODAY(),\"Y\") ",
+    "keywords": "tính tuổi excel ngày sinh ra tuổi datedif năm tuổi theo ngày =DATEDIF(A2,TODAY(),\"Y\") Công thức Excel",
     "summary": "Khi cần tính số năm tuổi đã đủ từ ngày sinh.",
     "url": "tin-hoc.html?q=T%C3%ADnh%20tu%E1%BB%95i%20tr%C3%B2n%20n%C4%83m%20t%E1%BB%AB%20ng%C3%A0y%20sinh"
   },
@@ -2128,7 +2128,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tính số ngày giữa hai ngày trong Excel",
-    "keywords": "tính số ngày trừ ngày tháng khoảng cách ngày date difference =B2-A2 ",
+    "keywords": "tính số ngày trừ ngày tháng khoảng cách ngày date difference =B2-A2 Công thức Excel",
     "summary": "Khi cần tính khoảng thời gian giữa ngày bắt đầu và kết thúc.",
     "url": "tin-hoc.html?q=T%C3%ADnh%20s%E1%BB%91%20ng%C3%A0y%20gi%E1%BB%AFa%20hai%20ng%C3%A0y%20trong%20Excel"
   },
@@ -2137,7 +2137,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Đếm ngày làm việc giữa hai ngày bằng NETWORKDAYS",
-    "keywords": "networkdays đếm ngày công trừ thứ bảy chủ nhật tính ngày làm việc =NETWORKDAYS(A2,B2,$E$2:$E$10) ",
+    "keywords": "networkdays đếm ngày công trừ thứ bảy chủ nhật tính ngày làm việc =NETWORKDAYS(A2,B2,$E$2:$E$10) Công thức Excel",
     "summary": "Khi cần đếm số ngày làm việc trừ thứ Bảy, Chủ nhật và ngày nghỉ.",
     "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20ng%C3%A0y%20l%C3%A0m%20vi%E1%BB%87c%20gi%E1%BB%AFa%20hai%20ng%C3%A0y%20b%E1%BA%B1ng%20NETWORKDAYS"
   },
@@ -2146,7 +2146,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Lấy ngày hiện tại tự động hoặc cố định",
-    "keywords": "today ngày hôm nay chèn ngày tự động ctrl chấm phẩy =TODAY() / Ctrl + ; ",
+    "keywords": "today ngày hôm nay chèn ngày tự động ctrl chấm phẩy =TODAY() / Ctrl + ; Công thức Excel",
     "summary": "Khi cần báo cáo ngày hiện tại hoặc ghi ngày nhập liệu không đổi.",
     "url": "tin-hoc.html?q=L%E1%BA%A5y%20ng%C3%A0y%20hi%E1%BB%87n%20t%E1%BA%A1i%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20ho%E1%BA%B7c%20c%E1%BB%91%20%C4%91%E1%BB%8Bnh"
   },
@@ -2155,7 +2155,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tách tháng và năm từ ngày bằng MONTH, YEAR",
-    "keywords": "month year lấy tháng từ ngày tách năm nhóm tháng =MONTH(A2) / =YEAR(A2) ",
+    "keywords": "month year lấy tháng từ ngày tách năm nhóm tháng =MONTH(A2) / =YEAR(A2) Công thức Excel",
     "summary": "Khi cần phân nhóm báo cáo theo tháng hoặc năm.",
     "url": "tin-hoc.html?q=T%C3%A1ch%20th%C3%A1ng%20v%C3%A0%20n%C4%83m%20t%E1%BB%AB%20ng%C3%A0y%20b%E1%BA%B1ng%20MONTH%2C%20YEAR"
   },
@@ -2164,7 +2164,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Ghép ngày, tháng và năm bằng DATE",
-    "keywords": "ghép ngày tháng năm date excel tạo ngày từ 3 cột gộp ngày tháng =DATE(C2,B2,A2) ",
+    "keywords": "ghép ngày tháng năm date excel tạo ngày từ 3 cột gộp ngày tháng =DATE(C2,B2,A2) Công thức Excel",
     "summary": "Khi ngày, tháng và năm đang nằm ở ba cột riêng.",
     "url": "tin-hoc.html?q=Gh%C3%A9p%20ng%C3%A0y%2C%20th%C3%A1ng%20v%C3%A0%20n%C4%83m%20b%E1%BA%B1ng%20DATE"
   },
@@ -2173,7 +2173,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Lấy ký tự bên phải hoặc ở giữa bằng RIGHT, MID",
-    "keywords": "right mid lấy 3 ký tự cuối cắt chuỗi giữa tách mã cuối =RIGHT(A2,3) / =MID(A2,2,3) ",
+    "keywords": "right mid lấy 3 ký tự cuối cắt chuỗi giữa tách mã cuối =RIGHT(A2,3) / =MID(A2,2,3) Công thức Excel",
     "summary": "Khi cần tách một phần mã hoặc chuỗi ký tự.",
     "url": "tin-hoc.html?q=L%E1%BA%A5y%20k%C3%BD%20t%E1%BB%B1%20b%C3%AAn%20ph%E1%BA%A3i%20ho%E1%BA%B7c%20%E1%BB%9F%20gi%E1%BB%AFa%20b%E1%BA%B1ng%20RIGHT%2C%20MID"
   },
@@ -2182,7 +2182,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Đếm số ký tự trong ô bằng LEN",
-    "keywords": "len đếm ký tự excel kiểm tra độ dài mã số điện thoại bao nhiêu ký tự =LEN(A2) ",
+    "keywords": "len đếm ký tự excel kiểm tra độ dài mã số điện thoại bao nhiêu ký tự =LEN(A2) Công thức Excel",
     "summary": "Khi muốn kiểm tra độ dài mã hoặc số điện thoại dạng chữ.",
     "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20s%E1%BB%91%20k%C3%BD%20t%E1%BB%B1%20trong%20%C3%B4%20b%E1%BA%B1ng%20LEN"
   },
@@ -2191,7 +2191,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Đổi chữ HOA, chữ thường và viết hoa đầu từ",
-    "keywords": "upper lower proper đổi chữ hoa excel viết hoa tên chuẩn hóa tên =UPPER(A2) / =LOWER(A2) / =PROPER(A2) ",
+    "keywords": "upper lower proper đổi chữ hoa excel viết hoa tên chuẩn hóa tên =UPPER(A2) / =LOWER(A2) / =PROPER(A2) Công thức Excel",
     "summary": "Khi danh sách tên hoặc mã có cách viết hoa không đồng nhất.",
     "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20ch%E1%BB%AF%20HOA%2C%20ch%E1%BB%AF%20th%C6%B0%E1%BB%9Dng%20v%C3%A0%20vi%E1%BA%BFt%20hoa%20%C4%91%E1%BA%A7u%20t%E1%BB%AB"
   },
@@ -2200,7 +2200,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tra cứu linh hoạt bằng XLOOKUP",
-    "keywords": "xlookup tìm dữ liệu bên trái hàm thay vlookup tra cứu mã mới =XLOOKUP(E2,A2:A10,B2:B10,\"Không thấy\") ",
+    "keywords": "xlookup tìm dữ liệu bên trái hàm thay vlookup tra cứu mã mới =XLOOKUP(E2,A2:A10,B2:B10,\"Không thấy\") Công thức Excel",
     "summary": "Khi cần tìm mã và lấy thông tin ở một cột khác mà không phụ thuộc vị trí cột.",
     "url": "tin-hoc.html?q=Tra%20c%E1%BB%A9u%20linh%20ho%E1%BA%A1t%20b%E1%BA%B1ng%20XLOOKUP"
   },
@@ -2209,7 +2209,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tra cứu dữ liệu bằng INDEX và MATCH",
-    "keywords": "index match tra cứu dữ liệu bên trái thay vlookup excel 2016 =INDEX(B2:B10,MATCH(E2,A2:A10,0)) ",
+    "keywords": "index match tra cứu dữ liệu bên trái thay vlookup excel 2016 =INDEX(B2:B10,MATCH(E2,A2:A10,0)) Công thức Excel",
     "summary": "Khi muốn tra cứu chính xác mà không phụ thuộc thứ tự cột như VLOOKUP.",
     "url": "tin-hoc.html?q=Tra%20c%E1%BB%A9u%20d%E1%BB%AF%20li%E1%BB%87u%20b%E1%BA%B1ng%20INDEX%20v%C3%A0%20MATCH"
   },
@@ -2218,7 +2218,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Xếp hạng điểm hoặc doanh số bằng RANK.EQ",
-    "keywords": "rank eq xếp hạng điểm xếp thứ hạng tính hạng =RANK.EQ(B2,$B$2:$B$10,0) ",
+    "keywords": "rank eq xếp hạng điểm xếp thứ hạng tính hạng =RANK.EQ(B2,$B$2:$B$10,0) Công thức Excel",
     "summary": "Khi cần biết thứ hạng của mỗi dòng theo một chỉ số.",
     "url": "tin-hoc.html?q=X%E1%BA%BFp%20h%E1%BA%A1ng%20%C4%91i%E1%BB%83m%20ho%E1%BA%B7c%20doanh%20s%E1%BB%91%20b%E1%BA%B1ng%20RANK.EQ"
   },
@@ -2227,7 +2227,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tính tổng các dòng đang hiện sau khi lọc bằng SUBTOTAL",
-    "keywords": "subtotal sum dòng đang hiện tổng sau khi lọc không cộng dòng ẩn =SUBTOTAL(109,B2:B100) ",
+    "keywords": "subtotal sum dòng đang hiện tổng sau khi lọc không cộng dòng ẩn =SUBTOTAL(109,B2:B100) Công thức Excel",
     "summary": "Khi đã lọc bảng và chỉ muốn tổng những dòng còn nhìn thấy.",
     "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%95ng%20c%C3%A1c%20d%C3%B2ng%20%C4%91ang%20hi%E1%BB%87n%20sau%20khi%20l%E1%BB%8Dc%20b%E1%BA%B1ng%20SUBTOTAL"
   },
@@ -2236,7 +2236,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Kiểm tra điều kiện chỉ cần một tiêu chí đúng bằng IF và OR",
-    "keywords": "if or ít nhất một điều kiện điều kiện hoặc hàm hoặc =IF(OR(B2>=5,C2=\"Đạt\"),\"Đạt\",\"Chưa đạt\") ",
+    "keywords": "if or ít nhất một điều kiện điều kiện hoặc hàm hoặc =IF(OR(B2>=5,C2=\"Đạt\"),\"Đạt\",\"Chưa đạt\") Công thức Excel",
     "summary": "Khi một dòng được coi là đạt nếu thỏa ít nhất một điều kiện đã định.",
     "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20ch%E1%BB%89%20c%E1%BA%A7n%20m%E1%BB%99t%20ti%C3%AAu%20ch%C3%AD%20%C4%91%C3%BAng%20b%E1%BA%B1ng%20IF%20v%C3%A0%20OR"
   },
@@ -2245,7 +2245,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tạo cột cảnh báo mã trùng bằng COUNTIF",
-    "keywords": "đánh dấu trùng bằng hàm countif trùng mã lặp cảnh báo kiểm tra trùng =IF(COUNTIF($A$2:$A$100,A2)>1,\"Trùng\",\"\") ",
+    "keywords": "đánh dấu trùng bằng hàm countif trùng mã lặp cảnh báo kiểm tra trùng =IF(COUNTIF($A$2:$A$100,A2)>1,\"Trùng\",\"\") Công thức Excel",
     "summary": "Khi cần thêm nhãn cảnh báo mã bị lặp trong từng dòng để lọc.",
     "url": "tin-hoc.html?q=T%E1%BA%A1o%20c%E1%BB%99t%20c%E1%BA%A3nh%20b%C3%A1o%20m%C3%A3%20tr%C3%B9ng%20b%E1%BA%B1ng%20COUNTIF"
   },
@@ -2254,7 +2254,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Cập nhật PivotTable sau khi thay đổi dữ liệu",
-    "keywords": "pivot không cập nhật làm mới pivot refresh báo cáo thêm dòng pivot  ",
+    "keywords": "pivot không cập nhật làm mới pivot refresh báo cáo thêm dòng pivot  Thao tác Excel",
     "summary": "Khi báo cáo tổng hợp vẫn dùng số liệu cũ.",
     "url": "tin-hoc.html?q=C%E1%BA%ADp%20nh%E1%BA%ADt%20PivotTable%20sau%20khi%20thay%20%C4%91%E1%BB%95i%20d%E1%BB%AF%20li%E1%BB%87u"
   },
@@ -2263,7 +2263,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Thêm số trang khi in bảng Excel",
-    "keywords": "đánh số trang in excel số trang chân giấy header footer excel  ",
+    "keywords": "đánh số trang in excel số trang chân giấy header footer excel  Thao tác Excel",
     "summary": "Khi bảng in dài nhiều tờ cần số trang ở đầu hoặc chân giấy.",
     "url": "tin-hoc.html?q=Th%C3%AAm%20s%E1%BB%91%20trang%20khi%20in%20b%E1%BA%A3ng%20Excel"
   },
@@ -2272,7 +2272,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "In đường lưới hoặc thêm đường viền cho bảng Excel",
-    "keywords": "in không có đường kẻ in đường lưới gridlines print in viền ô  ",
+    "keywords": "in không có đường kẻ in đường lưới gridlines print in viền ô  Thao tác Excel",
     "summary": "Khi trên màn hình thấy các ô nhưng in ra không có đường kẻ.",
     "url": "tin-hoc.html?q=In%20%C4%91%C6%B0%E1%BB%9Dng%20l%C6%B0%E1%BB%9Bi%20ho%E1%BA%B7c%20th%C3%AAm%20%C4%91%C6%B0%E1%BB%9Dng%20vi%E1%BB%81n%20cho%20b%E1%BA%A3ng%20Excel"
   },
