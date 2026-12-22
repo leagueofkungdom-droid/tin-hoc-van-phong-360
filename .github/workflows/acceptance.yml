@@ -6,6 +6,9 @@ on:
     paths:
       - 'tin-hoc.html'
       - 'index.html'
+      - 'guide-actions.js'
+      - 'tests/**'
+      - 'huong-dan.css'
       - 'scripts/build-search-index.py'
       - '.github/workflows/acceptance.yml'
 jobs:
@@ -14,6 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/build-search-index.py
+      - run: node tests/search-test.cjs
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - run: |
@@ -28,8 +32,12 @@ jobs:
             const source=fs.readFileSync('tin-hoc.html','utf8');
             const start=source.indexOf('const guides=')+13;
             const guides=JSON.parse(source.slice(start,source.indexOf('];',start)+1));
-            assert(guides.length>=370); assert.equal(new Set(guides.map(g=>g.id)).size,guides.length);
-            for(const g of guides){assert(g.steps.length&&g.note&&g.example);assert(fs.existsSync(g.id+'.html'))}
+            assert(guides.length>=605); assert.equal(new Set(guides.map(g=>g.id)).size,guides.length);
+            const index=JSON.parse(fs.readFileSync('data/search-index.json','utf8'));
+            assert.equal(index.filter(x=>x.domain==='tin-hoc').length,guides.length);
+            const sitemap=fs.readFileSync('sitemap.xml','utf8');
+            for(const g of guides){assert(g.steps.length&&g.note&&g.example);assert(fs.existsSync(g.id+'.html'));const html=fs.readFileSync(g.id+'.html','utf8');assert(html.includes('data-guide-id="'+g.id+'"'));assert(html.includes('id="saveGuide"'));assert(sitemap.includes('/'+g.id+'.html'));assert(fs.readFileSync(g.cat.toLowerCase()+'.html','utf8').includes('href="'+g.id+'.html"'))}
+            for(const x of index){const p=decodeURIComponent(x.url.split('?')[0]);assert(fs.existsSync(p),p)}
             for(const width of [390,1280]){
               const context=await browser.newContext({viewport:{width,height:844},permissions:['clipboard-read','clipboard-write']});
               const page=await context.newPage();
@@ -51,6 +59,20 @@ jobs:
               await page.locator('#close').click();
               await page.goto(base+'excel-tinh-tong-bang-sum.html');
               assert(await page.locator('#saveGuide').textContent().then(t=>t.includes('Đã lưu')));
+              await page.goto(base+'excel-filter.html');
+              await page.locator('#copyKey').click();
+              await page.waitForFunction(()=>document.querySelector('#copyKey').textContent==='Đã sao chép');
+              await page.locator('#saveGuide').click();
+              assert(await page.locator('#saveGuide').textContent().then(t=>t.includes('Đã lưu')));
+              assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+              await page.goto(base+'tin-hoc.html');
+              await page.locator('#cats [data-cat="Excel"]').click();
+              await page.locator('#advancedFilters').evaluate(e=>e.open=true);
+              await page.locator('#types [data-type="Công thức"]').click();
+              assert(await page.locator('#count').textContent().then(t=>parseInt(t)>=156));
+              await page.locator('#q').fill('FILTER');
+              await page.locator('#go').click();
+              await page.locator('[data-open="excel-filter"]').first().waitFor();
               assert.equal(errors.length,0,errors.join('; '));
               await context.close();
               console.log('Browser passed width '+width);
