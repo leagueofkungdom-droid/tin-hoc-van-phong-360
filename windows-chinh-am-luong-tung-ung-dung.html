@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chỉnh âm lượng riêng cho từng ứng dụng – Windows | Tin học Văn phòng 360</title>
+<meta name="description" content="Chỉnh âm lượng riêng cho từng ứng dụng – Windows. Khi muốn giảm âm thanh trình duyệt nhưng vẫn nghe cuộc họp trực tuyến.">
+<link rel="canonical" href="https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/windows-chinh-am-luong-tung-ung-dung.html">
+<link rel="stylesheet" href="huong-dan.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/"},{"@type":"ListItem","position":2,"name":"Windows","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/windows.html"},{"@type":"ListItem","position":3,"name":"Chỉnh âm lượng riêng cho từng ứng dụng","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/windows-chinh-am-luong-tung-ung-dung.html"}]}</script>
+</head><body>
+<header class="article-top"><div class="wrap"><a class="site-brand" href="./">TIN HỌC VĂN PHÒNG 360</a><a class="home-action" href="./">Tìm hướng dẫn khác</a></div></header>
+<main class="article-main">
+<nav class="crumbs" aria-label="Đường dẫn"><a href="./">Trang chủ</a><span aria-hidden="true">›</span><a href="windows.html">Windows</a><span aria-hidden="true">›</span><span aria-current="page">Chỉnh âm lượng riêng cho từng ứng dụng</span></nav><article class="article-body">
+<div class="tag">Windows · Thủ thuật</div>
+<h1>Chỉnh âm lượng riêng cho từng ứng dụng</h1>
+<p class="intro">Khi muốn giảm âm thanh trình duyệt nhưng vẫn nghe cuộc họp trực tuyến.</p>
+<h2>Các bước thực hiện</h2><ol><li>Windows 11: Settings &gt; System &gt; Sound &gt; Volume mixer; Windows 10: bấm chuột phải biểu tượng loa &gt; Open Volume mixer.</li><li>Tìm ứng dụng đang phát âm thanh và chỉnh thanh âm lượng của riêng ứng dụng.</li><li>Kiểm tra thiết bị đầu ra nếu không thấy hoặc không nghe âm thanh.</li></ol>
+<div class="example"><strong>Ví dụ:</strong> Giảm âm lượng trình duyệt, giữ âm lượng ứng dụng họp.</div><div class="note"><strong>Lưu ý:</strong> Ứng dụng có thể cần đang chạy hoặc đang phát âm thanh mới hiện trong danh sách.</div>
+<div class="article-actions"><button type="button" id="saveGuide" aria-pressed="false" hidden>♡ Lưu yêu thích</button><a class="article-btn" href="./">Tra cứu vấn đề khác</a></div>
+<section><h2>Hướng dẫn liên quan</h2><ul class="related-list"><li><a href="windows-chon-dung-loa-tai-nghe-hoac-micro.html">Chọn đúng loa, tai nghe hoặc micro</a></li><li><a href="windows-cho-phep-micro-cho-ung-dung.html">Micro không hoạt động trong một ứng dụng</a></li><li><a href="windows-go-ung-dung-khong-con-su-dung.html">Gỡ ứng dụng không còn sử dụng</a></li></ul></section>
+<p><a class="article-link" href="windows.html">Xem tất cả hướng dẫn Windows</a></p></article><footer class="article-foot"><b>Tin học Văn phòng 360</b><p>Tra cứu miễn phí bằng tiếng Việt, dành cho các phiên bản Word, Excel và PowerPoint trên máy tính Windows (ưu tiên Office 2016, 2019, 2021 và Microsoft 365). Hướng dẫn Windows ưu tiên Windows 11, có ghi chú cho Windows 10 khi cần. Các nút có thể khác đôi chút theo phiên bản và ngôn ngữ cài đặt.</p><p>Công thức Excel dùng dấu phẩy phân cách đối số; nếu cài đặt vùng yêu cầu, dùng dấu chấm phẩy.</p></footer>
+</main><script>
+"use strict";
+const gid="windows-chinh-am-luong-tung-ung-dung", storageKey="thvp360-favorites-v3";
+const save=document.getElementById("saveGuide");save.hidden=false;
+function readSaved(){try{const a=JSON.parse(localStorage.getItem(storageKey)||"[]");return Array.isArray(a)?a:[]}catch(e){return []}}
+function paint(){const on=readSaved().includes(gid);save.textContent=on?"♥ Đã lưu":"♡ Lưu yêu thích";save.setAttribute("aria-pressed",String(on))}
+save.onclick=()=>{const a=readSaved(),next=a.includes(gid)?a.filter(x=>x!==gid):[...a,gid];try{localStorage.setItem(storageKey,JSON.stringify(next));paint()}catch(e){save.textContent="Không thể lưu trên trình duyệt này"}};
+paint();
+const copy=document.getElementById("copyKey");if(copy){copy.hidden=false;copy.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById("guideKey").textContent);copy.textContent="Đã sao chép"}catch(e){copy.textContent="Hãy chọn và sao chép thủ công"}}}
+</script></body></html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xếp hạng điểm hoặc doanh số bằng RANK.EQ – Excel | Tin học Văn phòng 360</title>
+<meta name="description" content="Xếp hạng điểm hoặc doanh số bằng RANK.EQ – Excel. Khi cần biết thứ hạng của mỗi dòng theo một chỉ số.">
+<link rel="canonical" href="https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/excel-xep-hang-diem.html">
+<link rel="stylesheet" href="huong-dan.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/"},{"@type":"ListItem","position":2,"name":"Excel","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/excel.html"},{"@type":"ListItem","position":3,"name":"Xếp hạng điểm hoặc doanh số bằng RANK.EQ","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/excel-xep-hang-diem.html"}]}</script>
+</head><body>
+<header class="article-top"><div class="wrap"><a class="site-brand" href="./">TIN HỌC VĂN PHÒNG 360</a><a class="home-action" href="./">Tìm hướng dẫn khác</a></div></header>
+<main class="article-main">
+<nav class="crumbs" aria-label="Đường dẫn"><a href="./">Trang chủ</a><span aria-hidden="true">›</span><a href="excel.html">Excel</a><span aria-hidden="true">›</span><span aria-current="page">Xếp hạng điểm hoặc doanh số bằng RANK.EQ</span></nav><article class="article-body">
+<div class="tag">Excel · Công thức</div>
+<h1>Xếp hạng điểm hoặc doanh số bằng RANK.EQ</h1>
+<p class="intro">Khi cần biết thứ hạng của mỗi dòng theo một chỉ số.</p><div class="key-row"><code id="guideKey">=RANK.EQ(B2,$B$2:$B$10,0)</code><button id="copyKey" type="button" hidden>Sao chép</button></div>
+<h2>Các bước thực hiện</h2><ol><li>Chọn ô kết quả ở hàng đầu tiên.</li><li>Nhập RANK.EQ với giá trị B2 và vùng so sánh cố định.</li><li>Dùng 0 để xếp từ lớn xuống nhỏ, 1 để xếp từ nhỏ lên lớn.</li><li>Kéo công thức xuống và kiểm tra trường hợp bằng điểm.</li></ol>
+<div class="example"><strong>Ví dụ:</strong> Điểm cao nhất có thứ hạng 1.</div><div class="note"><strong>Lưu ý:</strong> Các giá trị bằng nhau nhận cùng hạng; hạng tiếp theo có thể bị nhảy số.</div>
+<div class="article-actions"><button type="button" id="saveGuide" aria-pressed="false" hidden>♡ Lưu yêu thích</button><a class="article-btn" href="./">Tra cứu vấn đề khác</a></div>
+<section><h2>Hướng dẫn liên quan</h2><ul class="related-list"><li><a href="excel-danh-so-thu-tu-tu-dong.html">Đánh số thứ tự tự động</a></li><li><a href="excel-tinh-so-ngay-giua-hai-moc.html">Tính số ngày giữa hai ngày trong Excel</a></li><li><a href="excel-chuyen-vi-hang-cot.html">Đổi hàng thành cột bằng Transpose</a></li></ul></section>
+<p><a class="article-link" href="excel.html">Xem tất cả hướng dẫn Excel</a></p></article><footer class="article-foot"><b>Tin học Văn phòng 360</b><p>Tra cứu miễn phí bằng tiếng Việt, dành cho các phiên bản Word, Excel và PowerPoint trên máy tính Windows (ưu tiên Office 2016, 2019, 2021 và Microsoft 365). Hướng dẫn Windows ưu tiên Windows 11, có ghi chú cho Windows 10 khi cần. Các nút có thể khác đôi chút theo phiên bản và ngôn ngữ cài đặt.</p><p>Công thức Excel dùng dấu phẩy phân cách đối số; nếu cài đặt vùng yêu cầu, dùng dấu chấm phẩy.</p></footer>
+</main><script>
+"use strict";
+const gid="excel-xep-hang-diem", storageKey="thvp360-favorites-v3";
+const save=document.getElementById("saveGuide");save.hidden=false;
+function readSaved(){try{const a=JSON.parse(localStorage.getItem(storageKey)||"[]");return Array.isArray(a)?a:[]}catch(e){return []}}
+function paint(){const on=readSaved().includes(gid);save.textContent=on?"♥ Đã lưu":"♡ Lưu yêu thích";save.setAttribute("aria-pressed",String(on))}
+save.onclick=()=>{const a=readSaved(),next=a.includes(gid)?a.filter(x=>x!==gid):[...a,gid];try{localStorage.setItem(storageKey,JSON.stringify(next));paint()}catch(e){save.textContent="Không thể lưu trên trình duyệt này"}};
+paint();
+const copy=document.getElementById("copyKey");if(copy){copy.hidden=false;copy.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById("guideKey").textContent);copy.textContent="Đã sao chép"}catch(e){copy.textContent="Hãy chọn và sao chép thủ công"}}}
+</script></body></html>

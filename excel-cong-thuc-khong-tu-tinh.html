@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sửa công thức không tự cập nhật kết quả – Excel | Tin học Văn phòng 360</title>
+<meta name="description" content="Sửa công thức không tự cập nhật kết quả – Excel. Khi thay số nguồn nhưng ô công thức vẫn giữ kết quả cũ.">
+<link rel="canonical" href="https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/excel-cong-thuc-khong-tu-tinh.html">
+<link rel="stylesheet" href="huong-dan.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/"},{"@type":"ListItem","position":2,"name":"Excel","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/excel.html"},{"@type":"ListItem","position":3,"name":"Sửa công thức không tự cập nhật kết quả","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/excel-cong-thuc-khong-tu-tinh.html"}]}</script>
+</head><body>
+<header class="article-top"><div class="wrap"><a class="site-brand" href="./">TIN HỌC VĂN PHÒNG 360</a><a class="home-action" href="./">Tìm hướng dẫn khác</a></div></header>
+<main class="article-main">
+<nav class="crumbs" aria-label="Đường dẫn"><a href="./">Trang chủ</a><span aria-hidden="true">›</span><a href="excel.html">Excel</a><span aria-hidden="true">›</span><span aria-current="page">Sửa công thức không tự cập nhật kết quả</span></nav><article class="article-body">
+<div class="tag">Excel · Thủ thuật</div>
+<h1>Sửa công thức không tự cập nhật kết quả</h1>
+<p class="intro">Khi thay số nguồn nhưng ô công thức vẫn giữ kết quả cũ.</p>
+<h2>Các bước thực hiện</h2><ol><li>Vào Formulas → Calculation Options.</li><li>Chọn Automatic (Tự động).</li><li>Nhấn F9 để tính lại và thử thay một số nguồn.</li><li>Nếu vẫn lỗi, kiểm tra ô công thức đang là Text hoặc có dấu nháy đơn trước dấu =.</li></ol>
+<div class="example"><strong>Ví dụ:</strong> Thay B2 từ 5 thành 10, tổng phải tự cập nhật.</div><div class="note"><strong>Lưu ý:</strong> Thiết lập tính toán có thể ảnh hưởng các sổ làm việc đang mở; kiểm tra trước khi lưu.</div>
+<div class="article-actions"><button type="button" id="saveGuide" aria-pressed="false" hidden>♡ Lưu yêu thích</button><a class="article-btn" href="./">Tra cứu vấn đề khác</a></div>
+<section><h2>Hướng dẫn liên quan</h2><ul class="related-list"><li><a href="excel-cong-thuc-hien-nguyen-chu.html">Sửa lỗi Excel hiện công thức thay vì kết quả</a></li><li><a href="excel-dan-chi-gia-tri.html">Dán kết quả công thức thành giá trị thường</a></li><li><a href="excel-sua-loi-name.html">Sửa lỗi #NAME? trong công thức</a></li></ul></section>
+<p><a class="article-link" href="excel.html">Xem tất cả hướng dẫn Excel</a></p></article><footer class="article-foot"><b>Tin học Văn phòng 360</b><p>Tra cứu miễn phí bằng tiếng Việt, dành cho các phiên bản Word, Excel và PowerPoint trên máy tính Windows (ưu tiên Office 2016, 2019, 2021 và Microsoft 365). Hướng dẫn Windows ưu tiên Windows 11, có ghi chú cho Windows 10 khi cần. Các nút có thể khác đôi chút theo phiên bản và ngôn ngữ cài đặt.</p><p>Công thức Excel dùng dấu phẩy phân cách đối số; nếu cài đặt vùng yêu cầu, dùng dấu chấm phẩy.</p></footer>
+</main><script>
+"use strict";
+const gid="excel-cong-thuc-khong-tu-tinh", storageKey="thvp360-favorites-v3";
+const save=document.getElementById("saveGuide");save.hidden=false;
+function readSaved(){try{const a=JSON.parse(localStorage.getItem(storageKey)||"[]");return Array.isArray(a)?a:[]}catch(e){return []}}
+function paint(){const on=readSaved().includes(gid);save.textContent=on?"♥ Đã lưu":"♡ Lưu yêu thích";save.setAttribute("aria-pressed",String(on))}
+save.onclick=()=>{const a=readSaved(),next=a.includes(gid)?a.filter(x=>x!==gid):[...a,gid];try{localStorage.setItem(storageKey,JSON.stringify(next));paint()}catch(e){save.textContent="Không thể lưu trên trình duyệt này"}};
+paint();
+const copy=document.getElementById("copyKey");if(copy){copy.hidden=false;copy.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById("guideKey").textContent);copy.textContent="Đã sao chép"}catch(e){copy.textContent="Hãy chọn và sao chép thủ công"}}}
+</script></body></html>

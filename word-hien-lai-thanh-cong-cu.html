@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hiện lại thanh công cụ Word | Tin học Văn phòng 360</title>
+<meta name="description" content="Hiện lại thanh công cụ Word. Khi chỉ còn tên các thẻ Home, Insert hoặc thanh lệnh biến mất.">
+<link rel="canonical" href="https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/word-hien-lai-thanh-cong-cu.html">
+<link rel="stylesheet" href="huong-dan.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/"},{"@type":"ListItem","position":2,"name":"Word","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/word.html"},{"@type":"ListItem","position":3,"name":"Hiện lại thanh công cụ Word","item":"https://leagueofkungdom-droid.github.io/tin-hoc-van-phong-360/word-hien-lai-thanh-cong-cu.html"}]}</script>
+</head><body>
+<header class="article-top"><div class="wrap"><a class="site-brand" href="./">TIN HỌC VĂN PHÒNG 360</a><a class="home-action" href="./">Tìm hướng dẫn khác</a></div></header>
+<main class="article-main">
+<nav class="crumbs" aria-label="Đường dẫn"><a href="./">Trang chủ</a><span aria-hidden="true">›</span><a href="word.html">Word</a><span aria-hidden="true">›</span><span aria-current="page">Hiện lại thanh công cụ Word</span></nav><article class="article-body">
+<div class="tag">Word · Phím tắt</div>
+<h1>Hiện lại thanh công cụ Word</h1>
+<p class="intro">Khi chỉ còn tên các thẻ Home, Insert hoặc thanh lệnh biến mất.</p><div class="key-row"><code id="guideKey">Ctrl + F1</code><button id="copyKey" type="button" hidden>Sao chép</button></div>
+<h2>Các bước thực hiện</h2><ol><li>Nhấn Ctrl + F1 để bật hoặc thu gọn Ribbon.</li><li>Nếu vẫn bị ẩn, bấm một thẻ như Home rồi chọn biểu tượng Ribbon Display Options nếu có.</li><li>Chọn Always show Ribbon hoặc Show Tabs and Commands tùy phiên bản.</li></ol>
+<div class="example"><strong>Ví dụ:</strong> Thanh Home chỉ còn tên thẻ, nhấn Ctrl + F1 để hiện lại các nút.</div><div class="note"><strong>Lưu ý:</strong> Nếu đang ở chế độ đọc, thoát Read Mode và trở về Print Layout trước.</div>
+<div class="article-actions"><button type="button" id="saveGuide" aria-pressed="false" hidden>♡ Lưu yêu thích</button><a class="article-btn" href="./">Tra cứu vấn đề khác</a></div>
+<section><h2>Hướng dẫn liên quan</h2><ul class="related-list"><li><a href="word-dan-chu-khong-bi-mang-theo-dinh-dang-cu.html">Dán chữ không bị mang theo định dạng cũ</a></li><li><a href="word-hien-hoac-an-ky-tu-dinh-dang.html">Hiện hoặc ẩn ký tự định dạng</a></li><li><a href="word-in-khong-kem-gop-y.html">In Word mà không hiện dấu sửa và bình luận</a></li></ul></section>
+<p><a class="article-link" href="word.html">Xem tất cả hướng dẫn Word</a></p></article><footer class="article-foot"><b>Tin học Văn phòng 360</b><p>Tra cứu miễn phí bằng tiếng Việt, dành cho các phiên bản Word, Excel và PowerPoint trên máy tính Windows (ưu tiên Office 2016, 2019, 2021 và Microsoft 365). Hướng dẫn Windows ưu tiên Windows 11, có ghi chú cho Windows 10 khi cần. Các nút có thể khác đôi chút theo phiên bản và ngôn ngữ cài đặt.</p><p>Công thức Excel dùng dấu phẩy phân cách đối số; nếu cài đặt vùng yêu cầu, dùng dấu chấm phẩy.</p></footer>
+</main><script>
+"use strict";
+const gid="word-hien-lai-thanh-cong-cu", storageKey="thvp360-favorites-v3";
+const save=document.getElementById("saveGuide");save.hidden=false;
+function readSaved(){try{const a=JSON.parse(localStorage.getItem(storageKey)||"[]");return Array.isArray(a)?a:[]}catch(e){return []}}
+function paint(){const on=readSaved().includes(gid);save.textContent=on?"♥ Đã lưu":"♡ Lưu yêu thích";save.setAttribute("aria-pressed",String(on))}
+save.onclick=()=>{const a=readSaved(),next=a.includes(gid)?a.filter(x=>x!==gid):[...a,gid];try{localStorage.setItem(storageKey,JSON.stringify(next));paint()}catch(e){save.textContent="Không thể lưu trên trình duyệt này"}};
+paint();
+const copy=document.getElementById("copyKey");if(copy){copy.hidden=false;copy.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById("guideKey").textContent);copy.textContent="Đã sao chép"}catch(e){copy.textContent="Hãy chọn và sao chép thủ công"}}}
+</script></body></html>
