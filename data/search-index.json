@@ -3595,7 +3595,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tính tổng từng hàng bằng BYROW",
-    "keywords": "byrow =BYROW(A2:C10,LAMBDA(r,SUM(r))) Hàm Excel",
+    "keywords": "byrow =BYROW(A2:C10,LAMBDA(rowData,SUM(rowData))) Hàm Excel",
     "summary": "Trả một cột tổng của từng hàng.",
     "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%95ng%20t%E1%BB%ABng%20h%C3%A0ng%20b%E1%BA%B1ng%20BYROW"
   },
@@ -3640,7 +3640,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tạo bảng nhân bằng MAKEARRAY",
-    "keywords": "makearray =MAKEARRAY(5,5,LAMBDA(r,c,r*c)) Hàm Excel",
+    "keywords": "makearray =MAKEARRAY(5,5,LAMBDA(rowNum,colNum,rowNum*colNum)) Hàm Excel",
     "summary": "Tạo bảng nhân 5 hàng 5 cột.",
     "url": "tin-hoc.html?q=T%E1%BA%A1o%20b%E1%BA%A3ng%20nh%C3%A2n%20b%E1%BA%B1ng%20MAKEARRAY"
   },
@@ -5443,6 +5443,699 @@
     "keywords": "compatibility checker kiểm tra tương thích powerpoint cũ ppt pptx File > Info > Check for Issues > Check Compatibility Khắc phục lỗi và thiết lập nâng cao",
     "summary": "Khi cần gửi tệp cho người dùng phiên bản PowerPoint rất cũ.",
     "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20t%C3%ADnh%20t%C6%B0%C6%A1ng%20th%C3%ADch%20tr%C6%B0%E1%BB%9Bc%20khi%20l%C6%B0u%20sang%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20PowerPoint%20c%C5%A9"
+  },
+  {
+    "id": "excel-pq-import-csv",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Nhập CSV bằng Power Query để giữ mã và ngày tháng",
+    "keywords": "Excel Nhập CSV bằng Power Query để giữ mã và ngày tháng Power Query  Power Query",
+    "summary": "Nhập tệp xuất từ phần mềm mà Excel hay đổi kiểu dữ liệu",
+    "url": "tin-hoc.html?q=Nh%E1%BA%ADp%20CSV%20b%E1%BA%B1ng%20Power%20Query%20%C4%91%E1%BB%83%20gi%E1%BB%AF%20m%C3%A3%20v%C3%A0%20ng%C3%A0y%20th%C3%A1ng"
+  },
+  {
+    "id": "excel-pq-folder",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Gộp báo cáo nhiều tháng từ một thư mục",
+    "keywords": "Excel Gộp báo cáo nhiều tháng từ một thư mục Power Query  Power Query",
+    "summary": "Mỗi tháng có một file cùng cấu trúc",
+    "url": "tin-hoc.html?q=G%E1%BB%99p%20b%C3%A1o%20c%C3%A1o%20nhi%E1%BB%81u%20th%C3%A1ng%20t%E1%BB%AB%20m%E1%BB%99t%20th%C6%B0%20m%E1%BB%A5c"
+  },
+  {
+    "id": "excel-pq-merge",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Nối hai bảng theo mã bằng Merge Queries",
+    "keywords": "Excel Nối hai bảng theo mã bằng Merge Queries Power Query  Power Query",
+    "summary": "Ghép danh mục với giao dịch",
+    "url": "tin-hoc.html?q=N%E1%BB%91i%20hai%20b%E1%BA%A3ng%20theo%20m%C3%A3%20b%E1%BA%B1ng%20Merge%20Queries"
+  },
+  {
+    "id": "excel-pq-append",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Nối nhiều bảng cùng cấu trúc theo chiều dọc",
+    "keywords": "Excel Nối nhiều bảng cùng cấu trúc theo chiều dọc Power Query  Power Query",
+    "summary": "Cộng dồn dữ liệu nhiều kỳ",
+    "url": "tin-hoc.html?q=N%E1%BB%91i%20nhi%E1%BB%81u%20b%E1%BA%A3ng%20c%C3%B9ng%20c%E1%BA%A5u%20tr%C3%BAc%20theo%20chi%E1%BB%81u%20d%E1%BB%8Dc"
+  },
+  {
+    "id": "excel-pq-refresh",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Làm mới báo cáo Power Query khi nguồn thay đổi",
+    "keywords": "Excel Làm mới báo cáo Power Query khi nguồn thay đổi Power Query  Power Query",
+    "summary": "Không muốn lặp lại thao tác làm sạch mỗi kỳ",
+    "url": "tin-hoc.html?q=L%C3%A0m%20m%E1%BB%9Bi%20b%C3%A1o%20c%C3%A1o%20Power%20Query%20khi%20ngu%E1%BB%93n%20thay%20%C4%91%E1%BB%95i"
+  },
+  {
+    "id": "sheets-filter",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Lọc danh sách mà không làm mất dữ liệu",
+    "keywords": "Sheets Lọc danh sách mà không làm mất dữ liệu Lọc và tổng hợp  Lọc và tổng hợp",
+    "summary": "Chỉ xem các dòng thỏa điều kiện",
+    "url": "tin-hoc.html?q=L%E1%BB%8Dc%20danh%20s%C3%A1ch%20m%C3%A0%20kh%C3%B4ng%20l%C3%A0m%20m%E1%BA%A5t%20d%E1%BB%AF%20li%E1%BB%87u"
+  },
+  {
+    "id": "sheets-filter-view",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Tạo bộ lọc riêng khi nhiều người cùng dùng bảng",
+    "keywords": "Sheets Tạo bộ lọc riêng khi nhiều người cùng dùng bảng Lọc và tổng hợp  Lọc và tổng hợp",
+    "summary": "Lọc dữ liệu mà không thay đổi góc nhìn của đồng nghiệp",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20b%E1%BB%99%20l%E1%BB%8Dc%20ri%C3%AAng%20khi%20nhi%E1%BB%81u%20ng%C6%B0%E1%BB%9Di%20c%C3%B9ng%20d%C3%B9ng%20b%E1%BA%A3ng"
+  },
+  {
+    "id": "sheets-sort",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Sắp xếp bảng mà không làm lệch các cột",
+    "keywords": "Sheets Sắp xếp bảng mà không làm lệch các cột Lọc và tổng hợp  Lọc và tổng hợp",
+    "summary": "Sắp xếp theo ngày hoặc tên",
+    "url": "tin-hoc.html?q=S%E1%BA%AFp%20x%E1%BA%BFp%20b%E1%BA%A3ng%20m%C3%A0%20kh%C3%B4ng%20l%C3%A0m%20l%E1%BB%87ch%20c%C3%A1c%20c%E1%BB%99t"
+  },
+  {
+    "id": "sheets-pivot",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Tổng hợp số liệu theo nhóm bằng Pivot table",
+    "keywords": "Sheets Tổng hợp số liệu theo nhóm bằng Pivot table Lọc và tổng hợp  Lọc và tổng hợp",
+    "summary": "Tổng doanh thu theo phòng ban hoặc tháng",
+    "url": "tin-hoc.html?q=T%E1%BB%95ng%20h%E1%BB%A3p%20s%E1%BB%91%20li%E1%BB%87u%20theo%20nh%C3%B3m%20b%E1%BA%B1ng%20Pivot%20table"
+  },
+  {
+    "id": "sheets-dropdown",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Tạo danh sách lựa chọn trong ô",
+    "keywords": "Sheets Tạo danh sách lựa chọn trong ô Nhập liệu  Nhập liệu",
+    "summary": "Hạn chế nhập sai tên trạng thái",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20danh%20s%C3%A1ch%20l%E1%BB%B1a%20ch%E1%BB%8Dn%20trong%20%C3%B4"
+  },
+  {
+    "id": "sheets-split",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Tách dữ liệu theo dấu phân cách",
+    "keywords": "Sheets Tách dữ liệu theo dấu phân cách Làm sạch  Làm sạch",
+    "summary": "Một ô chứa nhiều trường thông tin",
+    "url": "tin-hoc.html?q=T%C3%A1ch%20d%E1%BB%AF%20li%E1%BB%87u%20theo%20d%E1%BA%A5u%20ph%C3%A2n%20c%C3%A1ch"
+  },
+  {
+    "id": "sheets-trim",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Xóa khoảng trắng thừa trong bảng",
+    "keywords": "Sheets Xóa khoảng trắng thừa trong bảng Làm sạch  Làm sạch",
+    "summary": "Tên giống nhau nhưng lọc không trùng",
+    "url": "tin-hoc.html?q=X%C3%B3a%20kho%E1%BA%A3ng%20tr%E1%BA%AFng%20th%E1%BB%ABa%20trong%20b%E1%BA%A3ng"
+  },
+  {
+    "id": "sheets-dedupe",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Loại dòng trùng theo cột khóa",
+    "keywords": "Sheets Loại dòng trùng theo cột khóa Làm sạch  Làm sạch",
+    "summary": "Có bản ghi nhập lặp",
+    "url": "tin-hoc.html?q=Lo%E1%BA%A1i%20d%C3%B2ng%20tr%C3%B9ng%20theo%20c%E1%BB%99t%20kh%C3%B3a"
+  },
+  {
+    "id": "sheets-sumifs",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Tính tổng theo nhiều điều kiện",
+    "keywords": "Sheets Tính tổng theo nhiều điều kiện Công thức =SUMIFS(C2:C100,A2:A100,\"A\",B2:B100,\"Đã trả\") Công thức",
+    "summary": "Tổng tiền theo nhóm và trạng thái",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%95ng%20theo%20nhi%E1%BB%81u%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n"
+  },
+  {
+    "id": "sheets-countifs",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Đếm bản ghi theo nhiều tiêu chí",
+    "keywords": "Sheets Đếm bản ghi theo nhiều tiêu chí Công thức =COUNTIFS(A2:A100,\"A\",B2:B100,\"Xong\") Công thức",
+    "summary": "Đếm số nhiệm vụ của một nhóm đã hoàn thành",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20b%E1%BA%A3n%20ghi%20theo%20nhi%E1%BB%81u%20ti%C3%AAu%20ch%C3%AD"
+  },
+  {
+    "id": "sheets-unique",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Tạo danh sách giá trị duy nhất tự động",
+    "keywords": "Sheets Tạo danh sách giá trị duy nhất tự động Công thức =UNIQUE(A2:A100) Công thức",
+    "summary": "Lấy danh sách nhóm không lặp",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20danh%20s%C3%A1ch%20gi%C3%A1%20tr%E1%BB%8B%20duy%20nh%E1%BA%A5t%20t%E1%BB%B1%20%C4%91%E1%BB%99ng"
+  },
+  {
+    "id": "sheets-filter-formula",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Trích xuất danh sách động bằng FILTER",
+    "keywords": "Sheets Trích xuất danh sách động bằng FILTER Công thức =FILTER(A2:C100,C2:C100=\"Xong\") Công thức",
+    "summary": "Tạo bảng phụ tự cập nhật",
+    "url": "tin-hoc.html?q=Tr%C3%ADch%20xu%E1%BA%A5t%20danh%20s%C3%A1ch%20%C4%91%E1%BB%99ng%20b%E1%BA%B1ng%20FILTER"
+  },
+  {
+    "id": "sheets-query",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Tổng hợp dữ liệu theo nhóm bằng QUERY",
+    "keywords": "Sheets Tổng hợp dữ liệu theo nhóm bằng QUERY Công thức =QUERY(A1:B100,\"select A,sum(B) group by A\",1) Công thức",
+    "summary": "Tạo báo cáo có nhóm và tổng tự động",
+    "url": "tin-hoc.html?q=T%E1%BB%95ng%20h%E1%BB%A3p%20d%E1%BB%AF%20li%E1%BB%87u%20theo%20nh%C3%B3m%20b%E1%BA%B1ng%20QUERY"
+  },
+  {
+    "id": "sheets-importrange",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Lấy dữ liệu từ một bảng tính khác",
+    "keywords": "Sheets Lấy dữ liệu từ một bảng tính khác Công thức =IMPORTRANGE(\"URL_BANG_NGUON\",\"DanhSach!A1:D100\") Công thức",
+    "summary": "Kết nối hai file Google Sheets",
+    "url": "tin-hoc.html?q=L%E1%BA%A5y%20d%E1%BB%AF%20li%E1%BB%87u%20t%E1%BB%AB%20m%E1%BB%99t%20b%E1%BA%A3ng%20t%C3%ADnh%20kh%C3%A1c"
+  },
+  {
+    "id": "sheets-xlookup",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Tra tên theo mã bằng XLOOKUP",
+    "keywords": "Sheets Tra tên theo mã bằng XLOOKUP Công thức =XLOOKUP(E2,A2:A100,B2:B100,\"Không thấy\") Công thức",
+    "summary": "Tự điền tên sản phẩm theo mã",
+    "url": "tin-hoc.html?q=Tra%20t%C3%AAn%20theo%20m%C3%A3%20b%E1%BA%B1ng%20XLOOKUP"
+  },
+  {
+    "id": "sheets-arrayformula",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Tính cả cột bằng ARRAYFORMULA",
+    "keywords": "Sheets Tính cả cột bằng ARRAYFORMULA Công thức =ARRAYFORMULA(IF(B2:B=\"\",\"\",B2:B*C2:C)) Công thức",
+    "summary": "Không kéo công thức xuống từng dòng",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20c%E1%BA%A3%20c%E1%BB%99t%20b%E1%BA%B1ng%20ARRAYFORMULA"
+  },
+  {
+    "id": "docs-heading",
+    "domain": "tin-hoc",
+    "category": "Docs",
+    "title": "Dùng Heading để tổ chức tài liệu dài",
+    "keywords": "Docs Dùng Heading để tổ chức tài liệu dài Soạn thảo  Soạn thảo",
+    "summary": "Tài liệu có nhiều chương và mục",
+    "url": "tin-hoc.html?q=D%C3%B9ng%20Heading%20%C4%91%E1%BB%83%20t%E1%BB%95%20ch%E1%BB%A9c%20t%C3%A0i%20li%E1%BB%87u%20d%C3%A0i"
+  },
+  {
+    "id": "docs-toc",
+    "domain": "tin-hoc",
+    "category": "Docs",
+    "title": "Tạo mục lục tự động từ tiêu đề",
+    "keywords": "Docs Tạo mục lục tự động từ tiêu đề Soạn thảo  Soạn thảo",
+    "summary": "Tạo mục lục báo cáo",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20m%E1%BB%A5c%20l%E1%BB%A5c%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20t%E1%BB%AB%20ti%C3%AAu%20%C4%91%E1%BB%81"
+  },
+  {
+    "id": "docs-suggest",
+    "domain": "tin-hoc",
+    "category": "Docs",
+    "title": "Góp ý sửa nội dung mà không ghi đè bản gốc",
+    "keywords": "Docs Góp ý sửa nội dung mà không ghi đè bản gốc Cộng tác  Cộng tác",
+    "summary": "Nhiều người rà soát tài liệu",
+    "url": "tin-hoc.html?q=G%C3%B3p%20%C3%BD%20s%E1%BB%ADa%20n%E1%BB%99i%20dung%20m%C3%A0%20kh%C3%B4ng%20ghi%20%C4%91%C3%A8%20b%E1%BA%A3n%20g%E1%BB%91c"
+  },
+  {
+    "id": "docs-comment",
+    "domain": "tin-hoc",
+    "category": "Docs",
+    "title": "Gắn nhận xét vào đoạn cần sửa",
+    "keywords": "Docs Gắn nhận xét vào đoạn cần sửa Cộng tác  Cộng tác",
+    "summary": "Phản hồi một vị trí cụ thể",
+    "url": "tin-hoc.html?q=G%E1%BA%AFn%20nh%E1%BA%ADn%20x%C3%A9t%20v%C3%A0o%20%C4%91o%E1%BA%A1n%20c%E1%BA%A7n%20s%E1%BB%ADa"
+  },
+  {
+    "id": "docs-history",
+    "domain": "tin-hoc",
+    "category": "Docs",
+    "title": "Xem và khôi phục phiên bản trước",
+    "keywords": "Docs Xem và khôi phục phiên bản trước Cộng tác  Cộng tác",
+    "summary": "Một đoạn bị sửa hoặc xóa nhầm",
+    "url": "tin-hoc.html?q=Xem%20v%C3%A0%20kh%C3%B4i%20ph%E1%BB%A5c%20phi%C3%AAn%20b%E1%BA%A3n%20tr%C6%B0%E1%BB%9Bc"
+  },
+  {
+    "id": "docs-named-version",
+    "domain": "tin-hoc",
+    "category": "Docs",
+    "title": "Đặt tên phiên bản đã duyệt",
+    "keywords": "Docs Đặt tên phiên bản đã duyệt Cộng tác  Cộng tác",
+    "summary": "Phân biệt bản dự thảo với bản chính thức",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20t%C3%AAn%20phi%C3%AAn%20b%E1%BA%A3n%20%C4%91%C3%A3%20duy%E1%BB%87t"
+  },
+  {
+    "id": "docs-download",
+    "domain": "tin-hoc",
+    "category": "Docs",
+    "title": "Tải tài liệu Google Docs về Word hoặc PDF",
+    "keywords": "Docs Tải tài liệu Google Docs về Word hoặc PDF Xuất tài liệu  Xuất tài liệu",
+    "summary": "Gửi cho người không dùng Google Docs",
+    "url": "tin-hoc.html?q=T%E1%BA%A3i%20t%C3%A0i%20li%E1%BB%87u%20Google%20Docs%20v%E1%BB%81%20Word%20ho%E1%BA%B7c%20PDF"
+  },
+  {
+    "id": "docs-share",
+    "domain": "tin-hoc",
+    "category": "Docs",
+    "title": "Chia sẻ tài liệu cho người chỉ được nhận xét",
+    "keywords": "Docs Chia sẻ tài liệu cho người chỉ được nhận xét Cộng tác  Cộng tác",
+    "summary": "Muốn phản biện nhưng không muốn họ sửa trực tiếp",
+    "url": "tin-hoc.html?q=Chia%20s%E1%BA%BB%20t%C3%A0i%20li%E1%BB%87u%20cho%20ng%C6%B0%E1%BB%9Di%20ch%E1%BB%89%20%C4%91%C6%B0%E1%BB%A3c%20nh%E1%BA%ADn%20x%C3%A9t"
+  },
+  {
+    "id": "slides-layout",
+    "domain": "tin-hoc",
+    "category": "Slides",
+    "title": "Chọn bố cục slide nhất quán",
+    "keywords": "Slides Chọn bố cục slide nhất quán Thiết kế  Thiết kế",
+    "summary": "Không muốn căn từng hộp chữ thủ công",
+    "url": "tin-hoc.html?q=Ch%E1%BB%8Dn%20b%E1%BB%91%20c%E1%BB%A5c%20slide%20nh%E1%BA%A5t%20qu%C3%A1n"
+  },
+  {
+    "id": "slides-theme",
+    "domain": "tin-hoc",
+    "category": "Slides",
+    "title": "Đổi chủ đề bài trình chiếu",
+    "keywords": "Slides Đổi chủ đề bài trình chiếu Thiết kế  Thiết kế",
+    "summary": "Thống nhất kiểu chữ và màu",
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20ch%E1%BB%A7%20%C4%91%E1%BB%81%20b%C3%A0i%20tr%C3%ACnh%20chi%E1%BA%BFu"
+  },
+  {
+    "id": "slides-duplicate",
+    "domain": "tin-hoc",
+    "category": "Slides",
+    "title": "Nhân bản slide để tái sử dụng bố cục",
+    "keywords": "Slides Nhân bản slide để tái sử dụng bố cục Thiết kế  Thiết kế",
+    "summary": "Tạo các slide có cấu trúc giống nhau",
+    "url": "tin-hoc.html?q=Nh%C3%A2n%20b%E1%BA%A3n%20slide%20%C4%91%E1%BB%83%20t%C3%A1i%20s%E1%BB%AD%20d%E1%BB%A5ng%20b%E1%BB%91%20c%E1%BB%A5c"
+  },
+  {
+    "id": "slides-reorder",
+    "domain": "tin-hoc",
+    "category": "Slides",
+    "title": "Sắp xếp lại thứ tự trình chiếu",
+    "keywords": "Slides Sắp xếp lại thứ tự trình chiếu Thiết kế  Thiết kế",
+    "summary": "Thay đổi trình tự nội dung",
+    "url": "tin-hoc.html?q=S%E1%BA%AFp%20x%E1%BA%BFp%20l%E1%BA%A1i%20th%E1%BB%A9%20t%E1%BB%B1%20tr%C3%ACnh%20chi%E1%BA%BFu"
+  },
+  {
+    "id": "slides-present",
+    "domain": "tin-hoc",
+    "category": "Slides",
+    "title": "Trình chiếu toàn màn hình trên trình duyệt",
+    "keywords": "Slides Trình chiếu toàn màn hình trên trình duyệt Trình chiếu  Trình chiếu",
+    "summary": "Báo cáo từ Google Slides",
+    "url": "tin-hoc.html?q=Tr%C3%ACnh%20chi%E1%BA%BFu%20to%C3%A0n%20m%C3%A0n%20h%C3%ACnh%20tr%C3%AAn%20tr%C3%ACnh%20duy%E1%BB%87t"
+  },
+  {
+    "id": "slides-notes",
+    "domain": "tin-hoc",
+    "category": "Slides",
+    "title": "Thêm ghi chú người trình bày",
+    "keywords": "Slides Thêm ghi chú người trình bày Trình chiếu  Trình chiếu",
+    "summary": "Chuẩn bị lời nói không đặt hết lên slide",
+    "url": "tin-hoc.html?q=Th%C3%AAm%20ghi%20ch%C3%BA%20ng%C6%B0%E1%BB%9Di%20tr%C3%ACnh%20b%C3%A0y"
+  },
+  {
+    "id": "slides-share-view",
+    "domain": "tin-hoc",
+    "category": "Slides",
+    "title": "Gửi bản trình chiếu chỉ để xem",
+    "keywords": "Slides Gửi bản trình chiếu chỉ để xem Cộng tác  Cộng tác",
+    "summary": "Phát tài liệu mà không cho người nhận sửa",
+    "url": "tin-hoc.html?q=G%E1%BB%ADi%20b%E1%BA%A3n%20tr%C3%ACnh%20chi%E1%BA%BFu%20ch%E1%BB%89%20%C4%91%E1%BB%83%20xem"
+  },
+  {
+    "id": "slides-download",
+    "domain": "tin-hoc",
+    "category": "Slides",
+    "title": "Xuất Slides sang PowerPoint",
+    "keywords": "Slides Xuất Slides sang PowerPoint Xuất tài liệu  Xuất tài liệu",
+    "summary": "Phải trình chiếu ở máy không có mạng",
+    "url": "tin-hoc.html?q=Xu%E1%BA%A5t%20Slides%20sang%20PowerPoint"
+  },
+  {
+    "id": "forms-create",
+    "domain": "tin-hoc",
+    "category": "Forms",
+    "title": "Tạo biểu mẫu thu thập thông tin",
+    "keywords": "Forms Tạo biểu mẫu thu thập thông tin Thiết kế biểu mẫu  Thiết kế biểu mẫu",
+    "summary": "Thu thập đăng ký thay vì nhận nhiều tin nhắn",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20bi%E1%BB%83u%20m%E1%BA%ABu%20thu%20th%E1%BA%ADp%20th%C3%B4ng%20tin"
+  },
+  {
+    "id": "forms-required",
+    "domain": "tin-hoc",
+    "category": "Forms",
+    "title": "Bắt buộc trả lời trường quan trọng",
+    "keywords": "Forms Bắt buộc trả lời trường quan trọng Thiết kế biểu mẫu  Thiết kế biểu mẫu",
+    "summary": "Tránh thiếu thông tin cần để xử lý",
+    "url": "tin-hoc.html?q=B%E1%BA%AFt%20bu%E1%BB%99c%20tr%E1%BA%A3%20l%E1%BB%9Di%20tr%C6%B0%E1%BB%9Dng%20quan%20tr%E1%BB%8Dng"
+  },
+  {
+    "id": "forms-quiz",
+    "domain": "tin-hoc",
+    "category": "Forms",
+    "title": "Tạo bài kiểm tra có đáp án",
+    "keywords": "Forms Tạo bài kiểm tra có đáp án Thiết kế biểu mẫu  Thiết kế biểu mẫu",
+    "summary": "Chấm câu hỏi khách quan tự động",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20b%C3%A0i%20ki%E1%BB%83m%20tra%20c%C3%B3%20%C4%91%C3%A1p%20%C3%A1n"
+  },
+  {
+    "id": "forms-sheets",
+    "domain": "tin-hoc",
+    "category": "Forms",
+    "title": "Đưa câu trả lời Forms vào Sheets",
+    "keywords": "Forms Đưa câu trả lời Forms vào Sheets Xử lý kết quả  Xử lý kết quả",
+    "summary": "Tổng hợp dữ liệu khảo sát",
+    "url": "tin-hoc.html?q=%C4%90%C6%B0a%20c%C3%A2u%20tr%E1%BA%A3%20l%E1%BB%9Di%20Forms%20v%C3%A0o%20Sheets"
+  },
+  {
+    "id": "forms-publish",
+    "domain": "tin-hoc",
+    "category": "Forms",
+    "title": "Công bố biểu mẫu và kiểm tra quyền người trả lời",
+    "keywords": "Forms Công bố biểu mẫu và kiểm tra quyền người trả lời Chia sẻ  Chia sẻ",
+    "summary": "Người nhận báo không mở được biểu mẫu",
+    "url": "tin-hoc.html?q=C%C3%B4ng%20b%E1%BB%91%20bi%E1%BB%83u%20m%E1%BA%ABu%20v%C3%A0%20ki%E1%BB%83m%20tra%20quy%E1%BB%81n%20ng%C6%B0%E1%BB%9Di%20tr%E1%BA%A3%20l%E1%BB%9Di"
+  },
+  {
+    "id": "gmail-search-attachment",
+    "domain": "tin-hoc",
+    "category": "Gmail",
+    "title": "Tìm thư có tệp đính kèm theo loại",
+    "keywords": "Gmail Tìm thư có tệp đính kèm theo loại Tìm kiếm has:attachment filename:pdf Tìm kiếm",
+    "summary": "Tìm lại tài liệu PDF đã nhận",
+    "url": "tin-hoc.html?q=T%C3%ACm%20th%C6%B0%20c%C3%B3%20t%E1%BB%87p%20%C4%91%C3%ADnh%20k%C3%A8m%20theo%20lo%E1%BA%A1i"
+  },
+  {
+    "id": "gmail-search-date",
+    "domain": "tin-hoc",
+    "category": "Gmail",
+    "title": "Tìm thư trong khoảng ngày cụ thể",
+    "keywords": "Gmail Tìm thư trong khoảng ngày cụ thể Tìm kiếm after:2026/11/01 before:2026/12/01 Tìm kiếm",
+    "summary": "Tìm email theo thời gian",
+    "url": "tin-hoc.html?q=T%C3%ACm%20th%C6%B0%20trong%20kho%E1%BA%A3ng%20ng%C3%A0y%20c%E1%BB%A5%20th%E1%BB%83"
+  },
+  {
+    "id": "gmail-search-size",
+    "domain": "tin-hoc",
+    "category": "Gmail",
+    "title": "Tìm thư dung lượng lớn",
+    "keywords": "Gmail Tìm thư dung lượng lớn Tìm kiếm larger:10M Tìm kiếm",
+    "summary": "Dọn bộ nhớ Gmail",
+    "url": "tin-hoc.html?q=T%C3%ACm%20th%C6%B0%20dung%20l%C6%B0%E1%BB%A3ng%20l%E1%BB%9Bn"
+  },
+  {
+    "id": "gmail-filter",
+    "domain": "tin-hoc",
+    "category": "Gmail",
+    "title": "Tự động gắn nhãn cho thư đến",
+    "keywords": "Gmail Tự động gắn nhãn cho thư đến Quản lý thư  Quản lý thư",
+    "summary": "Phân loại thư theo người gửi",
+    "url": "tin-hoc.html?q=T%E1%BB%B1%20%C4%91%E1%BB%99ng%20g%E1%BA%AFn%20nh%C3%A3n%20cho%20th%C6%B0%20%C4%91%E1%BA%BFn"
+  },
+  {
+    "id": "gmail-archive",
+    "domain": "tin-hoc",
+    "category": "Gmail",
+    "title": "Lưu trữ email thay vì xóa",
+    "keywords": "Gmail Lưu trữ email thay vì xóa Quản lý thư  Quản lý thư",
+    "summary": "Dọn Inbox nhưng muốn tìm lại thư",
+    "url": "tin-hoc.html?q=L%C6%B0u%20tr%E1%BB%AF%20email%20thay%20v%C3%AC%20x%C3%B3a"
+  },
+  {
+    "id": "gmail-undo-send",
+    "domain": "tin-hoc",
+    "category": "Gmail",
+    "title": "Tăng thời gian hoàn tác gửi thư",
+    "keywords": "Gmail Tăng thời gian hoàn tác gửi thư Gửi thư  Gửi thư",
+    "summary": "Có thêm thời gian phát hiện nhầm người nhận",
+    "url": "tin-hoc.html?q=T%C4%83ng%20th%E1%BB%9Di%20gian%20ho%C3%A0n%20t%C3%A1c%20g%E1%BB%ADi%20th%C6%B0"
+  },
+  {
+    "id": "drive-upload",
+    "domain": "tin-hoc",
+    "category": "Drive",
+    "title": "Tải tệp lên Google Drive",
+    "keywords": "Drive Tải tệp lên Google Drive Lưu trữ  Lưu trữ",
+    "summary": "Đưa tài liệu lên đám mây",
+    "url": "tin-hoc.html?q=T%E1%BA%A3i%20t%E1%BB%87p%20l%C3%AAn%20Google%20Drive"
+  },
+  {
+    "id": "drive-folder",
+    "domain": "tin-hoc",
+    "category": "Drive",
+    "title": "Tổ chức thư mục dự án",
+    "keywords": "Drive Tổ chức thư mục dự án Lưu trữ  Lưu trữ",
+    "summary": "Nhiều file khó tìm và dễ nhầm phiên bản",
+    "url": "tin-hoc.html?q=T%E1%BB%95%20ch%E1%BB%A9c%20th%C6%B0%20m%E1%BB%A5c%20d%E1%BB%B1%20%C3%A1n"
+  },
+  {
+    "id": "drive-restricted",
+    "domain": "tin-hoc",
+    "category": "Drive",
+    "title": "Giới hạn quyền truy cập một tệp",
+    "keywords": "Drive Giới hạn quyền truy cập một tệp Chia sẻ  Chia sẻ",
+    "summary": "Không muốn ai có link cũng mở được",
+    "url": "tin-hoc.html?q=Gi%E1%BB%9Bi%20h%E1%BA%A1n%20quy%E1%BB%81n%20truy%20c%E1%BA%ADp%20m%E1%BB%99t%20t%E1%BB%87p"
+  },
+  {
+    "id": "drive-roles",
+    "domain": "tin-hoc",
+    "category": "Drive",
+    "title": "Phân biệt Viewer Commenter và Editor",
+    "keywords": "Drive Phân biệt Viewer Commenter và Editor Chia sẻ  Chia sẻ",
+    "summary": "Cấp quyền đúng trách nhiệm",
+    "url": "tin-hoc.html?q=Ph%C3%A2n%20bi%E1%BB%87t%20Viewer%20Commenter%20v%C3%A0%20Editor"
+  },
+  {
+    "id": "drive-revoke",
+    "domain": "tin-hoc",
+    "category": "Drive",
+    "title": "Thu hồi quyền của người đã nghỉ dự án",
+    "keywords": "Drive Thu hồi quyền của người đã nghỉ dự án Chia sẻ  Chia sẻ",
+    "summary": "Ngừng cho một tài khoản truy cập file",
+    "url": "tin-hoc.html?q=Thu%20h%E1%BB%93i%20quy%E1%BB%81n%20c%E1%BB%A7a%20ng%C6%B0%E1%BB%9Di%20%C4%91%C3%A3%20ngh%E1%BB%89%20d%E1%BB%B1%20%C3%A1n"
+  },
+  {
+    "id": "drive-file-version",
+    "domain": "tin-hoc",
+    "category": "Drive",
+    "title": "Quản lý phiên bản PDF hoặc ảnh trên Drive",
+    "keywords": "Drive Quản lý phiên bản PDF hoặc ảnh trên Drive Lưu trữ  Lưu trữ",
+    "summary": "Thay file mới mà vẫn giữ lịch sử",
+    "url": "tin-hoc.html?q=Qu%E1%BA%A3n%20l%C3%BD%20phi%C3%AAn%20b%E1%BA%A3n%20PDF%20ho%E1%BA%B7c%20%E1%BA%A3nh%20tr%C3%AAn%20Drive"
+  },
+  {
+    "id": "pdf-merge",
+    "domain": "tin-hoc",
+    "category": "PDF",
+    "title": "Ghép nhiều tài liệu PDF theo thứ tự",
+    "keywords": "PDF Ghép nhiều tài liệu PDF theo thứ tự Xử lý trang  Xử lý trang",
+    "summary": "Nộp hồ sơ nhiều tệp thành một file",
+    "url": "tin-hoc.html?q=Gh%C3%A9p%20nhi%E1%BB%81u%20t%C3%A0i%20li%E1%BB%87u%20PDF%20theo%20th%E1%BB%A9%20t%E1%BB%B1"
+  },
+  {
+    "id": "pdf-extract",
+    "domain": "tin-hoc",
+    "category": "PDF",
+    "title": "Tách một số trang thành PDF riêng",
+    "keywords": "PDF Tách một số trang thành PDF riêng Xử lý trang  Xử lý trang",
+    "summary": "Chỉ gửi phần liên quan của tài liệu",
+    "url": "tin-hoc.html?q=T%C3%A1ch%20m%E1%BB%99t%20s%E1%BB%91%20trang%20th%C3%A0nh%20PDF%20ri%C3%AAng"
+  },
+  {
+    "id": "pdf-reorder",
+    "domain": "tin-hoc",
+    "category": "PDF",
+    "title": "Sắp xếp lại trang PDF bị đảo thứ tự",
+    "keywords": "PDF Sắp xếp lại trang PDF bị đảo thứ tự Xử lý trang  Xử lý trang",
+    "summary": "Scan hồ sơ không đúng trình tự",
+    "url": "tin-hoc.html?q=S%E1%BA%AFp%20x%E1%BA%BFp%20l%E1%BA%A1i%20trang%20PDF%20b%E1%BB%8B%20%C4%91%E1%BA%A3o%20th%E1%BB%A9%20t%E1%BB%B1"
+  },
+  {
+    "id": "pdf-ocr",
+    "domain": "tin-hoc",
+    "category": "PDF",
+    "title": "Nhận dạng chữ trong PDF scan",
+    "keywords": "PDF Nhận dạng chữ trong PDF scan Nhận dạng văn bản  Nhận dạng văn bản",
+    "summary": "Không bôi đen hoặc tìm kiếm được chữ",
+    "url": "tin-hoc.html?q=Nh%E1%BA%ADn%20d%E1%BA%A1ng%20ch%E1%BB%AF%20trong%20PDF%20scan"
+  },
+  {
+    "id": "pdf-redact",
+    "domain": "tin-hoc",
+    "category": "PDF",
+    "title": "Xóa thông tin nhạy cảm khỏi PDF đúng cách",
+    "keywords": "PDF Xóa thông tin nhạy cảm khỏi PDF đúng cách Bảo mật tài liệu  Bảo mật tài liệu",
+    "summary": "Cần chia sẻ bản đã ẩn tên hoặc mã định danh",
+    "url": "tin-hoc.html?q=X%C3%B3a%20th%C3%B4ng%20tin%20nh%E1%BA%A1y%20c%E1%BA%A3m%20kh%E1%BB%8Fi%20PDF%20%C4%91%C3%BAng%20c%C3%A1ch"
+  },
+  {
+    "id": "chrome-bookmark",
+    "domain": "tin-hoc",
+    "category": "Chrome",
+    "title": "Lưu trang thường dùng vào dấu trang",
+    "keywords": "Chrome Lưu trang thường dùng vào dấu trang Duyệt web  Duyệt web",
+    "summary": "Truy cập nhanh website công việc",
+    "url": "tin-hoc.html?q=L%C6%B0u%20trang%20th%C6%B0%E1%BB%9Dng%20d%C3%B9ng%20v%C3%A0o%20d%E1%BA%A5u%20trang"
+  },
+  {
+    "id": "chrome-bookmarks-organize",
+    "domain": "tin-hoc",
+    "category": "Chrome",
+    "title": "Sắp xếp dấu trang theo thư mục",
+    "keywords": "Chrome Sắp xếp dấu trang theo thư mục Duyệt web  Duyệt web",
+    "summary": "Có quá nhiều link lộn xộn",
+    "url": "tin-hoc.html?q=S%E1%BA%AFp%20x%E1%BA%BFp%20d%E1%BA%A5u%20trang%20theo%20th%C6%B0%20m%E1%BB%A5c"
+  },
+  {
+    "id": "chrome-clear-cache",
+    "domain": "tin-hoc",
+    "category": "Chrome",
+    "title": "Xóa cache khi website vẫn hiện nội dung cũ",
+    "keywords": "Chrome Xóa cache khi website vẫn hiện nội dung cũ Khắc phục lỗi  Khắc phục lỗi",
+    "summary": "Trang cập nhật nhưng trình duyệt hiện bản trước",
+    "url": "tin-hoc.html?q=X%C3%B3a%20cache%20khi%20website%20v%E1%BA%ABn%20hi%E1%BB%87n%20n%E1%BB%99i%20dung%20c%C5%A9"
+  },
+  {
+    "id": "chrome-password-check",
+    "domain": "tin-hoc",
+    "category": "Chrome",
+    "title": "Kiểm tra mật khẩu đã lưu có rủi ro",
+    "keywords": "Chrome Kiểm tra mật khẩu đã lưu có rủi ro Bảo mật  Bảo mật",
+    "summary": "Phát hiện mật khẩu bị lộ hoặc yếu",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20m%E1%BA%ADt%20kh%E1%BA%A9u%20%C4%91%C3%A3%20l%C6%B0u%20c%C3%B3%20r%E1%BB%A7i%20ro"
+  },
+  {
+    "id": "bao-mat-mfa",
+    "domain": "tin-hoc",
+    "category": "Bảo mật",
+    "title": "Bật xác minh hai bước cho tài khoản Google",
+    "keywords": "Bảo mật Bật xác minh hai bước cho tài khoản Google An toàn tài khoản  An toàn tài khoản",
+    "summary": "Giảm nguy cơ mất tài khoản khi lộ mật khẩu",
+    "url": "tin-hoc.html?q=B%E1%BA%ADt%20x%C3%A1c%20minh%20hai%20b%C6%B0%E1%BB%9Bc%20cho%20t%C3%A0i%20kho%E1%BA%A3n%20Google"
+  },
+  {
+    "id": "bao-mat-passwords",
+    "domain": "tin-hoc",
+    "category": "Bảo mật",
+    "title": "Dùng mật khẩu riêng cho mỗi dịch vụ",
+    "keywords": "Bảo mật Dùng mật khẩu riêng cho mỗi dịch vụ An toàn tài khoản  An toàn tài khoản",
+    "summary": "Tránh một sự cố làm lộ nhiều tài khoản",
+    "url": "tin-hoc.html?q=D%C3%B9ng%20m%E1%BA%ADt%20kh%E1%BA%A9u%20ri%C3%AAng%20cho%20m%E1%BB%97i%20d%E1%BB%8Bch%20v%E1%BB%A5"
+  },
+  {
+    "id": "bao-mat-scan-file",
+    "domain": "tin-hoc",
+    "category": "Bảo mật",
+    "title": "Quét tệp nghi ngờ trước khi mở",
+    "keywords": "Bảo mật Quét tệp nghi ngờ trước khi mở Thiết bị an toàn  Thiết bị an toàn",
+    "summary": "Nhận file từ nguồn chưa quen",
+    "url": "tin-hoc.html?q=Qu%C3%A9t%20t%E1%BB%87p%20nghi%20ng%E1%BB%9D%20tr%C6%B0%E1%BB%9Bc%20khi%20m%E1%BB%9F"
+  },
+  {
+    "id": "bao-mat-backup-file-history",
+    "domain": "tin-hoc",
+    "category": "Bảo mật",
+    "title": "Sao lưu tài liệu bằng File History",
+    "keywords": "Bảo mật Sao lưu tài liệu bằng File History Sao lưu  Sao lưu",
+    "summary": "Có khả năng phục hồi file bị sửa hoặc xóa",
+    "url": "tin-hoc.html?q=Sao%20l%C6%B0u%20t%C3%A0i%20li%E1%BB%87u%20b%E1%BA%B1ng%20File%20History"
+  },
+  {
+    "id": "thiet-bi-print-test",
+    "domain": "tin-hoc",
+    "category": "Thiết bị",
+    "title": "In trang kiểm tra để phân biệt lỗi máy in và lỗi tài liệu",
+    "keywords": "Thiết bị In trang kiểm tra để phân biệt lỗi máy in và lỗi tài liệu Máy in  Máy in",
+    "summary": "Word không in nhưng chưa rõ nguyên nhân",
+    "url": "tin-hoc.html?q=In%20trang%20ki%E1%BB%83m%20tra%20%C4%91%E1%BB%83%20ph%C3%A2n%20bi%E1%BB%87t%20l%E1%BB%97i%20m%C3%A1y%20in%20v%C3%A0%20l%E1%BB%97i%20t%C3%A0i%20li%E1%BB%87u"
+  },
+  {
+    "id": "thiet-bi-paper-size",
+    "domain": "tin-hoc",
+    "category": "Thiết bị",
+    "title": "Khắc phục lỗi in sai khổ giấy",
+    "keywords": "Thiết bị Khắc phục lỗi in sai khổ giấy Máy in  Máy in",
+    "summary": "In mất lề hoặc yêu cầu nạp giấy khác",
+    "url": "tin-hoc.html?q=Kh%E1%BA%AFc%20ph%E1%BB%A5c%20l%E1%BB%97i%20in%20sai%20kh%E1%BB%95%20gi%E1%BA%A5y"
+  },
+  {
+    "id": "thiet-bi-slow-print",
+    "domain": "tin-hoc",
+    "category": "Thiết bị",
+    "title": "Xử lý in chậm từng trang",
+    "keywords": "Thiết bị Xử lý in chậm từng trang Máy in  Máy in",
+    "summary": "Máy in phản hồi chậm bất thường",
+    "url": "tin-hoc.html?q=X%E1%BB%AD%20l%C3%BD%20in%20ch%E1%BA%ADm%20t%E1%BB%ABng%20trang"
+  },
+  {
+    "id": "thiet-bi-scan-install",
+    "domain": "tin-hoc",
+    "category": "Thiết bị",
+    "title": "Kết nối máy scan với Windows",
+    "keywords": "Thiết bị Kết nối máy scan với Windows Máy quét  Máy quét",
+    "summary": "Windows chưa nhận chức năng quét",
+    "url": "tin-hoc.html?q=K%E1%BA%BFt%20n%E1%BB%91i%20m%C3%A1y%20scan%20v%E1%BB%9Bi%20Windows"
+  },
+  {
+    "id": "thiet-bi-scan-document",
+    "domain": "tin-hoc",
+    "category": "Thiết bị",
+    "title": "Quét tài liệu và kiểm tra chất lượng",
+    "keywords": "Thiết bị Quét tài liệu và kiểm tra chất lượng Máy quét  Máy quét",
+    "summary": "Tạo bản điện tử của văn bản giấy",
+    "url": "tin-hoc.html?q=Qu%C3%A9t%20t%C3%A0i%20li%E1%BB%87u%20v%C3%A0%20ki%E1%BB%83m%20tra%20ch%E1%BA%A5t%20l%C6%B0%E1%BB%A3ng"
+  },
+  {
+    "id": "ai-analyze-spreadsheet",
+    "domain": "tin-hoc",
+    "category": "AI",
+    "title": "Dùng AI hỗ trợ kiểm tra bảng số liệu",
+    "keywords": "AI Dùng AI hỗ trợ kiểm tra bảng số liệu Phân tích dữ liệu  Phân tích dữ liệu",
+    "summary": "Cần phát hiện cột thiếu, dòng trùng hoặc lỗi kiểu dữ liệu",
+    "url": "tin-hoc.html?q=D%C3%B9ng%20AI%20h%E1%BB%97%20tr%E1%BB%A3%20ki%E1%BB%83m%20tra%20b%E1%BA%A3ng%20s%E1%BB%91%20li%E1%BB%87u"
+  },
+  {
+    "id": "ai-check-calculation",
+    "domain": "tin-hoc",
+    "category": "AI",
+    "title": "Yêu cầu AI giải thích phép tính có thể kiểm chứng",
+    "keywords": "AI Yêu cầu AI giải thích phép tính có thể kiểm chứng Phân tích dữ liệu  Phân tích dữ liệu",
+    "summary": "Cần kiểm tra tổng hợp và tỷ lệ",
+    "url": "tin-hoc.html?q=Y%C3%AAu%20c%E1%BA%A7u%20AI%20gi%E1%BA%A3i%20th%C3%ADch%20ph%C3%A9p%20t%C3%ADnh%20c%C3%B3%20th%E1%BB%83%20ki%E1%BB%83m%20ch%E1%BB%A9ng"
+  },
+  {
+    "id": "ai-upload-format",
+    "domain": "tin-hoc",
+    "category": "AI",
+    "title": "Chuẩn bị file để AI đọc chính xác hơn",
+    "keywords": "AI Chuẩn bị file để AI đọc chính xác hơn Tài liệu  Tài liệu",
+    "summary": "AI không đọc được file hoặc bỏ sót nội dung",
+    "url": "tin-hoc.html?q=Chu%E1%BA%A9n%20b%E1%BB%8B%20file%20%C4%91%E1%BB%83%20AI%20%C4%91%E1%BB%8Dc%20ch%C3%ADnh%20x%C3%A1c%20h%C6%A1n"
+  },
+  {
+    "id": "ai-privacy",
+    "domain": "tin-hoc",
+    "category": "AI",
+    "title": "Kiểm tra cài đặt dữ liệu ChatGPT",
+    "keywords": "AI Kiểm tra cài đặt dữ liệu ChatGPT Quyền riêng tư  Quyền riêng tư",
+    "summary": "Muốn hiểu việc sử dụng hội thoại để cải thiện mô hình",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20c%C3%A0i%20%C4%91%E1%BA%B7t%20d%E1%BB%AF%20li%E1%BB%87u%20ChatGPT"
+  },
+  {
+    "id": "ai-prompt-review",
+    "domain": "tin-hoc",
+    "category": "AI",
+    "title": "Yêu cầu AI rà soát tài liệu có tiêu chí rõ",
+    "keywords": "AI Yêu cầu AI rà soát tài liệu có tiêu chí rõ Tài liệu  Tài liệu",
+    "summary": "Muốn tìm lỗi thay vì viết lại toàn bộ",
+    "url": "tin-hoc.html?q=Y%C3%AAu%20c%E1%BA%A7u%20AI%20r%C3%A0%20so%C3%A1t%20t%C3%A0i%20li%E1%BB%87u%20c%C3%B3%20ti%C3%AAu%20ch%C3%AD%20r%C3%B5"
   },
   {
     "id": "kinh-dich-la-gi",
