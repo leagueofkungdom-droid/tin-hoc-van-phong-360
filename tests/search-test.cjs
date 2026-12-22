@@ -2,7 +2,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
-const html = fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
+const html = fs.readFileSync(path.join(__dirname,'../tin-hoc.html'),'utf8');
 const start = html.indexOf('const guides=');
 const end = html.indexOf('const teachingDiagrams=',start);
 if(start<0||end<0) throw new Error('Search source not found');
