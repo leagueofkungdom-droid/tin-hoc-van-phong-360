@@ -4680,6 +4680,771 @@
     "url": "tin-hoc.html?q=M%E1%BB%9F%20v%C3%A0%20s%E1%BB%ADa%20t%C3%A0i%20li%E1%BB%87u%20Word%20b%E1%BB%8B%20l%E1%BB%97i%20b%E1%BA%B1ng%20Open%20and%20Repair"
   },
   {
+    "id": "powerpoint-dung-guides-va-gridlines-can-bo-cuc",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Dùng đường dẫn hướng (Guides) và lưới (Gridlines) để căn bố cục chuẩn",
+    "keywords": "guides gridlines đường gióng lưới căn chỉnh bố cục alt f9 shift f9 View > Guides (Alt + F9) / Gridlines (Shift + F9) Thiết kế slide chuyên nghiệp",
+    "summary": "Khi thiết kế slide báo cáo hoặc infographic cần độ thẳng hàng tuyệt đối giữa các trang.",
+    "url": "tin-hoc.html?q=D%C3%B9ng%20%C4%91%C6%B0%E1%BB%9Dng%20d%E1%BA%ABn%20h%C6%B0%E1%BB%9Bng%20%28Guides%29%20v%C3%A0%20l%C6%B0%E1%BB%9Bi%20%28Gridlines%29%20%C4%91%E1%BB%83%20c%C4%83n%20b%E1%BB%91%20c%E1%BB%A5c%20chu%E1%BA%A9n"
+  },
+  {
+    "id": "powerpoint-hut-mau-bang-eyedropper",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Hút màu chuẩn từ logo hoặc ảnh bằng công cụ Eyedropper",
+    "keywords": "eyedropper hút màu lấy mã màu từ ảnh logo đồng bộ màu sắc Shape Fill / Font Color > Eyedropper Thiết kế slide chuyên nghiệp",
+    "summary": "Khi muốn tiêu đề và biểu đồ khớp 100% với màu thương hiệu trong logo công ty.",
+    "url": "tin-hoc.html?q=H%C3%BAt%20m%C3%A0u%20chu%E1%BA%A9n%20t%E1%BB%AB%20logo%20ho%E1%BA%B7c%20%E1%BA%A3nh%20b%E1%BA%B1ng%20c%C3%B4ng%20c%E1%BB%A5%20Eyedropper"
+  },
+  {
+    "id": "powerpoint-tuy-chinh-bang-mau-chu-de",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tạo và tùy chỉnh bảng màu chủ đề riêng (Customize Colors)",
+    "keywords": "customize colors bảng màu chủ đề màu thương hiệu theme colors design variants Design > Variants (mũi tên xuống) > Colors > Customize Colors Thiết kế slide chuyên nghiệp",
+    "summary": "Khi xây dựng bộ mẫu thuyết trình chuẩn hóa nhận diện cho cả doanh nghiệp.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20v%C3%A0%20t%C3%B9y%20ch%E1%BB%89nh%20b%E1%BA%A3ng%20m%C3%A0u%20ch%E1%BB%A7%20%C4%91%E1%BB%81%20ri%C3%AAng%20%28Customize%20Colors%29"
+  },
+  {
+    "id": "powerpoint-thiet-lap-bo-font-chu-de",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Thiết lập bộ font chữ chủ đề (Customize Fonts) cho toàn bài",
+    "keywords": "customize fonts bộ font chủ đề heading font body font theme fonts Design > Variants > Fonts > Customize Fonts Thiết kế slide chuyên nghiệp",
+    "summary": "Khi cần khóa cứng cặp font tiêu đề/nội dung chuẩn cho bộ template nội bộ.",
+    "url": "tin-hoc.html?q=Thi%E1%BA%BFt%20l%E1%BA%ADp%20b%E1%BB%99%20font%20ch%E1%BB%AF%20ch%E1%BB%A7%20%C4%91%E1%BB%81%20%28Customize%20Fonts%29%20cho%20to%C3%A0n%20b%C3%A0i"
+  },
+  {
+    "id": "powerpoint-goi-y-bo-cuc-tu-dong-designer",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Gợi ý bố cục tự động bằng PowerPoint Designer",
+    "keywords": "designer design ideas gợi ý thiết kế tự động bố cục đẹp microsoft 365 Design > Designer (hoặc Design Ideas) Thiết kế slide chuyên nghiệp",
+    "summary": "Khi cần làm đẹp nhanh một slide thô có nhiều ảnh hoặc gạch đầu dòng trước giờ họp.",
+    "url": "tin-hoc.html?q=G%E1%BB%A3i%20%C3%BD%20b%E1%BB%91%20c%E1%BB%A5c%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20b%E1%BA%B1ng%20PowerPoint%20Designer"
+  },
+  {
+    "id": "powerpoint-tao-nen-chuyen-sac-gradient",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tạo nền chuyển sắc mượt (Gradient Fill) cho slide",
+    "keywords": "gradient fill nền chuyển màu nền chuyển sắc format background đẹp Chuột phải nền slide > Format Background > Gradient fill Thiết kế slide chuyên nghiệp",
+    "summary": "Khi muốn trang bìa hoặc slide chuyển phần có chiều sâu hơn nền một màu đơn điệu.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20n%E1%BB%81n%20chuy%E1%BB%83n%20s%E1%BA%AFc%20m%C6%B0%E1%BB%A3t%20%28Gradient%20Fill%29%20cho%20slide"
+  },
+  {
+    "id": "powerpoint-chen-placeholder-trong-slide-master",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Thêm hoặc sửa Placeholder nội dung riêng trong Slide Master",
+    "keywords": "insert placeholder trình giữ chỗ slide master tạo layout khung ảnh View > Slide Master > Insert Placeholder Thiết kế slide chuyên nghiệp",
+    "summary": "Khi thiết kế mẫu slide báo cáo chuẩn để nhiều nhân viên cùng điền nội dung mà vẫn đồng bộ.",
+    "url": "tin-hoc.html?q=Th%C3%AAm%20ho%E1%BA%B7c%20s%E1%BB%ADa%20Placeholder%20n%E1%BB%99i%20dung%20ri%C3%AAng%20trong%20Slide%20Master"
+  },
+  {
+    "id": "powerpoint-an-do-hoa-nen-hide-background-graphics",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Ẩn hình nền và logo ở riêng trang bìa hoặc slide chuyển chương",
+    "keywords": "hide background graphics ẩn logo slide master ẩn nền trang bìa Design > Format Background > Hide background graphics Thiết kế slide chuyên nghiệp",
+    "summary": "Khi slide toàn màn hình bị logo ở góc Slide Master đè lên ảnh hoặc chữ.",
+    "url": "tin-hoc.html?q=%E1%BA%A8n%20h%C3%ACnh%20n%E1%BB%81n%20v%C3%A0%20logo%20%E1%BB%9F%20ri%C3%AAng%20trang%20b%C3%ACa%20ho%E1%BA%B7c%20slide%20chuy%E1%BB%83n%20ch%C6%B0%C6%A1ng"
+  },
+  {
+    "id": "powerpoint-thiet-lap-header-footer-chuan",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Thêm ngày tháng và chân trang đồng nhất cho các slide",
+    "keywords": "header footer chân trang ngày tháng tự động don't show on title slide Insert > Header & Footer Thiết kế slide chuyên nghiệp",
+    "summary": "Khi trình bày tài liệu doanh nghiệp cần hiển thị tên báo cáo và ngày phát hành ở mọi trang.",
+    "url": "tin-hoc.html?q=Th%C3%AAm%20ng%C3%A0y%20th%C3%A1ng%20v%C3%A0%20ch%C3%A2n%20trang%20%C4%91%E1%BB%93ng%20nh%E1%BA%A5t%20cho%20c%C3%A1c%20slide"
+  },
+  {
+    "id": "powerpoint-tao-lop-phu-toi-tren-anh-nen",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tạo slide nền ảnh toàn màn hình kèm lớp phủ tối dễ đọc chữ",
+    "keywords": "overlay lớp phủ tối ảnh nền dễ đọc chữ độ tương phản slide bìa Insert > Shapes > Rectangle (Transparency 40–60%) Thiết kế slide chuyên nghiệp",
+    "summary": "Khi chữ trắng đặt trực tiếp lên ảnh nền sáng màu hoặc nhiều chi tiết bị khó đọc.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20slide%20n%E1%BB%81n%20%E1%BA%A3nh%20to%C3%A0n%20m%C3%A0n%20h%C3%ACnh%20k%C3%A8m%20l%E1%BB%9Bp%20ph%E1%BB%A7%20t%E1%BB%91i%20d%E1%BB%85%20%C4%91%E1%BB%8Dc%20ch%E1%BB%AF"
+  },
+  {
+    "id": "powerpoint-thiet-ke-the-kinh-mo-glassmorphism",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tạo hiệu ứng thẻ kính mờ (Glassmorphism) hiện đại cho khung nội dung",
+    "keywords": "glassmorphism kính mờ thẻ trong suốt bo góc thiết kế slide hiện đại Format Shape > Fill (màu trắng, Transparency 75–85%) + Outline trắng Thiết kế slide chuyên nghiệp",
+    "summary": "Khi thiết kế slide giới thiệu sản phẩm công nghệ, startup hoặc infographic hiện đại.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20hi%E1%BB%87u%20%E1%BB%A9ng%20th%E1%BA%BB%20k%C3%ADnh%20m%E1%BB%9D%20%28Glassmorphism%29%20hi%E1%BB%87n%20%C4%91%E1%BA%A1i%20cho%20khung%20n%E1%BB%99i%20dung"
+  },
+  {
+    "id": "powerpoint-tao-thanh-dieu-huong-progress-bar",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Sử dụng thanh điều hướng (Breadcrumb / Progress Bar) giữa các slide",
+    "keywords": "thanh điều hướng tiến trình progress bar breadcrumb mục lục đầu slide Insert > Shapes (nhóm thanh trên cùng) + tô nổi phần hiện tại Thiết kế slide chuyên nghiệp",
+    "summary": "Khi thuyết trình báo cáo dài trên 25 slide giúp người nghe luôn biết bạn đang ở phần nào.",
+    "url": "tin-hoc.html?q=S%E1%BB%AD%20d%E1%BB%A5ng%20thanh%20%C4%91i%E1%BB%81u%20h%C6%B0%E1%BB%9Bng%20%28Breadcrumb%20%2F%20Progress%20Bar%29%20gi%E1%BB%AFa%20c%C3%A1c%20slide"
+  },
+  {
+    "id": "powerpoint-thiet-ke-poster-kich-thuoc-tuy-chinh",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Quản lý kích thước slide tùy chỉnh để thiết kế poster hoặc infographic",
+    "keywords": "custom slide size kích thước tùy chỉnh poster khoa học khổ a4 a3 dọc Design > Slide Size > Custom Slide Size Thiết kế slide chuyên nghiệp",
+    "summary": "Khi dùng PowerPoint để dàn trang poster hội nghị, infographic dọc hoặc tờ rơi in ấn.",
+    "url": "tin-hoc.html?q=Qu%E1%BA%A3n%20l%C3%BD%20k%C3%ADch%20th%C6%B0%E1%BB%9Bc%20slide%20t%C3%B9y%20ch%E1%BB%89nh%20%C4%91%E1%BB%83%20thi%E1%BA%BFt%20k%E1%BA%BF%20poster%20ho%E1%BA%B7c%20infographic"
+  },
+  {
+    "id": "powerpoint-kiem-tra-tro-nang-accessibility-checker",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Kiểm tra nhanh độ dễ đọc và trợ năng bằng Accessibility Checker",
+    "keywords": "accessibility checker kiểm tra trợ năng alt text reading order tương phản Review > Check Accessibility Thiết kế slide chuyên nghiệp",
+    "summary": "Khi chuẩn bị tài liệu đào tạo hoặc bài giảng công khai cần đảm bảo chuẩn tiếp cận.",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20nhanh%20%C4%91%E1%BB%99%20d%E1%BB%85%20%C4%91%E1%BB%8Dc%20v%C3%A0%20tr%E1%BB%A3%20n%C4%83ng%20b%E1%BA%B1ng%20Accessibility%20Checker"
+  },
+  {
+    "id": "powerpoint-reset-slide-ve-chuan-layout",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Đặt lại vị trí và định dạng placeholder theo layout bằng Reset",
+    "keywords": "reset slide đặt lại bố cục sửa slide bị lệch khung tiêu đề Home > Reset Thiết kế slide chuyên nghiệp",
+    "summary": "Khi ghép slide từ nhiều nguồn khiến tiêu đề mỗi trang nhảy một vị trí khác nhau.",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20l%E1%BA%A1i%20v%E1%BB%8B%20tr%C3%AD%20v%C3%A0%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20placeholder%20theo%20layout%20b%E1%BA%B1ng%20Reset"
+  },
+  {
+    "id": "powerpoint-doi-chu-hoa-chu-thuong-shift-f3",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Đổi nhanh chữ hoa, chữ thường hoặc viết hoa đầu từ",
+    "keywords": "shift f3 đổi chữ hoa thường uppercase lowercase change case Shift + F3 Văn bản và định dạng nâng cao",
+    "summary": "Khi muốn đồng bộ tất cả tiêu đề slide sang kiểu IN HOA hoặc Viết hoa chữ cái đầu.",
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20nhanh%20ch%E1%BB%AF%20hoa%2C%20ch%E1%BB%AF%20th%C6%B0%E1%BB%9Dng%20ho%E1%BA%B7c%20vi%E1%BA%BFt%20hoa%20%C4%91%E1%BA%A7u%20t%E1%BB%AB"
+  },
+  {
+    "id": "powerpoint-chia-cot-trong-hop-van-ban",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chia văn bản bên trong một hộp chữ thành 2 hoặc 3 cột",
+    "keywords": "chia cột text box add or remove columns 2 cột 3 cột trong slide Home > Add or Remove Columns Văn bản và định dạng nâng cao",
+    "summary": "Khi trình bày danh sách 8–10 mục ngắn trên một slide và muốn cân đối chiều ngang.",
+    "url": "tin-hoc.html?q=Chia%20v%C4%83n%20b%E1%BA%A3n%20b%C3%AAn%20trong%20m%E1%BB%99t%20h%E1%BB%99p%20ch%E1%BB%AF%20th%C3%A0nh%202%20ho%E1%BA%B7c%203%20c%E1%BB%99t"
+  },
+  {
+    "id": "powerpoint-chinh-khoang-cach-ky-tu-character-spacing",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chỉnh khoảng cách giữa các ký tự (Character Spacing) cho tiêu đề",
+    "keywords": "character spacing giãn chữ letter spacing av tiêu đề đẹp Home > Character Spacing (AV) Văn bản và định dạng nâng cao",
+    "summary": "Khi làm tiêu đề trang bìa hoặc nhãn phụ (tagline) dưới tên báo cáo.",
+    "url": "tin-hoc.html?q=Ch%E1%BB%89nh%20kho%E1%BA%A3ng%20c%C3%A1ch%20gi%E1%BB%AFa%20c%C3%A1c%20k%C3%BD%20t%E1%BB%B1%20%28Character%20Spacing%29%20cho%20ti%C3%AAu%20%C4%91%E1%BB%81"
+  },
+  {
+    "id": "powerpoint-to-gradient-va-anh-vao-trong-chu",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tô màu ảnh hoặc gradient vào bên trong chữ (Text Fill Picture/Gradient)",
+    "keywords": "text fill picture gradient lồng ảnh vào chữ chữ chuyển màu wordart Shape Format > Text Fill > Gradient / Format Shape > Text Options Văn bản và định dạng nâng cao",
+    "summary": "Khi thiết kế bìa thuyết trình sự kiện, ra mắt sản phẩm hoặc slide mở đầu ấn tượng.",
+    "url": "tin-hoc.html?q=T%C3%B4%20m%C3%A0u%20%E1%BA%A3nh%20ho%E1%BA%B7c%20gradient%20v%C3%A0o%20b%C3%AAn%20trong%20ch%E1%BB%AF%20%28Text%20Fill%20Picture%2FGradient%29"
+  },
+  {
+    "id": "powerpoint-go-chi-so-va-cong-thuc-toan-hoc",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Gõ chỉ số trên, chỉ số dưới và công thức toán học (Equation)",
+    "keywords": "chỉ số trên dưới superscript subscript equation công thức toán alt = Ctrl + Shift + = (chỉ số trên) / Ctrl + = (chỉ số dưới) / Alt + = (công thức) Văn bản và định dạng nâng cao",
+    "summary": "Khi trình bày báo cáo khoa học, hóa học, vật lý hoặc mô hình tài chính trên slide.",
+    "url": "tin-hoc.html?q=G%C3%B5%20ch%E1%BB%89%20s%E1%BB%91%20tr%C3%AAn%2C%20ch%E1%BB%89%20s%E1%BB%91%20d%C6%B0%E1%BB%9Bi%20v%C3%A0%20c%C3%B4ng%20th%E1%BB%A9c%20to%C3%A1n%20h%E1%BB%8Dc%20%28Equation%29"
+  },
+  {
+    "id": "powerpoint-chuyen-van-ban-thanh-smartart-nhanh",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chuyển danh sách gạch đầu dòng thành SmartArt",
+    "keywords": "convert to smartart chuyển gạch đầu dòng thành sơ đồ nhanh Home > Convert to SmartArt Văn bản và định dạng nâng cao",
+    "summary": "Khi slide có quá nhiều gạch đầu dòng nhàm chán và muốn biến ngay thành thẻ/sơ đồ trực quan.",
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20danh%20s%C3%A1ch%20g%E1%BA%A1ch%20%C4%91%E1%BA%A7u%20d%C3%B2ng%20th%C3%A0nh%20SmartArt"
+  },
+  {
+    "id": "powerpoint-kiem-soat-autofit-khung-chu",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Kiểm soát việc tự thu nhỏ chữ trong khung (AutoFit Options)",
+    "keywords": "autofit shrink text on overflow không tự thu nhỏ chữ text box margin Format Shape > Text Options > Text Box > Do not Autofit / Shrink text Văn bản và định dạng nâng cao",
+    "summary": "Khi thấy chữ trên slide đột ngột bị thu bé lại khiến hai cột bên cạnh lệch cỡ chữ nhau.",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20so%C3%A1t%20vi%E1%BB%87c%20t%E1%BB%B1%20thu%20nh%E1%BB%8F%20ch%E1%BB%AF%20trong%20khung%20%28AutoFit%20Options%29"
+  },
+  {
+    "id": "powerpoint-chen-ky-hieu-dac-biet-symbol",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chèn ký hiệu đặc biệt và biểu tượng toán/khoa học (Symbol)",
+    "keywords": "symbol ký hiệu đặc biệt độ c dấu cộng trừ mũi tên micro Insert > Symbol Văn bản và định dạng nâng cao",
+    "summary": "Khi trình bày thông số kỹ thuật, kết quả đo đạc hoặc bảng so sánh ưu/nhược điểm.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20k%C3%BD%20hi%E1%BB%87u%20%C4%91%E1%BA%B7c%20bi%E1%BB%87t%20v%C3%A0%20bi%E1%BB%83u%20t%C6%B0%E1%BB%A3ng%20to%C3%A1n%2Fkhoa%20h%E1%BB%8Dc%20%28Symbol%29"
+  },
+  {
+    "id": "powerpoint-xoa-dinh-dang-clear-all-formatting",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Xóa sạch toàn bộ định dạng lỗi để đưa chữ về mặc định",
+    "keywords": "clear all formatting xóa định dạng rác copy web dán chữ sạch Home > Clear All Formatting Văn bản và định dạng nâng cao",
+    "summary": "Khi dán nội dung từ trang web vào slide bị dính nền trắng và font lạ.",
+    "url": "tin-hoc.html?q=X%C3%B3a%20s%E1%BA%A1ch%20to%C3%A0n%20b%E1%BB%99%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20l%E1%BB%97i%20%C4%91%E1%BB%83%20%C4%91%C6%B0a%20ch%E1%BB%AF%20v%E1%BB%81%20m%E1%BA%B7c%20%C4%91%E1%BB%8Bnh"
+  },
+  {
+    "id": "powerpoint-tuy-chinh-bullet-bang-icon",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tạo dấu gạch đầu dòng bằng hình ảnh hoặc icon tùy chỉnh",
+    "keywords": "custom bullet dấu đầu dòng icon hình ảnh mũi tên dấu tích Home > Bullets (mũi tên) > Bullets and Numbering > Customize/Picture Văn bản và định dạng nâng cao",
+    "summary": "Khi muốn thay các chấm tròn đen mặc định bằng dấu tích xanh hoặc mũi tên đồng bộ màu thương hiệu.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20d%E1%BA%A5u%20g%E1%BA%A1ch%20%C4%91%E1%BA%A7u%20d%C3%B2ng%20b%E1%BA%B1ng%20h%C3%ACnh%20%E1%BA%A3nh%20ho%E1%BA%B7c%20icon%20t%C3%B9y%20ch%E1%BB%89nh"
+  },
+  {
+    "id": "powerpoint-cat-ghep-hinh-khoi-merge-shapes",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Cắt ghép hình khối sáng tạo bằng Merge Shapes",
+    "keywords": "merge shapes union combine fragment intersect subtract cắt hình khoét lỗ Chọn 2 hình > Shape Format > Merge Shapes Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi cần tự tạo hình bán nguyệt, biểu tượng độc quyền, khung ảnh ghép hoặc khoét lỗ nhìn xuyên xuống ảnh nền.",
+    "url": "tin-hoc.html?q=C%E1%BA%AFt%20gh%C3%A9p%20h%C3%ACnh%20kh%E1%BB%91i%20s%C3%A1ng%20t%E1%BA%A1o%20b%E1%BA%B1ng%20Merge%20Shapes"
+  },
+  {
+    "id": "powerpoint-quan-ly-lop-selection-pane",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Quản lý lớp đối tượng và đổi tên hình bằng Selection Pane",
+    "keywords": "selection pane alt f10 quản lý layer ẩn hiện hình đổi tên đối tượng morph Home > Select > Selection Pane (Alt + F10) Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi slide có nhiều lớp ảnh, chữ và hiệu ứng chồng lên nhau khó bấm chọn bằng chuột.",
+    "url": "tin-hoc.html?q=Qu%E1%BA%A3n%20l%C3%BD%20l%E1%BB%9Bp%20%C4%91%E1%BB%91i%20t%C6%B0%E1%BB%A3ng%20v%C3%A0%20%C4%91%E1%BB%95i%20t%C3%AAn%20h%C3%ACnh%20b%E1%BA%B1ng%20Selection%20Pane"
+  },
+  {
+    "id": "powerpoint-uon-cong-hinh-bang-edit-points",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chỉnh tự do các đỉnh và đường cong của hình bằng Edit Points",
+    "keywords": "edit points uốn cong hình vẽ đường lượn sóng chỉnh đỉnh vector shape Shape Format > Edit Shape > Edit Points Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi muốn vẽ dải sóng trang trí dưới chân slide hoặc chỉnh hình mũi tên theo bố cục riêng.",
+    "url": "tin-hoc.html?q=Ch%E1%BB%89nh%20t%E1%BB%B1%20do%20c%C3%A1c%20%C4%91%E1%BB%89nh%20v%C3%A0%20%C4%91%C6%B0%E1%BB%9Dng%20cong%20c%E1%BB%A7a%20h%C3%ACnh%20b%E1%BA%B1ng%20Edit%20Points"
+  },
+  {
+    "id": "powerpoint-chen-icon-vector-sac-net",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chèn biểu tượng vector từ kho Icons",
+    "keywords": "icons biểu tượng vector svg insert icons đổi màu icon miễn phí Insert > Icons Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi thiết kế slide infographic, tính năng sản phẩm hoặc các bước quy trình.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20bi%E1%BB%83u%20t%C6%B0%E1%BB%A3ng%20vector%20t%E1%BB%AB%20kho%20Icons"
+  },
+  {
+    "id": "powerpoint-chen-anh-stock-images",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chèn ảnh minh họa từ kho Stock Images",
+    "keywords": "stock images ảnh bản quyền miễn phí cutout people insert pictures Insert > Pictures > Stock Images Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi cần ảnh minh họa sắc nét không bị dính watermark mà không phải tìm kiếm ngoài Google.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20%E1%BA%A3nh%20minh%20h%E1%BB%8Da%20t%E1%BB%AB%20kho%20Stock%20Images"
+  },
+  {
+    "id": "powerpoint-them-van-ban-thay-the-alt-text",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Thêm văn bản thay thế (Alt Text) cho ảnh trên slide",
+    "keywords": "alt text văn bản thay thế mô tả ảnh trợ năng screen reader Chuột phải vào ảnh > View Alt Text / Edit Alt Text Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi chia sẻ slide với người dùng trình đọc màn hình.",
+    "url": "tin-hoc.html?q=Th%C3%AAm%20v%C4%83n%20b%E1%BA%A3n%20thay%20th%E1%BA%BF%20%28Alt%20Text%29%20cho%20%E1%BA%A3nh%20tr%C3%AAn%20slide"
+  },
+  {
+    "id": "powerpoint-chen-mo-hinh-3d-xoay-360",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chèn mô hình 3D xoay được 360 độ ngay trên slide",
+    "keywords": "3d models mô hình 3d xoay 360 độ khoa học y sinh morph 3d Insert > 3D Models > Stock 3D Models Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi giảng dạy khoa học, thuyết trình kiến trúc, giải phẫu hoặc giới thiệu thiết bị công nghệ.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20m%C3%B4%20h%C3%ACnh%203D%20xoay%20%C4%91%C6%B0%E1%BB%A3c%20360%20%C4%91%E1%BB%99%20ngay%20tr%C3%AAn%20slide"
+  },
+  {
+    "id": "powerpoint-chinh-sang-lam-mo-anh-nghe-thuat",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chỉnh sáng, tương phản và làm mờ ảnh nghệ thuật (Corrections & Artistic Effects)",
+    "keywords": "làm mờ ảnh blur tăng độ sáng tương phản corrections artistic effects Picture Format > Corrections / Artistic Effects Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi ảnh chụp tài liệu/sản phẩm hơi tối hoặc cần làm mờ hậu cảnh ảnh nền.",
+    "url": "tin-hoc.html?q=Ch%E1%BB%89nh%20s%C3%A1ng%2C%20t%C6%B0%C6%A1ng%20ph%E1%BA%A3n%20v%C3%A0%20l%C3%A0m%20m%E1%BB%9D%20%E1%BA%A3nh%20ngh%E1%BB%87%20thu%E1%BA%ADt%20%28Corrections%20%26%20Artistic%20Effects%29"
+  },
+  {
+    "id": "powerpoint-tao-bong-do-mem-drop-shadow",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tạo bóng đổ chân thực (Drop Shadow) mềm mại cho thẻ và sản phẩm",
+    "keywords": "drop shadow bóng đổ mềm đẹp card ui format shape effects Format Shape > Effects > Shadow Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi trình bày giao diện ứng dụng, sản phẩm hoặc thẻ thông tin dạng dashboard trên slide.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20b%C3%B3ng%20%C4%91%E1%BB%95%20ch%C3%A2n%20th%E1%BB%B1c%20%28Drop%20Shadow%29%20m%E1%BB%81m%20m%E1%BA%A1i%20cho%20th%E1%BA%BB%20v%C3%A0%20s%E1%BA%A3n%20ph%E1%BA%A9m"
+  },
+  {
+    "id": "powerpoint-noi-hinh-bang-elbow-connectors",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Nối hình khối bằng đường nối thông minh tự bám dính (Elbow Connectors)",
+    "keywords": "elbow connector đường nối gấp khúc sơ đồ quy trình lưu đồ bám dính Insert > Shapes > Lines > Elbow Arrow Connector Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi tự vẽ lưu đồ thuật toán, quy trình phê duyệt phức tạp có nhánh rẽ có/không.",
+    "url": "tin-hoc.html?q=N%E1%BB%91i%20h%C3%ACnh%20kh%E1%BB%91i%20b%E1%BA%B1ng%20%C4%91%C6%B0%E1%BB%9Dng%20n%E1%BB%91i%20th%C3%B4ng%20minh%20t%E1%BB%B1%20b%C3%A1m%20d%C3%ADnh%20%28Elbow%20Connectors%29"
+  },
+  {
+    "id": "powerpoint-tach-smartart-thanh-hinh-roi",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tách SmartArt thành các hình rời để tùy biến sâu (Convert to Shapes)",
+    "keywords": "convert to shapes tách smartart ungroup chỉnh sửa sâu sơ đồ SmartArt Design > Convert > Convert to Shapes Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi muốn dùng bố cục nhanh của SmartArt nhưng cần kéo giãn, đổi màu hoặc gán hiệu ứng riêng từng thành phần.",
+    "url": "tin-hoc.html?q=T%C3%A1ch%20SmartArt%20th%C3%A0nh%20c%C3%A1c%20h%C3%ACnh%20r%E1%BB%9Di%20%C4%91%E1%BB%83%20t%C3%B9y%20bi%E1%BA%BFn%20s%C3%A2u%20%28Convert%20to%20Shapes%29"
+  },
+  {
+    "id": "powerpoint-chup-man-hinh-screen-clipping",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chụp nhanh một vùng màn hình máy tính dán thẳng vào slide",
+    "keywords": "screenshot screen clipping chụp màn hình dán vào slide hướng dẫn Insert > Screenshot > Screen Clipping Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi tạo slide đào tạo sử dụng phần mềm nội bộ hoặc báo cáo lỗi giao diện.",
+    "url": "tin-hoc.html?q=Ch%E1%BB%A5p%20nhanh%20m%E1%BB%99t%20v%C3%B9ng%20m%C3%A0n%20h%C3%ACnh%20m%C3%A1y%20t%C3%ADnh%20d%C3%A1n%20th%E1%BA%B3ng%20v%C3%A0o%20slide"
+  },
+  {
+    "id": "powerpoint-tao-album-anh-hang-loat",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Đổ ảnh hàng loạt vào một bố cục album bằng Photo Album",
+    "keywords": "photo album chèn nhiều ảnh tự động mỗi slide album sự kiện Insert > Photo Album > New Photo Album Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi tổng kết hình ảnh hội thảo, sự kiện công ty hoặc báo cáo hiện trường gồm 30–50 ảnh.",
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95%20%E1%BA%A3nh%20h%C3%A0ng%20lo%E1%BA%A1t%20v%C3%A0o%20m%E1%BB%99t%20b%E1%BB%91%20c%E1%BB%A5c%20album%20b%E1%BA%B1ng%20Photo%20Album"
+  },
+  {
+    "id": "powerpoint-hieu-ung-spotlight-nhan-manh-anh",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Làm nổi bật vùng trọng tâm trên ảnh (Spotlight Effect)",
+    "keywords": "spotlight effect phóng to làm nổi bật một vùng trên ảnh báo cáo Nhân đôi ảnh > làm mờ/tối ảnh dưới > Crop ảnh trên đúng vùng trọng tâm Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi trình chiếu ảnh chụp màn hình Excel, bản đồ hoặc báo cáo phức tạp và muốn hướng mắt người xem vào 1 chi tiết.",
+    "url": "tin-hoc.html?q=L%C3%A0m%20n%E1%BB%95i%20b%E1%BA%ADt%20v%C3%B9ng%20tr%E1%BB%8Dng%20t%C3%A2m%20tr%C3%AAn%20%E1%BA%A3nh%20%28Spotlight%20Effect%29"
+  },
+  {
+    "id": "powerpoint-ve-tay-tu-nan-hinh-ink-to-shape",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Vẽ hình vẽ tay và tự nắn thẳng thành hình khối chuẩn bằng Ink to Shape",
+    "keywords": "ink to shape vẽ tay thành hình chuẩn thẻ draw bảng vẽ cảm ứng Draw > Ink to Shape Hình ảnh, hình khối và sơ đồ",
+    "summary": "Khi giảng bài hoặc họp brainstorm trực tiếp cần vẽ nhanh sơ đồ trên slide.",
+    "url": "tin-hoc.html?q=V%E1%BA%BD%20h%C3%ACnh%20v%E1%BA%BD%20tay%20v%C3%A0%20t%E1%BB%B1%20n%E1%BA%AFn%20th%E1%BA%B3ng%20th%C3%A0nh%20h%C3%ACnh%20kh%E1%BB%91i%20chu%E1%BA%A9n%20b%E1%BA%B1ng%20Ink%20to%20Shape"
+  },
+  {
+    "id": "powerpoint-thiet-ke-bang-toi-gian-minimalist",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Thiết kế bảng số liệu tối giản không rối mắt (Minimalist Table)",
+    "keywords": "bảng tối giản minimalist table bỏ đường kẻ dọc thiết kế bảng đẹp Table Design > Borders > chỉ giữ Horizontal Borders mảnh Bảng biểu và trực quan hóa dữ liệu",
+    "summary": "Khi trình chiếu báo cáo tài chính, bảng KPI hoặc bảng so sánh thông số sản phẩm.",
+    "url": "tin-hoc.html?q=Thi%E1%BA%BFt%20k%E1%BA%BF%20b%E1%BA%A3ng%20s%E1%BB%91%20li%E1%BB%87u%20t%E1%BB%91i%20gi%E1%BA%A3n%20kh%C3%B4ng%20r%E1%BB%91i%20m%E1%BA%AFt%20%28Minimalist%20Table%29"
+  },
+  {
+    "id": "powerpoint-hieu-ung-xuat-hien-tung-cot-bieu-do",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Thêm hiệu ứng xuất hiện lần lượt từng cột hoặc hàng trong biểu đồ",
+    "keywords": "animation chart by series by category biểu đồ chạy từng cột Animations > chọn hiệu ứng > Effect Options > By Series / By Category Bảng biểu và trực quan hóa dữ liệu",
+    "summary": "Khi thuyết trình biểu đồ xu hướng theo từng quý/năm và muốn dẫn dắt khán giả từng bước.",
+    "url": "tin-hoc.html?q=Th%C3%AAm%20hi%E1%BB%87u%20%E1%BB%A9ng%20xu%E1%BA%A5t%20hi%E1%BB%87n%20l%E1%BA%A7n%20l%C6%B0%E1%BB%A3t%20t%E1%BB%ABng%20c%E1%BB%99t%20ho%E1%BA%B7c%20h%C3%A0ng%20trong%20bi%E1%BB%83u%20%C4%91%E1%BB%93"
+  },
+  {
+    "id": "powerpoint-nhan-manh-mot-cot-bieu-do",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Làm nổi bật một cột duy nhất trên biểu đồ bằng màu nhấn",
+    "keywords": "storytelling data highlight column nhấn mạnh một cột biểu đồ màu xám Nhấp 2 lần (cách nhịp) vào riêng cột đó > Format > Shape Fill Bảng biểu và trực quan hóa dữ liệu",
+    "summary": "Khi muốn khán giả nhìn ngay ra điểm bất thường, kỷ lục mới hoặc vị trí của công ty trên thị trường.",
+    "url": "tin-hoc.html?q=L%C3%A0m%20n%E1%BB%95i%20b%E1%BA%ADt%20m%E1%BB%99t%20c%E1%BB%99t%20duy%20nh%E1%BA%A5t%20tr%C3%AAn%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20b%E1%BA%B1ng%20m%C3%A0u%20nh%E1%BA%A5n"
+  },
+  {
+    "id": "powerpoint-tao-bieu-do-ket-hop-combo-chart",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Dùng biểu đồ kết hợp (Combo Chart) thể hiện doanh thu và tỷ lệ tăng trưởng",
+    "keywords": "combo chart secondary axis trục phụ biểu đồ cột kết hợp đường Chart Design > Change Chart Type > Combo Bảng biểu và trực quan hóa dữ liệu",
+    "summary": "Khi báo cáo doanh thu kèm biên lợi nhuận hoặc số lượng khách kèm tỷ lệ chuyển đổi.",
+    "url": "tin-hoc.html?q=D%C3%B9ng%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20k%E1%BA%BFt%20h%E1%BB%A3p%20%28Combo%20Chart%29%20th%E1%BB%83%20hi%E1%BB%87n%20doanh%20thu%20v%C3%A0%20t%E1%BB%B7%20l%E1%BB%87%20t%C4%83ng%20tr%C6%B0%E1%BB%9Fng"
+  },
+  {
+    "id": "powerpoint-ve-bieu-do-kpi-doughnut",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Vẽ biểu đồ vòng tròn tiến độ (Donut Chart) trực quan hóa KPI",
+    "keywords": "doughnut chart biểu đồ vành khuyên kpi tiến độ phần trăm dashboard Insert > Chart > Pie > Doughnut (hoặc Doughnut trong danh sách loại biểu đồ) Bảng biểu và trực quan hóa dữ liệu",
+    "summary": "Khi làm slide tổng kết mục tiêu năm hoặc tiến độ hoàn thành dự án.",
+    "url": "tin-hoc.html?q=V%E1%BA%BD%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20v%C3%B2ng%20tr%C3%B2n%20ti%E1%BA%BFn%20%C4%91%E1%BB%99%20%28Donut%20Chart%29%20tr%E1%BB%B1c%20quan%20h%C3%B3a%20KPI"
+  },
+  {
+    "id": "powerpoint-them-duong-muc-tieu-target-line",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tạo đường so sánh mục tiêu (Target Line) trực tiếp trên biểu đồ",
+    "keywords": "target line đường mục tiêu kpi biểu đồ đường chuẩn so sánh Insert > Shapes > Line (nét đứt đỏ/xanh) + nhãn 'Mục tiêu' Bảng biểu và trực quan hóa dữ liệu",
+    "summary": "Khi muốn người xem nhận ra ngay những tháng nào vượt KPI và tháng nào chưa đạt.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20%C4%91%C6%B0%E1%BB%9Dng%20so%20s%C3%A1nh%20m%E1%BB%A5c%20ti%C3%AAu%20%28Target%20Line%29%20tr%E1%BB%B1c%20ti%E1%BA%BFp%20tr%C3%AAn%20bi%E1%BB%83u%20%C4%91%E1%BB%93"
+  },
+  {
+    "id": "powerpoint-can-giua-doc-va-cell-margins-bang",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chỉnh khoảng đệm ô (Cell Margins) và căn giữa theo chiều dọc trong bảng",
+    "keywords": "cell margins center vertically lề ô căn giữa dọc trong bảng slide Table Layout > Cell Margins & Align Center Vertically Bảng biểu và trực quan hóa dữ liệu",
+    "summary": "Khi chữ trong bảng bị sát mép trên nhìn mất thẩm mỹ.",
+    "url": "tin-hoc.html?q=Ch%E1%BB%89nh%20kho%E1%BA%A3ng%20%C4%91%E1%BB%87m%20%C3%B4%20%28Cell%20Margins%29%20v%C3%A0%20c%C4%83n%20gi%E1%BB%AFa%20theo%20chi%E1%BB%81u%20d%E1%BB%8Dc%20trong%20b%E1%BA%A3ng"
+  },
+  {
+    "id": "powerpoint-chia-deu-hang-cot-bang",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chỉnh nhanh độ rộng cột và chiều cao hàng đều nhau tuyệt đối",
+    "keywords": "distribute rows distribute columns chia đều hàng cột bảng powerpoint Table Layout > Distribute Rows / Distribute Columns Bảng biểu và trực quan hóa dữ liệu",
+    "summary": "Khi bảng so sánh tính năng có các cột độ rộng không đều nhau sau khi gõ chữ.",
+    "url": "tin-hoc.html?q=Ch%E1%BB%89nh%20nhanh%20%C4%91%E1%BB%99%20r%E1%BB%99ng%20c%E1%BB%99t%20v%C3%A0%20chi%E1%BB%81u%20cao%20h%C3%A0ng%20%C4%91%E1%BB%81u%20nhau%20tuy%E1%BB%87t%20%C4%91%E1%BB%91i"
+  },
+  {
+    "id": "powerpoint-doi-hang-cot-bieu-do-switch-row-column",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chuyển đổi dữ liệu biểu đồ từ hàng sang cột nhanh (Switch Row/Column)",
+    "keywords": "switch row column xoay dữ liệu biểu đồ đổi trục phân tích chart Chart Design > Switch Row/Column Bảng biểu và trực quan hóa dữ liệu",
+    "summary": "Khi vẽ xong biểu đồ nhưng thấy nhóm cột đang xếp ngược với ý đồ thuyết trình.",
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20%C4%91%E1%BB%95i%20d%E1%BB%AF%20li%E1%BB%87u%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20t%E1%BB%AB%20h%C3%A0ng%20sang%20c%E1%BB%99t%20nhanh%20%28Switch%20Row%2FColumn%29"
+  },
+  {
+    "id": "powerpoint-thiet-ke-the-kpi-big-number",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tạo thẻ số liệu lớn (Big Number KPI Card) nổi bật trên slide",
+    "keywords": "kpi card big number thẻ số liệu lớn dashboard slide báo cáo Kết hợp số lớn 48–60 pt + nhãn mô tả nhỏ 14–16 pt + mũi tên tăng trưởng Bảng biểu và trực quan hóa dữ liệu",
+    "summary": "Khi muốn mở đầu phần Kết quả kinh doanh bằng 3–4 chỉ số ấn tượng nhất.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20th%E1%BA%BB%20s%E1%BB%91%20li%E1%BB%87u%20l%E1%BB%9Bn%20%28Big%20Number%20KPI%20Card%29%20n%E1%BB%95i%20b%E1%BA%ADt%20tr%C3%AAn%20slide"
+  },
+  {
+    "id": "powerpoint-chuyen-canh-muot-morph",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tạo chuyển cảnh mượt mà chuyên nghiệp bằng Morph",
+    "keywords": "morph transition chuyển cảnh mượt phóng to thu nhỏ di chuyển đối tượng Transitions > Morph Hiệu ứng và chuyển cảnh nâng cao",
+    "summary": "Khi muốn phóng to chi tiết sản phẩm, di chuyển dòng thời gian hoặc xoay hình ảnh mượt như video.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20chuy%E1%BB%83n%20c%E1%BA%A3nh%20m%C6%B0%E1%BB%A3t%20m%C3%A0%20chuy%C3%AAn%20nghi%E1%BB%87p%20b%E1%BA%B1ng%20Morph"
+  },
+  {
+    "id": "powerpoint-morph-nang-cao-tien-to-hai-cham-than",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Ép Morph biến đổi giữa hai hình khác nhau bằng tiền tố dấu chấm than (!!)",
+    "keywords": "morph !! exclamation mark biến hình đổi tên selection pane Selection Pane (Alt + F10) > đổi tên cả 2 đối tượng giống nhau kèm '!!' Hiệu ứng và chuyển cảnh nâng cao",
+    "summary": "Khi hai đối tượng trên hai slide không phải bản nhân đôi nhưng vẫn muốn Morph biến hóa sang nhau.",
+    "url": "tin-hoc.html?q=%C3%89p%20Morph%20bi%E1%BA%BFn%20%C4%91%E1%BB%95i%20gi%E1%BB%AFa%20hai%20h%C3%ACnh%20kh%C3%A1c%20nhau%20b%E1%BA%B1ng%20ti%E1%BB%81n%20t%E1%BB%91%20d%E1%BA%A5u%20ch%E1%BA%A5m%20than%20%28%21%21%29"
+  },
+  {
+    "id": "powerpoint-tao-slide-tuong-tac-bang-trigger",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tạo slide tương tác bấm vào nút để hiện nội dung bằng Trigger",
+    "keywords": "trigger on click of tương tác bấm hiện nội dung nút bấm popup slide Animations > Trigger > On Click of Hiệu ứng và chuyển cảnh nâng cao",
+    "summary": "Khi làm trò chơi trắc nghiệm, sơ đồ tư duy tương tác hoặc báo cáo muốn nhấn vào từng mục mới mở hộp thông tin.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20slide%20t%C6%B0%C6%A1ng%20t%C3%A1c%20b%E1%BA%A5m%20v%C3%A0o%20n%C3%BAt%20%C4%91%E1%BB%83%20hi%E1%BB%87n%20n%E1%BB%99i%20dung%20b%E1%BA%B1ng%20Trigger"
+  },
+  {
+    "id": "powerpoint-tao-muc-luc-tuong-tac-summary-zoom",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tạo mục lục tương tác phóng to/thu nhỏ bằng Summary Zoom",
+    "keywords": "summary zoom slide zoom mục lục tương tác phóng to chuyển chương Insert > Zoom > Summary Zoom Hiệu ứng và chuyển cảnh nâng cao",
+    "summary": "Khi thuyết trình bài tổng kết dài nhiều phần hoặc muốn trả lời câu hỏi khán giả bằng cách nhảy thẳng vào đúng mục.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20m%E1%BB%A5c%20l%E1%BB%A5c%20t%C6%B0%C6%A1ng%20t%C3%A1c%20ph%C3%B3ng%20to%2Fthu%20nh%E1%BB%8F%20b%E1%BA%B1ng%20Summary%20Zoom"
+  },
+  {
+    "id": "powerpoint-chuyen-dong-quy-dao-motion-paths",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chuyển động đối tượng theo quỹ đạo tự vẽ bằng Motion Paths",
+    "keywords": "motion paths custom path quỹ đạo chuyển động chạy theo đường cong Animations > Motion Paths > Custom Path Hiệu ứng và chuyển cảnh nâng cao",
+    "summary": "Khi mô phỏng lộ trình giao vận, đường đi của tín hiệu kỹ thuật hoặc chuyển động vật lý.",
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20%C4%91%E1%BB%99ng%20%C4%91%E1%BB%91i%20t%C6%B0%E1%BB%A3ng%20theo%20qu%E1%BB%B9%20%C4%91%E1%BA%A1o%20t%E1%BB%B1%20v%E1%BA%BD%20b%E1%BA%B1ng%20Motion%20Paths"
+  },
+  {
+    "id": "powerpoint-gan-nhieu-hieu-ung-add-animation",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Gán cùng lúc 2 hiệu ứng (vừa xuất hiện vừa nhấn mạnh/biến mất) bằng Add Animation",
+    "keywords": "add animation gán nhiều hiệu ứng một đối tượng vào ra nhấn mạnh Animations > Add Animation Hiệu ứng và chuyển cảnh nâng cao",
+    "summary": "Khi cần một đối tượng vừa bay vào, vừa rung nhẹ nhấn mạnh lúc thuyết trình rồi biến mất nhường chỗ cho mục tiếp theo.",
+    "url": "tin-hoc.html?q=G%C3%A1n%20c%C3%B9ng%20l%C3%BAc%202%20hi%E1%BB%87u%20%E1%BB%A9ng%20%28v%E1%BB%ABa%20xu%E1%BA%A5t%20hi%E1%BB%87n%20v%E1%BB%ABa%20nh%E1%BA%A5n%20m%E1%BA%A1nh%2Fbi%E1%BA%BFn%20m%E1%BA%A5t%29%20b%E1%BA%B1ng%20Add%20Animation"
+  },
+  {
+    "id": "powerpoint-sao-chep-hieu-ung-animation-painter",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Sao chép toàn bộ hiệu ứng từ vật này sang vật khác bằng Animation Painter",
+    "keywords": "animation painter sao chép hiệu ứng chổi quét hoạt hình Animations > Animation Painter Hiệu ứng và chuyển cảnh nâng cao",
+    "summary": "Khi đã căn chỉnh kỹ thời lượng hiệu ứng cho 1 biểu tượng và muốn áp dụng cho 5 biểu tượng còn lại.",
+    "url": "tin-hoc.html?q=Sao%20ch%C3%A9p%20to%C3%A0n%20b%E1%BB%99%20hi%E1%BB%87u%20%E1%BB%A9ng%20t%E1%BB%AB%20v%E1%BA%ADt%20n%C3%A0y%20sang%20v%E1%BA%ADt%20kh%C3%A1c%20b%E1%BA%B1ng%20Animation%20Painter"
+  },
+  {
+    "id": "powerpoint-lam-muot-hieu-ung-smooth-end",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Làm mượt điểm dừng hiệu ứng bằng Smooth Start / Smooth End",
+    "keywords": "smooth start smooth end bounce end hiệu ứng êm mượt ease out Animation Pane > chuột phải hiệu ứng > Effect Options > Smooth end Hiệu ứng và chuyển cảnh nâng cao",
+    "summary": "Khi dùng hiệu ứng bay vào (Fly In) hoặc di chuyển hình khối muốn kết thúc êm mắt.",
+    "url": "tin-hoc.html?q=L%C3%A0m%20m%C6%B0%E1%BB%A3t%20%C4%91i%E1%BB%83m%20d%E1%BB%ABng%20hi%E1%BB%87u%20%E1%BB%A9ng%20b%E1%BA%B1ng%20Smooth%20Start%20%2F%20Smooth%20End"
+  },
+  {
+    "id": "powerpoint-morph-chu-theo-tu-va-ky-tu",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tạo hiệu ứng chữ biến đổi theo từng từ hoặc ký tự bằng Morph Words/Characters",
+    "keywords": "morph words characters hiệu ứng chữ biến đổi từng ký tự Transitions > Morph > Effect Options > Words / Characters Hiệu ứng và chuyển cảnh nâng cao",
+    "summary": "Khi muốn chuyển câu tiêu đề ở slide 1 sang một câu slogan mới ở slide 2 một cách sống động.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20hi%E1%BB%87u%20%E1%BB%A9ng%20ch%E1%BB%AF%20bi%E1%BA%BFn%20%C4%91%E1%BB%95i%20theo%20t%E1%BB%ABng%20t%E1%BB%AB%20ho%E1%BA%B7c%20k%C3%BD%20t%E1%BB%B1%20b%E1%BA%B1ng%20Morph%20Words%2FCharacters"
+  },
+  {
+    "id": "powerpoint-lap-lai-hieu-ung-lien-tuc",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Thiết lập hiệu ứng lặp lại vô tận (Repeat Until End of Slide)",
+    "keywords": "repeat until end of slide hiệu ứng lặp lại vô tận quay mãi spin pulse Animation Pane > Timing > Repeat > Until End of Slide Hiệu ứng và chuyển cảnh nâng cao",
+    "summary": "Khi làm slide màn hình chờ sự kiện (quay nhẹ logo) hoặc thu hút chú ý vào nút bấm tương tác.",
+    "url": "tin-hoc.html?q=Thi%E1%BA%BFt%20l%E1%BA%ADp%20hi%E1%BB%87u%20%E1%BB%A9ng%20l%E1%BA%B7p%20l%E1%BA%A1i%20v%C3%B4%20t%E1%BA%ADn%20%28Repeat%20Until%20End%20of%20Slide%29"
+  },
+  {
+    "id": "powerpoint-bat-phu-de-truc-tiep-live-subtitles",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Thêm phụ đề trực tiếp (Live Subtitles) khi thuyết trình bằng giọng nói",
+    "keywords": "live subtitles phụ đề trực tiếp dịch giọng nói khi thuyết trình microsoft 365 Slide Show > Always Use Subtitles / Subtitle Settings Trình chiếu, tương tác và đa phương tiện",
+    "summary": "Khi thuyết trình hội thảo quốc tế hoặc trong phòng họp ồn cần hiển thị chữ hỗ trợ người nghe.",
+    "url": "tin-hoc.html?q=Th%C3%AAm%20ph%E1%BB%A5%20%C4%91%E1%BB%81%20tr%E1%BB%B1c%20ti%E1%BA%BFp%20%28Live%20Subtitles%29%20khi%20thuy%E1%BA%BFt%20tr%C3%ACnh%20b%E1%BA%B1ng%20gi%E1%BB%8Dng%20n%C3%B3i"
+  },
+  {
+    "id": "powerpoint-phong-to-vung-khi-dang-chieu-zoom-in",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Phóng to một vùng trên slide ngay khi đang trình chiếu (Zoom In)",
+    "keywords": "phóng to slide khi trình chiếu zoom in kính lúp dấu cộng Presenter View > biểu tượng kính lúp Trình chiếu, tương tác và đa phương tiện",
+    "summary": "Khi khán giả ngồi xa báo chữ trong bảng biểu hơi nhỏ khó nhìn.",
+    "url": "tin-hoc.html?q=Ph%C3%B3ng%20to%20m%E1%BB%99t%20v%C3%B9ng%20tr%C3%AAn%20slide%20ngay%20khi%20%C4%91ang%20tr%C3%ACnh%20chi%E1%BA%BFu%20%28Zoom%20In%29"
+  },
+  {
+    "id": "powerpoint-ve-ghi-chu-khi-dang-trinh-chieu",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Vẽ bút highlight và khoanh tròn ghi chú trực tiếp khi đang trình chiếu",
+    "keywords": "bút vẽ khi trình chiếu ctrl p highlighter ctrl i xóa nét vẽ phím e Ctrl + P (Bút vẽ) / Ctrl + I (Bút nhớ dòng) / E (Xóa nét vẽ) Trình chiếu, tương tác và đa phương tiện",
+    "summary": "Khi đang giảng bài hoặc họp phân tích biểu đồ cần khoanh vùng nhanh cho người xem chú ý.",
+    "url": "tin-hoc.html?q=V%E1%BA%BD%20b%C3%BAt%20highlight%20v%C3%A0%20khoanh%20tr%C3%B2n%20ghi%20ch%C3%BA%20tr%E1%BB%B1c%20ti%E1%BA%BFp%20khi%20%C4%91ang%20tr%C3%ACnh%20chi%E1%BA%BFu"
+  },
+  {
+    "id": "powerpoint-tap-thuyet-trinh-rehearse-with-coach",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tập dượt thuyết trình và nhận góp ý AI bằng Rehearse with Coach",
+    "keywords": "rehearse with coach ai luyện thuyết trình tốc độ nói microsoft 365 Slide Show > Rehearse with Coach Trình chiếu, tương tác và đa phương tiện",
+    "summary": "Trước các buổi thuyết trình quan trọng cần luyện tốc độ nói đều và tự tin.",
+    "url": "tin-hoc.html?q=T%E1%BA%ADp%20d%C6%B0%E1%BB%A3t%20thuy%E1%BA%BFt%20tr%C3%ACnh%20v%C3%A0%20nh%E1%BA%ADn%20g%C3%B3p%20%C3%BD%20AI%20b%E1%BA%B1ng%20Rehearse%20with%20Coach"
+  },
+  {
+    "id": "powerpoint-tao-bo-chieu-rieng-custom-slide-show",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tạo các bộ trình chiếu riêng từ cùng 1 file bằng Custom Slide Show",
+    "keywords": "custom slide show trình chiếu tùy chọn một file nhiều phiên bản rút gọn Slide Show > Custom Slide Show > Custom Shows Trình chiếu, tương tác và đa phương tiện",
+    "summary": "Khi buổi họp bị rút ngắn thời gian đột xuất hoặc thuyết trình cho nhiều nhóm đối tượng khác nhau.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20c%C3%A1c%20b%E1%BB%99%20tr%C3%ACnh%20chi%E1%BA%BFu%20ri%C3%AAng%20t%E1%BB%AB%20c%C3%B9ng%201%20file%20b%E1%BA%B1ng%20Custom%20Slide%20Show"
+  },
+  {
+    "id": "powerpoint-dat-anh-bia-poster-frame-video",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Đặt ảnh bìa đại diện (Poster Frame) cho video nhúng trên slide",
+    "keywords": "poster frame thumbnail video ảnh bìa video không bị khung đen slide Chọn video > Video Format > Poster Frame > Image from File Trình chiếu, tương tác và đa phương tiện",
+    "summary": "Khi video mở đầu bằng màn hình đen làm mất thẩm mỹ bố cục slide.",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20%E1%BA%A3nh%20b%C3%ACa%20%C4%91%E1%BA%A1i%20di%E1%BB%87n%20%28Poster%20Frame%29%20cho%20video%20nh%C3%BAng%20tr%C3%AAn%20slide"
+  },
+  {
+    "id": "powerpoint-tao-nut-bam-action-buttons",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tạo nút bấm Action (Chuyển slide, phát âm thanh, quay lại trang trước)",
+    "keywords": "action buttons nút hành động quay về mục lục tương tác slide hyperlink Insert > Shapes > Action Buttons (hoặc Insert > Action) Trình chiếu, tương tác và đa phương tiện",
+    "summary": "Khi tạo tài liệu tương tác tự đọc (kiosk) hoặc bài giảng E-learning trên PowerPoint.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20n%C3%BAt%20b%E1%BA%A5m%20Action%20%28Chuy%E1%BB%83n%20slide%2C%20ph%C3%A1t%20%C3%A2m%20thanh%2C%20quay%20l%E1%BA%A1i%20trang%20tr%C6%B0%E1%BB%9Bc%29"
+  },
+  {
+    "id": "powerpoint-lam-em-am-thanh-fade-in-out",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Thêm hiệu ứng mờ dần âm lượng (Fade In / Fade Out) cho nhạc nền",
+    "keywords": "fade in fade out âm thanh nhỏ dần nhạc nền mượt playback Chọn biểu tượng loa > Playback > Fade Duration Trình chiếu, tương tác và đa phương tiện",
+    "summary": "Khi chèn nhạc nền cho slide mở đầu hoặc video kỷ niệm tổng kết cuối năm.",
+    "url": "tin-hoc.html?q=Th%C3%AAm%20hi%E1%BB%87u%20%E1%BB%A9ng%20m%E1%BB%9D%20d%E1%BA%A7n%20%C3%A2m%20l%C6%B0%E1%BB%A3ng%20%28Fade%20In%20%2F%20Fade%20Out%29%20cho%20nh%E1%BA%A1c%20n%E1%BB%81n"
+  },
+  {
+    "id": "powerpoint-chen-video-truc-tuyen-online-videos",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chèn video trực tuyến từ YouTube trực tiếp vào slide",
+    "keywords": "online videos chèn video youtube vào powerpoint insert video link Insert > Video > Online Videos Trình chiếu, tương tác và đa phương tiện",
+    "summary": "Khi file PowerPoint quá nặng hoặc chỉ cần chiếu tham khảo nhanh một đoạn clip công khai trên mạng.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20video%20tr%E1%BB%B1c%20tuy%E1%BA%BFn%20t%E1%BB%AB%20YouTube%20tr%E1%BB%B1c%20ti%E1%BA%BFp%20v%C3%A0o%20slide"
+  },
+  {
+    "id": "powerpoint-chen-webcam-truc-tiep-cameo",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Chèn camera trực tiếp của người nói lên slide bằng Cameo",
+    "keywords": "cameo webcam trực tiếp trong slide thuyết trình online microsoft 365 Insert > Cameo Trình chiếu, tương tác và đa phương tiện",
+    "summary": "Khi họp trực tuyến qua Microsoft Teams hoặc quay video bài giảng muốn lồng mặt người nói đẹp mắt.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20camera%20tr%E1%BB%B1c%20ti%E1%BA%BFp%20c%E1%BB%A7a%20ng%C6%B0%E1%BB%9Di%20n%C3%B3i%20l%C3%AAn%20slide%20b%E1%BA%B1ng%20Cameo"
+  },
+  {
+    "id": "powerpoint-dat-mat-khau-mo-file",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Đặt mật khẩu mở tệp PowerPoint (Encrypt with Password)",
+    "keywords": "encrypt with password đặt mật khẩu khóa file powerpoint bảo mật File > Info > Protect Presentation > Encrypt with Password Quản lý tệp, cộng tác và bảo mật",
+    "summary": "Khi gửi bài báo cáo tài chính mật hoặc đề án thầu qua email hoặc USB.",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20m%E1%BA%ADt%20kh%E1%BA%A9u%20m%E1%BB%9F%20t%E1%BB%87p%20PowerPoint%20%28Encrypt%20with%20Password%29"
+  },
+  {
+    "id": "powerpoint-so-sanh-va-gop-file-compare",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "So sánh và hợp nhất hai bản PowerPoint bằng Compare (phiên bản còn hỗ trợ)",
+    "keywords": "compare so sánh gộp file powerpoint review revisions cộng tác Review > Compare Quản lý tệp, cộng tác và bảo mật",
+    "summary": "Khi dùng PowerPoint phiên bản cũ còn có Review > Compare.",
+    "url": "tin-hoc.html?q=So%20s%C3%A1nh%20v%C3%A0%20h%E1%BB%A3p%20nh%E1%BA%A5t%20hai%20b%E1%BA%A3n%20PowerPoint%20b%E1%BA%B1ng%20Compare%20%28phi%C3%AAn%20b%E1%BA%A3n%20c%C3%B2n%20h%E1%BB%97%20tr%E1%BB%A3%29"
+  },
+  {
+    "id": "powerpoint-binh-luan-gop-y-va-mention",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Thêm và xử lý bình luận góp ý (@mention) trên từng slide",
+    "keywords": "comment bình luận góp ý @mention resolve thread cộng tác powerpoint Review > New Comment Quản lý tệp, cộng tác và bảo mật",
+    "summary": "Khi cả nhóm cùng rà soát một bản thuyết trình dự án trước ngày báo cáo.",
+    "url": "tin-hoc.html?q=Th%C3%AAm%20v%C3%A0%20x%E1%BB%AD%20l%C3%BD%20b%C3%ACnh%20lu%E1%BA%ADn%20g%C3%B3p%20%C3%BD%20%28%40mention%29%20tr%C3%AAn%20t%E1%BB%ABng%20slide"
+  },
+  {
+    "id": "powerpoint-luu-file-tu-chay-ppsx",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Lưu tệp dưới dạng trình chiếu tự chạy (.ppsx) không mở giao diện sửa",
+    "keywords": "ppsx powerpoint show tự trình chiếu khi mở chống sửa nhầm File > Save As > PowerPoint Show (*.ppsx) Quản lý tệp, cộng tác và bảo mật",
+    "summary": "Khi gửi hồ sơ năng lực, thiệp chúc mừng điện tử hoặc tài liệu trình bày chuyên nghiệp cho khách hàng.",
+    "url": "tin-hoc.html?q=L%C6%B0u%20t%E1%BB%87p%20d%C6%B0%E1%BB%9Bi%20d%E1%BA%A1ng%20tr%C3%ACnh%20chi%E1%BA%BFu%20t%E1%BB%B1%20ch%E1%BA%A1y%20%28.ppsx%29%20kh%C3%B4ng%20m%E1%BB%9F%20giao%20di%E1%BB%87n%20s%E1%BB%ADa"
+  },
+  {
+    "id": "powerpoint-dong-goi-file-kem-media-copy-to-folder",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Đóng gói bài trình chiếu kèm video/font ra thư mục hoặc USB (Package for CD)",
+    "keywords": "package presentation for cd copy to folder đóng gói usb mang đi chiếu File > Export > Package Presentation for CD > Copy to Folder Quản lý tệp, cộng tác và bảo mật",
+    "summary": "Khi đi hội nghị hoặc báo cáo ở nơi khác và lo sợ mất liên kết video, audio hoặc lỗi font.",
+    "url": "tin-hoc.html?q=%C4%90%C3%B3ng%20g%C3%B3i%20b%C3%A0i%20tr%C3%ACnh%20chi%E1%BA%BFu%20k%C3%A8m%20video%2Ffont%20ra%20th%C6%B0%20m%E1%BB%A5c%20ho%E1%BA%B7c%20USB%20%28Package%20for%20CD%29"
+  },
+  {
+    "id": "powerpoint-toi-uu-tuong-thich-video-optimize-compatibility",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Khắc phục lỗi video không chạy hoặc báo lỗi codec khi mang sang máy khác",
+    "keywords": "video không chạy lỗi codec optimize compatibility chuyển đổi mp4 File > Info > Optimize Compatibility Khắc phục lỗi và thiết lập nâng cao",
+    "summary": "Khi chép file PowerPoint sang laptop hội trường nhưng bấm phát video bị đen màn hình hoặc báo lỗi.",
+    "url": "tin-hoc.html?q=Kh%E1%BA%AFc%20ph%E1%BB%A5c%20l%E1%BB%97i%20video%20kh%C3%B4ng%20ch%E1%BA%A1y%20ho%E1%BA%B7c%20b%C3%A1o%20l%E1%BB%97i%20codec%20khi%20mang%20sang%20m%C3%A1y%20kh%C3%A1c"
+  },
+  {
+    "id": "powerpoint-tang-so-buoc-undo-toi-da",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tăng số bước Hoàn tác (Undo) tối đa lên 150 bước trong PowerPoint",
+    "keywords": "tăng số lần undo ctrl z maximum number of undos lùi lại nhiều bước File > Options > Advanced > Maximum number of undos Khắc phục lỗi và thiết lập nâng cao",
+    "summary": "Khi chỉnh sửa bố cục phức tạp và thường xuyên muốn quay lại phiên bản cách đó hàng chục thao tác.",
+    "url": "tin-hoc.html?q=T%C4%83ng%20s%E1%BB%91%20b%C6%B0%E1%BB%9Bc%20Ho%C3%A0n%20t%C3%A1c%20%28Undo%29%20t%E1%BB%91i%20%C4%91a%20l%C3%AAn%20150%20b%C6%B0%E1%BB%9Bc%20trong%20PowerPoint"
+  },
+  {
+    "id": "powerpoint-tat-nen-anh-tu-dong-high-fidelity",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Khắc phục ảnh chèn vào bị mờ vỡ nét do nén tự động",
+    "keywords": "ảnh bị mờ vỡ nét do not compress images high fidelity độ phân giải cao File > Options > Advanced > Image Size and Quality > Do not compress images Khắc phục lỗi và thiết lập nâng cao",
+    "summary": "Khi thiết kế slide in poster, brochure hoặc trình chiếu trên màn hình LED 4K cỡ lớn.",
+    "url": "tin-hoc.html?q=Kh%E1%BA%AFc%20ph%E1%BB%A5c%20%E1%BA%A3nh%20ch%C3%A8n%20v%C3%A0o%20b%E1%BB%8B%20m%E1%BB%9D%20v%E1%BB%A1%20n%C3%A9t%20do%20n%C3%A9n%20t%E1%BB%B1%20%C4%91%E1%BB%99ng"
+  },
+  {
+    "id": "powerpoint-tat-gach-chan-do-chinh-ta",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tắt kiểm tra chính tả gạch chân đỏ dưới từ tiếng Việt",
+    "keywords": "tắt gạch chân đỏ lỗi chính tả tiếng việt check spelling as you type File > Options > Proofing > Check spelling as you type Khắc phục lỗi và thiết lập nâng cao",
+    "summary": "Khi soạn tiếng Việt nhưng PowerPoint đặt ngôn ngữ kiểm lỗi là tiếng Anh gây gạch đỏ toàn bài.",
+    "url": "tin-hoc.html?q=T%E1%BA%AFt%20ki%E1%BB%83m%20tra%20ch%C3%ADnh%20t%E1%BA%A3%20g%E1%BA%A1ch%20ch%C3%A2n%20%C4%91%E1%BB%8F%20d%C6%B0%E1%BB%9Bi%20t%E1%BB%AB%20ti%E1%BA%BFng%20Vi%E1%BB%87t"
+  },
+  {
+    "id": "powerpoint-kiem-tra-thu-tu-doc-reading-order",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Sắp xếp thứ tự đọc các đối tượng cho trình đọc màn hình",
+    "keywords": "reading order thứ tự đọc trợ năng trình đọc màn hình Review > Check Accessibility > Reading Order Pane (nếu có) Thiết kế slide chuyên nghiệp",
+    "summary": "Khi một slide có nhiều hộp chữ và hình ảnh đặt rời.",
+    "url": "tin-hoc.html?q=S%E1%BA%AFp%20x%E1%BA%BFp%20th%E1%BB%A9%20t%E1%BB%B1%20%C4%91%E1%BB%8Dc%20c%C3%A1c%20%C4%91%E1%BB%91i%20t%C6%B0%E1%BB%A3ng%20cho%20tr%C3%ACnh%20%C4%91%E1%BB%8Dc%20m%C3%A0n%20h%C3%ACnh"
+  },
+  {
+    "id": "powerpoint-khoi-dong-safe-mode-powerpnt",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Khởi động PowerPoint ở chế độ an toàn (Safe Mode) khi bị treo",
+    "keywords": "safe mode powerpnt safe powerpoint bị treo lỗi mở không lên add-in Windows + R > powerpnt /safe Khắc phục lỗi và thiết lập nâng cao",
+    "summary": "Khi PowerPoint báo lỗi Not Responding liên tục hoặc bị văng khi mở tệp.",
+    "url": "tin-hoc.html?q=Kh%E1%BB%9Fi%20%C4%91%E1%BB%99ng%20PowerPoint%20%E1%BB%9F%20ch%E1%BA%BF%20%C4%91%E1%BB%99%20an%20to%C3%A0n%20%28Safe%20Mode%29%20khi%20b%E1%BB%8B%20treo"
+  },
+  {
+    "id": "powerpoint-tat-add-in-lam-cham",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tắt hoặc quản lý các Add-in gây chậm PowerPoint",
+    "keywords": "tắt add-in com add-ins powerpoint chậm giật lag tối ưu File > Options > Add-ins > Manage COM Add-ins > Go Khắc phục lỗi và thiết lập nâng cao",
+    "summary": "Khi PowerPoint khởi động rất chậm hoặc bị đơ lúc bấm xuất PDF.",
+    "url": "tin-hoc.html?q=T%E1%BA%AFt%20ho%E1%BA%B7c%20qu%E1%BA%A3n%20l%C3%BD%20c%C3%A1c%20Add-in%20g%C3%A2y%20ch%E1%BA%ADm%20PowerPoint"
+  },
+  {
+    "id": "powerpoint-giam-thoi-gian-autorecover",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Giảm thời gian tự động lưu AutoRecover để tránh mất slide khi cúp điện",
+    "keywords": "autorecover tự động lưu 2 phút chống mất bài powerpoint cúp điện File > Options > Save > Save AutoRecover information every Khắc phục lỗi và thiết lập nâng cao",
+    "summary": "Khi thiết kế slide dài nhiều giờ trên máy tính để bàn không có bộ lưu điện.",
+    "url": "tin-hoc.html?q=Gi%E1%BA%A3m%20th%E1%BB%9Di%20gian%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20l%C6%B0u%20AutoRecover%20%C4%91%E1%BB%83%20tr%C3%A1nh%20m%E1%BA%A5t%20slide%20khi%20c%C3%BAp%20%C4%91i%E1%BB%87n"
+  },
+  {
+    "id": "powerpoint-tuy-chinh-quick-access-toolbar",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Tùy chỉnh thanh Quick Access Toolbar thêm các nút căn chỉnh hay dùng",
+    "keywords": "quick access toolbar thanh truy cập nhanh thêm nút căn chỉnh merge shapes File > Options > Quick Access Toolbar Khắc phục lỗi và thiết lập nâng cao",
+    "summary": "Khi thường xuyên thiết kế slide và mất thời gian chuyển qua lại giữa thẻ Home, Shape Format và View.",
+    "url": "tin-hoc.html?q=T%C3%B9y%20ch%E1%BB%89nh%20thanh%20Quick%20Access%20Toolbar%20th%C3%AAm%20c%C3%A1c%20n%C3%BAt%20c%C4%83n%20ch%E1%BB%89nh%20hay%20d%C3%B9ng"
+  },
+  {
+    "id": "powerpoint-kiem-tra-tuong-thich-phien-ban-cu",
+    "domain": "tin-hoc",
+    "category": "PowerPoint",
+    "title": "Kiểm tra tính tương thích trước khi lưu sang định dạng PowerPoint cũ",
+    "keywords": "compatibility checker kiểm tra tương thích powerpoint cũ ppt pptx File > Info > Check for Issues > Check Compatibility Khắc phục lỗi và thiết lập nâng cao",
+    "summary": "Khi cần gửi tệp cho người dùng phiên bản PowerPoint rất cũ.",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20t%C3%ADnh%20t%C6%B0%C6%A1ng%20th%C3%ADch%20tr%C6%B0%E1%BB%9Bc%20khi%20l%C6%B0u%20sang%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20PowerPoint%20c%C5%A9"
+  },
+  {
     "id": "kinh-dich-la-gi",
     "domain": "kinh-dich",
     "category": "Kinh Dịch",
