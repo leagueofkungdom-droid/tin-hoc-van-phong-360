@@ -1,0 +1,1805 @@
+{
+  "scope": "300 guides; full source verification pending",
+  "entries": [
+    {
+      "id": "word-hoan-tac-thao-tac-vua-lam",
+      "title": "Hoàn tác thao tác vừa làm",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-tim-kiem-tu-trong-van-ban",
+      "title": "Tìm kiếm từ trong văn bản",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-thay-the-tu-trong-van-ban",
+      "title": "Thay thế từ trong văn bản",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-hien-hoac-an-ky-tu-dinh-dang",
+      "title": "Hiện hoặc ẩn ký tự định dạng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-sao-chep-cat-va-dan-van-ban",
+      "title": "Sao chép, cắt và dán văn bản",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-chon-toan-bo-van-ban",
+      "title": "Chọn toàn bộ văn bản",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-dan-chu-khong-bi-mang-theo-dinh-dang-cu",
+      "title": "Dán chữ không bị mang theo định dạng cũ",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-chuyen-nhanh-den-mot-trang-trong-tai-lieu",
+      "title": "Chuyển nhanh đến một trang trong tài liệu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-dem-so-tu-va-so-ky-tu-trong-word",
+      "title": "Đếm số từ và số ký tự trong Word",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-in-dam-van-ban",
+      "title": "In đậm văn bản",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-in-nghieng-van-ban",
+      "title": "In nghiêng văn bản",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-gach-chan-van-ban",
+      "title": "Gạch chân văn bản",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-can-deu-hai-le",
+      "title": "Căn đều hai lề",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-doi-font-chu-va-co-chu",
+      "title": "Đổi font chữ và cỡ chữ",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-can-chu-sang-trai-giua-hoac-phai",
+      "title": "Căn chữ sang trái, giữa hoặc phải",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-gian-dong-va-khoang-cach-giua-cac-doan",
+      "title": "Giãn dòng và khoảng cách giữa các đoạn",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-thut-dau-dong-van-ban",
+      "title": "Thụt đầu dòng văn bản",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-tao-danh-sach-co-dau-dau-dong-hoac-so-thu-tu",
+      "title": "Tạo danh sách có dấu đầu dòng hoặc số thứ tự",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-doi-chu-thuong-thanh-chu-hoa",
+      "title": "Đổi chữ thường thành chữ hoa",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-xoa-dinh-dang-chu-bi-lon-xon",
+      "title": "Xóa định dạng chữ bị lộn xộn",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-ap-dung-mot-kieu-tieu-de-heading",
+      "title": "Áp dụng một kiểu tiêu đề Heading",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-ngat-trang-moi",
+      "title": "Ngắt trang mới",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-danh-so-trang-bat-dau-tu-trang-3",
+      "title": "Đánh số trang bắt đầu từ trang 3",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-tao-muc-luc-tu-dong",
+      "title": "Tạo mục lục tự động",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-dat-kho-giay-a4",
+      "title": "Đặt khổ giấy A4",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-can-le-giay-theo-kich-thuoc-mong-muon",
+      "title": "Căn lề giấy theo kích thước mong muốn",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-xoay-tat-ca-trang-sang-ngang-hoac-doc",
+      "title": "Xoay tất cả trang sang ngang hoặc dọc",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-xoay-rieng-mot-trang-sang-ngang",
+      "title": "Xoay riêng một trang sang ngang",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-danh-so-trang-tu-trang-dau-tien",
+      "title": "Đánh số trang từ trang đầu tiên",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-an-so-trang-o-trang-bia",
+      "title": "Ẩn số trang ở trang bìa",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-xoa-trang-trang-thua",
+      "title": "Xóa trang trắng thừa",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-chen-dau-trang-va-chan-trang",
+      "title": "Chèn đầu trang và chân trang",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-in-mot-so-trang-nhat-dinh",
+      "title": "In một số trang nhất định",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-tao-bang-trong-word",
+      "title": "Tạo bảng trong Word",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-them-hoac-xoa-hang-cot-trong-bang",
+      "title": "Thêm hoặc xóa hàng, cột trong bảng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-gop-o-va-tach-o-trong-bang",
+      "title": "Gộp ô và tách ô trong bảng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-lap-lai-hang-tieu-de-bang-o-trang-sau",
+      "title": "Lặp lại hàng tiêu đề bảng ở trang sau",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-chinh-bang-vua-chieu-rong-trang",
+      "title": "Chỉnh bảng vừa chiều rộng trang",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-chen-anh-vao-van-ban",
+      "title": "Chèn ảnh vào văn bản",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-di-chuyen-anh-va-cho-chu-bao-quanh-anh",
+      "title": "Di chuyển ảnh và cho chữ bao quanh ảnh",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-them-ten-bang-hoac-chu-thich-hinh-tu-dong",
+      "title": "Thêm tên bảng hoặc chú thích hình tự động",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-luu-tai-lieu-hoac-luu-thanh-ban-sao",
+      "title": "Lưu tài liệu hoặc lưu thành bản sao",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-xuat-tai-lieu-word-thanh-pdf",
+      "title": "Xuất tài liệu Word thành PDF",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-theo-doi-va-chap-nhan-chinh-sua-track-changes",
+      "title": "Theo dõi và chấp nhận chỉnh sửa (Track Changes)",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-them-va-xu-ly-binh-luan-gop-y",
+      "title": "Thêm và xử lý bình luận góp ý",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-tat-gach-chan-do-kiem-tra-chinh-ta",
+      "title": "Tắt gạch chân đỏ kiểm tra chính tả",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-khoi-phuc-tai-lieu-word-chua-luu",
+      "title": "Khôi phục tài liệu Word chưa lưu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-tron-thu-de-tao-nhieu-giay-moi-tu-excel",
+      "title": "Trộn thư để tạo nhiều giấy mời từ Excel",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-chen-chu-thich-cuoi-trang-footnote",
+      "title": "Chèn chú thích cuối trang (Footnote)",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-so-sanh-hai-ban-word-de-tim-noi-dung-thay-doi",
+      "title": "So sánh hai bản Word để tìm nội dung thay đổi",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-dinh-dang-so-tien-te-va-phan-tram",
+      "title": "Định dạng số, tiền tệ và phần trăm",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-xuong-dong-trong-cung-mot-o",
+      "title": "Xuống dòng trong cùng một ô",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-gop-o-va-can-giua-noi-dung",
+      "title": "Gộp ô và căn giữa nội dung",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tu-dong-dieu-chinh-do-rong-cot",
+      "title": "Tự động điều chỉnh độ rộng cột",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-chuyen-vung-du-lieu-thanh-table",
+      "title": "Chuyển vùng dữ liệu thành Table",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-co-dinh-hang-va-cot-khi-cuon",
+      "title": "Cố định hàng và cột khi cuộn",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tao-danh-sach-xo-xuong",
+      "title": "Tạo danh sách xổ xuống",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-xoa-cac-dong-trong-an-toan",
+      "title": "Xóa các dòng trống an toàn",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tim-va-thay-the-du-lieu",
+      "title": "Tìm và thay thế dữ liệu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-sap-xep-du-lieu-tang-dan-hoac-giam-dan",
+      "title": "Sắp xếp dữ liệu tăng dần hoặc giảm dần",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tinh-tong-bang-sum",
+      "title": "Tính tổng bằng SUM",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tinh-trung-binh-bang-average",
+      "title": "Tính trung bình bằng AVERAGE",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-dem-o-chua-so-bang-count",
+      "title": "Đếm ô chứa số bằng COUNT",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-dem-o-khong-trong-bang-counta",
+      "title": "Đếm ô không trống bằng COUNTA",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-dem-theo-mot-dieu-kien-bang-countif",
+      "title": "Đếm theo một điều kiện bằng COUNTIF",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tinh-tong-theo-mot-dieu-kien-bang-sumif",
+      "title": "Tính tổng theo một điều kiện bằng SUMIF",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-kiem-tra-dieu-kien-bang-if",
+      "title": "Kiểm tra điều kiện bằng IF",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-ket-hop-if-voi-and",
+      "title": "Kết hợp IF với AND",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-xu-ly-loi-bang-iferror",
+      "title": "Xử lý lỗi bằng IFERROR",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tra-cuu-du-lieu-bang-vlookup",
+      "title": "Tra cứu dữ liệu bằng VLOOKUP",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-lay-ky-tu-ben-trai-bang-left",
+      "title": "Lấy ký tự bên trái bằng LEFT",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-ghep-noi-dung-bang-dau-hoac-concatenate",
+      "title": "Ghép nội dung bằng dấu & hoặc CONCATENATE",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-loc-du-lieu-theo-ten-phong-ban-hoac-dieu-kien",
+      "title": "Lọc dữ liệu theo tên, phòng ban hoặc điều kiện",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-loc-du-lieu-theo-nhieu-dieu-kien",
+      "title": "Lọc dữ liệu theo nhiều điều kiện",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-xoa-du-lieu-trung-lap",
+      "title": "Xóa dữ liệu trùng lặp",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tach-du-lieu-thanh-nhieu-cot-bang-text-to-columns",
+      "title": "Tách dữ liệu thành nhiều cột bằng Text to Columns",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tach-ma-theo-dau-phan-cach",
+      "title": "Tách mã theo dấu phân cách",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tim-cac-o-trong-trong-bang",
+      "title": "Tìm các ô trống trong bảng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-chuyen-so-luu-dang-van-ban-thanh-so",
+      "title": "Chuyển số lưu dạng văn bản thành số",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-sua-loi-ngay-thang-khong-duoc-excel-nhan-dang",
+      "title": "Sửa lỗi ngày tháng không được Excel nhận dạng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tra-cuu-va-ghep-du-lieu-tu-bang-khac",
+      "title": "Tra cứu và ghép dữ liệu từ bảng khác",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-loc-du-lieu-theo-mau-o",
+      "title": "Lọc dữ liệu theo màu ô",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-thiet-lap-kho-giay-a4-va-can-le",
+      "title": "Thiết lập khổ giấy A4 và căn lề",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-in-bang-excel-vua-mot-trang-giay",
+      "title": "In bảng Excel vừa một trang giấy",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-lap-lai-hang-tieu-de-tren-moi-trang-in",
+      "title": "Lặp lại hàng tiêu đề trên mỗi trang in",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-thiet-lap-va-xoa-vung-in",
+      "title": "Thiết lập và xóa vùng in",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-xoa-khoang-trang-thua-bang-trim",
+      "title": "Xóa khoảng trắng thừa bằng TRIM",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-dinh-dang-ngay-thang-trong-excel",
+      "title": "Định dạng ngày tháng trong Excel",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-danh-so-thu-tu-tu-dong",
+      "title": "Đánh số thứ tự tự động",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tao-bao-cao-tong-hop-bang-pivottable",
+      "title": "Tạo báo cáo tổng hợp bằng PivotTable",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-nhom-du-lieu-ngay-theo-thang-va-nam-trong-pivottable",
+      "title": "Nhóm dữ liệu ngày theo tháng và năm trong PivotTable",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tao-bieu-do-tu-bang-du-lieu",
+      "title": "Tạo biểu đồ từ bảng dữ liệu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tinh-ty-le-phan-tram-va-toc-do-tang-truong",
+      "title": "Tính tỷ lệ phần trăm và tốc độ tăng trưởng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tinh-tong-theo-nhieu-dieu-kien-bang-sumifs",
+      "title": "Tính tổng theo nhiều điều kiện bằng SUMIFS",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-to-mau-canh-bao-bang-conditional-formatting",
+      "title": "Tô màu cảnh báo bằng Conditional Formatting",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-tao-bai-trinh-chieu-moi",
+      "title": "Tạo bài trình chiếu mới",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-them-slide-moi",
+      "title": "Thêm slide mới",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-doi-bo-cuc-slide",
+      "title": "Đổi bố cục slide",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-nhan-doi-slide",
+      "title": "Nhân đôi slide",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-di-chuyen-va-sap-xep-thu-tu-slide",
+      "title": "Di chuyển và sắp xếp thứ tự slide",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-xoa-hoac-an-slide-khong-can-trinh-chieu",
+      "title": "Xóa hoặc ẩn slide không cần trình chiếu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-chen-slide-tu-mot-tep-powerpoint-khac",
+      "title": "Chèn slide từ một tệp PowerPoint khác",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-doi-ty-le-man-hinh-16-9-hoac-4-3",
+      "title": "Đổi tỷ lệ màn hình 16:9 hoặc 4:3",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-chen-hop-van-ban-de-go-chu-o-vi-tri-bat-ky",
+      "title": "Chèn hộp văn bản để gõ chữ ở vị trí bất kỳ",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-doi-font-mau-va-co-chu",
+      "title": "Đổi font, màu và cỡ chữ",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-thay-mot-font-chu-tren-toan-bai",
+      "title": "Thay một font chữ trên toàn bài",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-doi-mau-thiet-ke-va-mau-chu-de",
+      "title": "Đổi mẫu thiết kế và màu chủ đề",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-doi-nen-cua-mot-slide-hoac-toan-bo-slide",
+      "title": "Đổi nền của một slide hoặc toàn bộ slide",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-dung-slide-master-de-thong-nhat-logo-font-va-bo-cuc",
+      "title": "Dùng Slide Master để thống nhất logo, font và bố cục",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-danh-so-trang-chieu-tu-dong",
+      "title": "Đánh số trang chiếu tự động",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-can-thang-hang-va-chia-deu-khoang-cach-cac-doi-tuong",
+      "title": "Căn thẳng hàng và chia đều khoảng cách các đối tượng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-nhom-va-bo-nhom-nhieu-hinh-hoac-hop-chu",
+      "title": "Nhóm và bỏ nhóm nhiều hình hoặc hộp chữ",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-nhan-doi-doi-tuong",
+      "title": "Nhân đôi đối tượng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-chen-anh-tu-may-tinh",
+      "title": "Chèn ảnh từ máy tính",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-cat-anh-va-doi-kich-thuoc-ma-khong-lam-meo",
+      "title": "Cắt ảnh và đổi kích thước mà không làm méo",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-xoa-nen-anh",
+      "title": "Xóa nền ảnh",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-dua-hinh-len-truoc-hoac-xuong-sau-doi-tuong-khac",
+      "title": "Đưa hình lên trước hoặc xuống sau đối tượng khác",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-tao-bang-so-lieu-tren-slide",
+      "title": "Tạo bảng số liệu trên slide",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-tao-bieu-do-cot-duong-hoac-tron",
+      "title": "Tạo biểu đồ cột, đường hoặc tròn",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-chen-bieu-do-tu-excel-vao-powerpoint",
+      "title": "Chèn biểu đồ từ Excel vào PowerPoint",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-chen-video-va-dat-che-do-phat",
+      "title": "Chèn video và đặt chế độ phát",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-tao-so-do-quy-trinh-bang-smartart",
+      "title": "Tạo sơ đồ quy trình bằng SmartArt",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-tao-hieu-ung-chuyen-giua-cac-slide",
+      "title": "Tạo hiệu ứng chuyển giữa các slide",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-tao-hieu-ung-hien-chu-hoac-hinh-trong-slide",
+      "title": "Tạo hiệu ứng hiện chữ hoặc hình trong slide",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-chinh-thu-tu-xuat-hien-cac-hieu-ung",
+      "title": "Chỉnh thứ tự xuất hiện các hiệu ứng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-trinh-chieu-tu-dau",
+      "title": "Trình chiếu từ đầu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-trinh-chieu-tu-trang-hien-tai",
+      "title": "Trình chiếu từ trang hiện tại",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-them-loi-thuyet-trinh-duoi-slide-notes",
+      "title": "Thêm lời thuyết trình dưới slide (Notes)",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-chieu-slide-cho-khan-gia-xem-loi-nhac-rieng-tren-laptop",
+      "title": "Chiếu slide cho khán giả, xem lời nhắc riêng trên laptop",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-nhay-toi-slide-so-bat-ky-khi-dang-chieu",
+      "title": "Nhảy tới slide số bất kỳ khi đang chiếu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-khac-phuc-slide-khong-hien-tren-may-chieu",
+      "title": "Khắc phục slide không hiện trên máy chiếu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-xuat-powerpoint-thanh-pdf",
+      "title": "Xuất PowerPoint thành PDF",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-in-nhieu-slide-tren-mot-to-giay",
+      "title": "In nhiều slide trên một tờ giấy",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-in-hoac-xuat-pdf-slide-kem-loi-thuyet-trinh",
+      "title": "In hoặc xuất PDF slide kèm lời thuyết trình",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-giam-dung-luong-tep-powerpoint",
+      "title": "Giảm dung lượng tệp PowerPoint",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-han-che-loi-font-khi-mo-powerpoint-tren-may-khac",
+      "title": "Hạn chế lỗi font khi mở PowerPoint trên máy khác",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-luu-powerpoint-thanh-video-mp4",
+      "title": "Lưu PowerPoint thành video MP4",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-ghi-am-loi-thuyet-trinh-cung-slide",
+      "title": "Ghi âm lời thuyết trình cùng slide",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-mo-file-explorer",
+      "title": "Mở File Explorer",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-tao-thu-muc-moi",
+      "title": "Tạo thư mục mới",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-doi-ten-tep-hoac-thu-muc",
+      "title": "Đổi tên tệp hoặc thư mục",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-hien-duoi-tep-nhu-docx-xlsx-html",
+      "title": "Hiện đuôi tệp như .docx, .xlsx, .html",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-sao-chep-hoac-di-chuyen-tep-sang-thu-muc-khac",
+      "title": "Sao chép hoặc di chuyển tệp sang thư mục khác",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chon-nhieu-tep-cung-luc",
+      "title": "Chọn nhiều tệp cùng lúc",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-tim-tep-bi-quen-vi-tri",
+      "title": "Tìm tệp bị quên vị trí",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-tim-file-vua-tai-tu-trinh-duyet",
+      "title": "Tìm file vừa tải từ trình duyệt",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-nen-tep-hoac-thu-muc-thanh-zip",
+      "title": "Nén file ZIP từ tệp hoặc thư mục",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-giai-nen-file-zip",
+      "title": "Giải nén file ZIP",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-khoi-phuc-tep-da-xoa-nham-tu-thung-rac",
+      "title": "Khôi phục tệp đã xóa nhầm từ Thùng rác",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-hien-tep-va-thu-muc-bi-an",
+      "title": "Hiện tệp và thư mục bị ẩn",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-khoa-may-tinh-nhanh",
+      "title": "Khóa máy tính nhanh",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chuyen-doi-cua-so",
+      "title": "Chuyển đổi cửa sổ",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-mo-settings",
+      "title": "Mở Settings",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-thu-gon-cac-cua-so-de-ve-desktop",
+      "title": "Thu gọn các cửa sổ để về Desktop",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chia-doi-man-hinh-de-lam-viec-voi-hai-cua-so",
+      "title": "Chia đôi màn hình để làm việc với hai cửa sổ",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-mo-nhanh-ung-dung-bang-start",
+      "title": "Mở nhanh ứng dụng bằng Start",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-ghim-ung-dung-len-thanh-tac-vu",
+      "title": "Ghim ứng dụng lên thanh tác vụ",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-dong-cua-so-dang-mo",
+      "title": "Đóng cửa sổ đang mở",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-mo-lai-tab-trinh-duyet-vua-dong",
+      "title": "Mở lại tab trình duyệt vừa đóng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chup-mot-vung-man-hinh",
+      "title": "Chụp một vùng màn hình",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chup-toan-man-hinh-va-luu-thanh-file-anh",
+      "title": "Chụp toàn màn hình và lưu thành file ảnh",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chup-rieng-cua-so-dang-su-dung",
+      "title": "Chụp riêng cửa sổ đang sử dụng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-xem-lich-su-sao-chep",
+      "title": "Xem lịch sử sao chép",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chuyen-bo-go-hoac-ngon-ngu-ban-phim",
+      "title": "Chuyển bộ gõ hoặc ngôn ngữ bàn phím",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-them-bo-go-tieng-viet-telex-cua-windows",
+      "title": "Thêm bộ gõ tiếng Việt Telex của Windows",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-sua-loi-go-tieng-viet-khong-ra-dau-hoac-ra-ky-tu-la",
+      "title": "Sửa lỗi gõ tiếng Việt không ra dấu hoặc ra ký tự lạ",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-ket-noi-wi-fi-tren-may-tinh",
+      "title": "Kết nối Wi-Fi trên máy tính",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-xu-ly-khi-may-tinh-mat-ket-noi-internet",
+      "title": "Xử lý khi máy tính mất kết nối Internet",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-ket-noi-tai-nghe-hoac-chuot-bluetooth",
+      "title": "Kết nối tai nghe hoặc chuột Bluetooth",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-them-may-in-vao-windows",
+      "title": "Thêm máy in vào Windows",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-huy-lenh-in-bi-ket-trong-hang-doi",
+      "title": "Hủy lệnh in bị kẹt trong hàng đợi",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-luu-tai-lieu-hoac-trang-web-thanh-pdf-bang-chuc-nang-in",
+      "title": "Lưu tài liệu hoặc trang web thành PDF bằng chức năng in",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-ket-noi-may-chieu-hoac-man-hinh-thu-hai",
+      "title": "Kết nối máy chiếu hoặc màn hình thứ hai",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chinh-chu-va-bieu-tuong-to-hon-tren-man-hinh",
+      "title": "Chỉnh chữ và biểu tượng to hơn trên màn hình",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chon-dung-loa-tai-nghe-hoac-micro",
+      "title": "Chọn đúng loa, tai nghe hoặc micro",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-dong-ung-dung-bi-do-bang-task-manager",
+      "title": "Đóng ứng dụng bị đơ bằng Task Manager",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-kiem-tra-o-c-con-bao-nhieu-dung-luong",
+      "title": "Kiểm tra ổ C còn bao nhiêu dung lượng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-don-bot-tep-tam-khi-o-c-gan-day",
+      "title": "Dọn bớt tệp tạm khi ổ C gần đầy",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-kiem-tra-va-han-che-ung-dung-chay-khi-khoi-dong",
+      "title": "Kiểm tra và hạn chế ứng dụng chạy khi khởi động",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-go-ung-dung-khong-con-su-dung",
+      "title": "Gỡ ứng dụng không còn sử dụng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-kiem-tra-va-quet-virus-bang-windows-security",
+      "title": "Kiểm tra và quét virus bằng Windows Security",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-sao-luu-tai-lieu-quan-trong-an-toan",
+      "title": "Sao lưu tài liệu quan trọng an toàn",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-kiem-tra-phien-ban-windows-va-cap-nhat-he-thong",
+      "title": "Kiểm tra phiên bản Windows và cập nhật hệ thống",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-hien-lai-thanh-cong-cu",
+      "title": "Hiện lại thanh công cụ Word",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-mo-ngan-dieu-huong",
+      "title": "Mở ngăn điều hướng để tìm tiêu đề",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-chen-ky-tu-dac-biet",
+      "title": "Chèn ký tự đặc biệt như °, ±, µ",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-chen-cong-thuc-toan",
+      "title": "Chèn công thức toán học trong Word",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-tick-hop-chon-in",
+      "title": "Tạo ô vuông để đánh dấu trong phiếu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-tao-chu-tren-duoi",
+      "title": "Gõ chỉ số trên và chỉ số dưới",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-danh-so-de-muc-nhieu-cap",
+      "title": "Đánh số đề mục nhiều cấp 1, 1.1, 1.1.1",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-chinh-khoang-cach-ky-tu",
+      "title": "Sửa chữ bị dãn cách ký tự bất thường",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-giu-tieu-de-cung-doan-sau",
+      "title": "Giữ tiêu đề cùng đoạn văn bên dưới",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-giu-doan-khong-tach-trang",
+      "title": "Giữ một đoạn văn ngắn không bị chia đôi trang",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-bo-sieu-lien-ket",
+      "title": "Bỏ liên kết web khỏi chữ trong Word",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-tao-dong-cham-bang-tab",
+      "title": "Tạo dòng chấm bằng Tab thay vì gõ dấu chấm",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-doi-mau-chu-va-to-sang",
+      "title": "Đổi màu chữ hoặc tô sáng đoạn văn",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-tao-khung-vien-trang",
+      "title": "Tạo khung viền quanh trang Word",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-chen-chu-chim",
+      "title": "Chèn hoặc xóa chữ chìm trên trang",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-chia-van-ban-thanh-cot",
+      "title": "Chia đoạn văn thành hai cột",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-in-hai-mat",
+      "title": "In hai mặt giấy trong Word",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-in-khong-kem-gop-y",
+      "title": "In Word mà không hiện dấu sửa và bình luận",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-danh-so-trang-la-ma-va-so-thuong",
+      "title": "Đánh số trang La Mã cho phần đầu và số thường cho nội dung",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-tao-danh-muc-bang-hinh",
+      "title": "Tạo danh mục bảng và danh mục hình tự động",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-xoa-so-trang-toan-bo",
+      "title": "Xóa số trang trong toàn bộ tài liệu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-khong-tach-hang-bang",
+      "title": "Không cho một hàng trong bảng bị chia qua hai trang",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-chia-deu-hang-cot-bang",
+      "title": "Chia đều chiều rộng cột hoặc chiều cao hàng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-can-giua-chu-trong-o-bang",
+      "title": "Căn chữ giữa ô theo chiều ngang và dọc",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-giam-dung-luong-anh-word",
+      "title": "Giảm dung lượng Word bằng nén ảnh",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-chen-bang-excel-vao-word",
+      "title": "Chèn bảng Excel vào Word để gửi báo cáo",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-mo-pdf-de-sua",
+      "title": "Mở PDF để chỉnh sửa trong Word",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-dat-mat-khau-mo-word",
+      "title": "Đặt mật khẩu để mở tài liệu Word",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-kiem-tra-thong-tin-an",
+      "title": "Kiểm tra và loại bỏ thông tin ẩn trước khi gửi Word",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "word-luu-docx-tu-doc-cu",
+      "title": "Chuyển file Word .doc cũ sang .docx",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-sua-loi-hien-dau-thang",
+      "title": "Sửa lỗi ô Excel hiện dấu ####",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-sua-loi-value",
+      "title": "Sửa lỗi #VALUE! trong công thức Excel",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-sua-loi-na",
+      "title": "Sửa lỗi #N/A khi dò tìm dữ liệu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-sua-loi-ref",
+      "title": "Sửa lỗi #REF! do mất vùng tham chiếu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-sua-loi-div0",
+      "title": "Sửa lỗi #DIV/0! khi chia cho 0",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-sua-loi-name",
+      "title": "Sửa lỗi #NAME? trong công thức",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-cong-thuc-khong-tu-tinh",
+      "title": "Sửa công thức không tự cập nhật kết quả",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-cong-thuc-hien-nguyen-chu",
+      "title": "Sửa lỗi Excel hiện công thức thay vì kết quả",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-co-dinh-dia-chi-o",
+      "title": "Cố định địa chỉ ô bằng dấu $",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-dan-chi-gia-tri",
+      "title": "Dán kết quả công thức thành giá trị thường",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-sao-chep-cong-thuc-ca-cot",
+      "title": "Điền công thức nhanh xuống nhiều hàng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-chuyen-vi-hang-cot",
+      "title": "Đổi hàng thành cột bằng Transpose",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-giu-so-0-dau-ma",
+      "title": "Giữ số 0 ở đầu mã, số điện thoại",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-an-hien-hang-cot",
+      "title": "Ẩn và hiện lại hàng hoặc cột Excel",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-chen-xoa-hang-cot",
+      "title": "Chèn hoặc xóa hàng, cột trong Excel",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-doi-ten-va-nhan-ban-sheet",
+      "title": "Đổi tên và sao chép một sheet Excel",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-bao-ve-trang-tinh",
+      "title": "Khóa vùng dữ liệu để tránh sửa nhầm trong Excel",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tim-gia-tri-trung-bang-mau",
+      "title": "Tô màu dữ liệu trùng để kiểm tra trước khi xóa",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-dem-nhieu-dieu-kien",
+      "title": "Đếm theo nhiều điều kiện bằng COUNTIFS",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tinh-trung-binh-co-dieu-kien",
+      "title": "Tính trung bình theo điều kiện bằng AVERAGEIF",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tim-so-lon-nhat-nho-nhat",
+      "title": "Tìm giá trị lớn nhất và nhỏ nhất bằng MAX, MIN",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-lam-tron-so",
+      "title": "Làm tròn số bằng ROUND",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tinh-tuoi-tron-nam",
+      "title": "Tính tuổi tròn năm từ ngày sinh",
+      "status": "source-reviewed",
+      "source": "https://support.microsoft.com/en-us/excel/functions/datedif-function"
+    },
+    {
+      "id": "excel-tinh-so-ngay-giua-hai-moc",
+      "title": "Tính số ngày giữa hai ngày trong Excel",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tinh-ngay-lam-viec",
+      "title": "Đếm ngày làm việc giữa hai ngày bằng NETWORKDAYS",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-lay-ngay-hien-tai",
+      "title": "Lấy ngày hiện tại tự động hoặc cố định",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-lay-thang-nam",
+      "title": "Tách tháng và năm từ ngày bằng MONTH, YEAR",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tao-ngay-thang-tu-ba-cot",
+      "title": "Ghép ngày, tháng và năm bằng DATE",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-lay-ky-tu-ben-phai-va-giua",
+      "title": "Lấy ký tự bên phải hoặc ở giữa bằng RIGHT, MID",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-dem-ky-tu-trong-o",
+      "title": "Đếm số ký tự trong ô bằng LEN",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-doi-chu-hoa-thuong-excel",
+      "title": "Đổi chữ HOA, chữ thường và viết hoa đầu từ",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tra-cuu-xlookup",
+      "title": "Tra cứu linh hoạt bằng XLOOKUP",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tra-cuu-index-match",
+      "title": "Tra cứu dữ liệu bằng INDEX và MATCH",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-xep-hang-diem",
+      "title": "Xếp hạng điểm hoặc doanh số bằng RANK.EQ",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-tinh-tong-cac-dong-dang-hien",
+      "title": "Tính tổng các dòng đang hiện sau khi lọc bằng SUBTOTAL",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-su-dung-if-or",
+      "title": "Kiểm tra điều kiện chỉ cần một tiêu chí đúng bằng IF và OR",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-xac-dinh-trung-bang-countif",
+      "title": "Tạo cột cảnh báo mã trùng bằng COUNTIF",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-lam-moi-pivot",
+      "title": "Cập nhật PivotTable sau khi thay đổi dữ liệu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-in-bang-nhieu-trang-danh-so",
+      "title": "Thêm số trang khi in bảng Excel",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "excel-in-excel-khong-co-duong-ke",
+      "title": "In đường lưới hoặc thêm đường viền cho bảng Excel",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-chia-bai-thanh-cac-phan",
+      "title": "Chia bài trình chiếu thành các phần (Section)",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-xem-nhieu-slide-cung-luc",
+      "title": "Xem toàn bộ slide bằng Slide Sorter",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-chen-hinh-mui-ten",
+      "title": "Vẽ hình khối, mũi tên và đường nối",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-xoay-lat-hinh",
+      "title": "Xoay hoặc lật hình và ảnh",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-sao-chep-dinh-dang-doi-tuong",
+      "title": "Sao chép định dạng giữa các đối tượng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-tao-lien-ket-tren-slide",
+      "title": "Tạo liên kết mở website hoặc chuyển đến slide khác",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-tao-hinh-trong-suot",
+      "title": "Tạo hình khối có màu trong suốt",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-cat-anh-theo-hinh-tron",
+      "title": "Cắt ảnh theo hình tròn hoặc hình khối",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-doi-kieu-bang-va-tieu-de",
+      "title": "Đổi kiểu bảng và tô nổi bật hàng tiêu đề",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-chen-am-thanh",
+      "title": "Chèn tệp âm thanh vào slide",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-cat-doan-video",
+      "title": "Cắt ngắn đoạn video hoặc âm thanh trong PowerPoint",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-phat-nhac-xuyen-suot-slide",
+      "title": "Phát một bản nhạc xuyên suốt nhiều slide",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-chuyen-slide-tu-dong",
+      "title": "Đặt thời gian tự chuyển slide",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-trinh-chieu-lap-lai",
+      "title": "Trình chiếu tự động lặp lại liên tục",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-tap-thuyet-trinh-va-luu-thoi-gian",
+      "title": "Tập thuyết trình và lưu thời gian từng slide",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-man-hinh-den-trang-khi-chieu",
+      "title": "Tạm ẩn slide bằng màn hình đen hoặc trắng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-dung-con-tro-laser",
+      "title": "Dùng con trỏ laser khi trình chiếu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-chinh-do-tre-thoi-luong-hieu-ung",
+      "title": "Chỉnh thời lượng và độ trễ của hiệu ứng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-xuat-slide-thanh-anh",
+      "title": "Lưu slide thành ảnh PNG hoặc JPG",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-luu-mau-powerpoint-dung-lai",
+      "title": "Lưu bài trình chiếu thành mẫu dùng lại (POTX)",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-khoi-phuc-powerpoint-chua-luu",
+      "title": "Tìm bài PowerPoint chưa kịp lưu",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "powerpoint-kiem-tra-thong-tin-rieng-truoc-khi-gui",
+      "title": "Kiểm tra thông tin riêng trong PowerPoint trước khi gửi",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-rut-usb-an-toan",
+      "title": "Rút USB hoặc ổ cứng ngoài an toàn",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-doi-ung-dung-mo-tep-mac-dinh",
+      "title": "Đổi ứng dụng mặc định mở một loại tệp",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-sao-chep-duong-dan-tep",
+      "title": "Sao chép đường dẫn đầy đủ của tệp hoặc thư mục",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-xem-dung-luong-tep-thu-muc",
+      "title": "Xem dung lượng và thông tin của tệp hoặc thư mục",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-ghim-thu-muc-hay-dung",
+      "title": "Ghim thư mục hay dùng vào Quick Access",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-doi-ten-hang-loat-tep",
+      "title": "Đổi tên nhiều tệp cùng lúc",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-file-qua-lon-khong-chep-duoc-vao-usb",
+      "title": "Tệp lớn không chép được vào USB dù còn dung lượng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-usb-khong-hien-trong-file-explorer",
+      "title": "USB cắm vào máy nhưng không hiện trong File Explorer",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chon-may-in-mac-dinh",
+      "title": "Đặt máy in mặc định",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-may-in-bao-offline",
+      "title": "Khắc phục máy in báo Offline",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-in-trang-kiem-tra-may-in",
+      "title": "In trang thử để kiểm tra máy in",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-bluetooth-khong-tim-thay-thiet-bi",
+      "title": "Bluetooth không tìm thấy tai nghe hoặc chuột",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chinh-do-phan-giai-man-hinh",
+      "title": "Chỉnh độ phân giải màn hình",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chinh-thoi-gian-tat-man-hinh-va-ngu",
+      "title": "Chỉnh thời gian tắt màn hình và chế độ ngủ",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-phong-to-tam-thoi-bang-magnifier",
+      "title": "Phóng to một vùng màn hình bằng kính lúp",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chinh-am-luong-tung-ung-dung",
+      "title": "Chỉnh âm lượng riêng cho từng ứng dụng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-cho-phep-micro-cho-ung-dung",
+      "title": "Micro không hoạt động trong một ứng dụng",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-camera-khong-hoat-dong-trong-ung-dung",
+      "title": "Camera không hoạt động khi họp trực tuyến",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chinh-ngay-gio-mui-gio",
+      "title": "Chỉnh ngày, giờ và múi giờ Windows",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-kiem-tra-ung-dung-ngon-cpu-ram",
+      "title": "Kiểm tra ứng dụng chiếm CPU hoặc RAM",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chinh-toc-do-chuot",
+      "title": "Chỉnh tốc độ con trỏ chuột",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-tang-kich-thuoc-con-tro-chuot",
+      "title": "Tăng kích thước và đổi màu con trỏ chuột",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-tat-thong-bao-khi-lam-viec",
+      "title": "Tạm tắt thông báo khi tập trung làm việc",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-quet-tai-lieu-tu-may-scan",
+      "title": "Quét tài liệu bằng máy scan trên Windows",
+      "status": "pending-full-source-review",
+      "source": null
+    },
+    {
+      "id": "windows-chuyen-anh-tu-dien-thoai-android",
+      "title": "Chép ảnh từ điện thoại Android vào máy tính bằng cáp USB",
+      "status": "pending-full-source-review",
+      "source": null
+    }
+  ]
+}
