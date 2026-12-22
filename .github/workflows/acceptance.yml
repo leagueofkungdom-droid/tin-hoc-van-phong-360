@@ -32,9 +32,9 @@ jobs:
             const source=fs.readFileSync('tin-hoc.html','utf8');
             const start=source.indexOf('const guides=')+13;
             const guides=JSON.parse(source.slice(start,source.indexOf('];',start)+1));
-            assert(guides.length>=682); assert.equal(new Set(guides.map(g=>g.id)).size,guides.length);
+            assert(guides.length>=711); assert.equal(new Set(guides.map(g=>g.id)).size,guides.length);
             const index=JSON.parse(fs.readFileSync('data/search-index.json','utf8'));
-            assert.equal(index.filter(x=>x.domain==='tin-hoc').length,guides.length);
+            assert.equal(index.filter(x=>x.domain==='tin-hoc').length,guides.length); assert(new Set(guides.map(g=>g.cat)).size>=22); assert(!fs.readFileSync('sitemap.xml','utf8').includes('leagueofkungdom'));
             const sitemap=fs.readFileSync('sitemap.xml','utf8');
             for(const g of guides){assert(g.steps.length&&g.note&&g.example);assert(fs.existsSync(g.id+'.html'));const html=fs.readFileSync(g.id+'.html','utf8');assert(html.includes('data-guide-id="'+g.id+'"'));assert(html.includes('id="saveGuide"'));assert(sitemap.includes('/'+g.id+'.html'));assert(fs.readFileSync(g.cat.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/[^a-z0-9]+/g,'-')+'.html','utf8').includes('href="'+g.id+'.html"'))}
             for(const x of index){const p=decodeURIComponent(x.url.split('?')[0]);assert(fs.existsSync(p),p)}
