@@ -3780,6 +3780,906 @@
     "url": "tin-hoc.html?q=T%C3%ADnh%20ph%E1%BA%A7n%20n%C4%83m%20gi%E1%BB%AFa%20hai%20ng%C3%A0y%20b%E1%BA%B1ng%20YEARFRAC"
   },
   {
+    "id": "word-dung-clipboard-history-dan-nhieu-doan",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Dùng Clipboard của Office để dán lại nhiều đoạn đã sao chép",
+    "keywords": "bảng nhớ tạm clipboard history dán nhiều đoạn copy nhiều lần office clipboard Home > Clipboard (mũi tên góc dưới phải) Soạn thảo và chỉnh sửa nâng cao",
+    "summary": "Khi cần gom nhiều thông tin từ các phần khác nhau của tài liệu hoặc nhiều file để dán lại liên tiếp.",
+    "url": "tin-hoc.html?q=D%C3%B9ng%20Clipboard%20c%E1%BB%A7a%20Office%20%C4%91%E1%BB%83%20d%C3%A1n%20l%E1%BA%A1i%20nhi%E1%BB%81u%20%C4%91o%E1%BA%A1n%20%C4%91%C3%A3%20sao%20ch%C3%A9p"
+  },
+  {
+    "id": "word-chon-van-ban-theo-khoi-doc",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chọn văn bản theo khối dọc (Column Selection)",
+    "keywords": "chọn khối dọc chọn cột văn bản column selection block selection alt drag Alt + Kéo chuột trái Soạn thảo và chỉnh sửa nâng cao",
+    "summary": "Khi cần xóa nhanh phần số thứ tự hoặc mã tiền tố ở đầu nhiều dòng cùng lúc.",
+    "url": "tin-hoc.html?q=Ch%E1%BB%8Dn%20v%C4%83n%20b%E1%BA%A3n%20theo%20kh%E1%BB%91i%20d%E1%BB%8Dc%20%28Column%20Selection%29"
+  },
+  {
+    "id": "word-dung-spike-gom-va-dan-nhieu-doan",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Dùng Spike để gom nhiều đoạn rời rạc rồi dán một lần",
+    "keywords": "spike gom đoạn cắt nhiều nơi dán một lần ctrl f3 autotext Ctrl + F3 (cắt vào Spike) / Ctrl + Shift + F3 (dán và xóa Spike) Soạn thảo và chỉnh sửa nâng cao",
+    "summary": "Khi cần di chuyển nhiều đoạn ghi chú nằm rải rác trong bản nháp về cùng một mục tổng hợp.",
+    "url": "tin-hoc.html?q=D%C3%B9ng%20Spike%20%C4%91%E1%BB%83%20gom%20nhi%E1%BB%81u%20%C4%91o%E1%BA%A1n%20r%E1%BB%9Di%20r%E1%BA%A1c%20r%E1%BB%93i%20d%C3%A1n%20m%E1%BB%99t%20l%E1%BA%A7n"
+  },
+  {
+    "id": "word-tim-va-thay-the-bang-wildcards",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tìm và thay thế bằng ký tự đại diện (Wildcards)",
+    "keywords": "ký tự đại diện wildcards regex tìm thay thế nâng cao ctrl h find and replace Ctrl + H > More >> > Use wildcards Soạn thảo và chỉnh sửa nâng cao",
+    "summary": "Khi cần chuẩn hóa hàng loạt mã số, ngày tháng hoặc định dạng theo quy luật trong văn bản dài.",
+    "url": "tin-hoc.html?q=T%C3%ACm%20v%C3%A0%20thay%20th%E1%BA%BF%20b%E1%BA%B1ng%20k%C3%BD%20t%E1%BB%B1%20%C4%91%E1%BA%A1i%20di%E1%BB%87n%20%28Wildcards%29"
+  },
+  {
+    "id": "word-tao-tu-viet-tat-tu-dong-autocorrect",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tạo từ viết tắt tự động bằng AutoCorrect",
+    "keywords": "gõ tắt tự động sửa autocorrect mở rộng từ viết tắt text expander File > Options > Proofing > AutoCorrect Options Soạn thảo và chỉnh sửa nâng cao",
+    "summary": "Khi thường xuyên phải gõ tên công ty, địa chỉ dài hoặc cụm từ pháp lý lặp đi lặp lại.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20t%E1%BB%AB%20vi%E1%BA%BFt%20t%E1%BA%AFt%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20b%E1%BA%B1ng%20AutoCorrect"
+  },
+  {
+    "id": "word-luu-doan-van-mau-quick-parts-autotext",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Lưu đoạn văn mẫu vào Quick Parts / AutoText",
+    "keywords": "quick parts autotext đoạn văn mẫu chèn nhanh khối văn bản building blocks Insert > Quick Parts > Save Selection to Quick Part Gallery Soạn thảo và chỉnh sửa nâng cao",
+    "summary": "Khi cần tái sử dụng nhiều lần các khối thông tin giữ nguyên định dạng như điều khoản thanh toán hoặc chữ ký email/công văn.",
+    "url": "tin-hoc.html?q=L%C6%B0u%20%C4%91o%E1%BA%A1n%20v%C4%83n%20m%E1%BA%ABu%20v%C3%A0o%20Quick%20Parts%20%2F%20AutoText"
+  },
+  {
+    "id": "word-lap-lai-thao-tac-vua-lam-bang-f4",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Lặp lại thao tác vừa làm bằng F4",
+    "keywords": "lặp lại thao tác f4 repeat last action định dạng nhanh phím tắt F4 Soạn thảo và chỉnh sửa nâng cao",
+    "summary": "Khi cần áp dụng cùng một thao tác (như xóa dòng, tô màu nền ô bảng, chèn hàng) cho nhiều vị trí không liền nhau.",
+    "url": "tin-hoc.html?q=L%E1%BA%B7p%20l%E1%BA%A1i%20thao%20t%C3%A1c%20v%E1%BB%ABa%20l%C3%A0m%20b%E1%BA%B1ng%20F4"
+  },
+  {
+    "id": "word-sao-chep-dinh-dang-nhieu-vi-tri-format-painter",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Sao chép định dạng cho nhiều vị trí liên tiếp bằng Format Painter",
+    "keywords": "format painter cây chổi sao chép định dạng copy format ctrl shift c Home > Format Painter (nháy đúp chuột) Soạn thảo và chỉnh sửa nâng cao",
+    "summary": "Khi cần đồng bộ font chữ, màu sắc và giãn dòng cho nhiều tiêu đề nhỏ nằm rải rác trong tài liệu.",
+    "url": "tin-hoc.html?q=Sao%20ch%C3%A9p%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20cho%20nhi%E1%BB%81u%20v%E1%BB%8B%20tr%C3%AD%20li%C3%AAn%20ti%E1%BA%BFp%20b%E1%BA%B1ng%20Format%20Painter"
+  },
+  {
+    "id": "word-dich-truc-tiep-doan-va-tai-lieu-translate",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Dịch trực tiếp một đoạn hoặc toàn bộ tài liệu bằng Word Translate",
+    "keywords": "dịch văn bản translate word translator dịch tài liệu tiếng anh sang tiếng việt Review > Translate Soạn thảo và chỉnh sửa nâng cao",
+    "summary": "Khi cần đọc hiểu nhanh email, hợp đồng hoặc tài liệu kỹ thuật bằng ngoại ngữ ngay trong Word.",
+    "url": "tin-hoc.html?q=D%E1%BB%8Bch%20tr%E1%BB%B1c%20ti%E1%BA%BFp%20m%E1%BB%99t%20%C4%91o%E1%BA%A1n%20ho%E1%BA%B7c%20to%C3%A0n%20b%E1%BB%99%20t%C3%A0i%20li%E1%BB%87u%20b%E1%BA%B1ng%20Word%20Translate"
+  },
+  {
+    "id": "word-doc-to-van-ban-read-aloud",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chuyển văn bản thành giọng nói để soát lỗi bằng Read Aloud",
+    "keywords": "đọc to văn bản read aloud chuyển chữ thành giọng nói soát lỗi chính tả Review > Read Aloud (Ctrl + Alt + Space) Soạn thảo và chỉnh sửa nâng cao",
+    "summary": "Khi cần rà soát lại bài báo cáo, bài phát biểu hoặc email quan trọng trước khi gửi.",
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20v%C4%83n%20b%E1%BA%A3n%20th%C3%A0nh%20gi%E1%BB%8Dng%20n%C3%B3i%20%C4%91%E1%BB%83%20so%C3%A1t%20l%E1%BB%97i%20b%E1%BA%B1ng%20Read%20Aloud"
+  },
+  {
+    "id": "word-tao-va-cap-nhat-style-tuy-chinh",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tạo và cập nhật Style tùy chỉnh đồng bộ toàn tài liệu",
+    "keywords": "style tùy chỉnh tạo style sửa style đồng bộ định dạng update to match selection Home > Styles > Create a Style / Update to Match Selection Định dạng văn bản nâng cao",
+    "summary": "Khi soạn báo cáo, giáo trình hoặc quy trình nội bộ cần định dạng nhất quán hàng chục mục.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20v%C3%A0%20c%E1%BA%ADp%20nh%E1%BA%ADt%20Style%20t%C3%B9y%20ch%E1%BB%89nh%20%C4%91%E1%BB%93ng%20b%E1%BB%99%20to%C3%A0n%20t%C3%A0i%20li%E1%BB%87u"
+  },
+  {
+    "id": "word-tao-chu-cai-lon-dau-doan-drop-cap",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tạo chữ cái lớn đầu đoạn (Drop Cap)",
+    "keywords": "drop cap chữ lớn đầu đoạn chữ cái to tạp chí báo chí Insert > Drop Cap Định dạng văn bản nâng cao",
+    "summary": "Khi trình bày bản tin nội bộ, tạp chí, lời mở đầu sách hoặc ấn phẩm truyền thông.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20ch%E1%BB%AF%20c%C3%A1i%20l%E1%BB%9Bn%20%C4%91%E1%BA%A7u%20%C4%91o%E1%BA%A1n%20%28Drop%20Cap%29"
+  },
+  {
+    "id": "word-chen-duong-ke-ngang-horizontal-line",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chèn đường kẻ ngang trang trí bằng Borders",
+    "keywords": "đường kẻ ngang đường phân cách horizontal line border gạch ngang trang trí Home > Borders > Horizontal Line Định dạng văn bản nâng cao",
+    "summary": "Khi cần ngăn cách rõ ràng giữa tiêu đề báo cáo và nội dung, hoặc giữa hai phần thông tin.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20%C4%91%C6%B0%E1%BB%9Dng%20k%E1%BA%BB%20ngang%20trang%20tr%C3%AD%20b%E1%BA%B1ng%20Borders"
+  },
+  {
+    "id": "word-giu-cum-tu-khong-tach-dong",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Giữ hai từ hoặc số và đơn vị trên cùng dòng",
+    "keywords": "nonbreaking space dấu cách không ngắt dòng giữ số đơn vị Ctrl + Shift + Space Định dạng văn bản nâng cao",
+    "summary": "Khi không muốn số và đơn vị đo nằm ở hai dòng khác nhau.",
+    "url": "tin-hoc.html?q=Gi%E1%BB%AF%20hai%20t%E1%BB%AB%20ho%E1%BA%B7c%20s%E1%BB%91%20v%C3%A0%20%C4%91%C6%A1n%20v%E1%BB%8B%20tr%C3%AAn%20c%C3%B9ng%20d%C3%B2ng"
+  },
+  {
+    "id": "word-tao-vien-va-nen-cho-doan-van-shading",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tạo viền và nền riêng cho một đoạn văn (Shading & Borders)",
+    "keywords": "khung đoạn văn callout box shading đổ bóng nền đoạn văn border Home > Borders > Borders and Shading Định dạng văn bản nâng cao",
+    "summary": "Khi muốn tạo khung Lưu ý hoặc Mẹo nổi bật ngay giữa tài liệu mà không cần chèn Text Box hay bảng.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20vi%E1%BB%81n%20v%C3%A0%20n%E1%BB%81n%20ri%C3%AAng%20cho%20m%E1%BB%99t%20%C4%91o%E1%BA%A1n%20v%C4%83n%20%28Shading%20%26%20Borders%29"
+  },
+  {
+    "id": "word-soi-dinh-dang-bang-reveal-formatting",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Dùng Reveal Formatting để soi chính xác định dạng đang áp dụng",
+    "keywords": "kiểm tra định dạng reveal formatting shift f1 so sánh định dạng lỗi font Shift + F1 Định dạng văn bản nâng cao",
+    "summary": "Khi hai đoạn văn trông giống nhau nhưng khi căn lề hoặc giãn dòng lại hiển thị lệch nhau.",
+    "url": "tin-hoc.html?q=D%C3%B9ng%20Reveal%20Formatting%20%C4%91%E1%BB%83%20soi%20ch%C3%ADnh%20x%C3%A1c%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20%C4%91ang%20%C3%A1p%20d%E1%BB%A5ng"
+  },
+  {
+    "id": "word-bat-ngat-tu-tu-dong-hyphenation",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Bật tính năng ngắt từ tự động (Hyphenation) cho văn bản tiếng Anh",
+    "keywords": "hyphenation gạch nối tự động ngắt từ cuối dòng sửa hở chữ tiếng anh Layout > Hyphenation > Automatic Định dạng văn bản nâng cao",
+    "summary": "Khi soạn tài liệu tiếng Anh dạng cột hẹp (tờ rơi, báo cáo hai cột) bị khoảng trắng lớn giữa các từ.",
+    "url": "tin-hoc.html?q=B%E1%BA%ADt%20t%C3%ADnh%20n%C4%83ng%20ng%E1%BA%AFt%20t%E1%BB%AB%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20%28Hyphenation%29%20cho%20v%C4%83n%20b%E1%BA%A3n%20ti%E1%BA%BFng%20Anh"
+  },
+  {
+    "id": "word-thiet-lap-smart-quotes-va-dash",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Đặt dấu ngoặc kép thông minh và gạch ngang chuẩn typography",
+    "keywords": "smart quotes ngoặc kép cong dấu gạch ngang en dash em dash autoformat File > Options > Proofing > AutoCorrect Options > AutoFormat As You Type Định dạng văn bản nâng cao",
+    "summary": "Khi muốn văn bản xuất bản có dấu ngoặc kép cong chuyên nghiệp hoặc cần gõ dấu ngoặc thẳng khi dán mã lệnh.",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20d%E1%BA%A5u%20ngo%E1%BA%B7c%20k%C3%A9p%20th%C3%B4ng%20minh%20v%C3%A0%20g%E1%BA%A1ch%20ngang%20chu%E1%BA%A9n%20typography"
+  },
+  {
+    "id": "word-an-van-ban-bang-hidden-text",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Ẩn ghi chú biên tập bằng Hidden Text",
+    "keywords": "ẩn chữ ẩn đoạn văn hidden text ghi chú nội bộ không in đoạn văn Ctrl + D > Hidden Định dạng văn bản nâng cao",
+    "summary": "Khi cần chèn lời nhắc cho người biên tập trong cùng file mẫu nhưng không muốn chúng xuất hiện lúc in.",
+    "url": "tin-hoc.html?q=%E1%BA%A8n%20ghi%20ch%C3%BA%20bi%C3%AAn%20t%E1%BA%ADp%20b%E1%BA%B1ng%20Hidden%20Text"
+  },
+  {
+    "id": "word-hieu-ung-chu-text-effects",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Định dạng hiệu ứng chữ (Text Effects) và đường viền chữ (Outline)",
+    "keywords": "text effects chữ nghệ thuật đổ bóng chữ viền chữ outline typography Home > Text Effects and Typography Định dạng văn bản nâng cao",
+    "summary": "Khi thiết kế trang bìa báo cáo tổng kết năm hoặc tiêu đề tài liệu truyền thông nội bộ.",
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%8Bnh%20d%E1%BA%A1ng%20hi%E1%BB%87u%20%E1%BB%A9ng%20ch%E1%BB%AF%20%28Text%20Effects%29%20v%C3%A0%20%C4%91%C6%B0%E1%BB%9Dng%20vi%E1%BB%81n%20ch%E1%BB%AF%20%28Outline%29"
+  },
+  {
+    "id": "word-header-footer-trang-chan-le-khac-nhau",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tạo Header và Footer khác nhau cho trang chẵn và trang lẻ",
+    "keywords": "header footer chẵn lẻ different odd even pages in sách đóng gáy hai mặt Header & Footer > Different Odd & Even Pages Bố cục và quản lý tài liệu dài",
+    "summary": "Khi dàn trang luận văn, sách hướng dẫn hoặc báo cáo thường niên in hai mặt.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20Header%20v%C3%A0%20Footer%20kh%C3%A1c%20nhau%20cho%20trang%20ch%E1%BA%B5n%20v%C3%A0%20trang%20l%E1%BA%BB"
+  },
+  {
+    "id": "word-ngat-lien-ket-header-footer-link-to-previous",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Ngắt liên kết đầu trang và chân trang giữa các phần (Unlink to Previous)",
+    "keywords": "link to previous ngắt liên kết header footer section break chương khác nhau Header & Footer > Link to Previous Bố cục và quản lý tài liệu dài",
+    "summary": "Khi muốn mỗi chương trong báo cáo hiển thị tên chương riêng ở đầu trang.",
+    "url": "tin-hoc.html?q=Ng%E1%BA%AFt%20li%C3%AAn%20k%E1%BA%BFt%20%C4%91%E1%BA%A7u%20trang%20v%C3%A0%20ch%C3%A2n%20trang%20gi%E1%BB%AFa%20c%C3%A1c%20ph%E1%BA%A7n%20%28Unlink%20to%20Previous%29"
+  },
+  {
+    "id": "word-dat-le-doi-xung-va-gay-sach-mirror-margins",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Đặt lề đối xứng để đóng gáy sách (Mirror Margins & Gutter)",
+    "keywords": "mirror margins gutter lề đối xứng lề gáy sách đóng quyển in hai mặt Layout > Margins > Custom Margins > Mirror Margins Bố cục và quản lý tài liệu dài",
+    "summary": "Khi chuẩn bị in đóng gáy tài liệu dày trên 50 trang như luận văn, giáo trình hoặc hồ sơ năng lực.",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20l%E1%BB%81%20%C4%91%E1%BB%91i%20x%E1%BB%A9ng%20%C4%91%E1%BB%83%20%C4%91%C3%B3ng%20g%C3%A1y%20s%C3%A1ch%20%28Mirror%20Margins%20%26%20Gutter%29"
+  },
+  {
+    "id": "word-ngat-cot-column-break",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Thêm dấu ngắt cột (Column Break) khi chia nhiều cột",
+    "keywords": "ngắt cột column break ctrl shift enter chia hai cột đều nhau Layout > Breaks > Column (Ctrl + Shift + Enter) Bố cục và quản lý tài liệu dài",
+    "summary": "Khi soạn bản tin, tờ rơi hoặc bài báo 2 cột và muốn một tiêu đề mới bắt đầu ngay đầu cột bên phải.",
+    "url": "tin-hoc.html?q=Th%C3%AAm%20d%E1%BA%A5u%20ng%E1%BA%AFt%20c%E1%BB%99t%20%28Column%20Break%29%20khi%20chia%20nhi%E1%BB%81u%20c%E1%BB%99t"
+  },
+  {
+    "id": "word-sap-xep-chuong-bang-outline-view",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Sắp xếp lại cả chương nhanh chóng bằng Outline View",
+    "keywords": "outline view dàn ý di chuyển cả chương sắp xếp tài liệu dài heading View > Outline Bố cục và quản lý tài liệu dài",
+    "summary": "Khi biên tập sách, báo cáo hoặc luận văn và cần đổi thứ tự Chương 3 lên trước Chương 2.",
+    "url": "tin-hoc.html?q=S%E1%BA%AFp%20x%E1%BA%BFp%20l%E1%BA%A1i%20c%E1%BA%A3%20ch%C6%B0%C6%A1ng%20nhanh%20ch%C3%B3ng%20b%E1%BA%B1ng%20Outline%20View"
+  },
+  {
+    "id": "word-tao-dau-trang-noi-bo-bookmark",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tạo đường dẫn nội bộ (Bookmark) để nhảy nhanh tới vị trí bất kỳ",
+    "keywords": "bookmark dấu trang đánh dấu vị trí nhảy nhanh go to ctrl g Insert > Bookmark / Ctrl + G > Bookmark Bố cục và quản lý tài liệu dài",
+    "summary": "Khi đang làm việc trên tài liệu dài hàng trăm trang và cần liên tục chuyển qua lại giữa phụ lục và bảng số liệu.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20%C4%91%C6%B0%E1%BB%9Dng%20d%E1%BA%ABn%20n%E1%BB%99i%20b%E1%BB%99%20%28Bookmark%29%20%C4%91%E1%BB%83%20nh%E1%BA%A3y%20nhanh%20t%E1%BB%9Bi%20v%E1%BB%8B%20tr%C3%AD%20b%E1%BA%A5t%20k%E1%BB%B3"
+  },
+  {
+    "id": "word-chen-tham-chieu-cheo-cross-reference",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chèn liên kết chéo tự cập nhật (Cross-reference)",
+    "keywords": "cross reference tham chiếu chéo liên kết hình bảng tự cập nhật số trang References > Cross-reference Bố cục và quản lý tài liệu dài",
+    "summary": "Khi viết báo cáo kỹ thuật hoặc luận văn thường xuyên trích dẫn 'Xem Hình 2.1 ở trang 15'.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20li%C3%AAn%20k%E1%BA%BFt%20ch%C3%A9o%20t%E1%BB%B1%20c%E1%BA%ADp%20nh%E1%BA%ADt%20%28Cross-reference%29"
+  },
+  {
+    "id": "word-ghep-nhieu-file-word-text-from-file",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Ghép nhiều tệp Word bằng Text from File",
+    "keywords": "ghép file word nối nhiều file merge word documents text from file gộp tài liệu Insert > Object (mũi tên) > Text from File Bố cục và quản lý tài liệu dài",
+    "summary": "Khi các thành viên trong nhóm mỗi người viết một chương và bạn cần tổng hợp thành một file báo cáo duy nhất.",
+    "url": "tin-hoc.html?q=Gh%C3%A9p%20nhi%E1%BB%81u%20t%E1%BB%87p%20Word%20b%E1%BA%B1ng%20Text%20from%20File"
+  },
+  {
+    "id": "word-chia-doi-man-hinh-split-new-window",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Mở hai cửa sổ cùng một tài liệu để vừa xem đầu vừa sửa cuối",
+    "keywords": "chia màn hình word split window new window xem hai chỗ cùng lúc đối chiếu View > Split (hoặc View > New Window) Bố cục và quản lý tài liệu dài",
+    "summary": "Khi cần đọc bảng số liệu ở trang 5 trong lúc viết phần nhận xét ở trang 35.",
+    "url": "tin-hoc.html?q=M%E1%BB%9F%20hai%20c%E1%BB%ADa%20s%E1%BB%95%20c%C3%B9ng%20m%E1%BB%99t%20t%C3%A0i%20li%E1%BB%87u%20%C4%91%E1%BB%83%20v%E1%BB%ABa%20xem%20%C4%91%E1%BA%A7u%20v%E1%BB%ABa%20s%E1%BB%ADa%20cu%E1%BB%91i"
+  },
+  {
+    "id": "word-doi-don-vi-thuoc-do-sang-centimeters",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Bật thước đo dọc và ngang, đổi đơn vị đo sang Centimeters",
+    "keywords": "đổi đơn vị cm centimeters inches thước đo ruler hiển thị thước View > Ruler / File > Options > Advanced > Display Bố cục và quản lý tài liệu dài",
+    "summary": "Khi vừa cài mới Word và máy hiển thị thông số căn lề bằng Inches khó thao tác.",
+    "url": "tin-hoc.html?q=B%E1%BA%ADt%20th%C6%B0%E1%BB%9Bc%20%C4%91o%20d%E1%BB%8Dc%20v%C3%A0%20ngang%2C%20%C4%91%E1%BB%95i%20%C4%91%C6%A1n%20v%E1%BB%8B%20%C4%91o%20sang%20Centimeters"
+  },
+  {
+    "id": "word-chuyen-van-ban-thanh-bang-convert-text-to-table",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chuyển văn bản phân cách bằng Tab hoặc dấu phẩy thành bảng",
+    "keywords": "convert text to table chuyển chữ thành bảng tách cột dấu phẩy tab Insert > Table > Convert Text to Table Bảng biểu nâng cao",
+    "summary": "Khi copy dữ liệu thô từ email hoặc file TXT vào Word và muốn trình bày gọn thành bảng.",
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20v%C4%83n%20b%E1%BA%A3n%20ph%C3%A2n%20c%C3%A1ch%20b%E1%BA%B1ng%20Tab%20ho%E1%BA%B7c%20d%E1%BA%A5u%20ph%E1%BA%A9y%20th%C3%A0nh%20b%E1%BA%A3ng"
+  },
+  {
+    "id": "word-chuyen-bang-thanh-van-ban-convert-to-text",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chuyển bảng ngược lại thành văn bản thường",
+    "keywords": "convert to text chuyển bảng thành chữ bỏ khung bảng xuất dữ liệu Table Layout > Convert to Text Bảng biểu nâng cao",
+    "summary": "Khi cần lấy dữ liệu từ bảng Word để dán vào phần mềm khác hoặc lưu dưới dạng danh sách văn bản.",
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20b%E1%BA%A3ng%20ng%C6%B0%E1%BB%A3c%20l%E1%BA%A1i%20th%C3%A0nh%20v%C4%83n%20b%E1%BA%A3n%20th%C6%B0%E1%BB%9Dng"
+  },
+  {
+    "id": "word-tinh-tong-va-dung-cong-thuc-trong-bang",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tính tổng, trung bình và dùng công thức cơ bản trong bảng Word",
+    "keywords": "formula công thức trong bảng word tính tổng sum average f9 cập nhật Table Layout > Formula Bảng biểu nâng cao",
+    "summary": "Khi lập báo giá hoặc bảng kê chi phí ngắn ngay trong Word mà không muốn nhúng cả file Excel.",
+    "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%95ng%2C%20trung%20b%C3%ACnh%20v%C3%A0%20d%C3%B9ng%20c%C3%B4ng%20th%E1%BB%A9c%20c%C6%A1%20b%E1%BA%A3n%20trong%20b%E1%BA%A3ng%20Word"
+  },
+  {
+    "id": "word-sap-xep-du-lieu-trong-bang-sort",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Sắp xếp dữ liệu trong bảng theo thứ tự A-Z hoặc số lớn đến nhỏ",
+    "keywords": "sắp xếp bảng sort a-z tăng dần giảm dần table layout word Table Layout > Sort Bảng biểu nâng cao",
+    "summary": "Khi cần xếp lại danh sách khách hàng theo bảng chữ cái hoặc xếp sản phẩm theo giá từ cao xuống thấp.",
+    "url": "tin-hoc.html?q=S%E1%BA%AFp%20x%E1%BA%BFp%20d%E1%BB%AF%20li%E1%BB%87u%20trong%20b%E1%BA%A3ng%20theo%20th%E1%BB%A9%20t%E1%BB%B1%20A-Z%20ho%E1%BA%B7c%20s%E1%BB%91%20l%E1%BB%9Bn%20%C4%91%E1%BA%BFn%20nh%E1%BB%8F"
+  },
+  {
+    "id": "word-tach-bang-split-table",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tách đôi một bảng dài thành hai bảng riêng biệt",
+    "keywords": "tách bảng split table chia đôi bảng ctrl shift enter chèn chữ giữa bảng Ctrl + Shift + Enter (hoặc Table Layout > Split Table) Bảng biểu nâng cao",
+    "summary": "Khi muốn chèn một dòng tiêu đề mục hoặc đoạn giải thích xen vào giữa một bảng hiện có.",
+    "url": "tin-hoc.html?q=T%C3%A1ch%20%C4%91%C3%B4i%20m%E1%BB%99t%20b%E1%BA%A3ng%20d%C3%A0i%20th%C3%A0nh%20hai%20b%E1%BA%A3ng%20ri%C3%AAng%20bi%E1%BB%87t"
+  },
+  {
+    "id": "word-xoay-huong-chu-trong-o-bang-text-direction",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Xoay hướng chữ trong ô bảng (Text Direction)",
+    "keywords": "xoay chữ trong bảng text direction chữ dọc tiêu đề bảng hẹp Table Layout > Text Direction Bảng biểu nâng cao",
+    "summary": "Khi bảng có quá nhiều cột dữ liệu ngắn (như điểm danh 31 ngày hoặc đánh dấu Có/Không) cần thu hẹp độ rộng cột.",
+    "url": "tin-hoc.html?q=Xoay%20h%C6%B0%E1%BB%9Bng%20ch%E1%BB%AF%20trong%20%C3%B4%20b%E1%BA%A3ng%20%28Text%20Direction%29"
+  },
+  {
+    "id": "word-tao-duong-cheo-trong-o-bang",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tạo đường chéo chia đôi ô góc trên bên trái của bảng",
+    "keywords": "đường chéo trong ô bảng diagonal border chia ô tiêu đề góc bảng Table Design > Borders > Diagonal Down Border Bảng biểu nâng cao",
+    "summary": "Khi lập bảng ma trận có cả tiêu đề hàng và tiêu đề cột cần hiển thị ở ô giao nhau đầu tiên.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20%C4%91%C6%B0%E1%BB%9Dng%20ch%C3%A9o%20chia%20%C4%91%C3%B4i%20%C3%B4%20g%C3%B3c%20tr%C3%AAn%20b%C3%AAn%20tr%C3%A1i%20c%E1%BB%A7a%20b%E1%BA%A3ng"
+  },
+  {
+    "id": "word-tuy-chinh-khoang-dem-o-bang-cell-margins",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tùy chỉnh khoảng đệm bên trong ô (Cell Margins)",
+    "keywords": "cell margins cell padding lề ô khoảng cách chữ đến viền bảng Table Layout > Cell Margins Bảng biểu nâng cao",
+    "summary": "Khi thấy chữ trong bảng bị sát mép kẻ nhìn chật chội hoặc cần ép bảng dài bớt vài dòng.",
+    "url": "tin-hoc.html?q=T%C3%B9y%20ch%E1%BB%89nh%20kho%E1%BA%A3ng%20%C4%91%E1%BB%87m%20b%C3%AAn%20trong%20%C3%B4%20%28Cell%20Margins%29"
+  },
+  {
+    "id": "word-an-vien-bang-hien-luoi-view-gridlines",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Ẩn đường viền bảng nhưng vẫn hiện lưới mờ để dễ căn chỉnh",
+    "keywords": "view gridlines đường lưới bảng ẩn viền bảng không viền căn chỉnh chữ ký Table Design > Borders > No Border & Table Layout > View Gridlines Bảng biểu nâng cao",
+    "summary": "Khi dùng bảng để căn hai cột song song (như nơi nhận và chữ ký giám đốc) mà không muốn thấy khung kẻ.",
+    "url": "tin-hoc.html?q=%E1%BA%A8n%20%C4%91%C6%B0%E1%BB%9Dng%20vi%E1%BB%81n%20b%E1%BA%A3ng%20nh%C6%B0ng%20v%E1%BA%ABn%20hi%E1%BB%87n%20l%C6%B0%E1%BB%9Bi%20m%E1%BB%9D%20%C4%91%E1%BB%83%20d%E1%BB%85%20c%C4%83n%20ch%E1%BB%89nh"
+  },
+  {
+    "id": "word-cho-chu-chay-xung-quanh-bang-text-wrapping",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Đặt bảng nổi và cho phép văn bản chạy xung quanh bảng",
+    "keywords": "text wrapping bảng around kéo thả bảng chữ bao quanh bảng table properties Table Properties > Table > Text wrapping > Around Bảng biểu nâng cao",
+    "summary": "Khi muốn đặt một bảng thông số kỹ thuật nhỏ gọn ở bên phải trang giấy và viết mô tả bên trái.",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20b%E1%BA%A3ng%20n%E1%BB%95i%20v%C3%A0%20cho%20ph%C3%A9p%20v%C4%83n%20b%E1%BA%A3n%20ch%E1%BA%A1y%20xung%20quanh%20b%E1%BA%A3ng"
+  },
+  {
+    "id": "word-cat-anh-theo-hinh-khoi-crop-to-shape",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Cắt ảnh theo hình khối nghệ thuật (Crop to Shape)",
+    "keywords": "crop to shape cắt ảnh hình tròn cắt ảnh theo khung picture format Picture Format > Crop > Crop to Shape Hình ảnh, sơ đồ và đối tượng",
+    "summary": "Khi làm CV, hồ sơ năng lực công ty hoặc thẻ giới thiệu nhân sự cần ảnh đại diện hình tròn.",
+    "url": "tin-hoc.html?q=C%E1%BA%AFt%20%E1%BA%A3nh%20theo%20h%C3%ACnh%20kh%E1%BB%91i%20ngh%E1%BB%87%20thu%E1%BA%ADt%20%28Crop%20to%20Shape%29"
+  },
+  {
+    "id": "word-xoa-nen-anh-remove-background",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Xóa nền ảnh nhanh trực tiếp trong Word (Remove Background)",
+    "keywords": "xóa nền ảnh tách nền chữ ký remove background trong suốt word Picture Format > Remove Background Hình ảnh, sơ đồ và đối tượng",
+    "summary": "Khi chèn ảnh chụp chữ ký tay hoặc logo công ty lên văn bản và muốn loại bỏ nền giấy xám.",
+    "url": "tin-hoc.html?q=X%C3%B3a%20n%E1%BB%81n%20%E1%BA%A3nh%20nhanh%20tr%E1%BB%B1c%20ti%E1%BA%BFp%20trong%20Word%20%28Remove%20Background%29"
+  },
+  {
+    "id": "word-tao-so-do-bang-smartart",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tạo sơ đồ quy trình và cơ cấu tổ chức bằng SmartArt",
+    "keywords": "smartart sơ đồ tổ chức sơ đồ quy trình lưu đồ hierarchy process Insert > SmartArt Hình ảnh, sơ đồ và đối tượng",
+    "summary": "Khi cần minh họa trực quan quy trình phê duyệt, sơ đồ phòng ban hoặc lộ trình triển khai dự án.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20s%C6%A1%20%C4%91%E1%BB%93%20quy%20tr%C3%ACnh%20v%C3%A0%20c%C6%A1%20c%E1%BA%A5u%20t%E1%BB%95%20ch%E1%BB%A9c%20b%E1%BA%B1ng%20SmartArt"
+  },
+  {
+    "id": "word-chup-man-hinh-chen-vao-word-screenshot",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chụp ảnh màn hình cửa sổ khác và chèn thẳng vào Word",
+    "keywords": "chụp màn hình screenshot screen clipping insert ảnh màn hình Insert > Screenshot > Screen Clipping Hình ảnh, sơ đồ và đối tượng",
+    "summary": "Khi viết tài liệu hướng dẫn sử dụng phần mềm hoặc báo cáo lỗi cần minh họa nhanh giao diện.",
+    "url": "tin-hoc.html?q=Ch%E1%BB%A5p%20%E1%BA%A3nh%20m%C3%A0n%20h%C3%ACnh%20c%E1%BB%ADa%20s%E1%BB%95%20kh%C3%A1c%20v%C3%A0%20ch%C3%A8n%20th%E1%BA%B3ng%20v%C3%A0o%20Word"
+  },
+  {
+    "id": "word-nhom-nhieu-hinh-ve-group",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Nhóm nhiều hình vẽ và chữ thành một khối cố định (Group)",
+    "keywords": "group nhóm hình gom đối tượng không bị lệch hình shape format Chọn nhiều đối tượng > Shape Format > Group Hình ảnh, sơ đồ và đối tượng",
+    "summary": "Khi bạn tự vẽ sơ đồ gồm nhiều mũi tên, ô chữ nhật và nhãn chữ trên trang Word.",
+    "url": "tin-hoc.html?q=Nh%C3%B3m%20nhi%E1%BB%81u%20h%C3%ACnh%20v%E1%BA%BD%20v%C3%A0%20ch%E1%BB%AF%20th%C3%A0nh%20m%E1%BB%99t%20kh%E1%BB%91i%20c%E1%BB%91%20%C4%91%E1%BB%8Bnh%20%28Group%29"
+  },
+  {
+    "id": "word-quan-ly-anh-va-lop-selection-pane",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tìm và quản lý các ảnh bị chìm khó bấm bằng Selection Pane",
+    "keywords": "selection pane chọn ảnh bị chìm behind text quản lý đối tượng ẩn hiện hình Home > Select > Selection Pane Hình ảnh, sơ đồ và đối tượng",
+    "summary": "Khi lỡ đặt một ảnh hoặc chữ ký ở chế độ Behind Text nên không thể nhấp chuột chọn lại được.",
+    "url": "tin-hoc.html?q=T%C3%ACm%20v%C3%A0%20qu%E1%BA%A3n%20l%C3%BD%20c%C3%A1c%20%E1%BA%A3nh%20b%E1%BB%8B%20ch%C3%ACm%20kh%C3%B3%20b%E1%BA%A5m%20b%E1%BA%B1ng%20Selection%20Pane"
+  },
+  {
+    "id": "word-noi-chu-giua-hai-text-box-create-link",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Nối chữ chảy tự động giữa hai Text Box (Create Link)",
+    "keywords": "text box create link nối hộp văn bản chữ tràn dàn trang báo chí brochure Shape Format > Create Link Hình ảnh, sơ đồ và đối tượng",
+    "summary": "Khi thiết kế tờ rơi, bản tin nội bộ hoặc tạp chí có bố cục hộp chữ không nằm liền nhau.",
+    "url": "tin-hoc.html?q=N%E1%BB%91i%20ch%E1%BB%AF%20ch%E1%BA%A3y%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20gi%E1%BB%AFa%20hai%20Text%20Box%20%28Create%20Link%29"
+  },
+  {
+    "id": "word-them-alt-text-cho-anh-va-bieu-do",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Thêm văn bản thay thế (Alt Text) cho ảnh và biểu đồ",
+    "keywords": "alt text văn bản thay thế mô tả ảnh trợ năng accessibility pdf Chuột phải vào ảnh > View Alt Text Hình ảnh, sơ đồ và đối tượng",
+    "summary": "Khi chuẩn bị tài liệu công bố rộng rãi, báo cáo ESG hoặc tài liệu giáo dục trực tuyến.",
+    "url": "tin-hoc.html?q=Th%C3%AAm%20v%C4%83n%20b%E1%BA%A3n%20thay%20th%E1%BA%BF%20%28Alt%20Text%29%20cho%20%E1%BA%A3nh%20v%C3%A0%20bi%E1%BB%83u%20%C4%91%E1%BB%93"
+  },
+  {
+    "id": "word-co-dinh-vi-tri-anh-tren-trang",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Cố định vị trí ảnh không bị trôi theo chữ (Fix Position on Page)",
+    "keywords": "fix position on page cố định ảnh không trôi move with text layout options Layout Options > Fix position on page Hình ảnh, sơ đồ và đối tượng",
+    "summary": "Khi đặt logo góc trang bìa hoặc con dấu/chữ ký mẫu ở một tọa độ cố định trên trang.",
+    "url": "tin-hoc.html?q=C%E1%BB%91%20%C4%91%E1%BB%8Bnh%20v%E1%BB%8B%20tr%C3%AD%20%E1%BA%A3nh%20kh%C3%B4ng%20b%E1%BB%8B%20tr%C3%B4i%20theo%20ch%E1%BB%AF%20%28Fix%20Position%20on%20Page%29"
+  },
+  {
+    "id": "word-tao-bieu-do-truc-tiep-trong-word",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tạo biểu đồ cột, tròn, đường trực tiếp trong Word",
+    "keywords": "chart biểu đồ cột tròn đường insert chart sửa dữ liệu edit data Insert > Chart Hình ảnh, sơ đồ và đối tượng",
+    "summary": "Khi cần chèn một biểu đồ minh họa đơn giản ngay trong báo cáo Word mà không cần file Excel tách rời.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20c%E1%BB%99t%2C%20tr%C3%B2n%2C%20%C4%91%C6%B0%E1%BB%9Dng%20tr%E1%BB%B1c%20ti%E1%BA%BFp%20trong%20Word"
+  },
+  {
+    "id": "word-quan-ly-nguon-trich-dan-manage-sources",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Quản lý nguồn tài liệu trích dẫn bằng Manage Sources",
+    "keywords": "manage sources tài liệu tham khảo nguồn trích dẫn apa ieee luận văn References > Manage Sources Luận văn, nghiên cứu khoa học và trích dẫn",
+    "summary": "Khi viết khóa luận tốt nghiệp, luận văn thạc sĩ hoặc bài báo khoa học có nhiều tài liệu tham khảo.",
+    "url": "tin-hoc.html?q=Qu%E1%BA%A3n%20l%C3%BD%20ngu%E1%BB%93n%20t%C3%A0i%20li%E1%BB%87u%20tr%C3%ADch%20d%E1%BA%ABn%20b%E1%BA%B1ng%20Manage%20Sources"
+  },
+  {
+    "id": "word-chen-trich-dan-insert-citation",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chèn trích dẫn trong văn bản (Insert Citation) và đổi chuẩn APA/IEEE",
+    "keywords": "insert citation trích dẫn trong bài apa ieee mla edit citation References > Insert Citation & Style Luận văn, nghiên cứu khoa học và trích dẫn",
+    "summary": "Khi cần dẫn nguồn học thuật ngay sau một số liệu, định nghĩa hoặc kết luận nghiên cứu.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20tr%C3%ADch%20d%E1%BA%ABn%20trong%20v%C4%83n%20b%E1%BA%A3n%20%28Insert%20Citation%29%20v%C3%A0%20%C4%91%E1%BB%95i%20chu%E1%BA%A9n%20APA%2FIEEE"
+  },
+  {
+    "id": "word-xuat-danh-muc-tai-lieu-tham-khao-bibliography",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Xuất danh mục tài liệu tham khảo tự động (Bibliography)",
+    "keywords": "bibliography danh mục tài liệu tham khảo tự động update citations References > Bibliography Luận văn, nghiên cứu khoa học và trích dẫn",
+    "summary": "Khi hoàn tất bài nghiên cứu và cần tổng hợp danh sách tài liệu tham khảo không bị sót hay sai chuẩn.",
+    "url": "tin-hoc.html?q=Xu%E1%BA%A5t%20danh%20m%E1%BB%A5c%20t%C3%A0i%20li%E1%BB%87u%20tham%20kh%E1%BA%A3o%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20%28Bibliography%29"
+  },
+  {
+    "id": "word-chen-chu-thich-cuoi-tai-lieu-endnote",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chèn chú thích cuối tài liệu (Endnote) khác với Footnote",
+    "keywords": "endnote chú thích cuối tài liệu ctrl alt d khác biệt footnote References > Insert Endnote (Ctrl + Alt + D) Luận văn, nghiên cứu khoa học và trích dẫn",
+    "summary": "Khi viết báo cáo chuyên sâu muốn giữ đáy trang thoáng, gom toàn bộ giải thích về cuối chương.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20ch%C3%BA%20th%C3%ADch%20cu%E1%BB%91i%20t%C3%A0i%20li%E1%BB%87u%20%28Endnote%29%20kh%C3%A1c%20v%E1%BB%9Bi%20Footnote"
+  },
+  {
+    "id": "word-chuyen-doi-footnote-thanh-endnote",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chuyển đổi hàng loạt Footnote thành Endnote và ngược lại",
+    "keywords": "chuyển footnote thành endnote đổi endnote sang footnote convert footnotes References > Footnotes (mũi tên mở hộp thoại) > Convert Luận văn, nghiên cứu khoa học và trích dẫn",
+    "summary": "Khi tạp chí khoa học hoặc hội đồng phản biện yêu cầu đổi kiểu trình bày chú thích.",
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20%C4%91%E1%BB%95i%20h%C3%A0ng%20lo%E1%BA%A1t%20Footnote%20th%C3%A0nh%20Endnote%20v%C3%A0%20ng%C6%B0%E1%BB%A3c%20l%E1%BA%A1i"
+  },
+  {
+    "id": "word-tao-bang-chi-muc-tu-khoa-index",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tạo bảng chỉ mục từ khóa cuối sách (Index)",
+    "keywords": "index bảng chỉ mục từ khóa cuối sách mark entry alt shift x References > Mark Entry (Alt + Shift + X) & Insert Index Luận văn, nghiên cứu khoa học và trích dẫn",
+    "summary": "Khi biên soạn sách giáo khoa, cẩm nang kỹ thuật hoặc giáo trình dày cần mục tra cứu từ khóa kèm số trang.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20b%E1%BA%A3ng%20ch%E1%BB%89%20m%E1%BB%A5c%20t%E1%BB%AB%20kh%C3%B3a%20cu%E1%BB%91i%20s%C3%A1ch%20%28Index%29"
+  },
+  {
+    "id": "word-danh-so-cong-thuc-toan-hoc-can-phai",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Đánh số công thức toán học bằng bảng không viền",
+    "keywords": "đánh số công thức equation number bảng không viền căn phải Insert > Table > 1 hàng, 3 cột Luận văn, nghiên cứu khoa học và trích dẫn",
+    "summary": "Khi viết báo cáo kỹ thuật, luận văn kinh tế hoặc khoa học tự nhiên cần dẫn chiếu phương trình.",
+    "url": "tin-hoc.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20c%C3%B4ng%20th%E1%BB%A9c%20to%C3%A1n%20h%E1%BB%8Dc%20b%E1%BA%B1ng%20b%E1%BA%A3ng%20kh%C3%B4ng%20vi%E1%BB%81n"
+  },
+  {
+    "id": "word-danh-so-dong-line-numbers",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Đánh số dòng (Line Numbers) cho bản thảo phản biện học thuật",
+    "keywords": "line numbers đánh số dòng lề trái bản thảo phản biện hợp đồng Layout > Line Numbers > Continuous Luận văn, nghiên cứu khoa học và trích dẫn",
+    "summary": "Khi nộp bản thảo bài báo khoa học cho tạp chí quốc tế hoặc rà soát hợp đồng pháp lý.",
+    "url": "tin-hoc.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20d%C3%B2ng%20%28Line%20Numbers%29%20cho%20b%E1%BA%A3n%20th%E1%BA%A3o%20ph%E1%BA%A3n%20bi%E1%BB%87n%20h%E1%BB%8Dc%20thu%E1%BA%ADt"
+  },
+  {
+    "id": "word-danh-so-hinh-bang-theo-chuong",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tạo và tùy chỉnh số thứ tự hình/bảng theo từng chương (Figure 1.1, 2.1)",
+    "keywords": "caption theo chương figure 1.1 hình 2.1 bảng 3.1 include chapter number References > Insert Caption > Numbering > Include chapter number Luận văn, nghiên cứu khoa học và trích dẫn",
+    "summary": "Khi trình bày luận văn hoặc sách dài yêu cầu tên hình, bảng gắn liền với số chương.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20v%C3%A0%20t%C3%B9y%20ch%E1%BB%89nh%20s%E1%BB%91%20th%E1%BB%A9%20t%E1%BB%B1%20h%C3%ACnh%2Fb%E1%BA%A3ng%20theo%20t%E1%BB%ABng%20ch%C6%B0%C6%A1ng%20%28Figure%201.1%2C%202.1%29"
+  },
+  {
+    "id": "word-cap-nhat-va-khoa-truong-du-lieu-f9",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Cập nhật và khóa trường dữ liệu trong Word",
+    "keywords": "f9 cập nhật toàn bộ mục lục update field khóa trường ctrl f11 F9 / Ctrl + F11 / Ctrl + Shift + F11 Luận văn, nghiên cứu khoa học và trích dẫn",
+    "summary": "Trước khi xuất PDF nộp luận văn hoặc gửi báo cáo chính thức cho khách hàng.",
+    "url": "tin-hoc.html?q=C%E1%BA%ADp%20nh%E1%BA%ADt%20v%C3%A0%20kh%C3%B3a%20tr%C6%B0%E1%BB%9Dng%20d%E1%BB%AF%20li%E1%BB%87u%20trong%20Word"
+  },
+  {
+    "id": "word-bat-the-developer-thiet-ke-bieu-mau",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Bật thẻ Developer để thiết kế biểu mẫu điền trực tiếp",
+    "keywords": "developer tab bật developer biểu mẫu form controls word File > Options > Customize Ribbon > Developer Văn bản hành chính và biểu mẫu",
+    "summary": "Khi bạn cần tạo phiếu khảo sát, đơn xin nghỉ phép hoặc mẫu hợp đồng cho người khác điền vào ô định sẵn.",
+    "url": "tin-hoc.html?q=B%E1%BA%ADt%20th%E1%BA%BB%20Developer%20%C4%91%E1%BB%83%20thi%E1%BA%BFt%20k%E1%BA%BF%20bi%E1%BB%83u%20m%E1%BA%ABu%20%C4%91i%E1%BB%81n%20tr%E1%BB%B1c%20ti%E1%BA%BFp"
+  },
+  {
+    "id": "word-tao-danh-sach-xo-xuong-drop-down-list",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tạo danh sách xổ xuống (Drop-Down List) trong biểu mẫu",
+    "keywords": "drop down list danh sách xổ xuống combobox biểu mẫu form developer Developer > Drop-Down List Content Control Văn bản hành chính và biểu mẫu",
+    "summary": "Khi thiết kế đơn từ nội bộ có trường thông tin cố định như Phòng ban, Loại hợp đồng hoặc Trạng thái.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20danh%20s%C3%A1ch%20x%E1%BB%95%20xu%E1%BB%91ng%20%28Drop-Down%20List%29%20trong%20bi%E1%BB%83u%20m%E1%BA%ABu"
+  },
+  {
+    "id": "word-chen-o-chon-ngay-date-picker",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chèn ô chọn ngày tháng bằng lịch (Date Picker)",
+    "keywords": "date picker chèn lịch chọn ngày định dạng dd/mm/yyyy biểu mẫu Developer > Date Picker Content Control Văn bản hành chính và biểu mẫu",
+    "summary": "Khi thiết kế phiếu đăng ký, đơn xin phép hoặc biên bản giao nhận cần chuẩn hóa định dạng ngày.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20%C3%B4%20ch%E1%BB%8Dn%20ng%C3%A0y%20th%C3%A1ng%20b%E1%BA%B1ng%20l%E1%BB%8Bch%20%28Date%20Picker%29"
+  },
+  {
+    "id": "word-khoa-bieu-mau-filling-in-forms",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Khóa biểu mẫu chỉ cho phép điền vào ô định sẵn (Filling in forms)",
+    "keywords": "restrict editing filling in forms khóa biểu mẫu chỉ cho điền ô mật khẩu Review > Restrict Editing > Filling in forms Văn bản hành chính và biểu mẫu",
+    "summary": "Khi gửi mẫu hợp đồng hoặc đơn từ cho nhân viên/khách hàng và không muốn họ xóa nhầm điều khoản cố định.",
+    "url": "tin-hoc.html?q=Kh%C3%B3a%20bi%E1%BB%83u%20m%E1%BA%ABu%20ch%E1%BB%89%20cho%20ph%C3%A9p%20%C4%91i%E1%BB%81n%20v%C3%A0o%20%C3%B4%20%C4%91%E1%BB%8Bnh%20s%E1%BA%B5n%20%28Filling%20in%20forms%29"
+  },
+  {
+    "id": "word-chen-ngay-gio-tu-dong-date-time",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chèn ngày giờ tự động cập nhật (Insert Date & Time)",
+    "keywords": "insert date time ngày tự động alt shift d giữ cố định ngày lập Insert > Date & Time (Alt + Shift + D) Văn bản hành chính và biểu mẫu",
+    "summary": "Khi tạo mẫu biên bản cuộc họp hoặc nhật ký làm việc hàng ngày.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20ng%C3%A0y%20gi%E1%BB%9D%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20c%E1%BA%ADp%20nh%E1%BA%ADt%20%28Insert%20Date%20%26%20Time%29"
+  },
+  {
+    "id": "word-luu-file-mau-dotx-template",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Lưu văn bản chuẩn thành tệp mẫu (.dotx) để dùng lâu dài",
+    "keywords": "file mẫu dotx word template lưu mẫu công văn tránh ghi đè File > Save As > Word Template (*.dotx) Văn bản hành chính và biểu mẫu",
+    "summary": "Khi công ty có mẫu giấy tiêu đề (letterhead), biên bản, báo giá hoặc công văn dùng chung hàng ngày.",
+    "url": "tin-hoc.html?q=L%C6%B0u%20v%C4%83n%20b%E1%BA%A3n%20chu%E1%BA%A9n%20th%C3%A0nh%20t%E1%BB%87p%20m%E1%BA%ABu%20%28.dotx%29%20%C4%91%E1%BB%83%20d%C3%B9ng%20l%C3%A2u%20d%C3%A0i"
+  },
+  {
+    "id": "word-ke-duong-ngang-duoi-quoc-hieu-tieu-ngu",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chèn đường kẻ ngang ngắn dưới Quốc hiệu và tên cơ quan chuẩn",
+    "keywords": "đường kẻ dưới tiêu ngữ quốc hiệu công văn nghị định 30 shapes line Insert > Shapes > Line (giữ Shift) Văn bản hành chính và biểu mẫu",
+    "summary": "Khi trình bày công văn, quyết định, tờ trình theo thể thức văn bản hành chính Việt Nam.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20%C4%91%C6%B0%E1%BB%9Dng%20k%E1%BA%BB%20ngang%20ng%E1%BA%AFn%20d%C6%B0%E1%BB%9Bi%20Qu%E1%BB%91c%20hi%E1%BB%87u%20v%C3%A0%20t%C3%AAn%20c%C6%A1%20quan%20chu%E1%BA%A9n"
+  },
+  {
+    "id": "word-chen-dong-chu-ky-signature-line",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chèn dòng chữ ký số hoặc chữ ký mẫu (Signature Line)",
+    "keywords": "signature line dòng chữ ký ký số hợp đồng biên bản Insert > Signature Line Văn bản hành chính và biểu mẫu",
+    "summary": "Khi lập hợp đồng, biên bản nghiệm thu hoặc báo cáo điện tử cần ký số nội bộ.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20d%C3%B2ng%20ch%E1%BB%AF%20k%C3%BD%20s%E1%BB%91%20ho%E1%BA%B7c%20ch%E1%BB%AF%20k%C3%BD%20m%E1%BA%ABu%20%28Signature%20Line%29"
+  },
+  {
+    "id": "word-chen-o-nhap-van-ban-plain-text-content-control",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tạo ô nhập văn bản trong biểu mẫu Word",
+    "keywords": "plain text content control ô nhập liệu biểu mẫu developer Developer > Plain Text Content Control Văn bản hành chính và biểu mẫu",
+    "summary": "Khi làm biểu mẫu điền họ tên hoặc mã hồ sơ.",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20%C3%B4%20nh%E1%BA%ADp%20v%C4%83n%20b%E1%BA%A3n%20trong%20bi%E1%BB%83u%20m%E1%BA%ABu%20Word"
+  },
+  {
+    "id": "word-chen-o-tich-tuong-tac-check-box",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chèn ô vuông đánh dấu tương tác (Check Box Content Control)",
+    "keywords": "checkbox tương tác tích chọn được developer content control phiếu khảo sát Developer > Check Box Content Control Văn bản hành chính và biểu mẫu",
+    "summary": "Khi tạo bảng kiểm (checklist) hoặc phiếu khảo sát gửi đi dưới dạng file Word để người nhận tự bấm chọn.",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20%C3%B4%20vu%C3%B4ng%20%C4%91%C3%A1nh%20d%E1%BA%A5u%20t%C6%B0%C6%A1ng%20t%C3%A1c%20%28Check%20Box%20Content%20Control%29"
+  },
+  {
+    "id": "word-sua-loi-so-tien-ngay-thang-mail-merge",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Sửa lỗi định dạng số tiền và ngày tháng khi trộn thư (Mail Merge)",
+    "keywords": "lỗi định dạng mail merge số tiền ngày tháng alt f9 switch format Alt + F9 > thêm mã \\# hoặc \\@ Mail Merge và tự động hóa",
+    "summary": "Khi trộn bảng lương, báo giá hoặc giấy mời từ Excel nhưng số tiền hiển thị dính liền không dấu phẩy.",
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20s%E1%BB%91%20ti%E1%BB%81n%20v%C3%A0%20ng%C3%A0y%20th%C3%A1ng%20khi%20tr%E1%BB%99n%20th%C6%B0%20%28Mail%20Merge%29"
+  },
+  {
+    "id": "word-loc-nguoi-nhan-mail-merge-edit-recipient-list",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Lọc người nhận khi trộn thư (Edit Recipient List)",
+    "keywords": "lọc người nhận mail merge edit recipient list filter trộn thư chọn lọc Mailings > Edit Recipient List > Filter Mail Merge và tự động hóa",
+    "summary": "Khi danh sách Excel có toàn bộ 200 nhân viên nhưng bạn chỉ muốn in giấy mời cho riêng phòng Kinh doanh.",
+    "url": "tin-hoc.html?q=L%E1%BB%8Dc%20ng%C6%B0%E1%BB%9Di%20nh%E1%BA%ADn%20khi%20tr%E1%BB%99n%20th%C6%B0%20%28Edit%20Recipient%20List%29"
+  },
+  {
+    "id": "word-dung-if-then-else-trong-mail-merge",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Dùng điều kiện If...Then...Else để tự đổi cách xưng hô trong thư",
+    "keywords": "if then else mail merge tự đổi anh chị ông bà rules trộn thư điều kiện Mailings > Rules > If...Then...Else Mail Merge và tự động hóa",
+    "summary": "Khi gửi thư mời hoặc thư cảm ơn hàng loạt muốn cá nhân hóa cách xưng hô Anh/Chị theo cột giới tính.",
+    "url": "tin-hoc.html?q=D%C3%B9ng%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20If...Then...Else%20%C4%91%E1%BB%83%20t%E1%BB%B1%20%C4%91%E1%BB%95i%20c%C3%A1ch%20x%C6%B0ng%20h%C3%B4%20trong%20th%C6%B0"
+  },
+  {
+    "id": "word-in-nhan-dan-hang-loat-mail-merge-labels",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "In nhãn dán hàng loạt bằng Mail Merge Labels",
+    "keywords": "in nhãn dán decal tem nhãn mail merge labels update labels hàng loạt Mailings > Start Mail Merge > Labels Mail Merge và tự động hóa",
+    "summary": "Khi cần in hàng trăm nhãn địa chỉ dán lên bì thư chuyển phát nhanh hoặc nhãn tài sản.",
+    "url": "tin-hoc.html?q=In%20nh%C3%A3n%20d%C3%A1n%20h%C3%A0ng%20lo%E1%BA%A1t%20b%E1%BA%B1ng%20Mail%20Merge%20Labels"
+  },
+  {
+    "id": "word-gui-email-hang-loat-mail-merge-outlook",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Gửi email hàng loạt từ Word qua Outlook (Send Email Messages)",
+    "keywords": "gửi email hàng loạt mail merge outlook send email messages trộn thư email Mailings > Finish & Merge > Send Email Messages Mail Merge và tự động hóa",
+    "summary": "Khi cần gửi thư thông báo lịch họp hoặc phiếu lương cá nhân hóa qua email cho hàng chục nhân viên.",
+    "url": "tin-hoc.html?q=G%E1%BB%ADi%20email%20h%C3%A0ng%20lo%E1%BA%A1t%20t%E1%BB%AB%20Word%20qua%20Outlook%20%28Send%20Email%20Messages%29"
+  },
+  {
+    "id": "word-ghi-thao-tac-tu-dong-record-macro",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Ghi lại thao tác lặp đi lặp lại bằng Record Macro",
+    "keywords": "record macro ghi macro tự động hóa lặp thao tác view macros Developer > Record Macro (hoặc View > Macros > Record Macro) Mail Merge và tự động hóa",
+    "summary": "Khi hàng ngày phải định dạng giống hệt nhau cho hàng chục báo cáo thô xuất từ phần mềm nội bộ.",
+    "url": "tin-hoc.html?q=Ghi%20l%E1%BA%A1i%20thao%20t%C3%A1c%20l%E1%BA%B7p%20%C4%91i%20l%E1%BA%B7p%20l%E1%BA%A1i%20b%E1%BA%B1ng%20Record%20Macro"
+  },
+  {
+    "id": "word-luu-file-chua-macro-docm",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Lưu tài liệu có chứa Macro đúng định dạng (.docm)",
+    "keywords": "docm macro enabled document lưu file macro không bị mất code vba File > Save As > Word Macro-Enabled Document (*.docm) Mail Merge và tự động hóa",
+    "summary": "Khi chia sẻ file biểu mẫu có nút bấm tự động hoặc Macro xử lý dữ liệu cho đồng nghiệp.",
+    "url": "tin-hoc.html?q=L%C6%B0u%20t%C3%A0i%20li%E1%BB%87u%20c%C3%B3%20ch%E1%BB%A9a%20Macro%20%C4%91%C3%BAng%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20%28.docm%29"
+  },
+  {
+    "id": "word-gan-macro-len-quick-access-toolbar",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Gắn Macro lên thanh truy cập nhanh (Quick Access Toolbar)",
+    "keywords": "quick access toolbar nút bấm macro chạy macro nhanh 1 click File > Options > Quick Access Toolbar > Macros Mail Merge và tự động hóa",
+    "summary": "Khi bạn có một Macro hay dùng mỗi ngày và muốn kích hoạt nhanh mà không cần vào thẻ View.",
+    "url": "tin-hoc.html?q=G%E1%BA%AFn%20Macro%20l%C3%AAn%20thanh%20truy%20c%E1%BA%ADp%20nhanh%20%28Quick%20Access%20Toolbar%29"
+  },
+  {
+    "id": "word-kiem-tra-truoc-khi-in-edit-individual-documents",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Xuất danh sách trộn thư thành tệp Word riêng để kiểm tra trước khi in",
+    "keywords": "edit individual documents trộn thư ra file word kiểm tra trước khi in Mailings > Finish & Merge > Edit Individual Documents Mail Merge và tự động hóa",
+    "summary": "Trước khi bấm in hàng trăm giấy chứng nhận hoặc thư mời để tránh in hỏng tốn giấy.",
+    "url": "tin-hoc.html?q=Xu%E1%BA%A5t%20danh%20s%C3%A1ch%20tr%E1%BB%99n%20th%C6%B0%20th%C3%A0nh%20t%E1%BB%87p%20Word%20ri%C3%AAng%20%C4%91%E1%BB%83%20ki%E1%BB%83m%20tra%20tr%C6%B0%E1%BB%9Bc%20khi%20in"
+  },
+  {
+    "id": "word-ngat-ket-noi-excel-mail-merge",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Ngắt kết nối file Excel khỏi tài liệu Mail Merge để gửi cho người khác",
+    "keywords": "ngắt kết nối mail merge tắt thông báo sql khi mở file word normal word document Mailings > Start Mail Merge > Normal Word Document Mail Merge và tự động hóa",
+    "summary": "Khi muốn gửi bản mẫu giấy mời cho người khác mà không cần gửi kèm file Excel dữ liệu.",
+    "url": "tin-hoc.html?q=Ng%E1%BA%AFt%20k%E1%BA%BFt%20n%E1%BB%91i%20file%20Excel%20kh%E1%BB%8Fi%20t%C3%A0i%20li%E1%BB%87u%20Mail%20Merge%20%C4%91%E1%BB%83%20g%E1%BB%ADi%20cho%20ng%C6%B0%E1%BB%9Di%20kh%C3%A1c"
+  },
+  {
+    "id": "word-dat-mat-khau-chi-cho-doc-modify-password",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Đặt mật khẩu riêng để ngăn chỉnh sửa (Modify Password)",
+    "keywords": "password to modify mật khẩu chỉnh sửa read only save as general options File > Save As > Tools > General Options Bảo mật, cộng tác và quản lý tài liệu",
+    "summary": "Khi chia sẻ quy chế công ty hoặc báo giá chính thức cần mọi người xem được nhưng không sửa nhầm.",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20m%E1%BA%ADt%20kh%E1%BA%A9u%20ri%C3%AAng%20%C4%91%E1%BB%83%20ng%C4%83n%20ch%E1%BB%89nh%20s%E1%BB%ADa%20%28Modify%20Password%29"
+  },
+  {
+    "id": "word-danh-dau-ban-cuoi-mark-as-final",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Đánh dấu tài liệu là bản cuối cùng (Mark as Final)",
+    "keywords": "mark as final đánh dấu bản cuối cùng chốt tài liệu read only File > Info > Protect Document > Mark as Final Bảo mật, cộng tác và quản lý tài liệu",
+    "summary": "Khi muốn thông báo cho đồng nghiệp biết bản báo cáo này đã hoàn tất và ngừng tiếp nhận sửa trực tiếp.",
+    "url": "tin-hoc.html?q=%C4%90%C3%A1nh%20d%E1%BA%A5u%20t%C3%A0i%20li%E1%BB%87u%20l%C3%A0%20b%E1%BA%A3n%20cu%E1%BB%91i%20c%C3%B9ng%20%28Mark%20as%20Final%29"
+  },
+  {
+    "id": "word-khoa-che-do-track-changes-lock-tracking",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Khóa Track Changes để không ai tắt được chế độ theo dõi sửa đổi",
+    "keywords": "lock tracking khóa track changes chống tắt theo dõi sửa đổi mật khẩu Review > Track Changes > Lock Tracking Bảo mật, cộng tác và quản lý tài liệu",
+    "summary": "Khi gửi dự thảo hợp đồng sang đối tác rà soát và muốn đảm bảo mọi thay đổi dù nhỏ nhất đều hiển thị rõ.",
+    "url": "tin-hoc.html?q=Kh%C3%B3a%20Track%20Changes%20%C4%91%E1%BB%83%20kh%C3%B4ng%20ai%20t%E1%BA%AFt%20%C4%91%C6%B0%E1%BB%A3c%20ch%E1%BA%BF%20%C4%91%E1%BB%99%20theo%20d%C3%B5i%20s%E1%BB%ADa%20%C4%91%E1%BB%95i"
+  },
+  {
+    "id": "word-gop-chinh-sua-nhieu-nguoi-combine",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Gộp chỉnh sửa từ nhiều người khác nhau bằng Combine",
+    "keywords": "combine gộp chỉnh sửa track changes hợp nhất nhận xét nhiều người Review > Compare > Combine Bảo mật, cộng tác và quản lý tài liệu",
+    "summary": "Khi gửi dự thảo cho 3 trưởng phòng góp ý và nhận lại 3 file Word sửa rời rạc.",
+    "url": "tin-hoc.html?q=G%E1%BB%99p%20ch%E1%BB%89nh%20s%E1%BB%ADa%20t%E1%BB%AB%20nhi%E1%BB%81u%20ng%C6%B0%E1%BB%9Di%20kh%C3%A1c%20nhau%20b%E1%BA%B1ng%20Combine"
+  },
+  {
+    "id": "word-kiem-tra-tro-nang-accessibility-checker",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Kiểm tra lỗi trợ năng trước khi gửi tài liệu (Accessibility Checker)",
+    "keywords": "check accessibility kiểm tra trợ năng tương phản màu alt text Review > Check Accessibility Bảo mật, cộng tác và quản lý tài liệu",
+    "summary": "Khi cần đảm bảo tài liệu dễ đọc cho mọi đối tượng người dùng, bao gồm người dùng thiết bị đọc màn hình.",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20l%E1%BB%97i%20tr%E1%BB%A3%20n%C4%83ng%20tr%C6%B0%E1%BB%9Bc%20khi%20g%E1%BB%ADi%20t%C3%A0i%20li%E1%BB%87u%20%28Accessibility%20Checker%29"
+  },
+  {
+    "id": "word-kiem-tra-tuong-thich-check-compatibility",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Kiểm tra lỗi tương thích khi gửi cho người dùng Word phiên bản cũ",
+    "keywords": "check compatibility tương thích phiên bản cũ word 2010 2007 lỗi giao diện File > Info > Check for Issues > Check Compatibility Bảo mật, cộng tác và quản lý tài liệu",
+    "summary": "Khi soạn trên Microsoft 365 nhưng gửi báo cáo cho đơn vị dùng Office cũ.",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20l%E1%BB%97i%20t%C6%B0%C6%A1ng%20th%C3%ADch%20khi%20g%E1%BB%ADi%20cho%20ng%C6%B0%E1%BB%9Di%20d%C3%B9ng%20Word%20phi%C3%AAn%20b%E1%BA%A3n%20c%C5%A9"
+  },
+  {
+    "id": "word-khoi-phuc-phien-ban-cu-version-history",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Khôi phục phiên bản cũ của tài liệu qua Version History",
+    "keywords": "version history lịch sử phiên bản khôi phục bản cũ onedrive autosave File > Info > Version History Bảo mật, cộng tác và quản lý tài liệu",
+    "summary": "Khi lỡ tay xóa mất một chương quan trọng từ hôm qua và đã nhấn Save lưu đè mất rồi.",
+    "url": "tin-hoc.html?q=Kh%C3%B4i%20ph%E1%BB%A5c%20phi%C3%AAn%20b%E1%BA%A3n%20c%C5%A9%20c%E1%BB%A7a%20t%C3%A0i%20li%E1%BB%87u%20qua%20Version%20History"
+  },
+  {
+    "id": "word-sua-thuoc-tinh-tac-gia-properties",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Thêm tiêu đề, từ khóa và tác giả trong thuộc tính tài liệu",
+    "keywords": "properties thuộc tính tệp word tag tiêu đề tác giả author quản lý hồ sơ File > Info > Properties Bảo mật, cộng tác và quản lý tài liệu",
+    "summary": "Khi lưu trữ hàng nghìn tệp báo cáo nội bộ và cần tìm kiếm nhanh theo thẻ (Tag) hoặc tác giả.",
+    "url": "tin-hoc.html?q=Th%C3%AAm%20ti%C3%AAu%20%C4%91%E1%BB%81%2C%20t%E1%BB%AB%20kh%C3%B3a%20v%C3%A0%20t%C3%A1c%20gi%E1%BA%A3%20trong%20thu%E1%BB%99c%20t%C3%ADnh%20t%C3%A0i%20li%E1%BB%87u"
+  },
+  {
+    "id": "word-nhac-ten-mention-trong-binh-luan",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Gán @mention nhắc tên đồng nghiệp trong bình luận để giao việc",
+    "keywords": "@mention nhắc tên giao việc trong bình luận comment microsoft 365 Insert Comment > gõ @tên Bảo mật, cộng tác và quản lý tài liệu",
+    "summary": "Khi cộng tác trực tuyến trên cùng một tài liệu và cần gọi riêng một người vào bổ sung số liệu.",
+    "url": "tin-hoc.html?q=G%C3%A1n%20%40mention%20nh%E1%BA%AFc%20t%C3%AAn%20%C4%91%E1%BB%93ng%20nghi%E1%BB%87p%20trong%20b%C3%ACnh%20lu%E1%BA%ADn%20%C4%91%E1%BB%83%20giao%20vi%E1%BB%87c"
+  },
+  {
+    "id": "word-xuat-pdf-kem-bookmarks-headings",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Xuất nhanh tài liệu Word thành bản PDF giữ nguyên Bookmark tiêu đề",
+    "keywords": "xuất pdf có mục lục bookmarks headings options pdf navigation File > Save As > PDF > Options > Create bookmarks using Headings Bảo mật, cộng tác và quản lý tài liệu",
+    "summary": "Khi xuất hồ sơ thầu, luận văn hoặc báo cáo dài trên 20 trang sang PDF gửi khách hàng.",
+    "url": "tin-hoc.html?q=Xu%E1%BA%A5t%20nhanh%20t%C3%A0i%20li%E1%BB%87u%20Word%20th%C3%A0nh%20b%E1%BA%A3n%20PDF%20gi%E1%BB%AF%20nguy%C3%AAn%20Bookmark%20ti%C3%AAu%20%C4%91%E1%BB%81"
+  },
+  {
+    "id": "word-tat-che-do-go-de-chu-overtype",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tắt chế độ gõ đè chữ cũ (Overtype Mode)",
+    "keywords": "lỗi gõ mất chữ phía sau gõ đè chữ overtype mode insert key File > Options > Advanced > Editing options Khắc phục lỗi và thiết lập Word",
+    "summary": "Khi gõ chèn thêm một chữ vào giữa câu nhưng chữ ngay phía sau lại bị xóa mất dần.",
+    "url": "tin-hoc.html?q=T%E1%BA%AFt%20ch%E1%BA%BF%20%C4%91%E1%BB%99%20g%C3%B5%20%C4%91%C3%A8%20ch%E1%BB%AF%20c%C5%A9%20%28Overtype%20Mode%29"
+  },
+  {
+    "id": "word-xoa-duong-ke-ngang-khong-xoa-duoc",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Khắc phục lỗi đường kẻ ngang không xóa được bằng phím Backspace",
+    "keywords": "không xóa được đường kẻ ngang xóa gạch dưới cứng no border lỗi autoformat Home > Borders > No Border Khắc phục lỗi và thiết lập Word",
+    "summary": "Khi lỡ gõ dấu gạch ngang liên tiếp rồi nhấn Enter làm xuất hiện đường kẻ chạy dài suốt trang.",
+    "url": "tin-hoc.html?q=Kh%E1%BA%AFc%20ph%E1%BB%A5c%20l%E1%BB%97i%20%C4%91%C6%B0%E1%BB%9Dng%20k%E1%BA%BB%20ngang%20kh%C3%B4ng%20x%C3%B3a%20%C4%91%C6%B0%E1%BB%A3c%20b%E1%BA%B1ng%20ph%C3%ADm%20Backspace"
+  },
+  {
+    "id": "word-nhung-font-chu-embed-fonts",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Nhúng font chữ (Embed Fonts) để không bị lỗi font khi mở trên máy khác",
+    "keywords": "nhúng font embed fonts chống lỗi font máy khác không bị nhảy font File > Options > Save > Embed fonts in the file Khắc phục lỗi và thiết lập Word",
+    "summary": "Khi bạn dùng font chữ đẹp (như Montserrat, Roboto, SVN-...) và cần gửi file Word cho đối tác chỉnh sửa.",
+    "url": "tin-hoc.html?q=Nh%C3%BAng%20font%20ch%E1%BB%AF%20%28Embed%20Fonts%29%20%C4%91%E1%BB%83%20kh%C3%B4ng%20b%E1%BB%8B%20l%E1%BB%97i%20font%20khi%20m%E1%BB%9F%20tr%C3%AAn%20m%C3%A1y%20kh%C3%A1c"
+  },
+  {
+    "id": "word-doi-font-mac-dinh-set-as-default",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Đổi font chữ và cỡ chữ mặc định cho mọi tài liệu mới",
+    "keywords": "đổi font mặc định times new roman cỡ 13 set as default normal template Ctrl + D > chọn Font > Set As Default Khắc phục lỗi và thiết lập Word",
+    "summary": "Khi mỗi lần mở Word mới bạn đều phải đổi từ Aptos/Calibri sang Times New Roman thủ công.",
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20font%20ch%E1%BB%AF%20v%C3%A0%20c%E1%BB%A1%20ch%E1%BB%AF%20m%E1%BA%B7c%20%C4%91%E1%BB%8Bnh%20cho%20m%E1%BB%8Di%20t%C3%A0i%20li%E1%BB%87u%20m%E1%BB%9Bi"
+  },
+  {
+    "id": "word-khoi-dong-safe-mode-winword-safe",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Khởi động Word ở chế độ an toàn (Safe Mode) để xử lý treo/lỗi Add-in",
+    "keywords": "safe mode winword safe word bị treo mở không lên lỗi add-in Windows + R > winword /safe Khắc phục lỗi và thiết lập Word",
+    "summary": "Khi Word liên tục bị đứng máy (Not Responding), tự tắt hoặc báo lỗi ngay lúc vừa khởi động.",
+    "url": "tin-hoc.html?q=Kh%E1%BB%9Fi%20%C4%91%E1%BB%99ng%20Word%20%E1%BB%9F%20ch%E1%BA%BF%20%C4%91%E1%BB%99%20an%20to%C3%A0n%20%28Safe%20Mode%29%20%C4%91%E1%BB%83%20x%E1%BB%AD%20l%C3%BD%20treo%2Fl%E1%BB%97i%20Add-in"
+  },
+  {
+    "id": "word-tat-add-in-lam-cham-word",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Tắt hoặc quản lý các Add-in làm chậm Word",
+    "keywords": "tắt add-in com add-ins word mở chậm giật lag tối ưu word File > Options > Add-ins > Manage COM Add-ins > Go Khắc phục lỗi và thiết lập Word",
+    "summary": "Khi Word khởi động mất nhiều thời gian hoặc hay bị đơ khi bấm in/xuất PDF.",
+    "url": "tin-hoc.html?q=T%E1%BA%AFt%20ho%E1%BA%B7c%20qu%E1%BA%A3n%20l%C3%BD%20c%C3%A1c%20Add-in%20l%C3%A0m%20ch%E1%BA%ADm%20Word"
+  },
+  {
+    "id": "word-bat-che-do-nen-toi-dark-mode",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Chuyển nhanh giao diện Word sang nền tối (Dark Mode)",
+    "keywords": "dark mode nền tối switch modes office theme black đỡ mỏi mắt File > Account > Office Theme > Black Khắc phục lỗi và thiết lập Word",
+    "summary": "Khi phải làm việc, đọc tài liệu dài vào ban đêm và muốn giảm ánh sáng xanh chói mắt.",
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20nhanh%20giao%20di%E1%BB%87n%20Word%20sang%20n%E1%BB%81n%20t%E1%BB%91i%20%28Dark%20Mode%29"
+  },
+  {
+    "id": "word-giam-thoi-gian-autorecover-chong-mat-bai",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Giảm thời gian tự động lưu dự phòng (AutoRecover) để chống mất bài",
+    "keywords": "autorecover tự động lưu 2 phút chống mất file khi mất điện word File > Options > Save > Save AutoRecover information every Khắc phục lỗi và thiết lập Word",
+    "summary": "Khi soạn thảo tài liệu quan trọng trên máy tính để bàn không có pin dự phòng.",
+    "url": "tin-hoc.html?q=Gi%E1%BA%A3m%20th%E1%BB%9Di%20gian%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20l%C6%B0u%20d%E1%BB%B1%20ph%C3%B2ng%20%28AutoRecover%29%20%C4%91%E1%BB%83%20ch%E1%BB%91ng%20m%E1%BA%A5t%20b%C3%A0i"
+  },
+  {
+    "id": "word-reset-thanh-cong-cu-ribbon-mac-dinh",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Khôi phục các nút lệnh bị ẩn hoặc làm mới thanh công cụ (Reset Ribbon)",
+    "keywords": "reset ribbon khôi phục thanh công cụ word mặc định mất nút lệnh File > Options > Customize Ribbon > Reset Khắc phục lỗi và thiết lập Word",
+    "summary": "Khi lỡ tay xóa mất nhiều nút chức năng hoặc nhóm lệnh trên thẻ Home/Insert.",
+    "url": "tin-hoc.html?q=Kh%C3%B4i%20ph%E1%BB%A5c%20c%C3%A1c%20n%C3%BAt%20l%E1%BB%87nh%20b%E1%BB%8B%20%E1%BA%A9n%20ho%E1%BA%B7c%20l%C3%A0m%20m%E1%BB%9Bi%20thanh%20c%C3%B4ng%20c%E1%BB%A5%20%28Reset%20Ribbon%29"
+  },
+  {
+    "id": "word-mo-va-sua-file-word-bi-loi",
+    "domain": "tin-hoc",
+    "category": "Word",
+    "title": "Mở và sửa tài liệu Word bị lỗi bằng Open and Repair",
+    "keywords": "open and repair sửa file word lỗi không mở được khôi phục tài liệu hỏng File > Open > Browse > Open and Repair Khắc phục lỗi và thiết lập Word",
+    "summary": "Khi Word báo lỗi nội dung hoặc không mở được tệp.",
+    "url": "tin-hoc.html?q=M%E1%BB%9F%20v%C3%A0%20s%E1%BB%ADa%20t%C3%A0i%20li%E1%BB%87u%20Word%20b%E1%BB%8B%20l%E1%BB%97i%20b%E1%BA%B1ng%20Open%20and%20Repair"
+  },
+  {
     "id": "kinh-dich-la-gi",
     "domain": "kinh-dich",
     "category": "Kinh Dịch",
