@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'tin-hoc.html'
       - 'data/articles/**'
       - 'scripts/build-search-index.py'
       - '.github/workflows/search-index.yml'
