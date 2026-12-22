@@ -35,28 +35,44 @@ def update_sitemap(urls):
     ET.indent(tree)
     tree.write(path, encoding="utf-8", xml_declaration=True)
 
+
+def guide_page(g, guides):
+    e = lambda x: escape(str(x), quote=True)
+    cat = g["cat"]
+    title = e(g["title"])
+    gid = g["id"]
+    cat_url = cat.lower() + ".html"
+    key = e(g.get("key", ""))
+    steps = "".join("<li>"+e(t)+"</li>" for t in g["steps"])
+    related = [x for x in guides if x["cat"] == cat and x["id"] != gid and x.get("group") == g.get("group")][:4]
+    links = "".join('<li><a href="'+e(x["id"])+'.html">'+e(x["title"])+"</a></li>" for x in related)
+    source = g.get("source", "")
+    src = '<p>Nguồn tham khảo: <a href="'+e(source)+'" rel="noopener noreferrer">Tài liệu chính thức</a></p>' if isinstance(source,str) and source.startswith("https://") else ""
+    keyrow = '<div class="key-row"><code id="guideKey">'+key+'</code><button id="copyKey" type="button" hidden>Sao chép</button></div>' if key else ""
+    return f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} – {e(cat)} | Tra Cứu 360</title><meta name="description" content="{e(g.get('when') or g['title'])}"><link rel="canonical" href="{BASE}{gid}.html"><link rel="icon" href="tracuu360-icon.svg"><link rel="stylesheet" href="huong-dan.css"></head><body>
+<header class="article-top"><div class="wrap"><a class="site-brand" href="./">TRA CỨU 360</a><a class="home-action" href="tin-hoc.html">Tìm hướng dẫn khác</a></div></header>
+<main class="article-main"><nav class="crumbs" aria-label="Đường dẫn"><a href="./">Trang chủ</a> › <a href="tin-hoc.html">Tin học</a> › <a href="{cat_url}">{e(cat)}</a> › <span aria-current="page">{title}</span></nav>
+<article class="article-body" data-guide-id="{gid}"><div class="tag">{e(cat)} · {e(g['type'])}</div><h1>{title}</h1><p>{e(g.get('when',''))}</p>{keyrow}<h2>Các bước thực hiện</h2><ol>{steps}</ol><p class="quality-example"><strong>Ví dụ:</strong> {e(g['example'])}</p><div class="note"><strong>Lưu ý:</strong> {e(g['note'])}</div>{src}
+<div class="article-actions"><button type="button" id="saveGuide" aria-pressed="false" hidden>♡ Lưu yêu thích</button><a class="article-btn" href="tin-hoc.html">Tra cứu vấn đề khác</a></div><section><h2>Hướng dẫn liên quan</h2><ul class="related-list">{links}</ul></section><p><a href="{cat_url}">Xem tất cả hướng dẫn {e(cat)}</a></p></article><footer class="article-foot"><b>Tra Cứu 360</b><p>Hướng dẫn miễn phí bằng tiếng Việt. Menu và tính năng có thể khác tùy phiên bản phần mềm. Bài yêu thích lưu trên trình duyệt này.</p></footer></main>
+<script src="guide-actions.js" defer></script></body></html>"""
+
 def sync_office(guides):
     for g in guides:
-        path = ROOT / (g["id"] + ".html")
-        if not path.exists():
-            title = escape(g["title"])
-            key = escape(g.get("key", ""))
-            page = f'<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} – Tra Cứu 360</title><link rel="canonical" href="{BASE}{g["id"]}.html"><style>body{{font:17px/1.7 system-ui;max-width:800px;margin:auto;padding:24px;color:#18334e}}a{{color:#1769aa}}</style></head><body><a href="tin-hoc.html">← Tin học văn phòng</a><h1>{title}</h1><p id="guideKey">{key}</p><h2>Các bước thực hiện</h2><ol></ol><div class="note"></div></body></html>'
-        else:
-            page = path.read_text(encoding="utf-8")
-        steps = "<h2>Các bước thực hiện</h2><ol>" + "".join("<li>"+escape(t)+"</li>" for t in g["steps"]) + "</ol>"
-        page, n = re.subn(r"<h2>Các bước thực hiện</h2>\s*<ol>.*?</ol>", lambda m: steps, page, count=1, flags=re.S)
-        if n != 1:
-            raise ValueError("Missing steps: "+g["id"])
-        note = '<div class="note"><strong>Lưu ý:</strong> '+escape(g["note"])+'</div>'
-        page, n = re.subn(r'<div class="note">.*?</div>', lambda m: note, page, count=1, flags=re.S)
-        if n != 1:
-            raise ValueError("Missing note: "+g["id"])
-        page = re.sub(r'<p class="quality-example">.*?</p>', '', page, flags=re.S)
-        page = page.replace(note, '<p class="quality-example"><strong>Ví dụ:</strong> '+escape(g["example"])+'</p>'+note, 1)
-        page = re.sub(r'(<[^>]+id="guideKey"[^>]*>).*?(</[^>]+>)', lambda m: m[1]+escape(g.get("key", ""))+m[2], page, count=1, flags=re.S)
-        path.write_text(page, encoding="utf-8")
-    print(f"Synchronized {len(guides)} office pages")
+        (ROOT / (g["id"] + ".html")).write_text(guide_page(g, guides), encoding="utf-8")
+    for cat in ("Word","Excel","PowerPoint","Windows"):
+        items = [g for g in guides if g["cat"] == cat]
+        e = lambda x: escape(str(x), quote=True)
+        groups = {}
+        for g in items:
+            groups.setdefault(g.get("group") or g["type"], []).append(g)
+        sections = []
+        for name, rows in groups.items():
+            links = "".join('<li><a href="'+e(g["id"])+'.html">'+e(g["title"])+'<span class="listing-type">'+e(g["type"])+'</span></a></li>' for g in rows)
+            sections.append('<section><h2>'+e(name)+' ('+str(len(rows))+')</h2><ul class="listing">'+links+'</ul></section>')
+        nav = " ".join('<a href="'+k.lower()+'.html"'+(' aria-current="page"' if k==cat else '')+'>'+k+'</a>' for k in ("Word","Excel","PowerPoint","Windows"))
+        page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hướng dẫn {cat} | Tra Cứu 360</title><meta name="description" content="{len(items)} hướng dẫn {cat} bằng tiếng Việt."><link rel="canonical" href="{BASE}{cat.lower()}.html"><link rel="stylesheet" href="huong-dan.css"><link rel="icon" href="tracuu360-icon.svg"></head><body><header class="article-top"><div class="wrap"><a class="site-brand" href="./">TRA CỨU 360</a><a class="home-action" href="tin-hoc.html">Tìm hướng dẫn khác</a></div></header><main class="article-main"><nav class="crumbs"><a href="./">Trang chủ</a> › <a href="tin-hoc.html">Tin học</a> › {cat}</nav><div class="category-body"><h1>Hướng dẫn {cat}</h1><p>{len(items)} hướng dẫn từng bước bằng tiếng Việt.</p><nav class="category-links" aria-label="Danh mục">{nav}</nav>{''.join(sections)}</div></main></body></html>"""
+        (ROOT / (cat.lower()+".html")).write_text(page,encoding="utf-8")
+    print(f"Synchronized {len(guides)} office pages and 4 category pages")
 
 def build():
     html = (ROOT / "tin-hoc.html").read_text(encoding="utf-8")
@@ -64,8 +80,10 @@ def build():
     if not match:
         raise ValueError("Missing office dataset")
     guides, _ = json.JSONDecoder().raw_decode(html[match.end():])
-    if any(not g.get(k) for g in guides for k in ("steps", "note", "example")):
+    if any(not g.get(k) for g in guides for k in ("id", "cat", "type", "title", "steps", "note", "example")) or any(not re.fullmatch(r"[a-z0-9-]+", g["id"]) for g in guides):
         raise ValueError("Incomplete office guide")
+    if len({g["id"] for g in guides}) != len(guides):
+        raise ValueError("Duplicate office guide ID")
     sync_office(guides)
     rows = [{"id": g["id"], "domain": "tin-hoc", "category": g["cat"],
              "title": g["title"], "keywords": " ".join(str(g.get(k, "")) for k in ("aliases", "key", "group")),
@@ -82,7 +100,7 @@ def build():
                      "summary": a["summary"], "url": url})
     if len({r["id"] for r in rows}) != len(rows):
         raise ValueError("Duplicate article ID")
-    if len(guides) < 300:
+    if len(guides) < 605:
         raise ValueError("Office dataset unexpectedly reduced")
     target = ROOT / "data/search-index.json"
     target.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
