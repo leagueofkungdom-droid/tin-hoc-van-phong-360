@@ -6,7 +6,7 @@
     "title": "Hoàn tác thao tác vừa làm",
     "keywords": "quay lại thao tác trước xóa nhầm hoàn tác undo redo làm lại Ctrl + Z Soạn thảo",
     "summary": "Khi vừa xóa nhầm chữ hoặc định dạng sai.",
-    "url": "index.html?q=Ho%C3%A0n%20t%C3%A1c%20thao%20t%C3%A1c%20v%E1%BB%ABa%20l%C3%A0m"
+    "url": "tin-hoc.html?q=Ho%C3%A0n%20t%C3%A1c%20thao%20t%C3%A1c%20v%E1%BB%ABa%20l%C3%A0m"
   },
   {
     "id": "word-tim-kiem-tu-trong-van-ban",
@@ -15,7 +15,7 @@
     "title": "Tìm kiếm từ trong văn bản",
     "keywords": "tìm chữ tìm tên tìm văn bản search navigation Ctrl + F Soạn thảo",
     "summary": "Khi cần tìm một từ, cụm từ hoặc tên trong tài liệu dài.",
-    "url": "index.html?q=T%C3%ACm%20ki%E1%BA%BFm%20t%E1%BB%AB%20trong%20v%C4%83n%20b%E1%BA%A3n"
+    "url": "tin-hoc.html?q=T%C3%ACm%20ki%E1%BA%BFm%20t%E1%BB%AB%20trong%20v%C4%83n%20b%E1%BA%A3n"
   },
   {
     "id": "word-thay-the-tu-trong-van-ban",
@@ -24,7 +24,7 @@
     "title": "Thay thế từ trong văn bản",
     "keywords": "đổi tên hàng loạt tìm và thay thế sửa từ replace all Ctrl + H Soạn thảo",
     "summary": "Khi muốn đổi một cụm từ xuất hiện nhiều lần.",
-    "url": "index.html?q=Thay%20th%E1%BA%BF%20t%E1%BB%AB%20trong%20v%C4%83n%20b%E1%BA%A3n"
+    "url": "tin-hoc.html?q=Thay%20th%E1%BA%BF%20t%E1%BB%AB%20trong%20v%C4%83n%20b%E1%BA%A3n"
   },
   {
     "id": "word-hien-hoac-an-ky-tu-dinh-dang",
@@ -33,7 +33,7 @@
     "title": "Hiện hoặc ẩn ký tự định dạng",
     "keywords": "hiện dấu ngắt đoạn ký tự ẩn dấu paragraph show hide dấu chấm khoảng trắng Ctrl + Shift + 8 Soạn thảo",
     "summary": "Khi muốn biết vì sao văn bản có khoảng trắng, dòng thừa hoặc ngắt trang.",
-    "url": "index.html?q=Hi%E1%BB%87n%20ho%E1%BA%B7c%20%E1%BA%A9n%20k%C3%BD%20t%E1%BB%B1%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng"
+    "url": "tin-hoc.html?q=Hi%E1%BB%87n%20ho%E1%BA%B7c%20%E1%BA%A9n%20k%C3%BD%20t%E1%BB%B1%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng"
   },
   {
     "id": "word-sao-chep-cat-va-dan-van-ban",
@@ -42,7 +42,7 @@
     "title": "Sao chép, cắt và dán văn bản",
     "keywords": "copy paste dán chữ cắt chữ sao chép đoạn văn Ctrl + C / Ctrl + X / Ctrl + V Soạn thảo",
     "summary": "Khi muốn sao chép hoặc chuyển chữ đến vị trí khác.",
-    "url": "index.html?q=Sao%20ch%C3%A9p%2C%20c%E1%BA%AFt%20v%C3%A0%20d%C3%A1n%20v%C4%83n%20b%E1%BA%A3n"
+    "url": "tin-hoc.html?q=Sao%20ch%C3%A9p%2C%20c%E1%BA%AFt%20v%C3%A0%20d%C3%A1n%20v%C4%83n%20b%E1%BA%A3n"
   },
   {
     "id": "word-chon-toan-bo-van-ban",
@@ -51,7 +51,7 @@
     "title": "Chọn toàn bộ văn bản",
     "keywords": "bôi đen hết chọn tất cả toàn bộ select all Ctrl + A Soạn thảo",
     "summary": "Khi cần đổi font, cỡ chữ hoặc định dạng cho toàn bộ tài liệu.",
-    "url": "index.html?q=Ch%E1%BB%8Dn%20to%C3%A0n%20b%E1%BB%99%20v%C4%83n%20b%E1%BA%A3n"
+    "url": "tin-hoc.html?q=Ch%E1%BB%8Dn%20to%C3%A0n%20b%E1%BB%99%20v%C4%83n%20b%E1%BA%A3n"
   },
   {
     "id": "word-dan-chu-khong-bi-mang-theo-dinh-dang-cu",
@@ -60,7 +60,7 @@
     "title": "Dán chữ không bị mang theo định dạng cũ",
     "keywords": "dán không định dạng bỏ định dạng khi copy paste keep text only copy từ mạng  Soạn thảo",
     "summary": "Khi sao chép chữ từ web hoặc tài liệu khác mà font, màu và cỡ chữ bị khác.",
-    "url": "index.html?q=D%C3%A1n%20ch%E1%BB%AF%20kh%C3%B4ng%20b%E1%BB%8B%20mang%20theo%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20c%C5%A9"
+    "url": "tin-hoc.html?q=D%C3%A1n%20ch%E1%BB%AF%20kh%C3%B4ng%20b%E1%BB%8B%20mang%20theo%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20c%C5%A9"
   },
   {
     "id": "word-chuyen-nhanh-den-mot-trang-trong-tai-lieu",
@@ -69,7 +69,7 @@
     "title": "Chuyển nhanh đến một trang trong tài liệu",
     "keywords": "đến trang nhảy trang tìm trang go to chuyển đến trang số Ctrl + G Soạn thảo",
     "summary": "Khi cần đến trang cụ thể trong tài liệu dài.",
-    "url": "index.html?q=Chuy%E1%BB%83n%20nhanh%20%C4%91%E1%BA%BFn%20m%E1%BB%99t%20trang%20trong%20t%C3%A0i%20li%E1%BB%87u"
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20nhanh%20%C4%91%E1%BA%BFn%20m%E1%BB%99t%20trang%20trong%20t%C3%A0i%20li%E1%BB%87u"
   },
   {
     "id": "word-dem-so-tu-va-so-ky-tu-trong-word",
@@ -78,7 +78,7 @@
     "title": "Đếm số từ và số ký tự trong Word",
     "keywords": "word count đếm chữ đếm ký tự số lượng từ bao nhiêu từ  Soạn thảo",
     "summary": "Khi cần kiểm tra độ dài bài viết hoặc báo cáo.",
-    "url": "index.html?q=%C4%90%E1%BA%BFm%20s%E1%BB%91%20t%E1%BB%AB%20v%C3%A0%20s%E1%BB%91%20k%C3%BD%20t%E1%BB%B1%20trong%20Word"
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20s%E1%BB%91%20t%E1%BB%AB%20v%C3%A0%20s%E1%BB%91%20k%C3%BD%20t%E1%BB%B1%20trong%20Word"
   },
   {
     "id": "word-in-dam-van-ban",
@@ -87,7 +87,7 @@
     "title": "In đậm văn bản",
     "keywords": "bôi đậm tô đậm chữ đậm bold Ctrl + B Định dạng chữ và đoạn",
     "summary": "Khi cần làm nổi bật một từ hoặc dòng chữ.",
-    "url": "index.html?q=In%20%C4%91%E1%BA%ADm%20v%C4%83n%20b%E1%BA%A3n"
+    "url": "tin-hoc.html?q=In%20%C4%91%E1%BA%ADm%20v%C4%83n%20b%E1%BA%A3n"
   },
   {
     "id": "word-in-nghieng-van-ban",
@@ -96,7 +96,7 @@
     "title": "In nghiêng văn bản",
     "keywords": "chữ nghiêng italic làm nghiêng Ctrl + I Định dạng chữ và đoạn",
     "summary": "Khi cần nhấn mạnh một tên hoặc một đoạn ngắn.",
-    "url": "index.html?q=In%20nghi%C3%AAng%20v%C4%83n%20b%E1%BA%A3n"
+    "url": "tin-hoc.html?q=In%20nghi%C3%AAng%20v%C4%83n%20b%E1%BA%A3n"
   },
   {
     "id": "word-gach-chan-van-ban",
@@ -105,7 +105,7 @@
     "title": "Gạch chân văn bản",
     "keywords": "gạch dưới chân chữ underline kẻ dưới chữ Ctrl + U Định dạng chữ và đoạn",
     "summary": "Khi cần có đường gạch dưới một cụm từ.",
-    "url": "index.html?q=G%E1%BA%A1ch%20ch%C3%A2n%20v%C4%83n%20b%E1%BA%A3n"
+    "url": "tin-hoc.html?q=G%E1%BA%A1ch%20ch%C3%A2n%20v%C4%83n%20b%E1%BA%A3n"
   },
   {
     "id": "word-can-deu-hai-le",
@@ -114,7 +114,7 @@
     "title": "Căn đều hai lề",
     "keywords": "căn đều văn bản căn thẳng hai bên justify căn lề chữ Ctrl + J Định dạng chữ và đoạn",
     "summary": "Khi muốn các đoạn văn căn thẳng theo cả lề trái và lề phải.",
-    "url": "index.html?q=C%C4%83n%20%C4%91%E1%BB%81u%20hai%20l%E1%BB%81"
+    "url": "tin-hoc.html?q=C%C4%83n%20%C4%91%E1%BB%81u%20hai%20l%E1%BB%81"
   },
   {
     "id": "word-doi-font-chu-va-co-chu",
@@ -123,7 +123,7 @@
     "title": "Đổi font chữ và cỡ chữ",
     "keywords": "kiểu chữ phông chữ cỡ chữ times new roman font size  Định dạng chữ và đoạn",
     "summary": "Khi cần thống nhất kiểu chữ trong văn bản.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20font%20ch%E1%BB%AF%20v%C3%A0%20c%E1%BB%A1%20ch%E1%BB%AF"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20font%20ch%E1%BB%AF%20v%C3%A0%20c%E1%BB%A1%20ch%E1%BB%AF"
   },
   {
     "id": "word-can-chu-sang-trai-giua-hoac-phai",
@@ -132,7 +132,7 @@
     "title": "Căn chữ sang trái, giữa hoặc phải",
     "keywords": "căn giữa tiêu đề căn trái căn phải align chữ Ctrl + L / Ctrl + E / Ctrl + R Định dạng chữ và đoạn",
     "summary": "Khi cần căn vị trí chữ trong đoạn.",
-    "url": "index.html?q=C%C4%83n%20ch%E1%BB%AF%20sang%20tr%C3%A1i%2C%20gi%E1%BB%AFa%20ho%E1%BA%B7c%20ph%E1%BA%A3i"
+    "url": "tin-hoc.html?q=C%C4%83n%20ch%E1%BB%AF%20sang%20tr%C3%A1i%2C%20gi%E1%BB%AFa%20ho%E1%BA%B7c%20ph%E1%BA%A3i"
   },
   {
     "id": "word-gian-dong-va-khoang-cach-giua-cac-doan",
@@ -141,7 +141,7 @@
     "title": "Giãn dòng và khoảng cách giữa các đoạn",
     "keywords": "giãn dòng dãn dòng 1.5 khoảng cách dòng đoạn line spacing chữ sít nhau  Định dạng chữ và đoạn",
     "summary": "Khi chữ quá sít hoặc các đoạn cách nhau quá xa.",
-    "url": "index.html?q=Gi%C3%A3n%20d%C3%B2ng%20v%C3%A0%20kho%E1%BA%A3ng%20c%C3%A1ch%20gi%E1%BB%AFa%20c%C3%A1c%20%C4%91o%E1%BA%A1n"
+    "url": "tin-hoc.html?q=Gi%C3%A3n%20d%C3%B2ng%20v%C3%A0%20kho%E1%BA%A3ng%20c%C3%A1ch%20gi%E1%BB%AFa%20c%C3%A1c%20%C4%91o%E1%BA%A1n"
   },
   {
     "id": "word-thut-dau-dong-van-ban",
@@ -150,7 +150,7 @@
     "title": "Thụt đầu dòng văn bản",
     "keywords": "lùi đầu dòng thụt lề paragraph first line indent  Định dạng chữ và đoạn",
     "summary": "Khi muốn dòng đầu đoạn lùi vào một khoảng cố định.",
-    "url": "index.html?q=Th%E1%BB%A5t%20%C4%91%E1%BA%A7u%20d%C3%B2ng%20v%C4%83n%20b%E1%BA%A3n"
+    "url": "tin-hoc.html?q=Th%E1%BB%A5t%20%C4%91%E1%BA%A7u%20d%C3%B2ng%20v%C4%83n%20b%E1%BA%A3n"
   },
   {
     "id": "word-tao-danh-sach-co-dau-dau-dong-hoac-so-thu-tu",
@@ -159,7 +159,7 @@
     "title": "Tạo danh sách có dấu đầu dòng hoặc số thứ tự",
     "keywords": "đánh số thứ tự danh sách gạch đầu dòng bullet numbering liệt kê  Định dạng chữ và đoạn",
     "summary": "Khi muốn liệt kê công việc, vật tư hoặc các ý rõ ràng.",
-    "url": "index.html?q=T%E1%BA%A1o%20danh%20s%C3%A1ch%20c%C3%B3%20d%E1%BA%A5u%20%C4%91%E1%BA%A7u%20d%C3%B2ng%20ho%E1%BA%B7c%20s%E1%BB%91%20th%E1%BB%A9%20t%E1%BB%B1"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20danh%20s%C3%A1ch%20c%C3%B3%20d%E1%BA%A5u%20%C4%91%E1%BA%A7u%20d%C3%B2ng%20ho%E1%BA%B7c%20s%E1%BB%91%20th%E1%BB%A9%20t%E1%BB%B1"
   },
   {
     "id": "word-doi-chu-thuong-thanh-chu-hoa",
@@ -168,7 +168,7 @@
     "title": "Đổi chữ thường thành chữ hoa",
     "keywords": "chữ hoa thường viết hoa viết thường change case uppercase Shift + F3 Định dạng chữ và đoạn",
     "summary": "Khi đã gõ chữ thường nhưng muốn chuyển thành chữ hoa hoặc ngược lại.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20ch%E1%BB%AF%20th%C6%B0%E1%BB%9Dng%20th%C3%A0nh%20ch%E1%BB%AF%20hoa"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20ch%E1%BB%AF%20th%C6%B0%E1%BB%9Dng%20th%C3%A0nh%20ch%E1%BB%AF%20hoa"
   },
   {
     "id": "word-xoa-dinh-dang-chu-bi-lon-xon",
@@ -177,7 +177,7 @@
     "title": "Xóa định dạng chữ bị lộn xộn",
     "keywords": "xóa định dạng reset font clear formatting chữ loạn phông  Định dạng chữ và đoạn",
     "summary": "Khi chữ có nhiều kiểu màu, font hoặc cỡ không thống nhất.",
-    "url": "index.html?q=X%C3%B3a%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20ch%E1%BB%AF%20b%E1%BB%8B%20l%E1%BB%99n%20x%E1%BB%99n"
+    "url": "tin-hoc.html?q=X%C3%B3a%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20ch%E1%BB%AF%20b%E1%BB%8B%20l%E1%BB%99n%20x%E1%BB%99n"
   },
   {
     "id": "word-ap-dung-mot-kieu-tieu-de-heading",
@@ -186,7 +186,7 @@
     "title": "Áp dụng một kiểu tiêu đề Heading",
     "keywords": "heading tạo tiêu đề cấp 1 cấp 2 styles định dạng tiêu đề  Định dạng chữ và đoạn",
     "summary": "Khi cần tiêu đề thống nhất để tạo mục lục và điều hướng.",
-    "url": "index.html?q=%C3%81p%20d%E1%BB%A5ng%20m%E1%BB%99t%20ki%E1%BB%83u%20ti%C3%AAu%20%C4%91%E1%BB%81%20Heading"
+    "url": "tin-hoc.html?q=%C3%81p%20d%E1%BB%A5ng%20m%E1%BB%99t%20ki%E1%BB%83u%20ti%C3%AAu%20%C4%91%E1%BB%81%20Heading"
   },
   {
     "id": "word-ngat-trang-moi",
@@ -195,7 +195,7 @@
     "title": "Ngắt trang mới",
     "keywords": "sang trang ngắt trang thêm trang mới page break Ctrl + Enter Trang, mục lục và in",
     "summary": "Khi muốn bắt đầu chương hoặc phần tiếp theo ở trang mới.",
-    "url": "index.html?q=Ng%E1%BA%AFt%20trang%20m%E1%BB%9Bi"
+    "url": "tin-hoc.html?q=Ng%E1%BA%AFt%20trang%20m%E1%BB%9Bi"
   },
   {
     "id": "word-danh-so-trang-bat-dau-tu-trang-3",
@@ -204,7 +204,7 @@
     "title": "Đánh số trang bắt đầu từ trang 3",
     "keywords": "đánh số trang từ trang 2 3 4 bỏ hai trang đầu trang thứ 3 bìa bắt đầu số 1 page number section break không đánh số bìa  Trang, mục lục và in",
     "summary": "Khi muốn bỏ bìa và mục lục, để trang thứ 3 mang số 1.",
-    "url": "index.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20trang%20b%E1%BA%AFt%20%C4%91%E1%BA%A7u%20t%E1%BB%AB%20trang%203"
+    "url": "tin-hoc.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20trang%20b%E1%BA%AFt%20%C4%91%E1%BA%A7u%20t%E1%BB%AB%20trang%203"
   },
   {
     "id": "word-tao-muc-luc-tu-dong",
@@ -213,7 +213,7 @@
     "title": "Tạo mục lục tự động",
     "keywords": "làm mục lục tự động tạo toc table of contents cập nhật mục lục thiếu tiêu đề  Trang, mục lục và in",
     "summary": "Khi cần mục lục có tiêu đề và số trang tự cập nhật.",
-    "url": "index.html?q=T%E1%BA%A1o%20m%E1%BB%A5c%20l%E1%BB%A5c%20t%E1%BB%B1%20%C4%91%E1%BB%99ng"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20m%E1%BB%A5c%20l%E1%BB%A5c%20t%E1%BB%B1%20%C4%91%E1%BB%99ng"
   },
   {
     "id": "word-dat-kho-giay-a4",
@@ -222,7 +222,7 @@
     "title": "Đặt khổ giấy A4",
     "keywords": "khổ giấy a4 kích thước giấy size page setup  Trang, mục lục và in",
     "summary": "Khi muốn soạn hoặc in văn bản trên giấy A4.",
-    "url": "index.html?q=%C4%90%E1%BA%B7t%20kh%E1%BB%95%20gi%E1%BA%A5y%20A4"
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20kh%E1%BB%95%20gi%E1%BA%A5y%20A4"
   },
   {
     "id": "word-can-le-giay-theo-kich-thuoc-mong-muon",
@@ -231,7 +231,7 @@
     "title": "Căn lề giấy theo kích thước mong muốn",
     "keywords": "căn lề trang giấy chỉnh lề trái phải trên dưới margins cm  Trang, mục lục và in",
     "summary": "Khi cần chỉnh lề trái, phải, trên và dưới của trang.",
-    "url": "index.html?q=C%C4%83n%20l%E1%BB%81%20gi%E1%BA%A5y%20theo%20k%C3%ADch%20th%C6%B0%E1%BB%9Bc%20mong%20mu%E1%BB%91n"
+    "url": "tin-hoc.html?q=C%C4%83n%20l%E1%BB%81%20gi%E1%BA%A5y%20theo%20k%C3%ADch%20th%C6%B0%E1%BB%9Bc%20mong%20mu%E1%BB%91n"
   },
   {
     "id": "word-xoay-tat-ca-trang-sang-ngang-hoac-doc",
@@ -240,7 +240,7 @@
     "title": "Xoay tất cả trang sang ngang hoặc dọc",
     "keywords": "xoay ngang dọc trang giấy landscape portrait  Trang, mục lục và in",
     "summary": "Khi muốn văn bản hoặc bảng rộng nằm trên giấy ngang.",
-    "url": "index.html?q=Xoay%20t%E1%BA%A5t%20c%E1%BA%A3%20trang%20sang%20ngang%20ho%E1%BA%B7c%20d%E1%BB%8Dc"
+    "url": "tin-hoc.html?q=Xoay%20t%E1%BA%A5t%20c%E1%BA%A3%20trang%20sang%20ngang%20ho%E1%BA%B7c%20d%E1%BB%8Dc"
   },
   {
     "id": "word-xoay-rieng-mot-trang-sang-ngang",
@@ -249,7 +249,7 @@
     "title": "Xoay riêng một trang sang ngang",
     "keywords": "chỉ một trang ngang xoay một trang riêng một trang landscape section break  Trang, mục lục và in",
     "summary": "Khi chỉ một bảng rộng cần nằm ngang, còn các trang khác vẫn dọc.",
-    "url": "index.html?q=Xoay%20ri%C3%AAng%20m%E1%BB%99t%20trang%20sang%20ngang"
+    "url": "tin-hoc.html?q=Xoay%20ri%C3%AAng%20m%E1%BB%99t%20trang%20sang%20ngang"
   },
   {
     "id": "word-danh-so-trang-tu-trang-dau-tien",
@@ -258,7 +258,7 @@
     "title": "Đánh số trang từ trang đầu tiên",
     "keywords": "chèn số trang đánh số trang thường page number từ trang đầu  Trang, mục lục và in",
     "summary": "Khi cần số trang liên tục cho văn bản thông thường.",
-    "url": "index.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20trang%20t%E1%BB%AB%20trang%20%C4%91%E1%BA%A7u%20ti%C3%AAn"
+    "url": "tin-hoc.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20trang%20t%E1%BB%AB%20trang%20%C4%91%E1%BA%A7u%20ti%C3%AAn"
   },
   {
     "id": "word-an-so-trang-o-trang-bia",
@@ -267,7 +267,7 @@
     "title": "Ẩn số trang ở trang bìa",
     "keywords": "ẩn số trang đầu bỏ số trang bìa không đánh số trang đầu different first page  Trang, mục lục và in",
     "summary": "Khi muốn trang đầu không hiện số, các trang sau vẫn có số.",
-    "url": "index.html?q=%E1%BA%A8n%20s%E1%BB%91%20trang%20%E1%BB%9F%20trang%20b%C3%ACa"
+    "url": "tin-hoc.html?q=%E1%BA%A8n%20s%E1%BB%91%20trang%20%E1%BB%9F%20trang%20b%C3%ACa"
   },
   {
     "id": "word-xoa-trang-trang-thua",
@@ -276,7 +276,7 @@
     "title": "Xóa trang trắng thừa",
     "keywords": "xóa bỏ trang trống trang thừa cuối word không xóa được trang trắng blank page  Trang, mục lục và in",
     "summary": "Khi có trang trắng ở giữa hoặc cuối tài liệu mà không biết vì sao.",
-    "url": "index.html?q=X%C3%B3a%20trang%20tr%E1%BA%AFng%20th%E1%BB%ABa"
+    "url": "tin-hoc.html?q=X%C3%B3a%20trang%20tr%E1%BA%AFng%20th%E1%BB%ABa"
   },
   {
     "id": "word-chen-dau-trang-va-chan-trang",
@@ -285,7 +285,7 @@
     "title": "Chèn đầu trang và chân trang",
     "keywords": "header footer tiêu đề đầu trang chân trang chữ lặp mỗi trang  Trang, mục lục và in",
     "summary": "Khi muốn tên đơn vị, tên tài liệu hoặc thông tin lặp lại trên các trang.",
-    "url": "index.html?q=Ch%C3%A8n%20%C4%91%E1%BA%A7u%20trang%20v%C3%A0%20ch%C3%A2n%20trang"
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20%C4%91%E1%BA%A7u%20trang%20v%C3%A0%20ch%C3%A2n%20trang"
   },
   {
     "id": "word-in-mot-so-trang-nhat-dinh",
@@ -294,7 +294,7 @@
     "title": "In một số trang nhất định",
     "keywords": "in riêng trang in chọn trang in từ trang tới trang print custom pages  Trang, mục lục và in",
     "summary": "Khi chỉ cần in một vài trang của tài liệu dài.",
-    "url": "index.html?q=In%20m%E1%BB%99t%20s%E1%BB%91%20trang%20nh%E1%BA%A5t%20%C4%91%E1%BB%8Bnh"
+    "url": "tin-hoc.html?q=In%20m%E1%BB%99t%20s%E1%BB%91%20trang%20nh%E1%BA%A5t%20%C4%91%E1%BB%8Bnh"
   },
   {
     "id": "word-tao-bang-trong-word",
@@ -303,7 +303,7 @@
     "title": "Tạo bảng trong Word",
     "keywords": "chèn bảng kẻ bảng tạo table hàng cột  Bảng, hình ảnh",
     "summary": "Khi muốn trình bày danh sách theo hàng và cột.",
-    "url": "index.html?q=T%E1%BA%A1o%20b%E1%BA%A3ng%20trong%20Word"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20b%E1%BA%A3ng%20trong%20Word"
   },
   {
     "id": "word-them-hoac-xoa-hang-cot-trong-bang",
@@ -312,7 +312,7 @@
     "title": "Thêm hoặc xóa hàng, cột trong bảng",
     "keywords": "chèn dòng bảng thêm hàng xóa cột delete row insert column  Bảng, hình ảnh",
     "summary": "Khi cần bổ sung hay bỏ một dòng hoặc cột thông tin.",
-    "url": "index.html?q=Th%C3%AAm%20ho%E1%BA%B7c%20x%C3%B3a%20h%C3%A0ng%2C%20c%E1%BB%99t%20trong%20b%E1%BA%A3ng"
+    "url": "tin-hoc.html?q=Th%C3%AAm%20ho%E1%BA%B7c%20x%C3%B3a%20h%C3%A0ng%2C%20c%E1%BB%99t%20trong%20b%E1%BA%A3ng"
   },
   {
     "id": "word-gop-o-va-tach-o-trong-bang",
@@ -321,7 +321,7 @@
     "title": "Gộp ô và tách ô trong bảng",
     "keywords": "gộp ô tách ô nhập ô merge split cells  Bảng, hình ảnh",
     "summary": "Khi cần tạo tiêu đề chung cho nhiều cột hoặc chia ô thành các phần nhỏ.",
-    "url": "index.html?q=G%E1%BB%99p%20%C3%B4%20v%C3%A0%20t%C3%A1ch%20%C3%B4%20trong%20b%E1%BA%A3ng"
+    "url": "tin-hoc.html?q=G%E1%BB%99p%20%C3%B4%20v%C3%A0%20t%C3%A1ch%20%C3%B4%20trong%20b%E1%BA%A3ng"
   },
   {
     "id": "word-lap-lai-hang-tieu-de-bang-o-trang-sau",
@@ -330,7 +330,7 @@
     "title": "Lặp lại hàng tiêu đề bảng ở trang sau",
     "keywords": "lặp tiêu đề bảng hàng đầu bảng qua trang repeat header rows  Bảng, hình ảnh",
     "summary": "Khi bảng dài qua nhiều trang và muốn mỗi trang có tên cột.",
-    "url": "index.html?q=L%E1%BA%B7p%20l%E1%BA%A1i%20h%C3%A0ng%20ti%C3%AAu%20%C4%91%E1%BB%81%20b%E1%BA%A3ng%20%E1%BB%9F%20trang%20sau"
+    "url": "tin-hoc.html?q=L%E1%BA%B7p%20l%E1%BA%A1i%20h%C3%A0ng%20ti%C3%AAu%20%C4%91%E1%BB%81%20b%E1%BA%A3ng%20%E1%BB%9F%20trang%20sau"
   },
   {
     "id": "word-chinh-bang-vua-chieu-rong-trang",
@@ -339,7 +339,7 @@
     "title": "Chỉnh bảng vừa chiều rộng trang",
     "keywords": "bảng tràn lề bảng rộng thu bảng vừa trang autofit window  Bảng, hình ảnh",
     "summary": "Khi bảng bị tràn khỏi lề giấy.",
-    "url": "index.html?q=Ch%E1%BB%89nh%20b%E1%BA%A3ng%20v%E1%BB%ABa%20chi%E1%BB%81u%20r%E1%BB%99ng%20trang"
+    "url": "tin-hoc.html?q=Ch%E1%BB%89nh%20b%E1%BA%A3ng%20v%E1%BB%ABa%20chi%E1%BB%81u%20r%E1%BB%99ng%20trang"
   },
   {
     "id": "word-chen-anh-vao-van-ban",
@@ -348,7 +348,7 @@
     "title": "Chèn ảnh vào văn bản",
     "keywords": "chèn ảnh hình hình ảnh insert picture thêm ảnh từ máy  Bảng, hình ảnh",
     "summary": "Khi muốn thêm ảnh minh họa hoặc ảnh tài liệu.",
-    "url": "index.html?q=Ch%C3%A8n%20%E1%BA%A3nh%20v%C3%A0o%20v%C4%83n%20b%E1%BA%A3n"
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20%E1%BA%A3nh%20v%C3%A0o%20v%C4%83n%20b%E1%BA%A3n"
   },
   {
     "id": "word-di-chuyen-anh-va-cho-chu-bao-quanh-anh",
@@ -357,7 +357,7 @@
     "title": "Di chuyển ảnh và cho chữ bao quanh ảnh",
     "keywords": "ảnh không kéo được di chuyển hình chữ chạy quanh wrap text ảnh đè chữ  Bảng, hình ảnh",
     "summary": "Khi không kéo được ảnh đến đúng chỗ hoặc ảnh làm đẩy chữ xuống.",
-    "url": "index.html?q=Di%20chuy%E1%BB%83n%20%E1%BA%A3nh%20v%C3%A0%20cho%20ch%E1%BB%AF%20bao%20quanh%20%E1%BA%A3nh"
+    "url": "tin-hoc.html?q=Di%20chuy%E1%BB%83n%20%E1%BA%A3nh%20v%C3%A0%20cho%20ch%E1%BB%AF%20bao%20quanh%20%E1%BA%A3nh"
   },
   {
     "id": "word-them-ten-bang-hoac-chu-thich-hinh-tu-dong",
@@ -366,7 +366,7 @@
     "title": "Thêm tên bảng hoặc chú thích hình tự động",
     "keywords": "caption chú thích tên bảng tên hình đánh số hình hình minh họa  Bảng, hình ảnh",
     "summary": "Khi muốn Word tự đánh số Bảng 1, Bảng 2 hoặc Hình 1, Hình 2.",
-    "url": "index.html?q=Th%C3%AAm%20t%C3%AAn%20b%E1%BA%A3ng%20ho%E1%BA%B7c%20ch%C3%BA%20th%C3%ADch%20h%C3%ACnh%20t%E1%BB%B1%20%C4%91%E1%BB%99ng"
+    "url": "tin-hoc.html?q=Th%C3%AAm%20t%C3%AAn%20b%E1%BA%A3ng%20ho%E1%BA%B7c%20ch%C3%BA%20th%C3%ADch%20h%C3%ACnh%20t%E1%BB%B1%20%C4%91%E1%BB%99ng"
   },
   {
     "id": "word-luu-tai-lieu-hoac-luu-thanh-ban-sao",
@@ -375,7 +375,7 @@
     "title": "Lưu tài liệu hoặc lưu thành bản sao",
     "keywords": "lưu word save as lưu tên khác tạo bản sao docx Ctrl + S Rà soát và lưu tệp",
     "summary": "Khi cần lưu những thay đổi hoặc tạo bản mới giữ nguyên bản gốc.",
-    "url": "index.html?q=L%C6%B0u%20t%C3%A0i%20li%E1%BB%87u%20ho%E1%BA%B7c%20l%C6%B0u%20th%C3%A0nh%20b%E1%BA%A3n%20sao"
+    "url": "tin-hoc.html?q=L%C6%B0u%20t%C3%A0i%20li%E1%BB%87u%20ho%E1%BA%B7c%20l%C6%B0u%20th%C3%A0nh%20b%E1%BA%A3n%20sao"
   },
   {
     "id": "word-xuat-tai-lieu-word-thanh-pdf",
@@ -384,7 +384,7 @@
     "title": "Xuất tài liệu Word thành PDF",
     "keywords": "chuyển word sang pdf lưu pdf xuất pdf convert  Rà soát và lưu tệp",
     "summary": "Khi muốn gửi bản có bố cục ổn định hoặc mang đi in.",
-    "url": "index.html?q=Xu%E1%BA%A5t%20t%C3%A0i%20li%E1%BB%87u%20Word%20th%C3%A0nh%20PDF"
+    "url": "tin-hoc.html?q=Xu%E1%BA%A5t%20t%C3%A0i%20li%E1%BB%87u%20Word%20th%C3%A0nh%20PDF"
   },
   {
     "id": "word-theo-doi-va-chap-nhan-chinh-sua-track-changes",
@@ -393,7 +393,7 @@
     "title": "Theo dõi và chấp nhận chỉnh sửa (Track Changes)",
     "keywords": "track changes theo dõi sửa đổi dấu đỏ gạch đỏ chấp nhận sửa review markup  Rà soát và lưu tệp",
     "summary": "Khi nhiều người góp ý và muốn biết những nội dung được thêm hoặc xóa.",
-    "url": "index.html?q=Theo%20d%C3%B5i%20v%C3%A0%20ch%E1%BA%A5p%20nh%E1%BA%ADn%20ch%E1%BB%89nh%20s%E1%BB%ADa%20%28Track%20Changes%29"
+    "url": "tin-hoc.html?q=Theo%20d%C3%B5i%20v%C3%A0%20ch%E1%BA%A5p%20nh%E1%BA%ADn%20ch%E1%BB%89nh%20s%E1%BB%ADa%20%28Track%20Changes%29"
   },
   {
     "id": "word-them-va-xu-ly-binh-luan-gop-y",
@@ -402,7 +402,7 @@
     "title": "Thêm và xử lý bình luận góp ý",
     "keywords": "comment bình luận nhận xét ghi chú góp ý xóa comment  Rà soát và lưu tệp",
     "summary": "Khi muốn để nhận xét mà không sửa trực tiếp câu chữ.",
-    "url": "index.html?q=Th%C3%AAm%20v%C3%A0%20x%E1%BB%AD%20l%C3%BD%20b%C3%ACnh%20lu%E1%BA%ADn%20g%C3%B3p%20%C3%BD"
+    "url": "tin-hoc.html?q=Th%C3%AAm%20v%C3%A0%20x%E1%BB%AD%20l%C3%BD%20b%C3%ACnh%20lu%E1%BA%ADn%20g%C3%B3p%20%C3%BD"
   },
   {
     "id": "word-tat-gach-chan-do-kiem-tra-chinh-ta",
@@ -411,7 +411,7 @@
     "title": "Tắt gạch chân đỏ kiểm tra chính tả",
     "keywords": "gạch đỏ dưới chữ tắt lỗi chính tả gạch xanh spelling proofing  Rà soát và lưu tệp",
     "summary": "Khi Word gạch đỏ nhiều từ tiếng Việt dù người soạn thấy đúng.",
-    "url": "index.html?q=T%E1%BA%AFt%20g%E1%BA%A1ch%20ch%C3%A2n%20%C4%91%E1%BB%8F%20ki%E1%BB%83m%20tra%20ch%C3%ADnh%20t%E1%BA%A3"
+    "url": "tin-hoc.html?q=T%E1%BA%AFt%20g%E1%BA%A1ch%20ch%C3%A2n%20%C4%91%E1%BB%8F%20ki%E1%BB%83m%20tra%20ch%C3%ADnh%20t%E1%BA%A3"
   },
   {
     "id": "word-khoi-phuc-tai-lieu-word-chua-luu",
@@ -420,7 +420,7 @@
     "title": "Khôi phục tài liệu Word chưa lưu",
     "keywords": "mất file quên lưu khôi phục word recover unsaved document autosave  Rà soát và lưu tệp",
     "summary": "Khi Word hoặc máy tính bị đóng đột ngột trước khi kịp lưu.",
-    "url": "index.html?q=Kh%C3%B4i%20ph%E1%BB%A5c%20t%C3%A0i%20li%E1%BB%87u%20Word%20ch%C6%B0a%20l%C6%B0u"
+    "url": "tin-hoc.html?q=Kh%C3%B4i%20ph%E1%BB%A5c%20t%C3%A0i%20li%E1%BB%87u%20Word%20ch%C6%B0a%20l%C6%B0u"
   },
   {
     "id": "word-tron-thu-de-tao-nhieu-giay-moi-tu-excel",
@@ -429,7 +429,7 @@
     "title": "Trộn thư để tạo nhiều giấy mời từ Excel",
     "keywords": "mail merge trộn thư giấy mời danh sách excel điền tên hàng loạt mẫu  Rà soát và lưu tệp",
     "summary": "Khi có danh sách tên trong Excel và cần tạo nhiều văn bản cùng mẫu.",
-    "url": "index.html?q=Tr%E1%BB%99n%20th%C6%B0%20%C4%91%E1%BB%83%20t%E1%BA%A1o%20nhi%E1%BB%81u%20gi%E1%BA%A5y%20m%E1%BB%9Di%20t%E1%BB%AB%20Excel"
+    "url": "tin-hoc.html?q=Tr%E1%BB%99n%20th%C6%B0%20%C4%91%E1%BB%83%20t%E1%BA%A1o%20nhi%E1%BB%81u%20gi%E1%BA%A5y%20m%E1%BB%9Di%20t%E1%BB%AB%20Excel"
   },
   {
     "id": "word-chen-chu-thich-cuoi-trang-footnote",
@@ -438,7 +438,7 @@
     "title": "Chèn chú thích cuối trang (Footnote)",
     "keywords": "footnote chú thích cuối trang tài liệu tham khảo ghi nguồn  Rà soát và lưu tệp",
     "summary": "Khi muốn giải thích một từ hoặc ghi nguồn ngay cuối trang.",
-    "url": "index.html?q=Ch%C3%A8n%20ch%C3%BA%20th%C3%ADch%20cu%E1%BB%91i%20trang%20%28Footnote%29"
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20ch%C3%BA%20th%C3%ADch%20cu%E1%BB%91i%20trang%20%28Footnote%29"
   },
   {
     "id": "word-so-sanh-hai-ban-word-de-tim-noi-dung-thay-doi",
@@ -447,7 +447,7 @@
     "title": "So sánh hai bản Word để tìm nội dung thay đổi",
     "keywords": "so sánh hai file word compare bản cũ bản mới tìm điểm khác  Rà soát và lưu tệp",
     "summary": "Khi có bản cũ và bản mới nhưng không biết đã sửa những chỗ nào.",
-    "url": "index.html?q=So%20s%C3%A1nh%20hai%20b%E1%BA%A3n%20Word%20%C4%91%E1%BB%83%20t%C3%ACm%20n%E1%BB%99i%20dung%20thay%20%C4%91%E1%BB%95i"
+    "url": "tin-hoc.html?q=So%20s%C3%A1nh%20hai%20b%E1%BA%A3n%20Word%20%C4%91%E1%BB%83%20t%C3%ACm%20n%E1%BB%99i%20dung%20thay%20%C4%91%E1%BB%95i"
   },
   {
     "id": "excel-dinh-dang-so-tien-te-va-phan-tram",
@@ -456,7 +456,7 @@
     "title": "Định dạng số, tiền tệ và phần trăm",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=%C4%90%E1%BB%8Bnh%20d%E1%BA%A1ng%20s%E1%BB%91%2C%20ti%E1%BB%81n%20t%E1%BB%87%20v%C3%A0%20ph%E1%BA%A7n%20tr%C4%83m"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%8Bnh%20d%E1%BA%A1ng%20s%E1%BB%91%2C%20ti%E1%BB%81n%20t%E1%BB%87%20v%C3%A0%20ph%E1%BA%A7n%20tr%C4%83m"
   },
   {
     "id": "excel-xuong-dong-trong-cung-mot-o",
@@ -465,7 +465,7 @@
     "title": "Xuống dòng trong cùng một ô",
     "keywords": " Alt + Enter ",
     "summary": "",
-    "url": "index.html?q=Xu%E1%BB%91ng%20d%C3%B2ng%20trong%20c%C3%B9ng%20m%E1%BB%99t%20%C3%B4"
+    "url": "tin-hoc.html?q=Xu%E1%BB%91ng%20d%C3%B2ng%20trong%20c%C3%B9ng%20m%E1%BB%99t%20%C3%B4"
   },
   {
     "id": "excel-gop-o-va-can-giua-noi-dung",
@@ -474,7 +474,7 @@
     "title": "Gộp ô và căn giữa nội dung",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=G%E1%BB%99p%20%C3%B4%20v%C3%A0%20c%C4%83n%20gi%E1%BB%AFa%20n%E1%BB%99i%20dung"
+    "url": "tin-hoc.html?q=G%E1%BB%99p%20%C3%B4%20v%C3%A0%20c%C4%83n%20gi%E1%BB%AFa%20n%E1%BB%99i%20dung"
   },
   {
     "id": "excel-tu-dong-dieu-chinh-do-rong-cot",
@@ -483,7 +483,7 @@
     "title": "Tự động điều chỉnh độ rộng cột",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=T%E1%BB%B1%20%C4%91%E1%BB%99ng%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20%C4%91%E1%BB%99%20r%E1%BB%99ng%20c%E1%BB%99t"
+    "url": "tin-hoc.html?q=T%E1%BB%B1%20%C4%91%E1%BB%99ng%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20%C4%91%E1%BB%99%20r%E1%BB%99ng%20c%E1%BB%99t"
   },
   {
     "id": "excel-chuyen-vung-du-lieu-thanh-table",
@@ -492,7 +492,7 @@
     "title": "Chuyển vùng dữ liệu thành Table",
     "keywords": " Ctrl + T ",
     "summary": "",
-    "url": "index.html?q=Chuy%E1%BB%83n%20v%C3%B9ng%20d%E1%BB%AF%20li%E1%BB%87u%20th%C3%A0nh%20Table"
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20v%C3%B9ng%20d%E1%BB%AF%20li%E1%BB%87u%20th%C3%A0nh%20Table"
   },
   {
     "id": "excel-co-dinh-hang-va-cot-khi-cuon",
@@ -501,7 +501,7 @@
     "title": "Cố định hàng và cột khi cuộn",
     "keywords": "khoa dong tieu de giu hang dau freeze panes  ",
     "summary": "",
-    "url": "index.html?q=C%E1%BB%91%20%C4%91%E1%BB%8Bnh%20h%C3%A0ng%20v%C3%A0%20c%E1%BB%99t%20khi%20cu%E1%BB%99n"
+    "url": "tin-hoc.html?q=C%E1%BB%91%20%C4%91%E1%BB%8Bnh%20h%C3%A0ng%20v%C3%A0%20c%E1%BB%99t%20khi%20cu%E1%BB%99n"
   },
   {
     "id": "excel-tao-danh-sach-xo-xuong",
@@ -510,7 +510,7 @@
     "title": "Tạo danh sách xổ xuống",
     "keywords": "tao dropdown chon tu danh sach  ",
     "summary": "",
-    "url": "index.html?q=T%E1%BA%A1o%20danh%20s%C3%A1ch%20x%E1%BB%95%20xu%E1%BB%91ng"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20danh%20s%C3%A1ch%20x%E1%BB%95%20xu%E1%BB%91ng"
   },
   {
     "id": "excel-xoa-cac-dong-trong-an-toan",
@@ -519,7 +519,7 @@
     "title": "Xóa các dòng trống an toàn",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=X%C3%B3a%20c%C3%A1c%20d%C3%B2ng%20tr%E1%BB%91ng%20an%20to%C3%A0n"
+    "url": "tin-hoc.html?q=X%C3%B3a%20c%C3%A1c%20d%C3%B2ng%20tr%E1%BB%91ng%20an%20to%C3%A0n"
   },
   {
     "id": "excel-tim-va-thay-the-du-lieu",
@@ -528,7 +528,7 @@
     "title": "Tìm và thay thế dữ liệu",
     "keywords": " Ctrl + H ",
     "summary": "",
-    "url": "index.html?q=T%C3%ACm%20v%C3%A0%20thay%20th%E1%BA%BF%20d%E1%BB%AF%20li%E1%BB%87u"
+    "url": "tin-hoc.html?q=T%C3%ACm%20v%C3%A0%20thay%20th%E1%BA%BF%20d%E1%BB%AF%20li%E1%BB%87u"
   },
   {
     "id": "excel-sap-xep-du-lieu-tang-dan-hoac-giam-dan",
@@ -537,7 +537,7 @@
     "title": "Sắp xếp dữ liệu tăng dần hoặc giảm dần",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=S%E1%BA%AFp%20x%E1%BA%BFp%20d%E1%BB%AF%20li%E1%BB%87u%20t%C4%83ng%20d%E1%BA%A7n%20ho%E1%BA%B7c%20gi%E1%BA%A3m%20d%E1%BA%A7n"
+    "url": "tin-hoc.html?q=S%E1%BA%AFp%20x%E1%BA%BFp%20d%E1%BB%AF%20li%E1%BB%87u%20t%C4%83ng%20d%E1%BA%A7n%20ho%E1%BA%B7c%20gi%E1%BA%A3m%20d%E1%BA%A7n"
   },
   {
     "id": "excel-tinh-tong-bang-sum",
@@ -546,7 +546,7 @@
     "title": "Tính tổng bằng SUM",
     "keywords": " =SUM(B2:B5) ",
     "summary": "",
-    "url": "index.html?q=T%C3%ADnh%20t%E1%BB%95ng%20b%E1%BA%B1ng%20SUM"
+    "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%95ng%20b%E1%BA%B1ng%20SUM"
   },
   {
     "id": "excel-tinh-trung-binh-bang-average",
@@ -555,7 +555,7 @@
     "title": "Tính trung bình bằng AVERAGE",
     "keywords": " =AVERAGE(B2:B5) ",
     "summary": "",
-    "url": "index.html?q=T%C3%ADnh%20trung%20b%C3%ACnh%20b%E1%BA%B1ng%20AVERAGE"
+    "url": "tin-hoc.html?q=T%C3%ADnh%20trung%20b%C3%ACnh%20b%E1%BA%B1ng%20AVERAGE"
   },
   {
     "id": "excel-dem-o-chua-so-bang-count",
@@ -564,7 +564,7 @@
     "title": "Đếm ô chứa số bằng COUNT",
     "keywords": " =COUNT(B2:B6) ",
     "summary": "",
-    "url": "index.html?q=%C4%90%E1%BA%BFm%20%C3%B4%20ch%E1%BB%A9a%20s%E1%BB%91%20b%E1%BA%B1ng%20COUNT"
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20%C3%B4%20ch%E1%BB%A9a%20s%E1%BB%91%20b%E1%BA%B1ng%20COUNT"
   },
   {
     "id": "excel-dem-o-khong-trong-bang-counta",
@@ -573,7 +573,7 @@
     "title": "Đếm ô không trống bằng COUNTA",
     "keywords": " =COUNTA(A2:A6) ",
     "summary": "",
-    "url": "index.html?q=%C4%90%E1%BA%BFm%20%C3%B4%20kh%C3%B4ng%20tr%E1%BB%91ng%20b%E1%BA%B1ng%20COUNTA"
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20%C3%B4%20kh%C3%B4ng%20tr%E1%BB%91ng%20b%E1%BA%B1ng%20COUNTA"
   },
   {
     "id": "excel-dem-theo-mot-dieu-kien-bang-countif",
@@ -582,7 +582,7 @@
     "title": "Đếm theo một điều kiện bằng COUNTIF",
     "keywords": " =COUNTIF(B2:B10,\"Đạt\") ",
     "summary": "",
-    "url": "index.html?q=%C4%90%E1%BA%BFm%20theo%20m%E1%BB%99t%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20COUNTIF"
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20theo%20m%E1%BB%99t%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20COUNTIF"
   },
   {
     "id": "excel-tinh-tong-theo-mot-dieu-kien-bang-sumif",
@@ -591,7 +591,7 @@
     "title": "Tính tổng theo một điều kiện bằng SUMIF",
     "keywords": " =SUMIF(A2:A6,\"Kế toán\",B2:B6) ",
     "summary": "",
-    "url": "index.html?q=T%C3%ADnh%20t%E1%BB%95ng%20theo%20m%E1%BB%99t%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20SUMIF"
+    "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%95ng%20theo%20m%E1%BB%99t%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20SUMIF"
   },
   {
     "id": "excel-kiem-tra-dieu-kien-bang-if",
@@ -600,7 +600,7 @@
     "title": "Kiểm tra điều kiện bằng IF",
     "keywords": " =IF(B2>=5,\"Đạt\",\"Không đạt\") ",
     "summary": "",
-    "url": "index.html?q=Ki%E1%BB%83m%20tra%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20IF"
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20IF"
   },
   {
     "id": "excel-ket-hop-if-voi-and",
@@ -609,7 +609,7 @@
     "title": "Kết hợp IF với AND",
     "keywords": " =IF(AND(B2>=5,C2>=80%),\"Đạt\",\"Không đạt\") ",
     "summary": "",
-    "url": "index.html?q=K%E1%BA%BFt%20h%E1%BB%A3p%20IF%20v%E1%BB%9Bi%20AND"
+    "url": "tin-hoc.html?q=K%E1%BA%BFt%20h%E1%BB%A3p%20IF%20v%E1%BB%9Bi%20AND"
   },
   {
     "id": "excel-xu-ly-loi-bang-iferror",
@@ -618,7 +618,7 @@
     "title": "Xử lý lỗi bằng IFERROR",
     "keywords": " =IFERROR(A2/B2,0) ",
     "summary": "",
-    "url": "index.html?q=X%E1%BB%AD%20l%C3%BD%20l%E1%BB%97i%20b%E1%BA%B1ng%20IFERROR"
+    "url": "tin-hoc.html?q=X%E1%BB%AD%20l%C3%BD%20l%E1%BB%97i%20b%E1%BA%B1ng%20IFERROR"
   },
   {
     "id": "excel-tra-cuu-du-lieu-bang-vlookup",
@@ -627,7 +627,7 @@
     "title": "Tra cứu dữ liệu bằng VLOOKUP",
     "keywords": " =VLOOKUP(E2,$A$2:$C$4,2,FALSE) ",
     "summary": "",
-    "url": "index.html?q=Tra%20c%E1%BB%A9u%20d%E1%BB%AF%20li%E1%BB%87u%20b%E1%BA%B1ng%20VLOOKUP"
+    "url": "tin-hoc.html?q=Tra%20c%E1%BB%A9u%20d%E1%BB%AF%20li%E1%BB%87u%20b%E1%BA%B1ng%20VLOOKUP"
   },
   {
     "id": "excel-lay-ky-tu-ben-trai-bang-left",
@@ -636,7 +636,7 @@
     "title": "Lấy ký tự bên trái bằng LEFT",
     "keywords": " =LEFT(A2,3) ",
     "summary": "",
-    "url": "index.html?q=L%E1%BA%A5y%20k%C3%BD%20t%E1%BB%B1%20b%C3%AAn%20tr%C3%A1i%20b%E1%BA%B1ng%20LEFT"
+    "url": "tin-hoc.html?q=L%E1%BA%A5y%20k%C3%BD%20t%E1%BB%B1%20b%C3%AAn%20tr%C3%A1i%20b%E1%BA%B1ng%20LEFT"
   },
   {
     "id": "excel-ghep-noi-dung-bang-dau-hoac-concatenate",
@@ -645,7 +645,7 @@
     "title": "Ghép nội dung bằng dấu & hoặc CONCATENATE",
     "keywords": " =A2&\" \"&B2 ",
     "summary": "",
-    "url": "index.html?q=Gh%C3%A9p%20n%E1%BB%99i%20dung%20b%E1%BA%B1ng%20d%E1%BA%A5u%20%26%20ho%E1%BA%B7c%20CONCATENATE"
+    "url": "tin-hoc.html?q=Gh%C3%A9p%20n%E1%BB%99i%20dung%20b%E1%BA%B1ng%20d%E1%BA%A5u%20%26%20ho%E1%BA%B7c%20CONCATENATE"
   },
   {
     "id": "excel-loc-du-lieu-theo-ten-phong-ban-hoac-dieu-kien",
@@ -654,7 +654,7 @@
     "title": "Lọc dữ liệu theo tên, phòng ban hoặc điều kiện",
     "keywords": " Ctrl + Shift + L ",
     "summary": "",
-    "url": "index.html?q=L%E1%BB%8Dc%20d%E1%BB%AF%20li%E1%BB%87u%20theo%20t%C3%AAn%2C%20ph%C3%B2ng%20ban%20ho%E1%BA%B7c%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n"
+    "url": "tin-hoc.html?q=L%E1%BB%8Dc%20d%E1%BB%AF%20li%E1%BB%87u%20theo%20t%C3%AAn%2C%20ph%C3%B2ng%20ban%20ho%E1%BA%B7c%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n"
   },
   {
     "id": "excel-loc-du-lieu-theo-nhieu-dieu-kien",
@@ -663,7 +663,7 @@
     "title": "Lọc dữ liệu theo nhiều điều kiện",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=L%E1%BB%8Dc%20d%E1%BB%AF%20li%E1%BB%87u%20theo%20nhi%E1%BB%81u%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n"
+    "url": "tin-hoc.html?q=L%E1%BB%8Dc%20d%E1%BB%AF%20li%E1%BB%87u%20theo%20nhi%E1%BB%81u%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n"
   },
   {
     "id": "excel-xoa-du-lieu-trung-lap",
@@ -672,7 +672,7 @@
     "title": "Xóa dữ liệu trùng lặp",
     "keywords": "loc trung xoa trung remove duplicates  ",
     "summary": "",
-    "url": "index.html?q=X%C3%B3a%20d%E1%BB%AF%20li%E1%BB%87u%20tr%C3%B9ng%20l%E1%BA%B7p"
+    "url": "tin-hoc.html?q=X%C3%B3a%20d%E1%BB%AF%20li%E1%BB%87u%20tr%C3%B9ng%20l%E1%BA%B7p"
   },
   {
     "id": "excel-tach-du-lieu-thanh-nhieu-cot-bang-text-to-columns",
@@ -681,7 +681,7 @@
     "title": "Tách dữ liệu thành nhiều cột bằng Text to Columns",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=T%C3%A1ch%20d%E1%BB%AF%20li%E1%BB%87u%20th%C3%A0nh%20nhi%E1%BB%81u%20c%E1%BB%99t%20b%E1%BA%B1ng%20Text%20to%20Columns"
+    "url": "tin-hoc.html?q=T%C3%A1ch%20d%E1%BB%AF%20li%E1%BB%87u%20th%C3%A0nh%20nhi%E1%BB%81u%20c%E1%BB%99t%20b%E1%BA%B1ng%20Text%20to%20Columns"
   },
   {
     "id": "excel-tach-ma-theo-dau-phan-cach",
@@ -690,7 +690,7 @@
     "title": "Tách mã theo dấu phân cách",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=T%C3%A1ch%20m%C3%A3%20theo%20d%E1%BA%A5u%20ph%C3%A2n%20c%C3%A1ch"
+    "url": "tin-hoc.html?q=T%C3%A1ch%20m%C3%A3%20theo%20d%E1%BA%A5u%20ph%C3%A2n%20c%C3%A1ch"
   },
   {
     "id": "excel-tim-cac-o-trong-trong-bang",
@@ -699,7 +699,7 @@
     "title": "Tìm các ô trống trong bảng",
     "keywords": " Ctrl + G ",
     "summary": "",
-    "url": "index.html?q=T%C3%ACm%20c%C3%A1c%20%C3%B4%20tr%E1%BB%91ng%20trong%20b%E1%BA%A3ng"
+    "url": "tin-hoc.html?q=T%C3%ACm%20c%C3%A1c%20%C3%B4%20tr%E1%BB%91ng%20trong%20b%E1%BA%A3ng"
   },
   {
     "id": "excel-chuyen-so-luu-dang-van-ban-thanh-so",
@@ -708,7 +708,7 @@
     "title": "Chuyển số lưu dạng văn bản thành số",
     "keywords": "loi khong tinh duoc cong thuc sum so dang text  ",
     "summary": "",
-    "url": "index.html?q=Chuy%E1%BB%83n%20s%E1%BB%91%20l%C6%B0u%20d%E1%BA%A1ng%20v%C4%83n%20b%E1%BA%A3n%20th%C3%A0nh%20s%E1%BB%91"
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20s%E1%BB%91%20l%C6%B0u%20d%E1%BA%A1ng%20v%C4%83n%20b%E1%BA%A3n%20th%C3%A0nh%20s%E1%BB%91"
   },
   {
     "id": "excel-sua-loi-ngay-thang-khong-duoc-excel-nhan-dang",
@@ -717,7 +717,7 @@
     "title": "Sửa lỗi ngày tháng không được Excel nhận dạng",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20ng%C3%A0y%20th%C3%A1ng%20kh%C3%B4ng%20%C4%91%C6%B0%E1%BB%A3c%20Excel%20nh%E1%BA%ADn%20d%E1%BA%A1ng"
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20ng%C3%A0y%20th%C3%A1ng%20kh%C3%B4ng%20%C4%91%C6%B0%E1%BB%A3c%20Excel%20nh%E1%BA%ADn%20d%E1%BA%A1ng"
   },
   {
     "id": "excel-tra-cuu-va-ghep-du-lieu-tu-bang-khac",
@@ -726,7 +726,7 @@
     "title": "Tra cứu và ghép dữ liệu từ bảng khác",
     "keywords": " =VLOOKUP(A2,$E$2:$F$100,2,FALSE) ",
     "summary": "",
-    "url": "index.html?q=Tra%20c%E1%BB%A9u%20v%C3%A0%20gh%C3%A9p%20d%E1%BB%AF%20li%E1%BB%87u%20t%E1%BB%AB%20b%E1%BA%A3ng%20kh%C3%A1c"
+    "url": "tin-hoc.html?q=Tra%20c%E1%BB%A9u%20v%C3%A0%20gh%C3%A9p%20d%E1%BB%AF%20li%E1%BB%87u%20t%E1%BB%AB%20b%E1%BA%A3ng%20kh%C3%A1c"
   },
   {
     "id": "excel-loc-du-lieu-theo-mau-o",
@@ -735,7 +735,7 @@
     "title": "Lọc dữ liệu theo màu ô",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=L%E1%BB%8Dc%20d%E1%BB%AF%20li%E1%BB%87u%20theo%20m%C3%A0u%20%C3%B4"
+    "url": "tin-hoc.html?q=L%E1%BB%8Dc%20d%E1%BB%AF%20li%E1%BB%87u%20theo%20m%C3%A0u%20%C3%B4"
   },
   {
     "id": "excel-thiet-lap-kho-giay-a4-va-can-le",
@@ -744,7 +744,7 @@
     "title": "Thiết lập khổ giấy A4 và căn lề",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=Thi%E1%BA%BFt%20l%E1%BA%ADp%20kh%E1%BB%95%20gi%E1%BA%A5y%20A4%20v%C3%A0%20c%C4%83n%20l%E1%BB%81"
+    "url": "tin-hoc.html?q=Thi%E1%BA%BFt%20l%E1%BA%ADp%20kh%E1%BB%95%20gi%E1%BA%A5y%20A4%20v%C3%A0%20c%C4%83n%20l%E1%BB%81"
   },
   {
     "id": "excel-in-bang-excel-vua-mot-trang-giay",
@@ -753,7 +753,7 @@
     "title": "In bảng Excel vừa một trang giấy",
     "keywords": "in excel vua mot trang a4 in het bang khong bi cat  ",
     "summary": "",
-    "url": "index.html?q=In%20b%E1%BA%A3ng%20Excel%20v%E1%BB%ABa%20m%E1%BB%99t%20trang%20gi%E1%BA%A5y"
+    "url": "tin-hoc.html?q=In%20b%E1%BA%A3ng%20Excel%20v%E1%BB%ABa%20m%E1%BB%99t%20trang%20gi%E1%BA%A5y"
   },
   {
     "id": "excel-lap-lai-hang-tieu-de-tren-moi-trang-in",
@@ -762,7 +762,7 @@
     "title": "Lặp lại hàng tiêu đề trên mỗi trang in",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=L%E1%BA%B7p%20l%E1%BA%A1i%20h%C3%A0ng%20ti%C3%AAu%20%C4%91%E1%BB%81%20tr%C3%AAn%20m%E1%BB%97i%20trang%20in"
+    "url": "tin-hoc.html?q=L%E1%BA%B7p%20l%E1%BA%A1i%20h%C3%A0ng%20ti%C3%AAu%20%C4%91%E1%BB%81%20tr%C3%AAn%20m%E1%BB%97i%20trang%20in"
   },
   {
     "id": "excel-thiet-lap-va-xoa-vung-in",
@@ -771,7 +771,7 @@
     "title": "Thiết lập và xóa vùng in",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=Thi%E1%BA%BFt%20l%E1%BA%ADp%20v%C3%A0%20x%C3%B3a%20v%C3%B9ng%20in"
+    "url": "tin-hoc.html?q=Thi%E1%BA%BFt%20l%E1%BA%ADp%20v%C3%A0%20x%C3%B3a%20v%C3%B9ng%20in"
   },
   {
     "id": "excel-xoa-khoang-trang-thua-bang-trim",
@@ -780,7 +780,7 @@
     "title": "Xóa khoảng trắng thừa bằng TRIM",
     "keywords": " =TRIM(A2) ",
     "summary": "",
-    "url": "index.html?q=X%C3%B3a%20kho%E1%BA%A3ng%20tr%E1%BA%AFng%20th%E1%BB%ABa%20b%E1%BA%B1ng%20TRIM"
+    "url": "tin-hoc.html?q=X%C3%B3a%20kho%E1%BA%A3ng%20tr%E1%BA%AFng%20th%E1%BB%ABa%20b%E1%BA%B1ng%20TRIM"
   },
   {
     "id": "excel-dinh-dang-ngay-thang-trong-excel",
@@ -789,7 +789,7 @@
     "title": "Định dạng ngày tháng trong Excel",
     "keywords": " Ctrl + 1 ",
     "summary": "",
-    "url": "index.html?q=%C4%90%E1%BB%8Bnh%20d%E1%BA%A1ng%20ng%C3%A0y%20th%C3%A1ng%20trong%20Excel"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%8Bnh%20d%E1%BA%A1ng%20ng%C3%A0y%20th%C3%A1ng%20trong%20Excel"
   },
   {
     "id": "excel-danh-so-thu-tu-tu-dong",
@@ -798,7 +798,7 @@
     "title": "Đánh số thứ tự tự động",
     "keywords": " =ROW()-1 ",
     "summary": "",
-    "url": "index.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20th%E1%BB%A9%20t%E1%BB%B1%20t%E1%BB%B1%20%C4%91%E1%BB%99ng"
+    "url": "tin-hoc.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20th%E1%BB%A9%20t%E1%BB%B1%20t%E1%BB%B1%20%C4%91%E1%BB%99ng"
   },
   {
     "id": "excel-tao-bao-cao-tong-hop-bang-pivottable",
@@ -807,7 +807,7 @@
     "title": "Tạo báo cáo tổng hợp bằng PivotTable",
     "keywords": "thong ke tong hop pivot table  ",
     "summary": "",
-    "url": "index.html?q=T%E1%BA%A1o%20b%C3%A1o%20c%C3%A1o%20t%E1%BB%95ng%20h%E1%BB%A3p%20b%E1%BA%B1ng%20PivotTable"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20b%C3%A1o%20c%C3%A1o%20t%E1%BB%95ng%20h%E1%BB%A3p%20b%E1%BA%B1ng%20PivotTable"
   },
   {
     "id": "excel-nhom-du-lieu-ngay-theo-thang-va-nam-trong-pivottable",
@@ -816,7 +816,7 @@
     "title": "Nhóm dữ liệu ngày theo tháng và năm trong PivotTable",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=Nh%C3%B3m%20d%E1%BB%AF%20li%E1%BB%87u%20ng%C3%A0y%20theo%20th%C3%A1ng%20v%C3%A0%20n%C4%83m%20trong%20PivotTable"
+    "url": "tin-hoc.html?q=Nh%C3%B3m%20d%E1%BB%AF%20li%E1%BB%87u%20ng%C3%A0y%20theo%20th%C3%A1ng%20v%C3%A0%20n%C4%83m%20trong%20PivotTable"
   },
   {
     "id": "excel-tao-bieu-do-tu-bang-du-lieu",
@@ -825,7 +825,7 @@
     "title": "Tạo biểu đồ từ bảng dữ liệu",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=T%E1%BA%A1o%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20t%E1%BB%AB%20b%E1%BA%A3ng%20d%E1%BB%AF%20li%E1%BB%87u"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20t%E1%BB%AB%20b%E1%BA%A3ng%20d%E1%BB%AF%20li%E1%BB%87u"
   },
   {
     "id": "excel-tinh-ty-le-phan-tram-va-toc-do-tang-truong",
@@ -834,7 +834,7 @@
     "title": "Tính tỷ lệ phần trăm và tốc độ tăng trưởng",
     "keywords": " =(C2-B2)/B2 ",
     "summary": "",
-    "url": "index.html?q=T%C3%ADnh%20t%E1%BB%B7%20l%E1%BB%87%20ph%E1%BA%A7n%20tr%C4%83m%20v%C3%A0%20t%E1%BB%91c%20%C4%91%E1%BB%99%20t%C4%83ng%20tr%C6%B0%E1%BB%9Fng"
+    "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%B7%20l%E1%BB%87%20ph%E1%BA%A7n%20tr%C4%83m%20v%C3%A0%20t%E1%BB%91c%20%C4%91%E1%BB%99%20t%C4%83ng%20tr%C6%B0%E1%BB%9Fng"
   },
   {
     "id": "excel-tinh-tong-theo-nhieu-dieu-kien-bang-sumifs",
@@ -843,7 +843,7 @@
     "title": "Tính tổng theo nhiều điều kiện bằng SUMIFS",
     "keywords": " =SUMIFS(D2:D100,A2:A100,\"Kế toán\",B2:B100,\">=\"&DATE(2026,1,1),B2:B100,\"<\"&DATE(2026,2,1)) ",
     "summary": "",
-    "url": "index.html?q=T%C3%ADnh%20t%E1%BB%95ng%20theo%20nhi%E1%BB%81u%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20SUMIFS"
+    "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%95ng%20theo%20nhi%E1%BB%81u%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20SUMIFS"
   },
   {
     "id": "excel-to-mau-canh-bao-bang-conditional-formatting",
@@ -852,7 +852,7 @@
     "title": "Tô màu cảnh báo bằng Conditional Formatting",
     "keywords": "  ",
     "summary": "",
-    "url": "index.html?q=T%C3%B4%20m%C3%A0u%20c%E1%BA%A3nh%20b%C3%A1o%20b%E1%BA%B1ng%20Conditional%20Formatting"
+    "url": "tin-hoc.html?q=T%C3%B4%20m%C3%A0u%20c%E1%BA%A3nh%20b%C3%A1o%20b%E1%BA%B1ng%20Conditional%20Formatting"
   },
   {
     "id": "powerpoint-tao-bai-trinh-chieu-moi",
@@ -861,7 +861,7 @@
     "title": "Tạo bài trình chiếu mới",
     "keywords": "tạo powerpoint mới tạo slide từ đầu presentation blank Ctrl + N Tạo và sắp xếp slide",
     "summary": "Khi bắt đầu một bài báo cáo hoặc bài giảng.",
-    "url": "index.html?q=T%E1%BA%A1o%20b%C3%A0i%20tr%C3%ACnh%20chi%E1%BA%BFu%20m%E1%BB%9Bi"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20b%C3%A0i%20tr%C3%ACnh%20chi%E1%BA%BFu%20m%E1%BB%9Bi"
   },
   {
     "id": "powerpoint-them-slide-moi",
@@ -870,7 +870,7 @@
     "title": "Thêm slide mới",
     "keywords": "thêm trang tạo trang mới new slide insert slide Ctrl + M Tạo và sắp xếp slide",
     "summary": "Khi cần thêm một trang cho nội dung tiếp theo.",
-    "url": "index.html?q=Th%C3%AAm%20slide%20m%E1%BB%9Bi"
+    "url": "tin-hoc.html?q=Th%C3%AAm%20slide%20m%E1%BB%9Bi"
   },
   {
     "id": "powerpoint-doi-bo-cuc-slide",
@@ -879,7 +879,7 @@
     "title": "Đổi bố cục slide",
     "keywords": "layout mẫu bố cục đổi kiểu slide chia hai cột  Tạo và sắp xếp slide",
     "summary": "Khi cần chuyển từ slide tiêu đề sang slide có hai cột, hình ảnh hoặc nội dung.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20b%E1%BB%91%20c%E1%BB%A5c%20slide"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20b%E1%BB%91%20c%E1%BB%A5c%20slide"
   },
   {
     "id": "powerpoint-nhan-doi-slide",
@@ -888,7 +888,7 @@
     "title": "Nhân đôi slide",
     "keywords": "sao chép cả trang copy duplicate slide nhân bản slide Ctrl + D Tạo và sắp xếp slide",
     "summary": "Khi muốn dùng lại một slide có bố cục đẹp.",
-    "url": "index.html?q=Nh%C3%A2n%20%C4%91%C3%B4i%20slide"
+    "url": "tin-hoc.html?q=Nh%C3%A2n%20%C4%91%C3%B4i%20slide"
   },
   {
     "id": "powerpoint-di-chuyen-va-sap-xep-thu-tu-slide",
@@ -897,7 +897,7 @@
     "title": "Di chuyển và sắp xếp thứ tự slide",
     "keywords": "đổi thứ tự trang chuyển vị trí slide kéo thả slide sorter  Tạo và sắp xếp slide",
     "summary": "Khi muốn đưa một trang lên trước hoặc xuống sau.",
-    "url": "index.html?q=Di%20chuy%E1%BB%83n%20v%C3%A0%20s%E1%BA%AFp%20x%E1%BA%BFp%20th%E1%BB%A9%20t%E1%BB%B1%20slide"
+    "url": "tin-hoc.html?q=Di%20chuy%E1%BB%83n%20v%C3%A0%20s%E1%BA%AFp%20x%E1%BA%BFp%20th%E1%BB%A9%20t%E1%BB%B1%20slide"
   },
   {
     "id": "powerpoint-xoa-hoac-an-slide-khong-can-trinh-chieu",
@@ -906,7 +906,7 @@
     "title": "Xóa hoặc ẩn slide không cần trình chiếu",
     "keywords": "ẩn trang bỏ trang xóa trang hide slide delete slide  Tạo và sắp xếp slide",
     "summary": "Khi có slide dự phòng hoặc muốn bỏ một slide thừa.",
-    "url": "index.html?q=X%C3%B3a%20ho%E1%BA%B7c%20%E1%BA%A9n%20slide%20kh%C3%B4ng%20c%E1%BA%A7n%20tr%C3%ACnh%20chi%E1%BA%BFu"
+    "url": "tin-hoc.html?q=X%C3%B3a%20ho%E1%BA%B7c%20%E1%BA%A9n%20slide%20kh%C3%B4ng%20c%E1%BA%A7n%20tr%C3%ACnh%20chi%E1%BA%BFu"
   },
   {
     "id": "powerpoint-chen-slide-tu-mot-tep-powerpoint-khac",
@@ -915,7 +915,7 @@
     "title": "Chèn slide từ một tệp PowerPoint khác",
     "keywords": "ghép hai file ppt chèn slide từ file khác reuse slides copy slide giữ định dạng  Tạo và sắp xếp slide",
     "summary": "Khi cần lấy vài trang từ bài trình chiếu cũ.",
-    "url": "index.html?q=Ch%C3%A8n%20slide%20t%E1%BB%AB%20m%E1%BB%99t%20t%E1%BB%87p%20PowerPoint%20kh%C3%A1c"
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20slide%20t%E1%BB%AB%20m%E1%BB%99t%20t%E1%BB%87p%20PowerPoint%20kh%C3%A1c"
   },
   {
     "id": "powerpoint-doi-ty-le-man-hinh-16-9-hoac-4-3",
@@ -924,7 +924,7 @@
     "title": "Đổi tỷ lệ màn hình 16:9 hoặc 4:3",
     "keywords": "khổ slide tỷ lệ 16 9 4 3 màn hình rộng slide size  Tạo và sắp xếp slide",
     "summary": "Khi slide bị sai tỷ lệ trên màn hình chiếu.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20t%E1%BB%B7%20l%E1%BB%87%20m%C3%A0n%20h%C3%ACnh%2016%3A9%20ho%E1%BA%B7c%204%3A3"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20t%E1%BB%B7%20l%E1%BB%87%20m%C3%A0n%20h%C3%ACnh%2016%3A9%20ho%E1%BA%B7c%204%3A3"
   },
   {
     "id": "powerpoint-chen-hop-van-ban-de-go-chu-o-vi-tri-bat-ky",
@@ -933,7 +933,7 @@
     "title": "Chèn hộp văn bản để gõ chữ ở vị trí bất kỳ",
     "keywords": "thêm chữ gõ chữ chèn text box hộp văn bản  Trình bày và định dạng",
     "summary": "Khi cần thêm chú thích hoặc một đoạn chữ ở ngoài khung có sẵn.",
-    "url": "index.html?q=Ch%C3%A8n%20h%E1%BB%99p%20v%C4%83n%20b%E1%BA%A3n%20%C4%91%E1%BB%83%20g%C3%B5%20ch%E1%BB%AF%20%E1%BB%9F%20v%E1%BB%8B%20tr%C3%AD%20b%E1%BA%A5t%20k%E1%BB%B3"
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20h%E1%BB%99p%20v%C4%83n%20b%E1%BA%A3n%20%C4%91%E1%BB%83%20g%C3%B5%20ch%E1%BB%AF%20%E1%BB%9F%20v%E1%BB%8B%20tr%C3%AD%20b%E1%BA%A5t%20k%E1%BB%B3"
   },
   {
     "id": "powerpoint-doi-font-mau-va-co-chu",
@@ -942,7 +942,7 @@
     "title": "Đổi font, màu và cỡ chữ",
     "keywords": "đổi phông font size màu chữ chữ nhỏ khó đọc  Trình bày và định dạng",
     "summary": "Khi chữ không đồng nhất hoặc khó đọc.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20font%2C%20m%C3%A0u%20v%C3%A0%20c%E1%BB%A1%20ch%E1%BB%AF"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20font%2C%20m%C3%A0u%20v%C3%A0%20c%E1%BB%A1%20ch%E1%BB%AF"
   },
   {
     "id": "powerpoint-thay-mot-font-chu-tren-toan-bai",
@@ -951,7 +951,7 @@
     "title": "Thay một font chữ trên toàn bài",
     "keywords": "thay font tất cả slide replace fonts đổi phông hàng loạt  Trình bày và định dạng",
     "summary": "Khi cần thống nhất font chữ hoặc thay font không có trên máy khác.",
-    "url": "index.html?q=Thay%20m%E1%BB%99t%20font%20ch%E1%BB%AF%20tr%C3%AAn%20to%C3%A0n%20b%C3%A0i"
+    "url": "tin-hoc.html?q=Thay%20m%E1%BB%99t%20font%20ch%E1%BB%AF%20tr%C3%AAn%20to%C3%A0n%20b%C3%A0i"
   },
   {
     "id": "powerpoint-doi-mau-thiet-ke-va-mau-chu-de",
@@ -960,7 +960,7 @@
     "title": "Đổi mẫu thiết kế và màu chủ đề",
     "keywords": "theme chủ đề mẫu nền template đổi màu thiết kế  Trình bày và định dạng",
     "summary": "Khi muốn toàn bài có kiểu trình bày đồng nhất.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20m%E1%BA%ABu%20thi%E1%BA%BFt%20k%E1%BA%BF%20v%C3%A0%20m%C3%A0u%20ch%E1%BB%A7%20%C4%91%E1%BB%81"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20m%E1%BA%ABu%20thi%E1%BA%BFt%20k%E1%BA%BF%20v%C3%A0%20m%C3%A0u%20ch%E1%BB%A7%20%C4%91%E1%BB%81"
   },
   {
     "id": "powerpoint-doi-nen-cua-mot-slide-hoac-toan-bo-slide",
@@ -969,7 +969,7 @@
     "title": "Đổi nền của một slide hoặc toàn bộ slide",
     "keywords": "đổi màu nền ảnh nền background format background  Trình bày và định dạng",
     "summary": "Khi cần thay nền màu hoặc nền ảnh.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20n%E1%BB%81n%20c%E1%BB%A7a%20m%E1%BB%99t%20slide%20ho%E1%BA%B7c%20to%C3%A0n%20b%E1%BB%99%20slide"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20n%E1%BB%81n%20c%E1%BB%A7a%20m%E1%BB%99t%20slide%20ho%E1%BA%B7c%20to%C3%A0n%20b%E1%BB%99%20slide"
   },
   {
     "id": "powerpoint-dung-slide-master-de-thong-nhat-logo-font-va-bo-cuc",
@@ -978,7 +978,7 @@
     "title": "Dùng Slide Master để thống nhất logo, font và bố cục",
     "keywords": "slide master logo toàn bộ trang tất cả slide mẫu chung font chung  Trình bày và định dạng",
     "summary": "Khi muốn đặt logo hoặc sửa kiểu trình bày cho nhiều slide cùng lúc.",
-    "url": "index.html?q=D%C3%B9ng%20Slide%20Master%20%C4%91%E1%BB%83%20th%E1%BB%91ng%20nh%E1%BA%A5t%20logo%2C%20font%20v%C3%A0%20b%E1%BB%91%20c%E1%BB%A5c"
+    "url": "tin-hoc.html?q=D%C3%B9ng%20Slide%20Master%20%C4%91%E1%BB%83%20th%E1%BB%91ng%20nh%E1%BA%A5t%20logo%2C%20font%20v%C3%A0%20b%E1%BB%91%20c%E1%BB%A5c"
   },
   {
     "id": "powerpoint-danh-so-trang-chieu-tu-dong",
@@ -987,7 +987,7 @@
     "title": "Đánh số trang chiếu tự động",
     "keywords": "đánh số trang powerpoint đánh số slide số trang powerpoint header footer slide number  Trình bày và định dạng",
     "summary": "Khi muốn hiện số slide để dễ theo dõi khi báo cáo.",
-    "url": "index.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20trang%20chi%E1%BA%BFu%20t%E1%BB%B1%20%C4%91%E1%BB%99ng"
+    "url": "tin-hoc.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20trang%20chi%E1%BA%BFu%20t%E1%BB%B1%20%C4%91%E1%BB%99ng"
   },
   {
     "id": "powerpoint-can-thang-hang-va-chia-deu-khoang-cach-cac-doi-tuong",
@@ -996,7 +996,7 @@
     "title": "Căn thẳng hàng và chia đều khoảng cách các đối tượng",
     "keywords": "căn hình thẳng hàng chia đều khoảng cách align distribute căn giữa  Trình bày và định dạng",
     "summary": "Khi nhiều hình hoặc hộp chữ bị lệch, khoảng cách không bằng nhau.",
-    "url": "index.html?q=C%C4%83n%20th%E1%BA%B3ng%20h%C3%A0ng%20v%C3%A0%20chia%20%C4%91%E1%BB%81u%20kho%E1%BA%A3ng%20c%C3%A1ch%20c%C3%A1c%20%C4%91%E1%BB%91i%20t%C6%B0%E1%BB%A3ng"
+    "url": "tin-hoc.html?q=C%C4%83n%20th%E1%BA%B3ng%20h%C3%A0ng%20v%C3%A0%20chia%20%C4%91%E1%BB%81u%20kho%E1%BA%A3ng%20c%C3%A1ch%20c%C3%A1c%20%C4%91%E1%BB%91i%20t%C6%B0%E1%BB%A3ng"
   },
   {
     "id": "powerpoint-nhom-va-bo-nhom-nhieu-hinh-hoac-hop-chu",
@@ -1005,7 +1005,7 @@
     "title": "Nhóm và bỏ nhóm nhiều hình hoặc hộp chữ",
     "keywords": "group ungroup gộp nhóm nhiều hình hộp chữ Ctrl + G / Ctrl + Shift + G Trình bày và định dạng",
     "summary": "Khi muốn di chuyển nhiều đối tượng cùng nhau.",
-    "url": "index.html?q=Nh%C3%B3m%20v%C3%A0%20b%E1%BB%8F%20nh%C3%B3m%20nhi%E1%BB%81u%20h%C3%ACnh%20ho%E1%BA%B7c%20h%E1%BB%99p%20ch%E1%BB%AF"
+    "url": "tin-hoc.html?q=Nh%C3%B3m%20v%C3%A0%20b%E1%BB%8F%20nh%C3%B3m%20nhi%E1%BB%81u%20h%C3%ACnh%20ho%E1%BA%B7c%20h%E1%BB%99p%20ch%E1%BB%AF"
   },
   {
     "id": "powerpoint-nhan-doi-doi-tuong",
@@ -1014,7 +1014,7 @@
     "title": "Nhân đôi đối tượng",
     "keywords": "nhân bản hình sao chép đối tượng duplicate object ctrl d Ctrl + D Trình bày và định dạng",
     "summary": "Khi cần tạo một hình hoặc hộp chữ giống đối tượng có sẵn.",
-    "url": "index.html?q=Nh%C3%A2n%20%C4%91%C3%B4i%20%C4%91%E1%BB%91i%20t%C6%B0%E1%BB%A3ng"
+    "url": "tin-hoc.html?q=Nh%C3%A2n%20%C4%91%C3%B4i%20%C4%91%E1%BB%91i%20t%C6%B0%E1%BB%A3ng"
   },
   {
     "id": "powerpoint-chen-anh-tu-may-tinh",
@@ -1023,7 +1023,7 @@
     "title": "Chèn ảnh từ máy tính",
     "keywords": "chèn ảnh hình minh họa insert picture thêm hình  Hình ảnh, bảng và video",
     "summary": "Khi cần thêm ảnh minh họa cho bài thuyết trình.",
-    "url": "index.html?q=Ch%C3%A8n%20%E1%BA%A3nh%20t%E1%BB%AB%20m%C3%A1y%20t%C3%ADnh"
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20%E1%BA%A3nh%20t%E1%BB%AB%20m%C3%A1y%20t%C3%ADnh"
   },
   {
     "id": "powerpoint-cat-anh-va-doi-kich-thuoc-ma-khong-lam-meo",
@@ -1032,7 +1032,7 @@
     "title": "Cắt ảnh và đổi kích thước mà không làm méo",
     "keywords": "crop cắt hình chỉnh kích thước ảnh không méo  Hình ảnh, bảng và video",
     "summary": "Khi ảnh thừa phần viền hoặc không vừa khung.",
-    "url": "index.html?q=C%E1%BA%AFt%20%E1%BA%A3nh%20v%C3%A0%20%C4%91%E1%BB%95i%20k%C3%ADch%20th%C6%B0%E1%BB%9Bc%20m%C3%A0%20kh%C3%B4ng%20l%C3%A0m%20m%C3%A9o"
+    "url": "tin-hoc.html?q=C%E1%BA%AFt%20%E1%BA%A3nh%20v%C3%A0%20%C4%91%E1%BB%95i%20k%C3%ADch%20th%C6%B0%E1%BB%9Bc%20m%C3%A0%20kh%C3%B4ng%20l%C3%A0m%20m%C3%A9o"
   },
   {
     "id": "powerpoint-xoa-nen-anh",
@@ -1041,7 +1041,7 @@
     "title": "Xóa nền ảnh",
     "keywords": "tách nền xóa phông remove background ảnh nền trong suốt  Hình ảnh, bảng và video",
     "summary": "Khi muốn giữ phần chủ thể của ảnh để đặt trên nền slide.",
-    "url": "index.html?q=X%C3%B3a%20n%E1%BB%81n%20%E1%BA%A3nh"
+    "url": "tin-hoc.html?q=X%C3%B3a%20n%E1%BB%81n%20%E1%BA%A3nh"
   },
   {
     "id": "powerpoint-dua-hinh-len-truoc-hoac-xuong-sau-doi-tuong-khac",
@@ -1050,7 +1050,7 @@
     "title": "Đưa hình lên trước hoặc xuống sau đối tượng khác",
     "keywords": "ảnh che chữ đưa lên trước ra sau bring to front send to back selection pane  Hình ảnh, bảng và video",
     "summary": "Khi chữ bị ảnh che hoặc một đối tượng nằm khuất sau hình khác.",
-    "url": "index.html?q=%C4%90%C6%B0a%20h%C3%ACnh%20l%C3%AAn%20tr%C6%B0%E1%BB%9Bc%20ho%E1%BA%B7c%20xu%E1%BB%91ng%20sau%20%C4%91%E1%BB%91i%20t%C6%B0%E1%BB%A3ng%20kh%C3%A1c"
+    "url": "tin-hoc.html?q=%C4%90%C6%B0a%20h%C3%ACnh%20l%C3%AAn%20tr%C6%B0%E1%BB%9Bc%20ho%E1%BA%B7c%20xu%E1%BB%91ng%20sau%20%C4%91%E1%BB%91i%20t%C6%B0%E1%BB%A3ng%20kh%C3%A1c"
   },
   {
     "id": "powerpoint-tao-bang-so-lieu-tren-slide",
@@ -1059,7 +1059,7 @@
     "title": "Tạo bảng số liệu trên slide",
     "keywords": "bảng powerpoint chèn bảng số liệu insert table  Hình ảnh, bảng và video",
     "summary": "Khi cần trình bày một số hàng và cột dữ liệu.",
-    "url": "index.html?q=T%E1%BA%A1o%20b%E1%BA%A3ng%20s%E1%BB%91%20li%E1%BB%87u%20tr%C3%AAn%20slide"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20b%E1%BA%A3ng%20s%E1%BB%91%20li%E1%BB%87u%20tr%C3%AAn%20slide"
   },
   {
     "id": "powerpoint-tao-bieu-do-cot-duong-hoac-tron",
@@ -1068,7 +1068,7 @@
     "title": "Tạo biểu đồ cột, đường hoặc tròn",
     "keywords": "vẽ biểu đồ chart cột đường tròn graph số liệu  Hình ảnh, bảng và video",
     "summary": "Khi cần trực quan hóa số liệu để người xem dễ so sánh.",
-    "url": "index.html?q=T%E1%BA%A1o%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20c%E1%BB%99t%2C%20%C4%91%C6%B0%E1%BB%9Dng%20ho%E1%BA%B7c%20tr%C3%B2n"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20c%E1%BB%99t%2C%20%C4%91%C6%B0%E1%BB%9Dng%20ho%E1%BA%B7c%20tr%C3%B2n"
   },
   {
     "id": "powerpoint-chen-bieu-do-tu-excel-vao-powerpoint",
@@ -1077,7 +1077,7 @@
     "title": "Chèn biểu đồ từ Excel vào PowerPoint",
     "keywords": "chép biểu đồ excel sang powerpoint liên kết chart embed workbook paste  Hình ảnh, bảng và video",
     "summary": "Khi đã có biểu đồ trong Excel và muốn đưa vào báo cáo.",
-    "url": "index.html?q=Ch%C3%A8n%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20t%E1%BB%AB%20Excel%20v%C3%A0o%20PowerPoint"
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20t%E1%BB%AB%20Excel%20v%C3%A0o%20PowerPoint"
   },
   {
     "id": "powerpoint-chen-video-va-dat-che-do-phat",
@@ -1086,7 +1086,7 @@
     "title": "Chèn video và đặt chế độ phát",
     "keywords": "chèn phim video không chạy tự phát insert video playback mp4  Hình ảnh, bảng và video",
     "summary": "Khi muốn phát một video minh họa ngay trong bài thuyết trình.",
-    "url": "index.html?q=Ch%C3%A8n%20video%20v%C3%A0%20%C4%91%E1%BA%B7t%20ch%E1%BA%BF%20%C4%91%E1%BB%99%20ph%C3%A1t"
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20video%20v%C3%A0%20%C4%91%E1%BA%B7t%20ch%E1%BA%BF%20%C4%91%E1%BB%99%20ph%C3%A1t"
   },
   {
     "id": "powerpoint-tao-so-do-quy-trinh-bang-smartart",
@@ -1095,7 +1095,7 @@
     "title": "Tạo sơ đồ quy trình bằng SmartArt",
     "keywords": "smartart sơ đồ quy trình lưu đồ process hierarchy  Hình ảnh, bảng và video",
     "summary": "Khi cần thể hiện các bước hoặc mối quan hệ đơn giản.",
-    "url": "index.html?q=T%E1%BA%A1o%20s%C6%A1%20%C4%91%E1%BB%93%20quy%20tr%C3%ACnh%20b%E1%BA%B1ng%20SmartArt"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20s%C6%A1%20%C4%91%E1%BB%93%20quy%20tr%C3%ACnh%20b%E1%BA%B1ng%20SmartArt"
   },
   {
     "id": "powerpoint-tao-hieu-ung-chuyen-giua-cac-slide",
@@ -1104,7 +1104,7 @@
     "title": "Tạo hiệu ứng chuyển giữa các slide",
     "keywords": "transition chuyển trang chuyển cảnh hiệu ứng slide fade  Hiệu ứng và trình chiếu",
     "summary": "Khi muốn chuyển trang nhẹ nhàng hoặc có hiệu ứng.",
-    "url": "index.html?q=T%E1%BA%A1o%20hi%E1%BB%87u%20%E1%BB%A9ng%20chuy%E1%BB%83n%20gi%E1%BB%AFa%20c%C3%A1c%20slide"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20hi%E1%BB%87u%20%E1%BB%A9ng%20chuy%E1%BB%83n%20gi%E1%BB%AFa%20c%C3%A1c%20slide"
   },
   {
     "id": "powerpoint-tao-hieu-ung-hien-chu-hoac-hinh-trong-slide",
@@ -1113,7 +1113,7 @@
     "title": "Tạo hiệu ứng hiện chữ hoặc hình trong slide",
     "keywords": "animation chữ xuất hiện lần lượt hiệu ứng hiện hình từng dòng  Hiệu ứng và trình chiếu",
     "summary": "Khi muốn từng ý hoặc từng hình xuất hiện theo thứ tự.",
-    "url": "index.html?q=T%E1%BA%A1o%20hi%E1%BB%87u%20%E1%BB%A9ng%20hi%E1%BB%87n%20ch%E1%BB%AF%20ho%E1%BA%B7c%20h%C3%ACnh%20trong%20slide"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20hi%E1%BB%87u%20%E1%BB%A9ng%20hi%E1%BB%87n%20ch%E1%BB%AF%20ho%E1%BA%B7c%20h%C3%ACnh%20trong%20slide"
   },
   {
     "id": "powerpoint-chinh-thu-tu-xuat-hien-cac-hieu-ung",
@@ -1122,7 +1122,7 @@
     "title": "Chỉnh thứ tự xuất hiện các hiệu ứng",
     "keywords": "sắp xếp animation pane thứ tự hiệu ứng chạy trước sau  Hiệu ứng và trình chiếu",
     "summary": "Khi chữ hoặc hình xuất hiện sai thứ tự.",
-    "url": "index.html?q=Ch%E1%BB%89nh%20th%E1%BB%A9%20t%E1%BB%B1%20xu%E1%BA%A5t%20hi%E1%BB%87n%20c%C3%A1c%20hi%E1%BB%87u%20%E1%BB%A9ng"
+    "url": "tin-hoc.html?q=Ch%E1%BB%89nh%20th%E1%BB%A9%20t%E1%BB%B1%20xu%E1%BA%A5t%20hi%E1%BB%87n%20c%C3%A1c%20hi%E1%BB%87u%20%E1%BB%A9ng"
   },
   {
     "id": "powerpoint-trinh-chieu-tu-dau",
@@ -1131,7 +1131,7 @@
     "title": "Trình chiếu từ đầu",
     "keywords": "chiếu từ đầu trình chiếu powerpoint slide show full screen F5 Hiệu ứng và trình chiếu",
     "summary": "Khi bắt đầu báo cáo từ slide đầu tiên.",
-    "url": "index.html?q=Tr%C3%ACnh%20chi%E1%BA%BFu%20t%E1%BB%AB%20%C4%91%E1%BA%A7u"
+    "url": "tin-hoc.html?q=Tr%C3%ACnh%20chi%E1%BA%BFu%20t%E1%BB%AB%20%C4%91%E1%BA%A7u"
   },
   {
     "id": "powerpoint-trinh-chieu-tu-trang-hien-tai",
@@ -1140,7 +1140,7 @@
     "title": "Trình chiếu từ trang hiện tại",
     "keywords": "chiếu từ slide hiện tại slide đang chọn shift f5 Shift + F5 Hiệu ứng và trình chiếu",
     "summary": "Khi chỉ muốn thử slide đang sửa hoặc báo cáo tiếp tại một vị trí.",
-    "url": "index.html?q=Tr%C3%ACnh%20chi%E1%BA%BFu%20t%E1%BB%AB%20trang%20hi%E1%BB%87n%20t%E1%BA%A1i"
+    "url": "tin-hoc.html?q=Tr%C3%ACnh%20chi%E1%BA%BFu%20t%E1%BB%AB%20trang%20hi%E1%BB%87n%20t%E1%BA%A1i"
   },
   {
     "id": "powerpoint-them-loi-thuyet-trinh-duoi-slide-notes",
@@ -1149,7 +1149,7 @@
     "title": "Thêm lời thuyết trình dưới slide (Notes)",
     "keywords": "thêm note ghi chú lời thuyết trình speaker notes lời nói dưới slide  Hiệu ứng và trình chiếu",
     "summary": "Khi cần ghi nội dung nhắc người báo cáo mà không làm chật slide.",
-    "url": "index.html?q=Th%C3%AAm%20l%E1%BB%9Di%20thuy%E1%BA%BFt%20tr%C3%ACnh%20d%C6%B0%E1%BB%9Bi%20slide%20%28Notes%29"
+    "url": "tin-hoc.html?q=Th%C3%AAm%20l%E1%BB%9Di%20thuy%E1%BA%BFt%20tr%C3%ACnh%20d%C6%B0%E1%BB%9Bi%20slide%20%28Notes%29"
   },
   {
     "id": "powerpoint-chieu-slide-cho-khan-gia-xem-loi-nhac-rieng-tren-laptop",
@@ -1158,7 +1158,7 @@
     "title": "Chiếu slide cho khán giả, xem lời nhắc riêng trên laptop",
     "keywords": "presenter view chiếu 2 màn hình laptop máy chiếu xem note khán giả không thấy  Hiệu ứng và trình chiếu",
     "summary": "Khi cần đọc Notes trong lúc thuyết trình.",
-    "url": "index.html?q=Chi%E1%BA%BFu%20slide%20cho%20kh%C3%A1n%20gi%E1%BA%A3%2C%20xem%20l%E1%BB%9Di%20nh%E1%BA%AFc%20ri%C3%AAng%20tr%C3%AAn%20laptop"
+    "url": "tin-hoc.html?q=Chi%E1%BA%BFu%20slide%20cho%20kh%C3%A1n%20gi%E1%BA%A3%2C%20xem%20l%E1%BB%9Di%20nh%E1%BA%AFc%20ri%C3%AAng%20tr%C3%AAn%20laptop"
   },
   {
     "id": "powerpoint-nhay-toi-slide-so-bat-ky-khi-dang-chieu",
@@ -1167,7 +1167,7 @@
     "title": "Nhảy tới slide số bất kỳ khi đang chiếu",
     "keywords": "nhảy trang chuyển slide số đang chiếu goto slide  Hiệu ứng và trình chiếu",
     "summary": "Khi cần quay lại trang kết quả hoặc chuyển nhanh đến slide dự phòng.",
-    "url": "index.html?q=Nh%E1%BA%A3y%20t%E1%BB%9Bi%20slide%20s%E1%BB%91%20b%E1%BA%A5t%20k%E1%BB%B3%20khi%20%C4%91ang%20chi%E1%BA%BFu"
+    "url": "tin-hoc.html?q=Nh%E1%BA%A3y%20t%E1%BB%9Bi%20slide%20s%E1%BB%91%20b%E1%BA%A5t%20k%E1%BB%B3%20khi%20%C4%91ang%20chi%E1%BA%BFu"
   },
   {
     "id": "powerpoint-khac-phuc-slide-khong-hien-tren-may-chieu",
@@ -1176,7 +1176,7 @@
     "title": "Khắc phục slide không hiện trên máy chiếu",
     "keywords": "máy chiếu không lên màn hình powerpoint không hiện lỗi trình chiếu display windows p  Hiệu ứng và trình chiếu",
     "summary": "Khi laptop có hình nhưng màn hình máy chiếu trống hoặc hiện sai nội dung.",
-    "url": "index.html?q=Kh%E1%BA%AFc%20ph%E1%BB%A5c%20slide%20kh%C3%B4ng%20hi%E1%BB%87n%20tr%C3%AAn%20m%C3%A1y%20chi%E1%BA%BFu"
+    "url": "tin-hoc.html?q=Kh%E1%BA%AFc%20ph%E1%BB%A5c%20slide%20kh%C3%B4ng%20hi%E1%BB%87n%20tr%C3%AAn%20m%C3%A1y%20chi%E1%BA%BFu"
   },
   {
     "id": "powerpoint-xuat-powerpoint-thanh-pdf",
@@ -1185,7 +1185,7 @@
     "title": "Xuất PowerPoint thành PDF",
     "keywords": "lưu powerpoint pdf chuyển pptx sang pdf save as pdf  Lưu, xuất và in",
     "summary": "Khi muốn gửi bài đọc, in hoặc mở trên máy không có PowerPoint.",
-    "url": "index.html?q=Xu%E1%BA%A5t%20PowerPoint%20th%C3%A0nh%20PDF"
+    "url": "tin-hoc.html?q=Xu%E1%BA%A5t%20PowerPoint%20th%C3%A0nh%20PDF"
   },
   {
     "id": "powerpoint-in-nhieu-slide-tren-mot-to-giay",
@@ -1194,7 +1194,7 @@
     "title": "In nhiều slide trên một tờ giấy",
     "keywords": "in 2 4 6 slide trên 1 trang giấy handouts in tài liệu  Lưu, xuất và in",
     "summary": "Khi muốn phát tài liệu thuyết trình hoặc tiết kiệm giấy.",
-    "url": "index.html?q=In%20nhi%E1%BB%81u%20slide%20tr%C3%AAn%20m%E1%BB%99t%20t%E1%BB%9D%20gi%E1%BA%A5y"
+    "url": "tin-hoc.html?q=In%20nhi%E1%BB%81u%20slide%20tr%C3%AAn%20m%E1%BB%99t%20t%E1%BB%9D%20gi%E1%BA%A5y"
   },
   {
     "id": "powerpoint-in-hoac-xuat-pdf-slide-kem-loi-thuyet-trinh",
@@ -1203,7 +1203,7 @@
     "title": "In hoặc xuất PDF slide kèm lời thuyết trình",
     "keywords": "xuất pdf kèm note lời thuyết trình in slide và ghi chú notes pages  Lưu, xuất và in",
     "summary": "Khi muốn có tài liệu để luyện nói, gồm slide và Notes.",
-    "url": "index.html?q=In%20ho%E1%BA%B7c%20xu%E1%BA%A5t%20PDF%20slide%20k%C3%A8m%20l%E1%BB%9Di%20thuy%E1%BA%BFt%20tr%C3%ACnh"
+    "url": "tin-hoc.html?q=In%20ho%E1%BA%B7c%20xu%E1%BA%A5t%20PDF%20slide%20k%C3%A8m%20l%E1%BB%9Di%20thuy%E1%BA%BFt%20tr%C3%ACnh"
   },
   {
     "id": "powerpoint-giam-dung-luong-tep-powerpoint",
@@ -1212,7 +1212,7 @@
     "title": "Giảm dung lượng tệp PowerPoint",
     "keywords": "file ppt quá nặng giảm dung lượng nén ảnh compress pictures  Lưu, xuất và in",
     "summary": "Khi bài có nhiều ảnh khiến tệp quá lớn để gửi.",
-    "url": "index.html?q=Gi%E1%BA%A3m%20dung%20l%C6%B0%E1%BB%A3ng%20t%E1%BB%87p%20PowerPoint"
+    "url": "tin-hoc.html?q=Gi%E1%BA%A3m%20dung%20l%C6%B0%E1%BB%A3ng%20t%E1%BB%87p%20PowerPoint"
   },
   {
     "id": "powerpoint-han-che-loi-font-khi-mo-powerpoint-tren-may-khac",
@@ -1221,7 +1221,7 @@
     "title": "Hạn chế lỗi font khi mở PowerPoint trên máy khác",
     "keywords": "lỗi font nhảy chữ mang máy khác embed fonts nhúng font mất chữ  Lưu, xuất và in",
     "summary": "Khi cần mang bài đi chiếu ở một máy không có đúng font đã dùng.",
-    "url": "index.html?q=H%E1%BA%A1n%20ch%E1%BA%BF%20l%E1%BB%97i%20font%20khi%20m%E1%BB%9F%20PowerPoint%20tr%C3%AAn%20m%C3%A1y%20kh%C3%A1c"
+    "url": "tin-hoc.html?q=H%E1%BA%A1n%20ch%E1%BA%BF%20l%E1%BB%97i%20font%20khi%20m%E1%BB%9F%20PowerPoint%20tr%C3%AAn%20m%C3%A1y%20kh%C3%A1c"
   },
   {
     "id": "powerpoint-luu-powerpoint-thanh-video-mp4",
@@ -1230,7 +1230,7 @@
     "title": "Lưu PowerPoint thành video MP4",
     "keywords": "xuất powerpoint thành video chuyển powerpoint thành video mp4 create video  Lưu, xuất và in",
     "summary": "Khi muốn người khác xem bài dưới dạng video, không cần mở PowerPoint.",
-    "url": "index.html?q=L%C6%B0u%20PowerPoint%20th%C3%A0nh%20video%20MP4"
+    "url": "tin-hoc.html?q=L%C6%B0u%20PowerPoint%20th%C3%A0nh%20video%20MP4"
   },
   {
     "id": "powerpoint-ghi-am-loi-thuyet-trinh-cung-slide",
@@ -1239,7 +1239,7 @@
     "title": "Ghi âm lời thuyết trình cùng slide",
     "keywords": "ghi âm lời nói thu âm bài giảng record slide show narration  Lưu, xuất và in",
     "summary": "Khi muốn tạo bài giảng tự chạy có lời nói.",
-    "url": "index.html?q=Ghi%20%C3%A2m%20l%E1%BB%9Di%20thuy%E1%BA%BFt%20tr%C3%ACnh%20c%C3%B9ng%20slide"
+    "url": "tin-hoc.html?q=Ghi%20%C3%A2m%20l%E1%BB%9Di%20thuy%E1%BA%BFt%20tr%C3%ACnh%20c%C3%B9ng%20slide"
   },
   {
     "id": "windows-mo-file-explorer",
@@ -1248,7 +1248,7 @@
     "title": "Mở File Explorer",
     "keywords": "mở thư mục ổ c ổ d my computer this pc file explorer quản lý file Windows + E Tệp và thư mục",
     "summary": "Khi muốn tìm tài liệu, thư mục hoặc USB trên máy tính.",
-    "url": "index.html?q=M%E1%BB%9F%20File%20Explorer"
+    "url": "tin-hoc.html?q=M%E1%BB%9F%20File%20Explorer"
   },
   {
     "id": "windows-tao-thu-muc-moi",
@@ -1257,7 +1257,7 @@
     "title": "Tạo thư mục mới",
     "keywords": "tạo folder thư mục mới new folder Ctrl + Shift + N Tệp và thư mục",
     "summary": "Khi muốn gom tài liệu cùng chủ đề vào một nơi.",
-    "url": "index.html?q=T%E1%BA%A1o%20th%C6%B0%20m%E1%BB%A5c%20m%E1%BB%9Bi"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20th%C6%B0%20m%E1%BB%A5c%20m%E1%BB%9Bi"
   },
   {
     "id": "windows-doi-ten-tep-hoac-thu-muc",
@@ -1266,7 +1266,7 @@
     "title": "Đổi tên tệp hoặc thư mục",
     "keywords": "renaming rename đổi tên file đổi tên tệp xóa số 1 trùng tên index html F2 Tệp và thư mục",
     "summary": "Khi muốn đặt lại tên file cho đúng và dễ tìm.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20t%C3%AAn%20t%E1%BB%87p%20ho%E1%BA%B7c%20th%C6%B0%20m%E1%BB%A5c"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20t%C3%AAn%20t%E1%BB%87p%20ho%E1%BA%B7c%20th%C6%B0%20m%E1%BB%A5c"
   },
   {
     "id": "windows-hien-duoi-tep-nhu-docx-xlsx-html",
@@ -1275,7 +1275,7 @@
     "title": "Hiện đuôi tệp như .docx, .xlsx, .html",
     "keywords": "đuôi tệp hiện đuôi file phần mở rộng file name extensions index html txt  Tệp và thư mục",
     "summary": "Khi không thấy phần mở rộng tên file hoặc sợ đổi nhầm đuôi.",
-    "url": "index.html?q=Hi%E1%BB%87n%20%C4%91u%C3%B4i%20t%E1%BB%87p%20nh%C6%B0%20.docx%2C%20.xlsx%2C%20.html"
+    "url": "tin-hoc.html?q=Hi%E1%BB%87n%20%C4%91u%C3%B4i%20t%E1%BB%87p%20nh%C6%B0%20.docx%2C%20.xlsx%2C%20.html"
   },
   {
     "id": "windows-sao-chep-hoac-di-chuyen-tep-sang-thu-muc-khac",
@@ -1284,7 +1284,7 @@
     "title": "Sao chép hoặc di chuyển tệp sang thư mục khác",
     "keywords": "copy file sao chép di chuyển chuyển file usb cut paste Ctrl + C / Ctrl + X / Ctrl + V Tệp và thư mục",
     "summary": "Khi muốn chuyển tài liệu sang ổ đĩa, USB hoặc thư mục mới.",
-    "url": "index.html?q=Sao%20ch%C3%A9p%20ho%E1%BA%B7c%20di%20chuy%E1%BB%83n%20t%E1%BB%87p%20sang%20th%C6%B0%20m%E1%BB%A5c%20kh%C3%A1c"
+    "url": "tin-hoc.html?q=Sao%20ch%C3%A9p%20ho%E1%BA%B7c%20di%20chuy%E1%BB%83n%20t%E1%BB%87p%20sang%20th%C6%B0%20m%E1%BB%A5c%20kh%C3%A1c"
   },
   {
     "id": "windows-chon-nhieu-tep-cung-luc",
@@ -1293,7 +1293,7 @@
     "title": "Chọn nhiều tệp cùng lúc",
     "keywords": "bôi đen nhiều file chọn tất cả nhiều tệp multiselect select all Ctrl / Shift / Ctrl + A Tệp và thư mục",
     "summary": "Khi muốn sao chép hoặc chọn nhiều tài liệu mà không thao tác từng tệp.",
-    "url": "index.html?q=Ch%E1%BB%8Dn%20nhi%E1%BB%81u%20t%E1%BB%87p%20c%C3%B9ng%20l%C3%BAc"
+    "url": "tin-hoc.html?q=Ch%E1%BB%8Dn%20nhi%E1%BB%81u%20t%E1%BB%87p%20c%C3%B9ng%20l%C3%BAc"
   },
   {
     "id": "windows-tim-tep-bi-quen-vi-tri",
@@ -1302,7 +1302,7 @@
     "title": "Tìm tệp bị quên vị trí",
     "keywords": "tìm file mất file tìm tên tệp không nhớ chỗ lưu search  Tệp và thư mục",
     "summary": "Khi nhớ tên hoặc loại tài liệu nhưng không nhớ lưu ở đâu.",
-    "url": "index.html?q=T%C3%ACm%20t%E1%BB%87p%20b%E1%BB%8B%20qu%C3%AAn%20v%E1%BB%8B%20tr%C3%AD"
+    "url": "tin-hoc.html?q=T%C3%ACm%20t%E1%BB%87p%20b%E1%BB%8B%20qu%C3%AAn%20v%E1%BB%8B%20tr%C3%AD"
   },
   {
     "id": "windows-tim-file-vua-tai-tu-trinh-duyet",
@@ -1311,7 +1311,7 @@
     "title": "Tìm file vừa tải từ trình duyệt",
     "keywords": "file vừa tải ở đâu downloads download tìm file tải về thư mục download Ctrl + J Tệp và thư mục",
     "summary": "Khi đã tải tệp bằng Chrome hoặc Edge nhưng không tìm thấy trên máy.",
-    "url": "index.html?q=T%C3%ACm%20file%20v%E1%BB%ABa%20t%E1%BA%A3i%20t%E1%BB%AB%20tr%C3%ACnh%20duy%E1%BB%87t"
+    "url": "tin-hoc.html?q=T%C3%ACm%20file%20v%E1%BB%ABa%20t%E1%BA%A3i%20t%E1%BB%AB%20tr%C3%ACnh%20duy%E1%BB%87t"
   },
   {
     "id": "windows-nen-tep-hoac-thu-muc-thanh-zip",
@@ -1320,7 +1320,7 @@
     "title": "Nén file ZIP từ tệp hoặc thư mục",
     "keywords": "nén file zip tạo file zip compress zipped thư mục nén  Tệp và thư mục",
     "summary": "Khi cần gửi nhiều tài liệu dưới dạng một tệp.",
-    "url": "index.html?q=N%C3%A9n%20file%20ZIP%20t%E1%BB%AB%20t%E1%BB%87p%20ho%E1%BA%B7c%20th%C6%B0%20m%E1%BB%A5c"
+    "url": "tin-hoc.html?q=N%C3%A9n%20file%20ZIP%20t%E1%BB%AB%20t%E1%BB%87p%20ho%E1%BA%B7c%20th%C6%B0%20m%E1%BB%A5c"
   },
   {
     "id": "windows-giai-nen-file-zip",
@@ -1329,7 +1329,7 @@
     "title": "Giải nén file ZIP",
     "keywords": "giai nen zip giải nén file extract all bung file nén mở file zip  Tệp và thư mục",
     "summary": "Khi nhận được một file .zip và cần lấy tệp bên trong ra để sử dụng.",
-    "url": "index.html?q=Gi%E1%BA%A3i%20n%C3%A9n%20file%20ZIP"
+    "url": "tin-hoc.html?q=Gi%E1%BA%A3i%20n%C3%A9n%20file%20ZIP"
   },
   {
     "id": "windows-khoi-phuc-tep-da-xoa-nham-tu-thung-rac",
@@ -1338,7 +1338,7 @@
     "title": "Khôi phục tệp đã xóa nhầm từ Thùng rác",
     "keywords": "xóa nhầm file khôi phục thùng rác recycle bin restore lấy lại file  Tệp và thư mục",
     "summary": "Khi vừa xóa tài liệu và muốn lấy lại.",
-    "url": "index.html?q=Kh%C3%B4i%20ph%E1%BB%A5c%20t%E1%BB%87p%20%C4%91%C3%A3%20x%C3%B3a%20nh%E1%BA%A7m%20t%E1%BB%AB%20Th%C3%B9ng%20r%C3%A1c"
+    "url": "tin-hoc.html?q=Kh%C3%B4i%20ph%E1%BB%A5c%20t%E1%BB%87p%20%C4%91%C3%A3%20x%C3%B3a%20nh%E1%BA%A7m%20t%E1%BB%AB%20Th%C3%B9ng%20r%C3%A1c"
   },
   {
     "id": "windows-hien-tep-va-thu-muc-bi-an",
@@ -1347,7 +1347,7 @@
     "title": "Hiện tệp và thư mục bị ẩn",
     "keywords": "hiện file ẩn thư mục ẩn hidden items usb bị ẩn file  Tệp và thư mục",
     "summary": "Khi biết tệp nằm trong thư mục nhưng không nhìn thấy.",
-    "url": "index.html?q=Hi%E1%BB%87n%20t%E1%BB%87p%20v%C3%A0%20th%C6%B0%20m%E1%BB%A5c%20b%E1%BB%8B%20%E1%BA%A9n"
+    "url": "tin-hoc.html?q=Hi%E1%BB%87n%20t%E1%BB%87p%20v%C3%A0%20th%C6%B0%20m%E1%BB%A5c%20b%E1%BB%8B%20%E1%BA%A9n"
   },
   {
     "id": "windows-khoa-may-tinh-nhanh",
@@ -1356,7 +1356,7 @@
     "title": "Khóa máy tính nhanh",
     "keywords": "khóa màn hình lock screen khóa laptop win l Windows + L Thao tác nhanh và cửa sổ",
     "summary": "Khi rời chỗ làm và muốn bảo vệ màn hình.",
-    "url": "index.html?q=Kh%C3%B3a%20m%C3%A1y%20t%C3%ADnh%20nhanh"
+    "url": "tin-hoc.html?q=Kh%C3%B3a%20m%C3%A1y%20t%C3%ADnh%20nhanh"
   },
   {
     "id": "windows-chuyen-doi-cua-so",
@@ -1365,7 +1365,7 @@
     "title": "Chuyển đổi cửa sổ",
     "keywords": "chuyển ứng dụng đổi cửa sổ alt tab switch window Alt + Tab Thao tác nhanh và cửa sổ",
     "summary": "Khi đang mở nhiều ứng dụng và muốn chuyển qua lại nhanh.",
-    "url": "index.html?q=Chuy%E1%BB%83n%20%C4%91%E1%BB%95i%20c%E1%BB%ADa%20s%E1%BB%95"
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20%C4%91%E1%BB%95i%20c%E1%BB%ADa%20s%E1%BB%95"
   },
   {
     "id": "windows-mo-settings",
@@ -1374,7 +1374,7 @@
     "title": "Mở Settings",
     "keywords": "cài đặt máy tính settings mở setting win i Windows + I Thao tác nhanh và cửa sổ",
     "summary": "Khi cần mở cài đặt máy tính nhanh.",
-    "url": "index.html?q=M%E1%BB%9F%20Settings"
+    "url": "tin-hoc.html?q=M%E1%BB%9F%20Settings"
   },
   {
     "id": "windows-thu-gon-cac-cua-so-de-ve-desktop",
@@ -1383,7 +1383,7 @@
     "title": "Thu gọn các cửa sổ để về Desktop",
     "keywords": "về màn hình chính desktop ẩn hết cửa sổ show desktop Windows + D Thao tác nhanh và cửa sổ",
     "summary": "Khi muốn nhanh chóng nhìn màn hình nền hoặc mở một tệp trên Desktop.",
-    "url": "index.html?q=Thu%20g%E1%BB%8Dn%20c%C3%A1c%20c%E1%BB%ADa%20s%E1%BB%95%20%C4%91%E1%BB%83%20v%E1%BB%81%20Desktop"
+    "url": "tin-hoc.html?q=Thu%20g%E1%BB%8Dn%20c%C3%A1c%20c%E1%BB%ADa%20s%E1%BB%95%20%C4%91%E1%BB%83%20v%E1%BB%81%20Desktop"
   },
   {
     "id": "windows-chia-doi-man-hinh-de-lam-viec-voi-hai-cua-so",
@@ -1392,7 +1392,7 @@
     "title": "Chia đôi màn hình để làm việc với hai cửa sổ",
     "keywords": "chia đôi màn hình mở 2 cửa sổ cùng lúc snap split screen Windows + ← / → Thao tác nhanh và cửa sổ",
     "summary": "Khi cần vừa đọc tài liệu vừa nhập dữ liệu.",
-    "url": "index.html?q=Chia%20%C4%91%C3%B4i%20m%C3%A0n%20h%C3%ACnh%20%C4%91%E1%BB%83%20l%C3%A0m%20vi%E1%BB%87c%20v%E1%BB%9Bi%20hai%20c%E1%BB%ADa%20s%E1%BB%95"
+    "url": "tin-hoc.html?q=Chia%20%C4%91%C3%B4i%20m%C3%A0n%20h%C3%ACnh%20%C4%91%E1%BB%83%20l%C3%A0m%20vi%E1%BB%87c%20v%E1%BB%9Bi%20hai%20c%E1%BB%ADa%20s%E1%BB%95"
   },
   {
     "id": "windows-mo-nhanh-ung-dung-bang-start",
@@ -1401,7 +1401,7 @@
     "title": "Mở nhanh ứng dụng bằng Start",
     "keywords": "tìm ứng dụng mở phần mềm start menu calculator  Thao tác nhanh và cửa sổ",
     "summary": "Khi muốn mở Calculator, Word hoặc một chương trình mà không tìm biểu tượng.",
-    "url": "index.html?q=M%E1%BB%9F%20nhanh%20%E1%BB%A9ng%20d%E1%BB%A5ng%20b%E1%BA%B1ng%20Start"
+    "url": "tin-hoc.html?q=M%E1%BB%9F%20nhanh%20%E1%BB%A9ng%20d%E1%BB%A5ng%20b%E1%BA%B1ng%20Start"
   },
   {
     "id": "windows-ghim-ung-dung-len-thanh-tac-vu",
@@ -1410,7 +1410,7 @@
     "title": "Ghim ứng dụng lên thanh tác vụ",
     "keywords": "ghim icon thanh taskbar pin to taskbar  Thao tác nhanh và cửa sổ",
     "summary": "Khi muốn mở nhanh ứng dụng hay dùng từ thanh dưới màn hình.",
-    "url": "index.html?q=Ghim%20%E1%BB%A9ng%20d%E1%BB%A5ng%20l%C3%AAn%20thanh%20t%C3%A1c%20v%E1%BB%A5"
+    "url": "tin-hoc.html?q=Ghim%20%E1%BB%A9ng%20d%E1%BB%A5ng%20l%C3%AAn%20thanh%20t%C3%A1c%20v%E1%BB%A5"
   },
   {
     "id": "windows-dong-cua-so-dang-mo",
@@ -1419,7 +1419,7 @@
     "title": "Đóng cửa sổ đang mở",
     "keywords": "thoát ứng dụng đóng chương trình close window Alt + F4 Thao tác nhanh và cửa sổ",
     "summary": "Khi muốn thoát khỏi chương trình hoặc cửa sổ đang dùng.",
-    "url": "index.html?q=%C4%90%C3%B3ng%20c%E1%BB%ADa%20s%E1%BB%95%20%C4%91ang%20m%E1%BB%9F"
+    "url": "tin-hoc.html?q=%C4%90%C3%B3ng%20c%E1%BB%ADa%20s%E1%BB%95%20%C4%91ang%20m%E1%BB%9F"
   },
   {
     "id": "windows-mo-lai-tab-trinh-duyet-vua-dong",
@@ -1428,7 +1428,7 @@
     "title": "Mở lại tab trình duyệt vừa đóng",
     "keywords": "mở lại tab đã đóng khôi phục tab chrome edge Ctrl + Shift + T Thao tác nhanh và cửa sổ",
     "summary": "Khi lỡ đóng một tab Chrome hoặc Edge đang xem.",
-    "url": "index.html?q=M%E1%BB%9F%20l%E1%BA%A1i%20tab%20tr%C3%ACnh%20duy%E1%BB%87t%20v%E1%BB%ABa%20%C4%91%C3%B3ng"
+    "url": "tin-hoc.html?q=M%E1%BB%9F%20l%E1%BA%A1i%20tab%20tr%C3%ACnh%20duy%E1%BB%87t%20v%E1%BB%ABa%20%C4%91%C3%B3ng"
   },
   {
     "id": "windows-chup-mot-vung-man-hinh",
@@ -1437,7 +1437,7 @@
     "title": "Chụp một vùng màn hình",
     "keywords": "chụp màn hình một phần screenshot snipping tool cắt ảnh màn hình win shift s Windows + Shift + S Ảnh màn hình và nhập liệu",
     "summary": "Khi cần chụp riêng một phần biểu mẫu, bảng tính hoặc cửa sổ.",
-    "url": "index.html?q=Ch%E1%BB%A5p%20m%E1%BB%99t%20v%C3%B9ng%20m%C3%A0n%20h%C3%ACnh"
+    "url": "tin-hoc.html?q=Ch%E1%BB%A5p%20m%E1%BB%99t%20v%C3%B9ng%20m%C3%A0n%20h%C3%ACnh"
   },
   {
     "id": "windows-chup-toan-man-hinh-va-luu-thanh-file-anh",
@@ -1446,7 +1446,7 @@
     "title": "Chụp toàn màn hình và lưu thành file ảnh",
     "keywords": "chụp toàn màn hình lưu ảnh tự động print screen screenshots Windows + PrtScn Ảnh màn hình và nhập liệu",
     "summary": "Khi muốn lưu ảnh chụp cả màn hình mà không phải dán thủ công.",
-    "url": "index.html?q=Ch%E1%BB%A5p%20to%C3%A0n%20m%C3%A0n%20h%C3%ACnh%20v%C3%A0%20l%C6%B0u%20th%C3%A0nh%20file%20%E1%BA%A3nh"
+    "url": "tin-hoc.html?q=Ch%E1%BB%A5p%20to%C3%A0n%20m%C3%A0n%20h%C3%ACnh%20v%C3%A0%20l%C6%B0u%20th%C3%A0nh%20file%20%E1%BA%A3nh"
   },
   {
     "id": "windows-chup-rieng-cua-so-dang-su-dung",
@@ -1455,7 +1455,7 @@
     "title": "Chụp riêng cửa sổ đang sử dụng",
     "keywords": "chụp cửa sổ đang mở active window screenshot alt print screen Alt + PrtScn Ảnh màn hình và nhập liệu",
     "summary": "Khi cần chụp một cửa sổ mà không lấy các cửa sổ bên ngoài.",
-    "url": "index.html?q=Ch%E1%BB%A5p%20ri%C3%AAng%20c%E1%BB%ADa%20s%E1%BB%95%20%C4%91ang%20s%E1%BB%AD%20d%E1%BB%A5ng"
+    "url": "tin-hoc.html?q=Ch%E1%BB%A5p%20ri%C3%AAng%20c%E1%BB%ADa%20s%E1%BB%95%20%C4%91ang%20s%E1%BB%AD%20d%E1%BB%A5ng"
   },
   {
     "id": "windows-xem-lich-su-sao-chep",
@@ -1464,7 +1464,7 @@
     "title": "Xem lịch sử sao chép",
     "keywords": "clipboard history bộ nhớ tạm lịch sử copy win v dán nhiều đoạn Windows + V Ảnh màn hình và nhập liệu",
     "summary": "Khi muốn dán lại một đoạn chữ hoặc hình ảnh đã sao chép trước đó.",
-    "url": "index.html?q=Xem%20l%E1%BB%8Bch%20s%E1%BB%AD%20sao%20ch%C3%A9p"
+    "url": "tin-hoc.html?q=Xem%20l%E1%BB%8Bch%20s%E1%BB%AD%20sao%20ch%C3%A9p"
   },
   {
     "id": "windows-chuyen-bo-go-hoac-ngon-ngu-ban-phim",
@@ -1473,7 +1473,7 @@
     "title": "Chuyển bộ gõ hoặc ngôn ngữ bàn phím",
     "keywords": "chuyển eng vie bàn phím tiếng anh tiếng việt đổi ngôn ngữ win space Windows + Space Ảnh màn hình và nhập liệu",
     "summary": "Khi bàn phím đang ở ENG và muốn chuyển sang kiểu nhập khác.",
-    "url": "index.html?q=Chuy%E1%BB%83n%20b%E1%BB%99%20g%C3%B5%20ho%E1%BA%B7c%20ng%C3%B4n%20ng%E1%BB%AF%20b%C3%A0n%20ph%C3%ADm"
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20b%E1%BB%99%20g%C3%B5%20ho%E1%BA%B7c%20ng%C3%B4n%20ng%E1%BB%AF%20b%C3%A0n%20ph%C3%ADm"
   },
   {
     "id": "windows-them-bo-go-tieng-viet-telex-cua-windows",
@@ -1482,7 +1482,7 @@
     "title": "Thêm bộ gõ tiếng Việt Telex của Windows",
     "keywords": "go tieng viet gõ tiếng việt có dấu không gõ được dấu telex vietnamese keyboard  Ảnh màn hình và nhập liệu",
     "summary": "Khi máy chưa có kiểu bàn phím tiếng Việt hoặc không gõ được dấu.",
-    "url": "index.html?q=Th%C3%AAm%20b%E1%BB%99%20g%C3%B5%20ti%E1%BA%BFng%20Vi%E1%BB%87t%20Telex%20c%E1%BB%A7a%20Windows"
+    "url": "tin-hoc.html?q=Th%C3%AAm%20b%E1%BB%99%20g%C3%B5%20ti%E1%BA%BFng%20Vi%E1%BB%87t%20Telex%20c%E1%BB%A7a%20Windows"
   },
   {
     "id": "windows-sua-loi-go-tieng-viet-khong-ra-dau-hoac-ra-ky-tu-la",
@@ -1491,7 +1491,7 @@
     "title": "Sửa lỗi gõ tiếng Việt không ra dấu hoặc ra ký tự lạ",
     "keywords": "lỗi unikey không đánh được tiếng việt mất dấu lỗi font bàn phím gõ sai dấu  Ảnh màn hình và nhập liệu",
     "summary": "Khi gõ dấu sai trong Word, trình duyệt hoặc mọi ứng dụng.",
-    "url": "index.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20g%C3%B5%20ti%E1%BA%BFng%20Vi%E1%BB%87t%20kh%C3%B4ng%20ra%20d%E1%BA%A5u%20ho%E1%BA%B7c%20ra%20k%C3%BD%20t%E1%BB%B1%20l%E1%BA%A1"
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20g%C3%B5%20ti%E1%BA%BFng%20Vi%E1%BB%87t%20kh%C3%B4ng%20ra%20d%E1%BA%A5u%20ho%E1%BA%B7c%20ra%20k%C3%BD%20t%E1%BB%B1%20l%E1%BA%A1"
   },
   {
     "id": "windows-ket-noi-wi-fi-tren-may-tinh",
@@ -1500,7 +1500,7 @@
     "title": "Kết nối Wi-Fi trên máy tính",
     "keywords": "kết nối wifi mạng không dây internet connect wi fi  Thiết bị, mạng và in ấn",
     "summary": "Khi cần kết nối mạng không dây tại nhà hoặc nơi làm việc.",
-    "url": "index.html?q=K%E1%BA%BFt%20n%E1%BB%91i%20Wi-Fi%20tr%C3%AAn%20m%C3%A1y%20t%C3%ADnh"
+    "url": "tin-hoc.html?q=K%E1%BA%BFt%20n%E1%BB%91i%20Wi-Fi%20tr%C3%AAn%20m%C3%A1y%20t%C3%ADnh"
   },
   {
     "id": "windows-xu-ly-khi-may-tinh-mat-ket-noi-internet",
@@ -1509,7 +1509,7 @@
     "title": "Xử lý khi máy tính mất kết nối Internet",
     "keywords": "mất mạng không vào được internet wifi kết nối mà không có mạng no internet  Thiết bị, mạng và in ấn",
     "summary": "Khi Wi-Fi hoặc mạng dây có dấu hiệu mất mạng.",
-    "url": "index.html?q=X%E1%BB%AD%20l%C3%BD%20khi%20m%C3%A1y%20t%C3%ADnh%20m%E1%BA%A5t%20k%E1%BA%BFt%20n%E1%BB%91i%20Internet"
+    "url": "tin-hoc.html?q=X%E1%BB%AD%20l%C3%BD%20khi%20m%C3%A1y%20t%C3%ADnh%20m%E1%BA%A5t%20k%E1%BA%BFt%20n%E1%BB%91i%20Internet"
   },
   {
     "id": "windows-ket-noi-tai-nghe-hoac-chuot-bluetooth",
@@ -1518,7 +1518,7 @@
     "title": "Kết nối tai nghe hoặc chuột Bluetooth",
     "keywords": "bluetooth tai nghe chuột không dây ghép nối pairing  Thiết bị, mạng và in ấn",
     "summary": "Khi muốn ghép thiết bị không dây với laptop.",
-    "url": "index.html?q=K%E1%BA%BFt%20n%E1%BB%91i%20tai%20nghe%20ho%E1%BA%B7c%20chu%E1%BB%99t%20Bluetooth"
+    "url": "tin-hoc.html?q=K%E1%BA%BFt%20n%E1%BB%91i%20tai%20nghe%20ho%E1%BA%B7c%20chu%E1%BB%99t%20Bluetooth"
   },
   {
     "id": "windows-them-may-in-vao-windows",
@@ -1527,7 +1527,7 @@
     "title": "Thêm máy in vào Windows",
     "keywords": "cài máy in thêm máy in add printer scanner kết nối máy in  Thiết bị, mạng và in ấn",
     "summary": "Khi cần sử dụng một máy in mới hoặc máy in mạng.",
-    "url": "index.html?q=Th%C3%AAm%20m%C3%A1y%20in%20v%C3%A0o%20Windows"
+    "url": "tin-hoc.html?q=Th%C3%AAm%20m%C3%A1y%20in%20v%C3%A0o%20Windows"
   },
   {
     "id": "windows-huy-lenh-in-bi-ket-trong-hang-doi",
@@ -1536,7 +1536,7 @@
     "title": "Hủy lệnh in bị kẹt trong hàng đợi",
     "keywords": "kẹt lệnh in hủy in print queue máy in không in hàng đợi  Thiết bị, mạng và in ấn",
     "summary": "Khi đã bấm in nhưng tài liệu cứ nằm chờ hoặc gửi nhầm lệnh.",
-    "url": "index.html?q=H%E1%BB%A7y%20l%E1%BB%87nh%20in%20b%E1%BB%8B%20k%E1%BA%B9t%20trong%20h%C3%A0ng%20%C4%91%E1%BB%A3i"
+    "url": "tin-hoc.html?q=H%E1%BB%A7y%20l%E1%BB%87nh%20in%20b%E1%BB%8B%20k%E1%BA%B9t%20trong%20h%C3%A0ng%20%C4%91%E1%BB%A3i"
   },
   {
     "id": "windows-luu-tai-lieu-hoac-trang-web-thanh-pdf-bang-chuc-nang-in",
@@ -1545,7 +1545,7 @@
     "title": "Lưu tài liệu hoặc trang web thành PDF bằng chức năng in",
     "keywords": "in ra pdf microsoft print to pdf lưu trang web pdf chuyển tài liệu pdf Ctrl + P Thiết bị, mạng và in ấn",
     "summary": "Khi ứng dụng có chức năng in nhưng không có nút xuất PDF.",
-    "url": "index.html?q=L%C6%B0u%20t%C3%A0i%20li%E1%BB%87u%20ho%E1%BA%B7c%20trang%20web%20th%C3%A0nh%20PDF%20b%E1%BA%B1ng%20ch%E1%BB%A9c%20n%C4%83ng%20in"
+    "url": "tin-hoc.html?q=L%C6%B0u%20t%C3%A0i%20li%E1%BB%87u%20ho%E1%BA%B7c%20trang%20web%20th%C3%A0nh%20PDF%20b%E1%BA%B1ng%20ch%E1%BB%A9c%20n%C4%83ng%20in"
   },
   {
     "id": "windows-ket-noi-may-chieu-hoac-man-hinh-thu-hai",
@@ -1554,7 +1554,7 @@
     "title": "Kết nối máy chiếu hoặc màn hình thứ hai",
     "keywords": "kết nối máy chiếu màn hình thứ 2 windows p duplicate extend Windows + P Thiết bị, mạng và in ấn",
     "summary": "Khi muốn đưa hình ảnh laptop ra màn hình lớn.",
-    "url": "index.html?q=K%E1%BA%BFt%20n%E1%BB%91i%20m%C3%A1y%20chi%E1%BA%BFu%20ho%E1%BA%B7c%20m%C3%A0n%20h%C3%ACnh%20th%E1%BB%A9%20hai"
+    "url": "tin-hoc.html?q=K%E1%BA%BFt%20n%E1%BB%91i%20m%C3%A1y%20chi%E1%BA%BFu%20ho%E1%BA%B7c%20m%C3%A0n%20h%C3%ACnh%20th%E1%BB%A9%20hai"
   },
   {
     "id": "windows-chinh-chu-va-bieu-tuong-to-hon-tren-man-hinh",
@@ -1563,7 +1563,7 @@
     "title": "Chỉnh chữ và biểu tượng to hơn trên màn hình",
     "keywords": "phóng to chữ màn hình biểu tượng nhỏ scale display text size  Thiết bị, mạng và in ấn",
     "summary": "Khi chữ quá nhỏ hoặc màn hình khó đọc.",
-    "url": "index.html?q=Ch%E1%BB%89nh%20ch%E1%BB%AF%20v%C3%A0%20bi%E1%BB%83u%20t%C6%B0%E1%BB%A3ng%20to%20h%C6%A1n%20tr%C3%AAn%20m%C3%A0n%20h%C3%ACnh"
+    "url": "tin-hoc.html?q=Ch%E1%BB%89nh%20ch%E1%BB%AF%20v%C3%A0%20bi%E1%BB%83u%20t%C6%B0%E1%BB%A3ng%20to%20h%C6%A1n%20tr%C3%AAn%20m%C3%A0n%20h%C3%ACnh"
   },
   {
     "id": "windows-chon-dung-loa-tai-nghe-hoac-micro",
@@ -1572,7 +1572,7 @@
     "title": "Chọn đúng loa, tai nghe hoặc micro",
     "keywords": "mất tiếng không nghe thấy loa micro âm thanh sound output input zoom  Thiết bị, mạng và in ấn",
     "summary": "Khi máy không nghe được âm thanh hoặc cuộc họp không nhận micro.",
-    "url": "index.html?q=Ch%E1%BB%8Dn%20%C4%91%C3%BAng%20loa%2C%20tai%20nghe%20ho%E1%BA%B7c%20micro"
+    "url": "tin-hoc.html?q=Ch%E1%BB%8Dn%20%C4%91%C3%BAng%20loa%2C%20tai%20nghe%20ho%E1%BA%B7c%20micro"
   },
   {
     "id": "windows-dong-ung-dung-bi-do-bang-task-manager",
@@ -1581,7 +1581,7 @@
     "title": "Đóng ứng dụng bị đơ bằng Task Manager",
     "keywords": "máy bị đơ ứng dụng treo not responding task manager end task Ctrl + Shift + Esc Xử lý lỗi và bảo vệ dữ liệu",
     "summary": "Khi chương trình báo Not Responding và không thể đóng bình thường.",
-    "url": "index.html?q=%C4%90%C3%B3ng%20%E1%BB%A9ng%20d%E1%BB%A5ng%20b%E1%BB%8B%20%C4%91%C6%A1%20b%E1%BA%B1ng%20Task%20Manager"
+    "url": "tin-hoc.html?q=%C4%90%C3%B3ng%20%E1%BB%A9ng%20d%E1%BB%A5ng%20b%E1%BB%8B%20%C4%91%C6%A1%20b%E1%BA%B1ng%20Task%20Manager"
   },
   {
     "id": "windows-kiem-tra-o-c-con-bao-nhieu-dung-luong",
@@ -1590,7 +1590,7 @@
     "title": "Kiểm tra ổ C còn bao nhiêu dung lượng",
     "keywords": "ổ c đầy kiểm tra dung lượng ổ c disk space storage  Xử lý lỗi và bảo vệ dữ liệu",
     "summary": "Khi máy báo ổ đĩa đầy hoặc không lưu thêm được.",
-    "url": "index.html?q=Ki%E1%BB%83m%20tra%20%E1%BB%95%20C%20c%C3%B2n%20bao%20nhi%C3%AAu%20dung%20l%C6%B0%E1%BB%A3ng"
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20%E1%BB%95%20C%20c%C3%B2n%20bao%20nhi%C3%AAu%20dung%20l%C6%B0%E1%BB%A3ng"
   },
   {
     "id": "windows-don-bot-tep-tam-khi-o-c-gan-day",
@@ -1599,7 +1599,7 @@
     "title": "Dọn bớt tệp tạm khi ổ C gần đầy",
     "keywords": "dọn rác máy tính giải phóng ổ c xóa file tạm temporary files storage sense  Xử lý lỗi và bảo vệ dữ liệu",
     "summary": "Khi cần giải phóng dung lượng bằng công cụ có sẵn của Windows.",
-    "url": "index.html?q=D%E1%BB%8Dn%20b%E1%BB%9Bt%20t%E1%BB%87p%20t%E1%BA%A1m%20khi%20%E1%BB%95%20C%20g%E1%BA%A7n%20%C4%91%E1%BA%A7y"
+    "url": "tin-hoc.html?q=D%E1%BB%8Dn%20b%E1%BB%9Bt%20t%E1%BB%87p%20t%E1%BA%A1m%20khi%20%E1%BB%95%20C%20g%E1%BA%A7n%20%C4%91%E1%BA%A7y"
   },
   {
     "id": "windows-kiem-tra-va-han-che-ung-dung-chay-khi-khoi-dong",
@@ -1608,7 +1608,7 @@
     "title": "Kiểm tra và hạn chế ứng dụng chạy khi khởi động",
     "keywords": "máy khởi động chậm app tự chạy startup disable  Xử lý lỗi và bảo vệ dữ liệu",
     "summary": "Khi máy khởi động lâu vì nhiều phần mềm tự mở.",
-    "url": "index.html?q=Ki%E1%BB%83m%20tra%20v%C3%A0%20h%E1%BA%A1n%20ch%E1%BA%BF%20%E1%BB%A9ng%20d%E1%BB%A5ng%20ch%E1%BA%A1y%20khi%20kh%E1%BB%9Fi%20%C4%91%E1%BB%99ng"
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20v%C3%A0%20h%E1%BA%A1n%20ch%E1%BA%BF%20%E1%BB%A9ng%20d%E1%BB%A5ng%20ch%E1%BA%A1y%20khi%20kh%E1%BB%9Fi%20%C4%91%E1%BB%99ng"
   },
   {
     "id": "windows-go-ung-dung-khong-con-su-dung",
@@ -1617,7 +1617,7 @@
     "title": "Gỡ ứng dụng không còn sử dụng",
     "keywords": "gỡ cài đặt phần mềm xóa app uninstall  Xử lý lỗi và bảo vệ dữ liệu",
     "summary": "Khi muốn xóa một phần mềm đã cài không cần thiết.",
-    "url": "index.html?q=G%E1%BB%A1%20%E1%BB%A9ng%20d%E1%BB%A5ng%20kh%C3%B4ng%20c%C3%B2n%20s%E1%BB%AD%20d%E1%BB%A5ng"
+    "url": "tin-hoc.html?q=G%E1%BB%A1%20%E1%BB%A9ng%20d%E1%BB%A5ng%20kh%C3%B4ng%20c%C3%B2n%20s%E1%BB%AD%20d%E1%BB%A5ng"
   },
   {
     "id": "windows-kiem-tra-va-quet-virus-bang-windows-security",
@@ -1626,7 +1626,7 @@
     "title": "Kiểm tra và quét virus bằng Windows Security",
     "keywords": "quét virus windows defender security malware quick scan  Xử lý lỗi và bảo vệ dữ liệu",
     "summary": "Khi máy có dấu hiệu bất thường hoặc nhận một file cần kiểm tra.",
-    "url": "index.html?q=Ki%E1%BB%83m%20tra%20v%C3%A0%20qu%C3%A9t%20virus%20b%E1%BA%B1ng%20Windows%20Security"
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20v%C3%A0%20qu%C3%A9t%20virus%20b%E1%BA%B1ng%20Windows%20Security"
   },
   {
     "id": "windows-sao-luu-tai-lieu-quan-trong-an-toan",
@@ -1635,7 +1635,7 @@
     "title": "Sao lưu tài liệu quan trọng an toàn",
     "keywords": "backup sao lưu file giữ bản sao dự phòng mất dữ liệu  Xử lý lỗi và bảo vệ dữ liệu",
     "summary": "Khi muốn tránh mất tài liệu do máy hỏng, xóa nhầm hoặc sự cố.",
-    "url": "index.html?q=Sao%20l%C6%B0u%20t%C3%A0i%20li%E1%BB%87u%20quan%20tr%E1%BB%8Dng%20an%20to%C3%A0n"
+    "url": "tin-hoc.html?q=Sao%20l%C6%B0u%20t%C3%A0i%20li%E1%BB%87u%20quan%20tr%E1%BB%8Dng%20an%20to%C3%A0n"
   },
   {
     "id": "windows-kiem-tra-phien-ban-windows-va-cap-nhat-he-thong",
@@ -1644,7 +1644,7 @@
     "title": "Kiểm tra phiên bản Windows và cập nhật hệ thống",
     "keywords": "kiểm tra win 10 11 xem phiên bản winver update cập nhật hệ điều hành  Xử lý lỗi và bảo vệ dữ liệu",
     "summary": "Khi cần biết máy đang chạy Windows 10 hay 11 và trạng thái cập nhật.",
-    "url": "index.html?q=Ki%E1%BB%83m%20tra%20phi%C3%AAn%20b%E1%BA%A3n%20Windows%20v%C3%A0%20c%E1%BA%ADp%20nh%E1%BA%ADt%20h%E1%BB%87%20th%E1%BB%91ng"
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20phi%C3%AAn%20b%E1%BA%A3n%20Windows%20v%C3%A0%20c%E1%BA%ADp%20nh%E1%BA%ADt%20h%E1%BB%87%20th%E1%BB%91ng"
   },
   {
     "id": "word-hien-lai-thanh-cong-cu",
@@ -1653,7 +1653,7 @@
     "title": "Hiện lại thanh công cụ Word",
     "keywords": "mất thanh công cụ bị ẩn menu không thấy home insert hiện thanh ribbon Ctrl + F1 Soạn thảo",
     "summary": "Khi chỉ còn tên các thẻ Home, Insert hoặc thanh lệnh biến mất.",
-    "url": "index.html?q=Hi%E1%BB%87n%20l%E1%BA%A1i%20thanh%20c%C3%B4ng%20c%E1%BB%A5%20Word"
+    "url": "tin-hoc.html?q=Hi%E1%BB%87n%20l%E1%BA%A1i%20thanh%20c%C3%B4ng%20c%E1%BB%A5%20Word"
   },
   {
     "id": "word-mo-ngan-dieu-huong",
@@ -1662,7 +1662,7 @@
     "title": "Mở ngăn điều hướng để tìm tiêu đề",
     "keywords": "mục lục bên trái nhảy qua các chương navigation pane xem tiêu đề ở bên trái Ctrl + F Soạn thảo",
     "summary": "Khi muốn nhảy nhanh giữa các chương trong tài liệu dài.",
-    "url": "index.html?q=M%E1%BB%9F%20ng%C4%83n%20%C4%91i%E1%BB%81u%20h%C6%B0%E1%BB%9Bng%20%C4%91%E1%BB%83%20t%C3%ACm%20ti%C3%AAu%20%C4%91%E1%BB%81"
+    "url": "tin-hoc.html?q=M%E1%BB%9F%20ng%C4%83n%20%C4%91i%E1%BB%81u%20h%C6%B0%E1%BB%9Bng%20%C4%91%E1%BB%83%20t%C3%ACm%20ti%C3%AAu%20%C4%91%E1%BB%81"
   },
   {
     "id": "word-chen-ky-tu-dac-biet",
@@ -1671,7 +1671,7 @@
     "title": "Chèn ký tự đặc biệt như °, ±, µ",
     "keywords": "chèn dấu độ chèn ký hiệu cộng trừ dấu micro symbol word  Soạn thảo",
     "summary": "Khi cần đơn vị đo, dấu toán hoặc ký hiệu không có trên bàn phím.",
-    "url": "index.html?q=Ch%C3%A8n%20k%C3%BD%20t%E1%BB%B1%20%C4%91%E1%BA%B7c%20bi%E1%BB%87t%20nh%C6%B0%20%C2%B0%2C%20%C2%B1%2C%20%C2%B5"
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20k%C3%BD%20t%E1%BB%B1%20%C4%91%E1%BA%B7c%20bi%E1%BB%87t%20nh%C6%B0%20%C2%B0%2C%20%C2%B1%2C%20%C2%B5"
   },
   {
     "id": "word-chen-cong-thuc-toan",
@@ -1680,7 +1680,7 @@
     "title": "Chèn công thức toán học trong Word",
     "keywords": "viết phân số gõ phương trình chèn căn bậc hai equation Alt + = Soạn thảo",
     "summary": "Khi cần viết phân số, chỉ số, căn bậc hai hoặc phương trình.",
-    "url": "index.html?q=Ch%C3%A8n%20c%C3%B4ng%20th%E1%BB%A9c%20to%C3%A1n%20h%E1%BB%8Dc%20trong%20Word"
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20c%C3%B4ng%20th%E1%BB%A9c%20to%C3%A1n%20h%E1%BB%8Dc%20trong%20Word"
   },
   {
     "id": "word-tick-hop-chon-in",
@@ -1689,7 +1689,7 @@
     "title": "Tạo ô vuông để đánh dấu trong phiếu",
     "keywords": "tạo ô tích ô vuông checkbox phiếu khảo sát tick tạo dấu chọn  Soạn thảo",
     "summary": "Khi soạn biểu mẫu in ra giấy có các lựa chọn cần tích.",
-    "url": "index.html?q=T%E1%BA%A1o%20%C3%B4%20vu%C3%B4ng%20%C4%91%E1%BB%83%20%C4%91%C3%A1nh%20d%E1%BA%A5u%20trong%20phi%E1%BA%BFu"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20%C3%B4%20vu%C3%B4ng%20%C4%91%E1%BB%83%20%C4%91%C3%A1nh%20d%E1%BA%A5u%20trong%20phi%E1%BA%BFu"
   },
   {
     "id": "word-tao-chu-tren-duoi",
@@ -1698,7 +1698,7 @@
     "title": "Gõ chỉ số trên và chỉ số dưới",
     "keywords": "gõ m2 viết h2o số mũ chỉ số dưới superscript Ctrl + Shift + = / Ctrl + = Định dạng chữ và đoạn",
     "summary": "Khi cần viết m², H₂O hoặc chỉ số trong công thức đơn giản.",
-    "url": "index.html?q=G%C3%B5%20ch%E1%BB%89%20s%E1%BB%91%20tr%C3%AAn%20v%C3%A0%20ch%E1%BB%89%20s%E1%BB%91%20d%C6%B0%E1%BB%9Bi"
+    "url": "tin-hoc.html?q=G%C3%B5%20ch%E1%BB%89%20s%E1%BB%91%20tr%C3%AAn%20v%C3%A0%20ch%E1%BB%89%20s%E1%BB%91%20d%C6%B0%E1%BB%9Bi"
   },
   {
     "id": "word-danh-so-de-muc-nhieu-cap",
@@ -1707,7 +1707,7 @@
     "title": "Đánh số đề mục nhiều cấp 1, 1.1, 1.1.1",
     "keywords": "đánh số chương mục 1 1.1 1.1.1 tự động đánh số heading multilevel list  Định dạng chữ và đoạn",
     "summary": "Khi muốn tự động đánh số chương, mục và tiểu mục.",
-    "url": "index.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20%C4%91%E1%BB%81%20m%E1%BB%A5c%20nhi%E1%BB%81u%20c%E1%BA%A5p%201%2C%201.1%2C%201.1.1"
+    "url": "tin-hoc.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20%C4%91%E1%BB%81%20m%E1%BB%A5c%20nhi%E1%BB%81u%20c%E1%BA%A5p%201%2C%201.1%2C%201.1.1"
   },
   {
     "id": "word-chinh-khoang-cach-ky-tu",
@@ -1716,7 +1716,7 @@
     "title": "Sửa chữ bị dãn cách ký tự bất thường",
     "keywords": "chữ bị giãn từng chữ chữ cách xa bất thường character spacing kerning  Định dạng chữ và đoạn",
     "summary": "Khi từng chữ cái cách nhau quá xa hoặc quá sít.",
-    "url": "index.html?q=S%E1%BB%ADa%20ch%E1%BB%AF%20b%E1%BB%8B%20d%C3%A3n%20c%C3%A1ch%20k%C3%BD%20t%E1%BB%B1%20b%E1%BA%A5t%20th%C6%B0%E1%BB%9Dng"
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20ch%E1%BB%AF%20b%E1%BB%8B%20d%C3%A3n%20c%C3%A1ch%20k%C3%BD%20t%E1%BB%B1%20b%E1%BA%A5t%20th%C6%B0%E1%BB%9Dng"
   },
   {
     "id": "word-giu-tieu-de-cung-doan-sau",
@@ -1725,7 +1725,7 @@
     "title": "Giữ tiêu đề cùng đoạn văn bên dưới",
     "keywords": "tiêu đề cuối trang lẻ tiêu đề giữ cùng đoạn sau keep with next  Định dạng chữ và đoạn",
     "summary": "Khi tiêu đề nằm cuối trang nhưng nội dung lại sang trang sau.",
-    "url": "index.html?q=Gi%E1%BB%AF%20ti%C3%AAu%20%C4%91%E1%BB%81%20c%C3%B9ng%20%C4%91o%E1%BA%A1n%20v%C4%83n%20b%C3%AAn%20d%C6%B0%E1%BB%9Bi"
+    "url": "tin-hoc.html?q=Gi%E1%BB%AF%20ti%C3%AAu%20%C4%91%E1%BB%81%20c%C3%B9ng%20%C4%91o%E1%BA%A1n%20v%C4%83n%20b%C3%AAn%20d%C6%B0%E1%BB%9Bi"
   },
   {
     "id": "word-giu-doan-khong-tach-trang",
@@ -1734,7 +1734,7 @@
     "title": "Giữ một đoạn văn ngắn không bị chia đôi trang",
     "keywords": "đoạn văn bị tách trang dòng lẻ đầu trang keep lines together widow orphan  Định dạng chữ và đoạn",
     "summary": "Khi muốn giữ đoạn chú thích hoặc đoạn ngắn trên cùng một trang.",
-    "url": "index.html?q=Gi%E1%BB%AF%20m%E1%BB%99t%20%C4%91o%E1%BA%A1n%20v%C4%83n%20ng%E1%BA%AFn%20kh%C3%B4ng%20b%E1%BB%8B%20chia%20%C4%91%C3%B4i%20trang"
+    "url": "tin-hoc.html?q=Gi%E1%BB%AF%20m%E1%BB%99t%20%C4%91o%E1%BA%A1n%20v%C4%83n%20ng%E1%BA%AFn%20kh%C3%B4ng%20b%E1%BB%8B%20chia%20%C4%91%C3%B4i%20trang"
   },
   {
     "id": "word-bo-sieu-lien-ket",
@@ -1743,7 +1743,7 @@
     "title": "Bỏ liên kết web khỏi chữ trong Word",
     "keywords": "bỏ link màu xanh xóa hyperlink chữ tự gạch chân xanh  Định dạng chữ và đoạn",
     "summary": "Khi địa chỉ web tự chuyển màu xanh và gạch dưới.",
-    "url": "index.html?q=B%E1%BB%8F%20li%C3%AAn%20k%E1%BA%BFt%20web%20kh%E1%BB%8Fi%20ch%E1%BB%AF%20trong%20Word"
+    "url": "tin-hoc.html?q=B%E1%BB%8F%20li%C3%AAn%20k%E1%BA%BFt%20web%20kh%E1%BB%8Fi%20ch%E1%BB%AF%20trong%20Word"
   },
   {
     "id": "word-tao-dong-cham-bang-tab",
@@ -1752,7 +1752,7 @@
     "title": "Tạo dòng chấm bằng Tab thay vì gõ dấu chấm",
     "keywords": "tạo dòng chấm dấu chấm đều tab leader chấm điền thông tin  Định dạng chữ và đoạn",
     "summary": "Khi làm phiếu điền thông tin hoặc danh sách cần các dòng chấm thẳng hàng.",
-    "url": "index.html?q=T%E1%BA%A1o%20d%C3%B2ng%20ch%E1%BA%A5m%20b%E1%BA%B1ng%20Tab%20thay%20v%C3%AC%20g%C3%B5%20d%E1%BA%A5u%20ch%E1%BA%A5m"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20d%C3%B2ng%20ch%E1%BA%A5m%20b%E1%BA%B1ng%20Tab%20thay%20v%C3%AC%20g%C3%B5%20d%E1%BA%A5u%20ch%E1%BA%A5m"
   },
   {
     "id": "word-doi-mau-chu-va-to-sang",
@@ -1761,7 +1761,7 @@
     "title": "Đổi màu chữ hoặc tô sáng đoạn văn",
     "keywords": "tô vàng chữ bôi màu chữ đổi màu font bỏ highlight  Định dạng chữ và đoạn",
     "summary": "Khi muốn nhấn mạnh nội dung cần chú ý khi rà soát.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20m%C3%A0u%20ch%E1%BB%AF%20ho%E1%BA%B7c%20t%C3%B4%20s%C3%A1ng%20%C4%91o%E1%BA%A1n%20v%C4%83n"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20m%C3%A0u%20ch%E1%BB%AF%20ho%E1%BA%B7c%20t%C3%B4%20s%C3%A1ng%20%C4%91o%E1%BA%A1n%20v%C4%83n"
   },
   {
     "id": "word-tao-khung-vien-trang",
@@ -1770,7 +1770,7 @@
     "title": "Tạo khung viền quanh trang Word",
     "keywords": "tạo khung trang viền bìa page border khung giấy a4  Trang, mục lục và in",
     "summary": "Khi cần làm bìa hoặc phiếu có đường viền.",
-    "url": "index.html?q=T%E1%BA%A1o%20khung%20vi%E1%BB%81n%20quanh%20trang%20Word"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20khung%20vi%E1%BB%81n%20quanh%20trang%20Word"
   },
   {
     "id": "word-chen-chu-chim",
@@ -1779,7 +1779,7 @@
     "title": "Chèn hoặc xóa chữ chìm trên trang",
     "keywords": "chữ chìm watermark bản nháp xóa chữ mờ nền  Trang, mục lục và in",
     "summary": "Khi muốn đánh dấu bản nháp hoặc bản nội bộ.",
-    "url": "index.html?q=Ch%C3%A8n%20ho%E1%BA%B7c%20x%C3%B3a%20ch%E1%BB%AF%20ch%C3%ACm%20tr%C3%AAn%20trang"
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20ho%E1%BA%B7c%20x%C3%B3a%20ch%E1%BB%AF%20ch%C3%ACm%20tr%C3%AAn%20trang"
   },
   {
     "id": "word-chia-van-ban-thanh-cot",
@@ -1788,7 +1788,7 @@
     "title": "Chia đoạn văn thành hai cột",
     "keywords": "chia đôi trang chữ hai cột văn bản columns chia cột báo  Trang, mục lục và in",
     "summary": "Khi muốn trình bày bản tin hoặc danh sách song song trên một trang.",
-    "url": "index.html?q=Chia%20%C4%91o%E1%BA%A1n%20v%C4%83n%20th%C3%A0nh%20hai%20c%E1%BB%99t"
+    "url": "tin-hoc.html?q=Chia%20%C4%91o%E1%BA%A1n%20v%C4%83n%20th%C3%A0nh%20hai%20c%E1%BB%99t"
   },
   {
     "id": "word-in-hai-mat",
@@ -1797,7 +1797,7 @@
     "title": "In hai mặt giấy trong Word",
     "keywords": "in 2 mặt duplex in hai mặt không bị ngược lật cạnh dài  Trang, mục lục và in",
     "summary": "Khi muốn tiết kiệm giấy và máy in hỗ trợ in hai mặt.",
-    "url": "index.html?q=In%20hai%20m%E1%BA%B7t%20gi%E1%BA%A5y%20trong%20Word"
+    "url": "tin-hoc.html?q=In%20hai%20m%E1%BA%B7t%20gi%E1%BA%A5y%20trong%20Word"
   },
   {
     "id": "word-in-khong-kem-gop-y",
@@ -1806,7 +1806,7 @@
     "title": "In Word mà không hiện dấu sửa và bình luận",
     "keywords": "in bị có comment in có ghi chú print markup in bản sạch  Trang, mục lục và in",
     "summary": "Khi cần in bản đọc sạch nhưng vẫn giữ góp ý trong tệp gốc.",
-    "url": "index.html?q=In%20Word%20m%C3%A0%20kh%C3%B4ng%20hi%E1%BB%87n%20d%E1%BA%A5u%20s%E1%BB%ADa%20v%C3%A0%20b%C3%ACnh%20lu%E1%BA%ADn"
+    "url": "tin-hoc.html?q=In%20Word%20m%C3%A0%20kh%C3%B4ng%20hi%E1%BB%87n%20d%E1%BA%A5u%20s%E1%BB%ADa%20v%C3%A0%20b%C3%ACnh%20lu%E1%BA%ADn"
   },
   {
     "id": "word-danh-so-trang-la-ma-va-so-thuong",
@@ -1815,7 +1815,7 @@
     "title": "Đánh số trang La Mã cho phần đầu và số thường cho nội dung",
     "keywords": "số la mã trang i ii iii đánh số trang hai kiểu roman page number  Trang, mục lục và in",
     "summary": "Khi muốn phần mở đầu i, ii và nội dung chính bắt đầu 1.",
-    "url": "index.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20trang%20La%20M%C3%A3%20cho%20ph%E1%BA%A7n%20%C4%91%E1%BA%A7u%20v%C3%A0%20s%E1%BB%91%20th%C6%B0%E1%BB%9Dng%20cho%20n%E1%BB%99i%20dung"
+    "url": "tin-hoc.html?q=%C4%90%C3%A1nh%20s%E1%BB%91%20trang%20La%20M%C3%A3%20cho%20ph%E1%BA%A7n%20%C4%91%E1%BA%A7u%20v%C3%A0%20s%E1%BB%91%20th%C6%B0%E1%BB%9Dng%20cho%20n%E1%BB%99i%20dung"
   },
   {
     "id": "word-tao-danh-muc-bang-hinh",
@@ -1824,7 +1824,7 @@
     "title": "Tạo danh mục bảng và danh mục hình tự động",
     "keywords": "danh mục hình danh mục bảng table of figures list of tables  Trang, mục lục và in",
     "summary": "Khi đã đặt tên bảng hoặc hình bằng Insert Caption.",
-    "url": "index.html?q=T%E1%BA%A1o%20danh%20m%E1%BB%A5c%20b%E1%BA%A3ng%20v%C3%A0%20danh%20m%E1%BB%A5c%20h%C3%ACnh%20t%E1%BB%B1%20%C4%91%E1%BB%99ng"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20danh%20m%E1%BB%A5c%20b%E1%BA%A3ng%20v%C3%A0%20danh%20m%E1%BB%A5c%20h%C3%ACnh%20t%E1%BB%B1%20%C4%91%E1%BB%99ng"
   },
   {
     "id": "word-xoa-so-trang-toan-bo",
@@ -1833,7 +1833,7 @@
     "title": "Xóa số trang trong toàn bộ tài liệu",
     "keywords": "bỏ hết số trang xóa tất cả số trang remove page numbers  Trang, mục lục và in",
     "summary": "Khi không cần để số trang ở mọi phần của văn bản.",
-    "url": "index.html?q=X%C3%B3a%20s%E1%BB%91%20trang%20trong%20to%C3%A0n%20b%E1%BB%99%20t%C3%A0i%20li%E1%BB%87u"
+    "url": "tin-hoc.html?q=X%C3%B3a%20s%E1%BB%91%20trang%20trong%20to%C3%A0n%20b%E1%BB%99%20t%C3%A0i%20li%E1%BB%87u"
   },
   {
     "id": "word-khong-tach-hang-bang",
@@ -1842,7 +1842,7 @@
     "title": "Không cho một hàng trong bảng bị chia qua hai trang",
     "keywords": "hàng bị cắt giữa hai trang bảng tách hàng row break không ngắt hàng  Bảng, hình ảnh",
     "summary": "Khi một hàng chứa nội dung bị cắt nửa trên và nửa dưới ở hai trang.",
-    "url": "index.html?q=Kh%C3%B4ng%20cho%20m%E1%BB%99t%20h%C3%A0ng%20trong%20b%E1%BA%A3ng%20b%E1%BB%8B%20chia%20qua%20hai%20trang"
+    "url": "tin-hoc.html?q=Kh%C3%B4ng%20cho%20m%E1%BB%99t%20h%C3%A0ng%20trong%20b%E1%BA%A3ng%20b%E1%BB%8B%20chia%20qua%20hai%20trang"
   },
   {
     "id": "word-chia-deu-hang-cot-bang",
@@ -1851,7 +1851,7 @@
     "title": "Chia đều chiều rộng cột hoặc chiều cao hàng",
     "keywords": "bảng cột không đều hàng to nhỏ distribute columns chia đều ô  Bảng, hình ảnh",
     "summary": "Khi các ô trong bảng có kích thước không đồng đều.",
-    "url": "index.html?q=Chia%20%C4%91%E1%BB%81u%20chi%E1%BB%81u%20r%E1%BB%99ng%20c%E1%BB%99t%20ho%E1%BA%B7c%20chi%E1%BB%81u%20cao%20h%C3%A0ng"
+    "url": "tin-hoc.html?q=Chia%20%C4%91%E1%BB%81u%20chi%E1%BB%81u%20r%E1%BB%99ng%20c%E1%BB%99t%20ho%E1%BA%B7c%20chi%E1%BB%81u%20cao%20h%C3%A0ng"
   },
   {
     "id": "word-can-giua-chu-trong-o-bang",
@@ -1860,7 +1860,7 @@
     "title": "Căn chữ giữa ô theo chiều ngang và dọc",
     "keywords": "chữ nằm trên ô giữa ô bảng vertical alignment căn giữa chiều dọc  Bảng, hình ảnh",
     "summary": "Khi chữ nằm sát phía trên thay vì ở giữa hàng bảng.",
-    "url": "index.html?q=C%C4%83n%20ch%E1%BB%AF%20gi%E1%BB%AFa%20%C3%B4%20theo%20chi%E1%BB%81u%20ngang%20v%C3%A0%20d%E1%BB%8Dc"
+    "url": "tin-hoc.html?q=C%C4%83n%20ch%E1%BB%AF%20gi%E1%BB%AFa%20%C3%B4%20theo%20chi%E1%BB%81u%20ngang%20v%C3%A0%20d%E1%BB%8Dc"
   },
   {
     "id": "word-giam-dung-luong-anh-word",
@@ -1869,7 +1869,7 @@
     "title": "Giảm dung lượng Word bằng nén ảnh",
     "keywords": "file word nặng nén ảnh word compress pictures giảm dung lượng word  Bảng, hình ảnh",
     "summary": "Khi tệp Word chứa nhiều ảnh và quá nặng để gửi.",
-    "url": "index.html?q=Gi%E1%BA%A3m%20dung%20l%C6%B0%E1%BB%A3ng%20Word%20b%E1%BA%B1ng%20n%C3%A9n%20%E1%BA%A3nh"
+    "url": "tin-hoc.html?q=Gi%E1%BA%A3m%20dung%20l%C6%B0%E1%BB%A3ng%20Word%20b%E1%BA%B1ng%20n%C3%A9n%20%E1%BA%A3nh"
   },
   {
     "id": "word-chen-bang-excel-vao-word",
@@ -1878,7 +1878,7 @@
     "title": "Chèn bảng Excel vào Word để gửi báo cáo",
     "keywords": "copy bảng excel sang word dán bảng tính paste excel word chèn số liệu  Bảng, hình ảnh",
     "summary": "Khi muốn đưa số liệu từ bảng tính vào văn bản và có thể chỉnh bảng.",
-    "url": "index.html?q=Ch%C3%A8n%20b%E1%BA%A3ng%20Excel%20v%C3%A0o%20Word%20%C4%91%E1%BB%83%20g%E1%BB%ADi%20b%C3%A1o%20c%C3%A1o"
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20b%E1%BA%A3ng%20Excel%20v%C3%A0o%20Word%20%C4%91%E1%BB%83%20g%E1%BB%ADi%20b%C3%A1o%20c%C3%A1o"
   },
   {
     "id": "word-mo-pdf-de-sua",
@@ -1887,7 +1887,7 @@
     "title": "Mở PDF để chỉnh sửa trong Word",
     "keywords": "pdf sang word chỉnh pdf trong word convert pdf docx mở file pdf  Rà soát và lưu tệp",
     "summary": "Khi cần lấy nội dung từ PDF chủ yếu là văn bản để chỉnh sửa.",
-    "url": "index.html?q=M%E1%BB%9F%20PDF%20%C4%91%E1%BB%83%20ch%E1%BB%89nh%20s%E1%BB%ADa%20trong%20Word"
+    "url": "tin-hoc.html?q=M%E1%BB%9F%20PDF%20%C4%91%E1%BB%83%20ch%E1%BB%89nh%20s%E1%BB%ADa%20trong%20Word"
   },
   {
     "id": "word-dat-mat-khau-mo-word",
@@ -1896,7 +1896,7 @@
     "title": "Đặt mật khẩu để mở tài liệu Word",
     "keywords": "khóa file word đặt password mã hóa word encrypt with password  Rà soát và lưu tệp",
     "summary": "Khi cần hạn chế người không có mật khẩu mở tài liệu.",
-    "url": "index.html?q=%C4%90%E1%BA%B7t%20m%E1%BA%ADt%20kh%E1%BA%A9u%20%C4%91%E1%BB%83%20m%E1%BB%9F%20t%C3%A0i%20li%E1%BB%87u%20Word"
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20m%E1%BA%ADt%20kh%E1%BA%A9u%20%C4%91%E1%BB%83%20m%E1%BB%9F%20t%C3%A0i%20li%E1%BB%87u%20Word"
   },
   {
     "id": "word-kiem-tra-thong-tin-an",
@@ -1905,7 +1905,7 @@
     "title": "Kiểm tra và loại bỏ thông tin ẩn trước khi gửi Word",
     "keywords": "xóa thông tin tác giả metadata word document inspector kiểm tra dữ liệu ẩn  Rà soát và lưu tệp",
     "summary": "Khi cần gửi bản tài liệu không chứa metadata hoặc bình luận không mong muốn.",
-    "url": "index.html?q=Ki%E1%BB%83m%20tra%20v%C3%A0%20lo%E1%BA%A1i%20b%E1%BB%8F%20th%C3%B4ng%20tin%20%E1%BA%A9n%20tr%C6%B0%E1%BB%9Bc%20khi%20g%E1%BB%ADi%20Word"
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20v%C3%A0%20lo%E1%BA%A1i%20b%E1%BB%8F%20th%C3%B4ng%20tin%20%E1%BA%A9n%20tr%C6%B0%E1%BB%9Bc%20khi%20g%E1%BB%ADi%20Word"
   },
   {
     "id": "word-luu-docx-tu-doc-cu",
@@ -1914,7 +1914,7 @@
     "title": "Chuyển file Word .doc cũ sang .docx",
     "keywords": "đổi doc sang docx compatibility mode file word cũ lưu định dạng mới  Rà soát và lưu tệp",
     "summary": "Khi tệp cũ hiện Compatibility Mode và thiếu một số chức năng mới.",
-    "url": "index.html?q=Chuy%E1%BB%83n%20file%20Word%20.doc%20c%C5%A9%20sang%20.docx"
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20file%20Word%20.doc%20c%C5%A9%20sang%20.docx"
   },
   {
     "id": "excel-sua-loi-hien-dau-thang",
@@ -1923,7 +1923,7 @@
     "title": "Sửa lỗi ô Excel hiện dấu ####",
     "keywords": "excel toàn dấu thăng ô hiện #### số bị ### excel dấu hàng rào  ",
     "summary": "Khi ô chỉ hiện các dấu thăng thay vì số hay ngày tháng.",
-    "url": "index.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%C3%B4%20Excel%20hi%E1%BB%87n%20d%E1%BA%A5u%20%23%23%23%23"
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%C3%B4%20Excel%20hi%E1%BB%87n%20d%E1%BA%A5u%20%23%23%23%23"
   },
   {
     "id": "excel-sua-loi-value",
@@ -1932,7 +1932,7 @@
     "title": "Sửa lỗi #VALUE! trong công thức Excel",
     "keywords": "lỗi value #value excel cộng số ra value giá trị sai kiểu  ",
     "summary": "Khi công thức tính hiện #VALUE! vì kiểu dữ liệu không phù hợp.",
-    "url": "index.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23VALUE%21%20trong%20c%C3%B4ng%20th%E1%BB%A9c%20Excel"
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23VALUE%21%20trong%20c%C3%B4ng%20th%E1%BB%A9c%20Excel"
   },
   {
     "id": "excel-sua-loi-na",
@@ -1941,7 +1941,7 @@
     "title": "Sửa lỗi #N/A khi dò tìm dữ liệu",
     "keywords": "#na #n/a vlookup không tìm thấy dò mã bị lỗi n a  ",
     "summary": "Khi VLOOKUP hoặc hàm tra cứu không tìm thấy giá trị.",
-    "url": "index.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23N%2FA%20khi%20d%C3%B2%20t%C3%ACm%20d%E1%BB%AF%20li%E1%BB%87u"
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23N%2FA%20khi%20d%C3%B2%20t%C3%ACm%20d%E1%BB%AF%20li%E1%BB%87u"
   },
   {
     "id": "excel-sua-loi-ref",
@@ -1950,7 +1950,7 @@
     "title": "Sửa lỗi #REF! do mất vùng tham chiếu",
     "keywords": "#ref excel ref error xóa cột công thức hỏng tham chiếu bị mất  ",
     "summary": "Khi công thức bị lỗi sau khi xóa hàng, cột hoặc ô tham chiếu.",
-    "url": "index.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23REF%21%20do%20m%E1%BA%A5t%20v%C3%B9ng%20tham%20chi%E1%BA%BFu"
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23REF%21%20do%20m%E1%BA%A5t%20v%C3%B9ng%20tham%20chi%E1%BA%BFu"
   },
   {
     "id": "excel-sua-loi-div0",
@@ -1959,7 +1959,7 @@
     "title": "Sửa lỗi #DIV/0! khi chia cho 0",
     "keywords": "#div/0 chia cho 0 lỗi mẫu số chia ô trống  ",
     "summary": "Khi công thức chia cho ô trống hoặc giá trị 0.",
-    "url": "index.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23DIV%2F0%21%20khi%20chia%20cho%200"
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23DIV%2F0%21%20khi%20chia%20cho%200"
   },
   {
     "id": "excel-sua-loi-name",
@@ -1968,7 +1968,7 @@
     "title": "Sửa lỗi #NAME? trong công thức",
     "keywords": "#name sai tên hàm excel excel không nhận hàm unrecognized name  ",
     "summary": "Khi Excel không nhận tên hàm, tên vùng hoặc chữ trong công thức.",
-    "url": "index.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23NAME%3F%20trong%20c%C3%B4ng%20th%E1%BB%A9c"
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20%23NAME%3F%20trong%20c%C3%B4ng%20th%E1%BB%A9c"
   },
   {
     "id": "excel-cong-thuc-khong-tu-tinh",
@@ -1977,7 +1977,7 @@
     "title": "Sửa công thức không tự cập nhật kết quả",
     "keywords": "excel không tự tính sum không cập nhật phải bấm f9 calculation manual  ",
     "summary": "Khi thay số nguồn nhưng ô công thức vẫn giữ kết quả cũ.",
-    "url": "index.html?q=S%E1%BB%ADa%20c%C3%B4ng%20th%E1%BB%A9c%20kh%C3%B4ng%20t%E1%BB%B1%20c%E1%BA%ADp%20nh%E1%BA%ADt%20k%E1%BA%BFt%20qu%E1%BA%A3"
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20c%C3%B4ng%20th%E1%BB%A9c%20kh%C3%B4ng%20t%E1%BB%B1%20c%E1%BA%ADp%20nh%E1%BA%ADt%20k%E1%BA%BFt%20qu%E1%BA%A3"
   },
   {
     "id": "excel-cong-thuc-hien-nguyen-chu",
@@ -1986,7 +1986,7 @@
     "title": "Sửa lỗi Excel hiện công thức thay vì kết quả",
     "keywords": "excel hiện nguyên công thức không ra kết quả hiện dấu bằng show formulas ô công thức kiểu text  ",
     "summary": "Khi ô hiển thị =SUM(...) như văn bản.",
-    "url": "index.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20Excel%20hi%E1%BB%87n%20c%C3%B4ng%20th%E1%BB%A9c%20thay%20v%C3%AC%20k%E1%BA%BFt%20qu%E1%BA%A3"
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20Excel%20hi%E1%BB%87n%20c%C3%B4ng%20th%E1%BB%A9c%20thay%20v%C3%AC%20k%E1%BA%BFt%20qu%E1%BA%A3"
   },
   {
     "id": "excel-co-dinh-dia-chi-o",
@@ -1995,7 +1995,7 @@
     "title": "Cố định địa chỉ ô bằng dấu $",
     "keywords": "khóa địa chỉ ô cố định công thức dấu đô la absolute reference F4 ",
     "summary": "Khi kéo công thức xuống nhưng cần giữ một ô hoặc vùng cố định.",
-    "url": "index.html?q=C%E1%BB%91%20%C4%91%E1%BB%8Bnh%20%C4%91%E1%BB%8Ba%20ch%E1%BB%89%20%C3%B4%20b%E1%BA%B1ng%20d%E1%BA%A5u%20%24"
+    "url": "tin-hoc.html?q=C%E1%BB%91%20%C4%91%E1%BB%8Bnh%20%C4%91%E1%BB%8Ba%20ch%E1%BB%89%20%C3%B4%20b%E1%BA%B1ng%20d%E1%BA%A5u%20%24"
   },
   {
     "id": "excel-dan-chi-gia-tri",
@@ -2004,7 +2004,7 @@
     "title": "Dán kết quả công thức thành giá trị thường",
     "keywords": "dán giá trị paste values sao chép không công thức chuyển công thức thành số  ",
     "summary": "Khi cần gửi số liệu mà không mang theo công thức hoặc liên kết nguồn.",
-    "url": "index.html?q=D%C3%A1n%20k%E1%BA%BFt%20qu%E1%BA%A3%20c%C3%B4ng%20th%E1%BB%A9c%20th%C3%A0nh%20gi%C3%A1%20tr%E1%BB%8B%20th%C6%B0%E1%BB%9Dng"
+    "url": "tin-hoc.html?q=D%C3%A1n%20k%E1%BA%BFt%20qu%E1%BA%A3%20c%C3%B4ng%20th%E1%BB%A9c%20th%C3%A0nh%20gi%C3%A1%20tr%E1%BB%8B%20th%C6%B0%E1%BB%9Dng"
   },
   {
     "id": "excel-sao-chep-cong-thuc-ca-cot",
@@ -2013,7 +2013,7 @@
     "title": "Điền công thức nhanh xuống nhiều hàng",
     "keywords": "kéo công thức hàng loạt fill down đổ công thức cả cột copy công thức xuống Ctrl + D ",
     "summary": "Khi có công thức ở đầu cột và muốn áp dụng cho các dòng còn lại.",
-    "url": "index.html?q=%C4%90i%E1%BB%81n%20c%C3%B4ng%20th%E1%BB%A9c%20nhanh%20xu%E1%BB%91ng%20nhi%E1%BB%81u%20h%C3%A0ng"
+    "url": "tin-hoc.html?q=%C4%90i%E1%BB%81n%20c%C3%B4ng%20th%E1%BB%A9c%20nhanh%20xu%E1%BB%91ng%20nhi%E1%BB%81u%20h%C3%A0ng"
   },
   {
     "id": "excel-chuyen-vi-hang-cot",
@@ -2022,7 +2022,7 @@
     "title": "Đổi hàng thành cột bằng Transpose",
     "keywords": "đổi hàng cột chuyển ngang sang dọc transpose xoay bảng số liệu  ",
     "summary": "Khi dữ liệu nằm ngang nhưng cần chuyển thành danh sách dọc.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20h%C3%A0ng%20th%C3%A0nh%20c%E1%BB%99t%20b%E1%BA%B1ng%20Transpose"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20h%C3%A0ng%20th%C3%A0nh%20c%E1%BB%99t%20b%E1%BA%B1ng%20Transpose"
   },
   {
     "id": "excel-giu-so-0-dau-ma",
@@ -2031,7 +2031,7 @@
     "title": "Giữ số 0 ở đầu mã, số điện thoại",
     "keywords": "mất số 0 đầu số điện thoại mất 0 mã 001 bị thành 1 text format  ",
     "summary": "Khi nhập 00123 hoặc số điện thoại nhưng Excel tự bỏ số 0 đầu.",
-    "url": "index.html?q=Gi%E1%BB%AF%20s%E1%BB%91%200%20%E1%BB%9F%20%C4%91%E1%BA%A7u%20m%C3%A3%2C%20s%E1%BB%91%20%C4%91i%E1%BB%87n%20tho%E1%BA%A1i"
+    "url": "tin-hoc.html?q=Gi%E1%BB%AF%20s%E1%BB%91%200%20%E1%BB%9F%20%C4%91%E1%BA%A7u%20m%C3%A3%2C%20s%E1%BB%91%20%C4%91i%E1%BB%87n%20tho%E1%BA%A1i"
   },
   {
     "id": "excel-an-hien-hang-cot",
@@ -2040,7 +2040,7 @@
     "title": "Ẩn và hiện lại hàng hoặc cột Excel",
     "keywords": "mất cột hiện cột bị ẩn ẩn hàng unhide rows columns  ",
     "summary": "Khi muốn thu gọn bảng hoặc không thấy một số hàng/cột.",
-    "url": "index.html?q=%E1%BA%A8n%20v%C3%A0%20hi%E1%BB%87n%20l%E1%BA%A1i%20h%C3%A0ng%20ho%E1%BA%B7c%20c%E1%BB%99t%20Excel"
+    "url": "tin-hoc.html?q=%E1%BA%A8n%20v%C3%A0%20hi%E1%BB%87n%20l%E1%BA%A1i%20h%C3%A0ng%20ho%E1%BA%B7c%20c%E1%BB%99t%20Excel"
   },
   {
     "id": "excel-chen-xoa-hang-cot",
@@ -2049,7 +2049,7 @@
     "title": "Chèn hoặc xóa hàng, cột trong Excel",
     "keywords": "thêm dòng excel chèn cột delete row xóa hàng cột  ",
     "summary": "Khi cần bổ sung hoặc loại bỏ hàng/cột dữ liệu.",
-    "url": "index.html?q=Ch%C3%A8n%20ho%E1%BA%B7c%20x%C3%B3a%20h%C3%A0ng%2C%20c%E1%BB%99t%20trong%20Excel"
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20ho%E1%BA%B7c%20x%C3%B3a%20h%C3%A0ng%2C%20c%E1%BB%99t%20trong%20Excel"
   },
   {
     "id": "excel-doi-ten-va-nhan-ban-sheet",
@@ -2058,7 +2058,7 @@
     "title": "Đổi tên và sao chép một sheet Excel",
     "keywords": "copy sheet đổi tên tab excel nhân bản worksheet move or copy  ",
     "summary": "Khi muốn tổ chức các tháng hoặc tạo bảng mẫu tương tự.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20t%C3%AAn%20v%C3%A0%20sao%20ch%C3%A9p%20m%E1%BB%99t%20sheet%20Excel"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20t%C3%AAn%20v%C3%A0%20sao%20ch%C3%A9p%20m%E1%BB%99t%20sheet%20Excel"
   },
   {
     "id": "excel-bao-ve-trang-tinh",
@@ -2067,7 +2067,7 @@
     "title": "Khóa vùng dữ liệu để tránh sửa nhầm trong Excel",
     "keywords": "khóa ô excel bảo vệ sheet protect sheet không cho sửa công thức  ",
     "summary": "Khi muốn người nhập chỉ được sửa các ô đã quy định.",
-    "url": "index.html?q=Kh%C3%B3a%20v%C3%B9ng%20d%E1%BB%AF%20li%E1%BB%87u%20%C4%91%E1%BB%83%20tr%C3%A1nh%20s%E1%BB%ADa%20nh%E1%BA%A7m%20trong%20Excel"
+    "url": "tin-hoc.html?q=Kh%C3%B3a%20v%C3%B9ng%20d%E1%BB%AF%20li%E1%BB%87u%20%C4%91%E1%BB%83%20tr%C3%A1nh%20s%E1%BB%ADa%20nh%E1%BA%A7m%20trong%20Excel"
   },
   {
     "id": "excel-tim-gia-tri-trung-bang-mau",
@@ -2076,7 +2076,7 @@
     "title": "Tô màu dữ liệu trùng để kiểm tra trước khi xóa",
     "keywords": "tô đỏ tên trùng highlight duplicate phát hiện trùng lặp đánh dấu mã lặp  ",
     "summary": "Khi cần phát hiện mã hoặc tên bị lặp mà chưa muốn xóa.",
-    "url": "index.html?q=T%C3%B4%20m%C3%A0u%20d%E1%BB%AF%20li%E1%BB%87u%20tr%C3%B9ng%20%C4%91%E1%BB%83%20ki%E1%BB%83m%20tra%20tr%C6%B0%E1%BB%9Bc%20khi%20x%C3%B3a"
+    "url": "tin-hoc.html?q=T%C3%B4%20m%C3%A0u%20d%E1%BB%AF%20li%E1%BB%87u%20tr%C3%B9ng%20%C4%91%E1%BB%83%20ki%E1%BB%83m%20tra%20tr%C6%B0%E1%BB%9Bc%20khi%20x%C3%B3a"
   },
   {
     "id": "excel-dem-nhieu-dieu-kien",
@@ -2085,7 +2085,7 @@
     "title": "Đếm theo nhiều điều kiện bằng COUNTIFS",
     "keywords": "countifs đếm theo giới và điểm đếm nhiều điều kiện đếm thỏa cả hai =COUNTIFS(A2:A10,\"Nữ\",B2:B10,\">=5\") ",
     "summary": "Khi cần đếm dòng thỏa đồng thời từ hai tiêu chí trở lên.",
-    "url": "index.html?q=%C4%90%E1%BA%BFm%20theo%20nhi%E1%BB%81u%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20COUNTIFS"
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20theo%20nhi%E1%BB%81u%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20COUNTIFS"
   },
   {
     "id": "excel-tinh-trung-binh-co-dieu-kien",
@@ -2094,7 +2094,7 @@
     "title": "Tính trung bình theo điều kiện bằng AVERAGEIF",
     "keywords": "averageif trung bình theo nhóm trung bình có điều kiện =AVERAGEIF(A2:A10,\"A\",B2:B10) ",
     "summary": "Khi muốn tính trung bình của riêng một nhóm.",
-    "url": "index.html?q=T%C3%ADnh%20trung%20b%C3%ACnh%20theo%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20AVERAGEIF"
+    "url": "tin-hoc.html?q=T%C3%ADnh%20trung%20b%C3%ACnh%20theo%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20b%E1%BA%B1ng%20AVERAGEIF"
   },
   {
     "id": "excel-tim-so-lon-nhat-nho-nhat",
@@ -2103,7 +2103,7 @@
     "title": "Tìm giá trị lớn nhất và nhỏ nhất bằng MAX, MIN",
     "keywords": "max min điểm cao nhất giá nhỏ nhất tìm cực trị =MAX(B2:B10) / =MIN(B2:B10) ",
     "summary": "Khi cần tìm điểm cao nhất, thấp nhất hoặc giá trị cực trị.",
-    "url": "index.html?q=T%C3%ACm%20gi%C3%A1%20tr%E1%BB%8B%20l%E1%BB%9Bn%20nh%E1%BA%A5t%20v%C3%A0%20nh%E1%BB%8F%20nh%E1%BA%A5t%20b%E1%BA%B1ng%20MAX%2C%20MIN"
+    "url": "tin-hoc.html?q=T%C3%ACm%20gi%C3%A1%20tr%E1%BB%8B%20l%E1%BB%9Bn%20nh%E1%BA%A5t%20v%C3%A0%20nh%E1%BB%8F%20nh%E1%BA%A5t%20b%E1%BA%B1ng%20MAX%2C%20MIN"
   },
   {
     "id": "excel-lam-tron-so",
@@ -2112,7 +2112,7 @@
     "title": "Làm tròn số bằng ROUND",
     "keywords": "round làm tròn 2 số làm tròn tiền làm tròn số thập phân =ROUND(B2,2) ",
     "summary": "Khi muốn làm tròn giá trị thực của kết quả.",
-    "url": "index.html?q=L%C3%A0m%20tr%C3%B2n%20s%E1%BB%91%20b%E1%BA%B1ng%20ROUND"
+    "url": "tin-hoc.html?q=L%C3%A0m%20tr%C3%B2n%20s%E1%BB%91%20b%E1%BA%B1ng%20ROUND"
   },
   {
     "id": "excel-tinh-tuoi-tron-nam",
@@ -2121,7 +2121,7 @@
     "title": "Tính tuổi tròn năm từ ngày sinh",
     "keywords": "tính tuổi excel ngày sinh ra tuổi datedif năm tuổi theo ngày =DATEDIF(A2,TODAY(),\"Y\") ",
     "summary": "Khi cần tính số năm tuổi đã đủ từ ngày sinh.",
-    "url": "index.html?q=T%C3%ADnh%20tu%E1%BB%95i%20tr%C3%B2n%20n%C4%83m%20t%E1%BB%AB%20ng%C3%A0y%20sinh"
+    "url": "tin-hoc.html?q=T%C3%ADnh%20tu%E1%BB%95i%20tr%C3%B2n%20n%C4%83m%20t%E1%BB%AB%20ng%C3%A0y%20sinh"
   },
   {
     "id": "excel-tinh-so-ngay-giua-hai-moc",
@@ -2130,7 +2130,7 @@
     "title": "Tính số ngày giữa hai ngày trong Excel",
     "keywords": "tính số ngày trừ ngày tháng khoảng cách ngày date difference =B2-A2 ",
     "summary": "Khi cần tính khoảng thời gian giữa ngày bắt đầu và kết thúc.",
-    "url": "index.html?q=T%C3%ADnh%20s%E1%BB%91%20ng%C3%A0y%20gi%E1%BB%AFa%20hai%20ng%C3%A0y%20trong%20Excel"
+    "url": "tin-hoc.html?q=T%C3%ADnh%20s%E1%BB%91%20ng%C3%A0y%20gi%E1%BB%AFa%20hai%20ng%C3%A0y%20trong%20Excel"
   },
   {
     "id": "excel-tinh-ngay-lam-viec",
@@ -2139,7 +2139,7 @@
     "title": "Đếm ngày làm việc giữa hai ngày bằng NETWORKDAYS",
     "keywords": "networkdays đếm ngày công trừ thứ bảy chủ nhật tính ngày làm việc =NETWORKDAYS(A2,B2,$E$2:$E$10) ",
     "summary": "Khi cần đếm số ngày làm việc trừ thứ Bảy, Chủ nhật và ngày nghỉ.",
-    "url": "index.html?q=%C4%90%E1%BA%BFm%20ng%C3%A0y%20l%C3%A0m%20vi%E1%BB%87c%20gi%E1%BB%AFa%20hai%20ng%C3%A0y%20b%E1%BA%B1ng%20NETWORKDAYS"
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20ng%C3%A0y%20l%C3%A0m%20vi%E1%BB%87c%20gi%E1%BB%AFa%20hai%20ng%C3%A0y%20b%E1%BA%B1ng%20NETWORKDAYS"
   },
   {
     "id": "excel-lay-ngay-hien-tai",
@@ -2148,7 +2148,7 @@
     "title": "Lấy ngày hiện tại tự động hoặc cố định",
     "keywords": "today ngày hôm nay chèn ngày tự động ctrl chấm phẩy =TODAY() / Ctrl + ; ",
     "summary": "Khi cần báo cáo ngày hiện tại hoặc ghi ngày nhập liệu không đổi.",
-    "url": "index.html?q=L%E1%BA%A5y%20ng%C3%A0y%20hi%E1%BB%87n%20t%E1%BA%A1i%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20ho%E1%BA%B7c%20c%E1%BB%91%20%C4%91%E1%BB%8Bnh"
+    "url": "tin-hoc.html?q=L%E1%BA%A5y%20ng%C3%A0y%20hi%E1%BB%87n%20t%E1%BA%A1i%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20ho%E1%BA%B7c%20c%E1%BB%91%20%C4%91%E1%BB%8Bnh"
   },
   {
     "id": "excel-lay-thang-nam",
@@ -2157,7 +2157,7 @@
     "title": "Tách tháng và năm từ ngày bằng MONTH, YEAR",
     "keywords": "month year lấy tháng từ ngày tách năm nhóm tháng =MONTH(A2) / =YEAR(A2) ",
     "summary": "Khi cần phân nhóm báo cáo theo tháng hoặc năm.",
-    "url": "index.html?q=T%C3%A1ch%20th%C3%A1ng%20v%C3%A0%20n%C4%83m%20t%E1%BB%AB%20ng%C3%A0y%20b%E1%BA%B1ng%20MONTH%2C%20YEAR"
+    "url": "tin-hoc.html?q=T%C3%A1ch%20th%C3%A1ng%20v%C3%A0%20n%C4%83m%20t%E1%BB%AB%20ng%C3%A0y%20b%E1%BA%B1ng%20MONTH%2C%20YEAR"
   },
   {
     "id": "excel-tao-ngay-thang-tu-ba-cot",
@@ -2166,7 +2166,7 @@
     "title": "Ghép ngày, tháng và năm bằng DATE",
     "keywords": "ghép ngày tháng năm date excel tạo ngày từ 3 cột gộp ngày tháng =DATE(C2,B2,A2) ",
     "summary": "Khi ngày, tháng và năm đang nằm ở ba cột riêng.",
-    "url": "index.html?q=Gh%C3%A9p%20ng%C3%A0y%2C%20th%C3%A1ng%20v%C3%A0%20n%C4%83m%20b%E1%BA%B1ng%20DATE"
+    "url": "tin-hoc.html?q=Gh%C3%A9p%20ng%C3%A0y%2C%20th%C3%A1ng%20v%C3%A0%20n%C4%83m%20b%E1%BA%B1ng%20DATE"
   },
   {
     "id": "excel-lay-ky-tu-ben-phai-va-giua",
@@ -2175,7 +2175,7 @@
     "title": "Lấy ký tự bên phải hoặc ở giữa bằng RIGHT, MID",
     "keywords": "right mid lấy 3 ký tự cuối cắt chuỗi giữa tách mã cuối =RIGHT(A2,3) / =MID(A2,2,3) ",
     "summary": "Khi cần tách một phần mã hoặc chuỗi ký tự.",
-    "url": "index.html?q=L%E1%BA%A5y%20k%C3%BD%20t%E1%BB%B1%20b%C3%AAn%20ph%E1%BA%A3i%20ho%E1%BA%B7c%20%E1%BB%9F%20gi%E1%BB%AFa%20b%E1%BA%B1ng%20RIGHT%2C%20MID"
+    "url": "tin-hoc.html?q=L%E1%BA%A5y%20k%C3%BD%20t%E1%BB%B1%20b%C3%AAn%20ph%E1%BA%A3i%20ho%E1%BA%B7c%20%E1%BB%9F%20gi%E1%BB%AFa%20b%E1%BA%B1ng%20RIGHT%2C%20MID"
   },
   {
     "id": "excel-dem-ky-tu-trong-o",
@@ -2184,7 +2184,7 @@
     "title": "Đếm số ký tự trong ô bằng LEN",
     "keywords": "len đếm ký tự excel kiểm tra độ dài mã số điện thoại bao nhiêu ký tự =LEN(A2) ",
     "summary": "Khi muốn kiểm tra độ dài mã hoặc số điện thoại dạng chữ.",
-    "url": "index.html?q=%C4%90%E1%BA%BFm%20s%E1%BB%91%20k%C3%BD%20t%E1%BB%B1%20trong%20%C3%B4%20b%E1%BA%B1ng%20LEN"
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20s%E1%BB%91%20k%C3%BD%20t%E1%BB%B1%20trong%20%C3%B4%20b%E1%BA%B1ng%20LEN"
   },
   {
     "id": "excel-doi-chu-hoa-thuong-excel",
@@ -2193,7 +2193,7 @@
     "title": "Đổi chữ HOA, chữ thường và viết hoa đầu từ",
     "keywords": "upper lower proper đổi chữ hoa excel viết hoa tên chuẩn hóa tên =UPPER(A2) / =LOWER(A2) / =PROPER(A2) ",
     "summary": "Khi danh sách tên hoặc mã có cách viết hoa không đồng nhất.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20ch%E1%BB%AF%20HOA%2C%20ch%E1%BB%AF%20th%C6%B0%E1%BB%9Dng%20v%C3%A0%20vi%E1%BA%BFt%20hoa%20%C4%91%E1%BA%A7u%20t%E1%BB%AB"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20ch%E1%BB%AF%20HOA%2C%20ch%E1%BB%AF%20th%C6%B0%E1%BB%9Dng%20v%C3%A0%20vi%E1%BA%BFt%20hoa%20%C4%91%E1%BA%A7u%20t%E1%BB%AB"
   },
   {
     "id": "excel-tra-cuu-xlookup",
@@ -2202,7 +2202,7 @@
     "title": "Tra cứu linh hoạt bằng XLOOKUP",
     "keywords": "xlookup tìm dữ liệu bên trái hàm thay vlookup tra cứu mã mới =XLOOKUP(E2,A2:A10,B2:B10,\"Không thấy\") ",
     "summary": "Khi cần tìm mã và lấy thông tin ở một cột khác mà không phụ thuộc vị trí cột.",
-    "url": "index.html?q=Tra%20c%E1%BB%A9u%20linh%20ho%E1%BA%A1t%20b%E1%BA%B1ng%20XLOOKUP"
+    "url": "tin-hoc.html?q=Tra%20c%E1%BB%A9u%20linh%20ho%E1%BA%A1t%20b%E1%BA%B1ng%20XLOOKUP"
   },
   {
     "id": "excel-tra-cuu-index-match",
@@ -2211,7 +2211,7 @@
     "title": "Tra cứu dữ liệu bằng INDEX và MATCH",
     "keywords": "index match tra cứu dữ liệu bên trái thay vlookup excel 2016 =INDEX(B2:B10,MATCH(E2,A2:A10,0)) ",
     "summary": "Khi muốn tra cứu chính xác mà không phụ thuộc thứ tự cột như VLOOKUP.",
-    "url": "index.html?q=Tra%20c%E1%BB%A9u%20d%E1%BB%AF%20li%E1%BB%87u%20b%E1%BA%B1ng%20INDEX%20v%C3%A0%20MATCH"
+    "url": "tin-hoc.html?q=Tra%20c%E1%BB%A9u%20d%E1%BB%AF%20li%E1%BB%87u%20b%E1%BA%B1ng%20INDEX%20v%C3%A0%20MATCH"
   },
   {
     "id": "excel-xep-hang-diem",
@@ -2220,7 +2220,7 @@
     "title": "Xếp hạng điểm hoặc doanh số bằng RANK.EQ",
     "keywords": "rank eq xếp hạng điểm xếp thứ hạng tính hạng =RANK.EQ(B2,$B$2:$B$10,0) ",
     "summary": "Khi cần biết thứ hạng của mỗi dòng theo một chỉ số.",
-    "url": "index.html?q=X%E1%BA%BFp%20h%E1%BA%A1ng%20%C4%91i%E1%BB%83m%20ho%E1%BA%B7c%20doanh%20s%E1%BB%91%20b%E1%BA%B1ng%20RANK.EQ"
+    "url": "tin-hoc.html?q=X%E1%BA%BFp%20h%E1%BA%A1ng%20%C4%91i%E1%BB%83m%20ho%E1%BA%B7c%20doanh%20s%E1%BB%91%20b%E1%BA%B1ng%20RANK.EQ"
   },
   {
     "id": "excel-tinh-tong-cac-dong-dang-hien",
@@ -2229,7 +2229,7 @@
     "title": "Tính tổng các dòng đang hiện sau khi lọc bằng SUBTOTAL",
     "keywords": "subtotal sum dòng đang hiện tổng sau khi lọc không cộng dòng ẩn =SUBTOTAL(109,B2:B100) ",
     "summary": "Khi đã lọc bảng và chỉ muốn tổng những dòng còn nhìn thấy.",
-    "url": "index.html?q=T%C3%ADnh%20t%E1%BB%95ng%20c%C3%A1c%20d%C3%B2ng%20%C4%91ang%20hi%E1%BB%87n%20sau%20khi%20l%E1%BB%8Dc%20b%E1%BA%B1ng%20SUBTOTAL"
+    "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%95ng%20c%C3%A1c%20d%C3%B2ng%20%C4%91ang%20hi%E1%BB%87n%20sau%20khi%20l%E1%BB%8Dc%20b%E1%BA%B1ng%20SUBTOTAL"
   },
   {
     "id": "excel-su-dung-if-or",
@@ -2238,7 +2238,7 @@
     "title": "Kiểm tra điều kiện chỉ cần một tiêu chí đúng bằng IF và OR",
     "keywords": "if or ít nhất một điều kiện điều kiện hoặc hàm hoặc =IF(OR(B2>=5,C2=\"Đạt\"),\"Đạt\",\"Chưa đạt\") ",
     "summary": "Khi một dòng được coi là đạt nếu thỏa ít nhất một điều kiện đã định.",
-    "url": "index.html?q=Ki%E1%BB%83m%20tra%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20ch%E1%BB%89%20c%E1%BA%A7n%20m%E1%BB%99t%20ti%C3%AAu%20ch%C3%AD%20%C4%91%C3%BAng%20b%E1%BA%B1ng%20IF%20v%C3%A0%20OR"
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20ch%E1%BB%89%20c%E1%BA%A7n%20m%E1%BB%99t%20ti%C3%AAu%20ch%C3%AD%20%C4%91%C3%BAng%20b%E1%BA%B1ng%20IF%20v%C3%A0%20OR"
   },
   {
     "id": "excel-xac-dinh-trung-bang-countif",
@@ -2247,7 +2247,7 @@
     "title": "Tạo cột cảnh báo mã trùng bằng COUNTIF",
     "keywords": "đánh dấu trùng bằng hàm countif trùng mã lặp cảnh báo kiểm tra trùng =IF(COUNTIF($A$2:$A$100,A2)>1,\"Trùng\",\"\") ",
     "summary": "Khi cần thêm nhãn cảnh báo mã bị lặp trong từng dòng để lọc.",
-    "url": "index.html?q=T%E1%BA%A1o%20c%E1%BB%99t%20c%E1%BA%A3nh%20b%C3%A1o%20m%C3%A3%20tr%C3%B9ng%20b%E1%BA%B1ng%20COUNTIF"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20c%E1%BB%99t%20c%E1%BA%A3nh%20b%C3%A1o%20m%C3%A3%20tr%C3%B9ng%20b%E1%BA%B1ng%20COUNTIF"
   },
   {
     "id": "excel-lam-moi-pivot",
@@ -2256,7 +2256,7 @@
     "title": "Cập nhật PivotTable sau khi thay đổi dữ liệu",
     "keywords": "pivot không cập nhật làm mới pivot refresh báo cáo thêm dòng pivot  ",
     "summary": "Khi báo cáo tổng hợp vẫn dùng số liệu cũ.",
-    "url": "index.html?q=C%E1%BA%ADp%20nh%E1%BA%ADt%20PivotTable%20sau%20khi%20thay%20%C4%91%E1%BB%95i%20d%E1%BB%AF%20li%E1%BB%87u"
+    "url": "tin-hoc.html?q=C%E1%BA%ADp%20nh%E1%BA%ADt%20PivotTable%20sau%20khi%20thay%20%C4%91%E1%BB%95i%20d%E1%BB%AF%20li%E1%BB%87u"
   },
   {
     "id": "excel-in-bang-nhieu-trang-danh-so",
@@ -2265,7 +2265,7 @@
     "title": "Thêm số trang khi in bảng Excel",
     "keywords": "đánh số trang in excel số trang chân giấy header footer excel  ",
     "summary": "Khi bảng in dài nhiều tờ cần số trang ở đầu hoặc chân giấy.",
-    "url": "index.html?q=Th%C3%AAm%20s%E1%BB%91%20trang%20khi%20in%20b%E1%BA%A3ng%20Excel"
+    "url": "tin-hoc.html?q=Th%C3%AAm%20s%E1%BB%91%20trang%20khi%20in%20b%E1%BA%A3ng%20Excel"
   },
   {
     "id": "excel-in-excel-khong-co-duong-ke",
@@ -2274,7 +2274,7 @@
     "title": "In đường lưới hoặc thêm đường viền cho bảng Excel",
     "keywords": "in không có đường kẻ in đường lưới gridlines print in viền ô  ",
     "summary": "Khi trên màn hình thấy các ô nhưng in ra không có đường kẻ.",
-    "url": "index.html?q=In%20%C4%91%C6%B0%E1%BB%9Dng%20l%C6%B0%E1%BB%9Bi%20ho%E1%BA%B7c%20th%C3%AAm%20%C4%91%C6%B0%E1%BB%9Dng%20vi%E1%BB%81n%20cho%20b%E1%BA%A3ng%20Excel"
+    "url": "tin-hoc.html?q=In%20%C4%91%C6%B0%E1%BB%9Dng%20l%C6%B0%E1%BB%9Bi%20ho%E1%BA%B7c%20th%C3%AAm%20%C4%91%C6%B0%E1%BB%9Dng%20vi%E1%BB%81n%20cho%20b%E1%BA%A3ng%20Excel"
   },
   {
     "id": "powerpoint-chia-bai-thanh-cac-phan",
@@ -2283,7 +2283,7 @@
     "title": "Chia bài trình chiếu thành các phần (Section)",
     "keywords": "chia chương slide phân nhóm slide add section quản lý slide dài  Tạo và sắp xếp slide",
     "summary": "Khi bài trình chiếu nhiều slide, khó tìm từng chương.",
-    "url": "index.html?q=Chia%20b%C3%A0i%20tr%C3%ACnh%20chi%E1%BA%BFu%20th%C3%A0nh%20c%C3%A1c%20ph%E1%BA%A7n%20%28Section%29"
+    "url": "tin-hoc.html?q=Chia%20b%C3%A0i%20tr%C3%ACnh%20chi%E1%BA%BFu%20th%C3%A0nh%20c%C3%A1c%20ph%E1%BA%A7n%20%28Section%29"
   },
   {
     "id": "powerpoint-xem-nhieu-slide-cung-luc",
@@ -2292,7 +2292,7 @@
     "title": "Xem toàn bộ slide bằng Slide Sorter",
     "keywords": "xem tất cả slide slide sorter nhìn tổng quan  Tạo và sắp xếp slide",
     "summary": "Khi cần nhìn tổng thể bố cục hoặc sắp xếp một bài trình chiếu dài.",
-    "url": "index.html?q=Xem%20to%C3%A0n%20b%E1%BB%99%20slide%20b%E1%BA%B1ng%20Slide%20Sorter"
+    "url": "tin-hoc.html?q=Xem%20to%C3%A0n%20b%E1%BB%99%20slide%20b%E1%BA%B1ng%20Slide%20Sorter"
   },
   {
     "id": "powerpoint-chen-hinh-mui-ten",
@@ -2301,7 +2301,7 @@
     "title": "Vẽ hình khối, mũi tên và đường nối",
     "keywords": "vẽ mũi tên sơ đồ hình khối đường nối shapes  Trình bày và định dạng",
     "summary": "Khi cần vẽ sơ đồ đơn giản trực tiếp trên slide.",
-    "url": "index.html?q=V%E1%BA%BD%20h%C3%ACnh%20kh%E1%BB%91i%2C%20m%C5%A9i%20t%C3%AAn%20v%C3%A0%20%C4%91%C6%B0%E1%BB%9Dng%20n%E1%BB%91i"
+    "url": "tin-hoc.html?q=V%E1%BA%BD%20h%C3%ACnh%20kh%E1%BB%91i%2C%20m%C5%A9i%20t%C3%AAn%20v%C3%A0%20%C4%91%C6%B0%E1%BB%9Dng%20n%E1%BB%91i"
   },
   {
     "id": "powerpoint-xoay-lat-hinh",
@@ -2310,7 +2310,7 @@
     "title": "Xoay hoặc lật hình và ảnh",
     "keywords": "xoay ảnh quay hình lật ngang lật dọc rotate  Trình bày và định dạng",
     "summary": "Khi hình bị ngược hướng hoặc cần xoay đúng góc.",
-    "url": "index.html?q=Xoay%20ho%E1%BA%B7c%20l%E1%BA%ADt%20h%C3%ACnh%20v%C3%A0%20%E1%BA%A3nh"
+    "url": "tin-hoc.html?q=Xoay%20ho%E1%BA%B7c%20l%E1%BA%ADt%20h%C3%ACnh%20v%C3%A0%20%E1%BA%A3nh"
   },
   {
     "id": "powerpoint-sao-chep-dinh-dang-doi-tuong",
@@ -2319,7 +2319,7 @@
     "title": "Sao chép định dạng giữa các đối tượng",
     "keywords": "chép kiểu chữ copy định dạng format painter chổi quét  Trình bày và định dạng",
     "summary": "Khi muốn nhiều hộp chữ hoặc hình có cùng kiểu trình bày.",
-    "url": "index.html?q=Sao%20ch%C3%A9p%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20gi%E1%BB%AFa%20c%C3%A1c%20%C4%91%E1%BB%91i%20t%C6%B0%E1%BB%A3ng"
+    "url": "tin-hoc.html?q=Sao%20ch%C3%A9p%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20gi%E1%BB%AFa%20c%C3%A1c%20%C4%91%E1%BB%91i%20t%C6%B0%E1%BB%A3ng"
   },
   {
     "id": "powerpoint-tao-lien-ket-tren-slide",
@@ -2328,7 +2328,7 @@
     "title": "Tạo liên kết mở website hoặc chuyển đến slide khác",
     "keywords": "chèn hyperlink link tới web link đến slide nút quay về mục lục Ctrl + K Hiệu ứng và trình chiếu",
     "summary": "Khi muốn bấm vào chữ hoặc nút để mở một trang web hoặc chuyển sang một slide cụ thể.",
-    "url": "index.html?q=T%E1%BA%A1o%20li%C3%AAn%20k%E1%BA%BFt%20m%E1%BB%9F%20website%20ho%E1%BA%B7c%20chuy%E1%BB%83n%20%C4%91%E1%BA%BFn%20slide%20kh%C3%A1c"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20li%C3%AAn%20k%E1%BA%BFt%20m%E1%BB%9F%20website%20ho%E1%BA%B7c%20chuy%E1%BB%83n%20%C4%91%E1%BA%BFn%20slide%20kh%C3%A1c"
   },
   {
     "id": "powerpoint-tao-hinh-trong-suot",
@@ -2337,7 +2337,7 @@
     "title": "Tạo hình khối có màu trong suốt",
     "keywords": "hình bán trong suốt làm mờ nền màu trong suốt transparency  Trình bày và định dạng",
     "summary": "Khi cần phủ màu nhẹ lên ảnh nhưng vẫn nhìn thấy ảnh bên dưới.",
-    "url": "index.html?q=T%E1%BA%A1o%20h%C3%ACnh%20kh%E1%BB%91i%20c%C3%B3%20m%C3%A0u%20trong%20su%E1%BB%91t"
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20h%C3%ACnh%20kh%E1%BB%91i%20c%C3%B3%20m%C3%A0u%20trong%20su%E1%BB%91t"
   },
   {
     "id": "powerpoint-cat-anh-theo-hinh-tron",
@@ -2346,7 +2346,7 @@
     "title": "Cắt ảnh theo hình tròn hoặc hình khối",
     "keywords": "ảnh hình tròn crop to shape bo ảnh avatar  Hình ảnh, bảng và video",
     "summary": "Khi muốn tạo ảnh chân dung tròn hoặc ảnh theo hình dạng khác.",
-    "url": "index.html?q=C%E1%BA%AFt%20%E1%BA%A3nh%20theo%20h%C3%ACnh%20tr%C3%B2n%20ho%E1%BA%B7c%20h%C3%ACnh%20kh%E1%BB%91i"
+    "url": "tin-hoc.html?q=C%E1%BA%AFt%20%E1%BA%A3nh%20theo%20h%C3%ACnh%20tr%C3%B2n%20ho%E1%BA%B7c%20h%C3%ACnh%20kh%E1%BB%91i"
   },
   {
     "id": "powerpoint-doi-kieu-bang-va-tieu-de",
@@ -2355,7 +2355,7 @@
     "title": "Đổi kiểu bảng và tô nổi bật hàng tiêu đề",
     "keywords": "màu bảng powerpoint tô ô bảng table styles header row  Hình ảnh, bảng và video",
     "summary": "Khi bảng trên slide khó đọc hoặc thiếu màu phân biệt.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20ki%E1%BB%83u%20b%E1%BA%A3ng%20v%C3%A0%20t%C3%B4%20n%E1%BB%95i%20b%E1%BA%ADt%20h%C3%A0ng%20ti%C3%AAu%20%C4%91%E1%BB%81"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20ki%E1%BB%83u%20b%E1%BA%A3ng%20v%C3%A0%20t%C3%B4%20n%E1%BB%95i%20b%E1%BA%ADt%20h%C3%A0ng%20ti%C3%AAu%20%C4%91%E1%BB%81"
   },
   {
     "id": "powerpoint-chen-am-thanh",
@@ -2364,7 +2364,7 @@
     "title": "Chèn tệp âm thanh vào slide",
     "keywords": "chèn mp3 thêm nhạc file âm thanh audio  Hình ảnh, bảng và video",
     "summary": "Khi muốn thêm giọng đọc, nhạc hoặc âm thanh đã có sẵn.",
-    "url": "index.html?q=Ch%C3%A8n%20t%E1%BB%87p%20%C3%A2m%20thanh%20v%C3%A0o%20slide"
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20t%E1%BB%87p%20%C3%A2m%20thanh%20v%C3%A0o%20slide"
   },
   {
     "id": "powerpoint-cat-doan-video",
@@ -2373,7 +2373,7 @@
     "title": "Cắt ngắn đoạn video hoặc âm thanh trong PowerPoint",
     "keywords": "cắt video cắt nhạc trim video trim audio  Hình ảnh, bảng và video",
     "summary": "Khi chỉ cần phát một phần của tệp đa phương tiện đã chèn.",
-    "url": "index.html?q=C%E1%BA%AFt%20ng%E1%BA%AFn%20%C4%91o%E1%BA%A1n%20video%20ho%E1%BA%B7c%20%C3%A2m%20thanh%20trong%20PowerPoint"
+    "url": "tin-hoc.html?q=C%E1%BA%AFt%20ng%E1%BA%AFn%20%C4%91o%E1%BA%A1n%20video%20ho%E1%BA%B7c%20%C3%A2m%20thanh%20trong%20PowerPoint"
   },
   {
     "id": "powerpoint-phat-nhac-xuyen-suot-slide",
@@ -2382,7 +2382,7 @@
     "title": "Phát một bản nhạc xuyên suốt nhiều slide",
     "keywords": "nhạc nền xuyên suốt play across slides nhạc không bị ngắt  Hiệu ứng và trình chiếu",
     "summary": "Khi muốn âm thanh tiếp tục chạy khi chuyển slide.",
-    "url": "index.html?q=Ph%C3%A1t%20m%E1%BB%99t%20b%E1%BA%A3n%20nh%E1%BA%A1c%20xuy%C3%AAn%20su%E1%BB%91t%20nhi%E1%BB%81u%20slide"
+    "url": "tin-hoc.html?q=Ph%C3%A1t%20m%E1%BB%99t%20b%E1%BA%A3n%20nh%E1%BA%A1c%20xuy%C3%AAn%20su%E1%BB%91t%20nhi%E1%BB%81u%20slide"
   },
   {
     "id": "powerpoint-chuyen-slide-tu-dong",
@@ -2391,7 +2391,7 @@
     "title": "Đặt thời gian tự chuyển slide",
     "keywords": "tự chuyển trang slide chạy tự động after auto advance  Hiệu ứng và trình chiếu",
     "summary": "Khi muốn slide tự chuyển sau một số giây.",
-    "url": "index.html?q=%C4%90%E1%BA%B7t%20th%E1%BB%9Di%20gian%20t%E1%BB%B1%20chuy%E1%BB%83n%20slide"
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20th%E1%BB%9Di%20gian%20t%E1%BB%B1%20chuy%E1%BB%83n%20slide"
   },
   {
     "id": "powerpoint-trinh-chieu-lap-lai",
@@ -2400,7 +2400,7 @@
     "title": "Trình chiếu tự động lặp lại liên tục",
     "keywords": "slide chạy vòng lặp trình chiếu liên tục loop until esc  Hiệu ứng và trình chiếu",
     "summary": "Khi dùng bài trình chiếu để phát thông báo hoặc chạy tại màn hình chờ.",
-    "url": "index.html?q=Tr%C3%ACnh%20chi%E1%BA%BFu%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20l%E1%BA%B7p%20l%E1%BA%A1i%20li%C3%AAn%20t%E1%BB%A5c"
+    "url": "tin-hoc.html?q=Tr%C3%ACnh%20chi%E1%BA%BFu%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20l%E1%BA%B7p%20l%E1%BA%A1i%20li%C3%AAn%20t%E1%BB%A5c"
   },
   {
     "id": "powerpoint-tap-thuyet-trinh-va-luu-thoi-gian",
@@ -2409,7 +2409,7 @@
     "title": "Tập thuyết trình và lưu thời gian từng slide",
     "keywords": "tập nói canh thời gian rehearse timings thời lượng slide  Hiệu ứng và trình chiếu",
     "summary": "Khi muốn đo thời lượng bài nói và sử dụng thời gian đã tập.",
-    "url": "index.html?q=T%E1%BA%ADp%20thuy%E1%BA%BFt%20tr%C3%ACnh%20v%C3%A0%20l%C6%B0u%20th%E1%BB%9Di%20gian%20t%E1%BB%ABng%20slide"
+    "url": "tin-hoc.html?q=T%E1%BA%ADp%20thuy%E1%BA%BFt%20tr%C3%ACnh%20v%C3%A0%20l%C6%B0u%20th%E1%BB%9Di%20gian%20t%E1%BB%ABng%20slide"
   },
   {
     "id": "powerpoint-man-hinh-den-trang-khi-chieu",
@@ -2418,7 +2418,7 @@
     "title": "Tạm ẩn slide bằng màn hình đen hoặc trắng",
     "keywords": "màn hình đen khi chiếu ẩn tạm slide blank screen phím b w B / W Hiệu ứng và trình chiếu",
     "summary": "Khi cần để người nghe tập trung vào lời nói hoặc thảo luận mà không nhìn slide.",
-    "url": "index.html?q=T%E1%BA%A1m%20%E1%BA%A9n%20slide%20b%E1%BA%B1ng%20m%C3%A0n%20h%C3%ACnh%20%C4%91en%20ho%E1%BA%B7c%20tr%E1%BA%AFng"
+    "url": "tin-hoc.html?q=T%E1%BA%A1m%20%E1%BA%A9n%20slide%20b%E1%BA%B1ng%20m%C3%A0n%20h%C3%ACnh%20%C4%91en%20ho%E1%BA%B7c%20tr%E1%BA%AFng"
   },
   {
     "id": "powerpoint-dung-con-tro-laser",
@@ -2427,7 +2427,7 @@
     "title": "Dùng con trỏ laser khi trình chiếu",
     "keywords": "con trỏ laser bút chỉ slide laser pointer chỉ vào biểu đồ  Hiệu ứng và trình chiếu",
     "summary": "Khi muốn chỉ vào một chi tiết trên slide mà không cần bút laser thật.",
-    "url": "index.html?q=D%C3%B9ng%20con%20tr%E1%BB%8F%20laser%20khi%20tr%C3%ACnh%20chi%E1%BA%BFu"
+    "url": "tin-hoc.html?q=D%C3%B9ng%20con%20tr%E1%BB%8F%20laser%20khi%20tr%C3%ACnh%20chi%E1%BA%BFu"
   },
   {
     "id": "powerpoint-chinh-do-tre-thoi-luong-hieu-ung",
@@ -2436,7 +2436,7 @@
     "title": "Chỉnh thời lượng và độ trễ của hiệu ứng",
     "keywords": "hiệu ứng chậm animation duration delay độ trễ animation  Hiệu ứng và trình chiếu",
     "summary": "Khi hiệu ứng chữ hoặc hình chạy quá nhanh, quá chậm hoặc sai nhịp.",
-    "url": "index.html?q=Ch%E1%BB%89nh%20th%E1%BB%9Di%20l%C6%B0%E1%BB%A3ng%20v%C3%A0%20%C4%91%E1%BB%99%20tr%E1%BB%85%20c%E1%BB%A7a%20hi%E1%BB%87u%20%E1%BB%A9ng"
+    "url": "tin-hoc.html?q=Ch%E1%BB%89nh%20th%E1%BB%9Di%20l%C6%B0%E1%BB%A3ng%20v%C3%A0%20%C4%91%E1%BB%99%20tr%E1%BB%85%20c%E1%BB%A7a%20hi%E1%BB%87u%20%E1%BB%A9ng"
   },
   {
     "id": "powerpoint-xuat-slide-thanh-anh",
@@ -2445,7 +2445,7 @@
     "title": "Lưu slide thành ảnh PNG hoặc JPG",
     "keywords": "xuất powerpoint ra ảnh save as png slide thành jpg  Lưu, xuất và in",
     "summary": "Khi cần đưa slide vào Word, tài liệu hoặc gửi dưới dạng ảnh.",
-    "url": "index.html?q=L%C6%B0u%20slide%20th%C3%A0nh%20%E1%BA%A3nh%20PNG%20ho%E1%BA%B7c%20JPG"
+    "url": "tin-hoc.html?q=L%C6%B0u%20slide%20th%C3%A0nh%20%E1%BA%A3nh%20PNG%20ho%E1%BA%B7c%20JPG"
   },
   {
     "id": "powerpoint-luu-mau-powerpoint-dung-lai",
@@ -2454,7 +2454,7 @@
     "title": "Lưu bài trình chiếu thành mẫu dùng lại (POTX)",
     "keywords": "mẫu powerpoint riêng potx template dùng lại mẫu báo cáo  Lưu, xuất và in",
     "summary": "Khi muốn tạo mẫu riêng cho các báo cáo cùng bố cục và phong cách.",
-    "url": "index.html?q=L%C6%B0u%20b%C3%A0i%20tr%C3%ACnh%20chi%E1%BA%BFu%20th%C3%A0nh%20m%E1%BA%ABu%20d%C3%B9ng%20l%E1%BA%A1i%20%28POTX%29"
+    "url": "tin-hoc.html?q=L%C6%B0u%20b%C3%A0i%20tr%C3%ACnh%20chi%E1%BA%BFu%20th%C3%A0nh%20m%E1%BA%ABu%20d%C3%B9ng%20l%E1%BA%A1i%20%28POTX%29"
   },
   {
     "id": "powerpoint-khoi-phuc-powerpoint-chua-luu",
@@ -2463,7 +2463,7 @@
     "title": "Tìm bài PowerPoint chưa kịp lưu",
     "keywords": "ppt chưa save mất bài powerpoint recover unsaved autorecover  Lưu, xuất và in",
     "summary": "Khi PowerPoint bị đóng đột ngột hoặc quên lưu bài mới.",
-    "url": "index.html?q=T%C3%ACm%20b%C3%A0i%20PowerPoint%20ch%C6%B0a%20k%E1%BB%8Bp%20l%C6%B0u"
+    "url": "tin-hoc.html?q=T%C3%ACm%20b%C3%A0i%20PowerPoint%20ch%C6%B0a%20k%E1%BB%8Bp%20l%C6%B0u"
   },
   {
     "id": "powerpoint-kiem-tra-thong-tin-rieng-truoc-khi-gui",
@@ -2472,7 +2472,7 @@
     "title": "Kiểm tra thông tin riêng trong PowerPoint trước khi gửi",
     "keywords": "xóa thông tin tác giả kiểm tra metadata document inspector xóa ghi chú trước khi gửi  Lưu, xuất và in",
     "summary": "Khi chia sẻ bài trình chiếu ra ngoài cơ quan và cần rà soát dữ liệu ẩn.",
-    "url": "index.html?q=Ki%E1%BB%83m%20tra%20th%C3%B4ng%20tin%20ri%C3%AAng%20trong%20PowerPoint%20tr%C6%B0%E1%BB%9Bc%20khi%20g%E1%BB%ADi"
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20th%C3%B4ng%20tin%20ri%C3%AAng%20trong%20PowerPoint%20tr%C6%B0%E1%BB%9Bc%20khi%20g%E1%BB%ADi"
   },
   {
     "id": "windows-rut-usb-an-toan",
@@ -2481,7 +2481,7 @@
     "title": "Rút USB hoặc ổ cứng ngoài an toàn",
     "keywords": "tháo usb rút ổ cứng eject usb rút usb không mất dữ liệu  Thiết bị, mạng và in ấn",
     "summary": "Khi đã chép xong tệp vào USB hoặc ổ cứng di động.",
-    "url": "index.html?q=R%C3%BAt%20USB%20ho%E1%BA%B7c%20%E1%BB%95%20c%E1%BB%A9ng%20ngo%C3%A0i%20an%20to%C3%A0n"
+    "url": "tin-hoc.html?q=R%C3%BAt%20USB%20ho%E1%BA%B7c%20%E1%BB%95%20c%E1%BB%A9ng%20ngo%C3%A0i%20an%20to%C3%A0n"
   },
   {
     "id": "windows-doi-ung-dung-mo-tep-mac-dinh",
@@ -2490,7 +2490,7 @@
     "title": "Đổi ứng dụng mặc định mở một loại tệp",
     "keywords": "đổi phần mềm mở file mở pdf mặc định default apps open with  Tệp và thư mục",
     "summary": "Khi PDF, ảnh hoặc tài liệu luôn mở bằng chương trình không mong muốn.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20%E1%BB%A9ng%20d%E1%BB%A5ng%20m%E1%BA%B7c%20%C4%91%E1%BB%8Bnh%20m%E1%BB%9F%20m%E1%BB%99t%20lo%E1%BA%A1i%20t%E1%BB%87p"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20%E1%BB%A9ng%20d%E1%BB%A5ng%20m%E1%BA%B7c%20%C4%91%E1%BB%8Bnh%20m%E1%BB%9F%20m%E1%BB%99t%20lo%E1%BA%A1i%20t%E1%BB%87p"
   },
   {
     "id": "windows-sao-chep-duong-dan-tep",
@@ -2499,7 +2499,7 @@
     "title": "Sao chép đường dẫn đầy đủ của tệp hoặc thư mục",
     "keywords": "copy đường dẫn copy as path địa chỉ file vị trí thư mục  Tệp và thư mục",
     "summary": "Khi cần gửi vị trí tệp, dán đường dẫn vào cửa sổ mở tài liệu.",
-    "url": "index.html?q=Sao%20ch%C3%A9p%20%C4%91%C6%B0%E1%BB%9Dng%20d%E1%BA%ABn%20%C4%91%E1%BA%A7y%20%C4%91%E1%BB%A7%20c%E1%BB%A7a%20t%E1%BB%87p%20ho%E1%BA%B7c%20th%C6%B0%20m%E1%BB%A5c"
+    "url": "tin-hoc.html?q=Sao%20ch%C3%A9p%20%C4%91%C6%B0%E1%BB%9Dng%20d%E1%BA%ABn%20%C4%91%E1%BA%A7y%20%C4%91%E1%BB%A7%20c%E1%BB%A7a%20t%E1%BB%87p%20ho%E1%BA%B7c%20th%C6%B0%20m%E1%BB%A5c"
   },
   {
     "id": "windows-xem-dung-luong-tep-thu-muc",
@@ -2508,7 +2508,7 @@
     "title": "Xem dung lượng và thông tin của tệp hoặc thư mục",
     "keywords": "xem file bao nhiêu mb dung lượng thư mục properties kích thước file Alt + Enter Tệp và thư mục",
     "summary": "Khi cần biết tệp nặng bao nhiêu hoặc kiểm tra ngày sửa đổi.",
-    "url": "index.html?q=Xem%20dung%20l%C6%B0%E1%BB%A3ng%20v%C3%A0%20th%C3%B4ng%20tin%20c%E1%BB%A7a%20t%E1%BB%87p%20ho%E1%BA%B7c%20th%C6%B0%20m%E1%BB%A5c"
+    "url": "tin-hoc.html?q=Xem%20dung%20l%C6%B0%E1%BB%A3ng%20v%C3%A0%20th%C3%B4ng%20tin%20c%E1%BB%A7a%20t%E1%BB%87p%20ho%E1%BA%B7c%20th%C6%B0%20m%E1%BB%A5c"
   },
   {
     "id": "windows-ghim-thu-muc-hay-dung",
@@ -2517,7 +2517,7 @@
     "title": "Ghim thư mục hay dùng vào Quick Access",
     "keywords": "ghim folder quick access truy cập nhanh thư mục yêu thích  Tệp và thư mục",
     "summary": "Khi muốn mở nhanh thư mục công việc mà không tìm lại mỗi lần.",
-    "url": "index.html?q=Ghim%20th%C6%B0%20m%E1%BB%A5c%20hay%20d%C3%B9ng%20v%C3%A0o%20Quick%20Access"
+    "url": "tin-hoc.html?q=Ghim%20th%C6%B0%20m%E1%BB%A5c%20hay%20d%C3%B9ng%20v%C3%A0o%20Quick%20Access"
   },
   {
     "id": "windows-doi-ten-hang-loat-tep",
@@ -2526,7 +2526,7 @@
     "title": "Đổi tên nhiều tệp cùng lúc",
     "keywords": "đổi tên nhiều file rename hàng loạt đánh số ảnh batch rename  Tệp và thư mục",
     "summary": "Khi có nhiều ảnh hoặc tài liệu cần chung một tên kèm số thứ tự.",
-    "url": "index.html?q=%C4%90%E1%BB%95i%20t%C3%AAn%20nhi%E1%BB%81u%20t%E1%BB%87p%20c%C3%B9ng%20l%C3%BAc"
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20t%C3%AAn%20nhi%E1%BB%81u%20t%E1%BB%87p%20c%C3%B9ng%20l%C3%BAc"
   },
   {
     "id": "windows-file-qua-lon-khong-chep-duoc-vao-usb",
@@ -2535,7 +2535,7 @@
     "title": "Tệp lớn không chép được vào USB dù còn dung lượng",
     "keywords": "file too large usb còn trống fat32 4gb không chép được video  Xử lý lỗi và bảo vệ dữ liệu",
     "summary": "Khi USB còn trống nhưng Windows báo tệp quá lớn cho hệ thống tệp đích.",
-    "url": "index.html?q=T%E1%BB%87p%20l%E1%BB%9Bn%20kh%C3%B4ng%20ch%C3%A9p%20%C4%91%C6%B0%E1%BB%A3c%20v%C3%A0o%20USB%20d%C3%B9%20c%C3%B2n%20dung%20l%C6%B0%E1%BB%A3ng"
+    "url": "tin-hoc.html?q=T%E1%BB%87p%20l%E1%BB%9Bn%20kh%C3%B4ng%20ch%C3%A9p%20%C4%91%C6%B0%E1%BB%A3c%20v%C3%A0o%20USB%20d%C3%B9%20c%C3%B2n%20dung%20l%C6%B0%E1%BB%A3ng"
   },
   {
     "id": "windows-usb-khong-hien-trong-file-explorer",
@@ -2544,7 +2544,7 @@
     "title": "USB cắm vào máy nhưng không hiện trong File Explorer",
     "keywords": "máy không nhận usb usb không hiện ổ cắm usb không thấy ổ usb biến mất  Thiết bị, mạng và in ấn",
     "summary": "Khi cắm USB mà không thấy ổ đĩa.",
-    "url": "index.html?q=USB%20c%E1%BA%AFm%20v%C3%A0o%20m%C3%A1y%20nh%C6%B0ng%20kh%C3%B4ng%20hi%E1%BB%87n%20trong%20File%20Explorer"
+    "url": "tin-hoc.html?q=USB%20c%E1%BA%AFm%20v%C3%A0o%20m%C3%A1y%20nh%C6%B0ng%20kh%C3%B4ng%20hi%E1%BB%87n%20trong%20File%20Explorer"
   },
   {
     "id": "windows-chon-may-in-mac-dinh",
@@ -2553,7 +2553,7 @@
     "title": "Đặt máy in mặc định",
     "keywords": "chọn máy in mặc định default printer đổi máy in mặc định  Thiết bị, mạng và in ấn",
     "summary": "Khi muốn Windows ưu tiên đúng máy in mỗi lần in.",
-    "url": "index.html?q=%C4%90%E1%BA%B7t%20m%C3%A1y%20in%20m%E1%BA%B7c%20%C4%91%E1%BB%8Bnh"
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20m%C3%A1y%20in%20m%E1%BA%B7c%20%C4%91%E1%BB%8Bnh"
   },
   {
     "id": "windows-may-in-bao-offline",
@@ -2562,7 +2562,7 @@
     "title": "Khắc phục máy in báo Offline",
     "keywords": "printer offline máy in ngoại tuyến máy in không kết nối  Thiết bị, mạng và in ấn",
     "summary": "Khi máy in đã thêm nhưng Windows báo ngoại tuyến.",
-    "url": "index.html?q=Kh%E1%BA%AFc%20ph%E1%BB%A5c%20m%C3%A1y%20in%20b%C3%A1o%20Offline"
+    "url": "tin-hoc.html?q=Kh%E1%BA%AFc%20ph%E1%BB%A5c%20m%C3%A1y%20in%20b%C3%A1o%20Offline"
   },
   {
     "id": "windows-in-trang-kiem-tra-may-in",
@@ -2571,7 +2571,7 @@
     "title": "In trang thử để kiểm tra máy in",
     "keywords": "in test page in thử máy in kiểm tra máy in  Thiết bị, mạng và in ấn",
     "summary": "Khi muốn biết máy in có hoạt động độc lập với Word hoặc Excel không.",
-    "url": "index.html?q=In%20trang%20th%E1%BB%AD%20%C4%91%E1%BB%83%20ki%E1%BB%83m%20tra%20m%C3%A1y%20in"
+    "url": "tin-hoc.html?q=In%20trang%20th%E1%BB%AD%20%C4%91%E1%BB%83%20ki%E1%BB%83m%20tra%20m%C3%A1y%20in"
   },
   {
     "id": "windows-bluetooth-khong-tim-thay-thiet-bi",
@@ -2580,7 +2580,7 @@
     "title": "Bluetooth không tìm thấy tai nghe hoặc chuột",
     "keywords": "bluetooth không dò thấy không tìm thấy tai nghe pairing chuột bluetooth không kết nối  Thiết bị, mạng và in ấn",
     "summary": "Khi đã bật Bluetooth nhưng thiết bị không xuất hiện.",
-    "url": "index.html?q=Bluetooth%20kh%C3%B4ng%20t%C3%ACm%20th%E1%BA%A5y%20tai%20nghe%20ho%E1%BA%B7c%20chu%E1%BB%99t"
+    "url": "tin-hoc.html?q=Bluetooth%20kh%C3%B4ng%20t%C3%ACm%20th%E1%BA%A5y%20tai%20nghe%20ho%E1%BA%B7c%20chu%E1%BB%99t"
   },
   {
     "id": "windows-chinh-do-phan-giai-man-hinh",
@@ -2589,7 +2589,7 @@
     "title": "Chỉnh độ phân giải màn hình",
     "keywords": "màn hình bị mờ độ phân giải resolution màn hình méo  Thao tác nhanh và cửa sổ",
     "summary": "Khi hình hiển thị mờ, kéo giãn hoặc không vừa màn hình.",
-    "url": "index.html?q=Ch%E1%BB%89nh%20%C4%91%E1%BB%99%20ph%C3%A2n%20gi%E1%BA%A3i%20m%C3%A0n%20h%C3%ACnh"
+    "url": "tin-hoc.html?q=Ch%E1%BB%89nh%20%C4%91%E1%BB%99%20ph%C3%A2n%20gi%E1%BA%A3i%20m%C3%A0n%20h%C3%ACnh"
   },
   {
     "id": "windows-chinh-thoi-gian-tat-man-hinh-va-ngu",
@@ -2598,7 +2598,7 @@
     "title": "Chỉnh thời gian tắt màn hình và chế độ ngủ",
     "keywords": "máy tự tắt màn hình sleep screen timeout laptop ngủ nhanh  Thao tác nhanh và cửa sổ",
     "summary": "Khi máy tính tự tắt màn hình quá nhanh trong lúc đọc hoặc làm việc.",
-    "url": "index.html?q=Ch%E1%BB%89nh%20th%E1%BB%9Di%20gian%20t%E1%BA%AFt%20m%C3%A0n%20h%C3%ACnh%20v%C3%A0%20ch%E1%BA%BF%20%C4%91%E1%BB%99%20ng%E1%BB%A7"
+    "url": "tin-hoc.html?q=Ch%E1%BB%89nh%20th%E1%BB%9Di%20gian%20t%E1%BA%AFt%20m%C3%A0n%20h%C3%ACnh%20v%C3%A0%20ch%E1%BA%BF%20%C4%91%E1%BB%99%20ng%E1%BB%A7"
   },
   {
     "id": "windows-phong-to-tam-thoi-bang-magnifier",
@@ -2607,7 +2607,7 @@
     "title": "Phóng to một vùng màn hình bằng kính lúp",
     "keywords": "kính lúp windows zoom màn hình magnifier phóng to tạm thời Windows + dấu cộng (+) Ảnh màn hình và nhập liệu",
     "summary": "Khi chữ hoặc chi tiết quá nhỏ và cần đọc tạm thời.",
-    "url": "index.html?q=Ph%C3%B3ng%20to%20m%E1%BB%99t%20v%C3%B9ng%20m%C3%A0n%20h%C3%ACnh%20b%E1%BA%B1ng%20k%C3%ADnh%20l%C3%BAp"
+    "url": "tin-hoc.html?q=Ph%C3%B3ng%20to%20m%E1%BB%99t%20v%C3%B9ng%20m%C3%A0n%20h%C3%ACnh%20b%E1%BA%B1ng%20k%C3%ADnh%20l%C3%BAp"
   },
   {
     "id": "windows-chinh-am-luong-tung-ung-dung",
@@ -2616,7 +2616,7 @@
     "title": "Chỉnh âm lượng riêng cho từng ứng dụng",
     "keywords": "volume mixer âm lượng riêng app tắt tiếng chrome chỉnh loa riêng  Thiết bị, mạng và in ấn",
     "summary": "Khi muốn giảm âm thanh trình duyệt nhưng vẫn nghe cuộc họp trực tuyến.",
-    "url": "index.html?q=Ch%E1%BB%89nh%20%C3%A2m%20l%C6%B0%E1%BB%A3ng%20ri%C3%AAng%20cho%20t%E1%BB%ABng%20%E1%BB%A9ng%20d%E1%BB%A5ng"
+    "url": "tin-hoc.html?q=Ch%E1%BB%89nh%20%C3%A2m%20l%C6%B0%E1%BB%A3ng%20ri%C3%AAng%20cho%20t%E1%BB%ABng%20%E1%BB%A9ng%20d%E1%BB%A5ng"
   },
   {
     "id": "windows-cho-phep-micro-cho-ung-dung",
@@ -2625,7 +2625,7 @@
     "title": "Micro không hoạt động trong một ứng dụng",
     "keywords": "micro không nhận microphone permission không nói được khi họp quyền micro  Thiết bị, mạng và in ấn",
     "summary": "Khi micro hoạt động trên máy nhưng ứng dụng gọi họp không thu được tiếng.",
-    "url": "index.html?q=Micro%20kh%C3%B4ng%20ho%E1%BA%A1t%20%C4%91%E1%BB%99ng%20trong%20m%E1%BB%99t%20%E1%BB%A9ng%20d%E1%BB%A5ng"
+    "url": "tin-hoc.html?q=Micro%20kh%C3%B4ng%20ho%E1%BA%A1t%20%C4%91%E1%BB%99ng%20trong%20m%E1%BB%99t%20%E1%BB%A9ng%20d%E1%BB%A5ng"
   },
   {
     "id": "windows-camera-khong-hoat-dong-trong-ung-dung",
@@ -2634,7 +2634,7 @@
     "title": "Camera không hoạt động khi họp trực tuyến",
     "keywords": "webcam bị chặn camera không lên camera permission không hiện hình khi họp  Thiết bị, mạng và in ấn",
     "summary": "Khi webcam không hiển thị trong ứng dụng gọi video.",
-    "url": "index.html?q=Camera%20kh%C3%B4ng%20ho%E1%BA%A1t%20%C4%91%E1%BB%99ng%20khi%20h%E1%BB%8Dp%20tr%E1%BB%B1c%20tuy%E1%BA%BFn"
+    "url": "tin-hoc.html?q=Camera%20kh%C3%B4ng%20ho%E1%BA%A1t%20%C4%91%E1%BB%99ng%20khi%20h%E1%BB%8Dp%20tr%E1%BB%B1c%20tuy%E1%BA%BFn"
   },
   {
     "id": "windows-chinh-ngay-gio-mui-gio",
@@ -2643,7 +2643,7 @@
     "title": "Chỉnh ngày, giờ và múi giờ Windows",
     "keywords": "sai giờ máy tính giờ việt nam múi giờ utc+7 date and time  Thao tác nhanh và cửa sổ",
     "summary": "Khi đồng hồ máy tính chạy sai giờ hoặc hiển thị sai múi giờ.",
-    "url": "index.html?q=Ch%E1%BB%89nh%20ng%C3%A0y%2C%20gi%E1%BB%9D%20v%C3%A0%20m%C3%BAi%20gi%E1%BB%9D%20Windows"
+    "url": "tin-hoc.html?q=Ch%E1%BB%89nh%20ng%C3%A0y%2C%20gi%E1%BB%9D%20v%C3%A0%20m%C3%BAi%20gi%E1%BB%9D%20Windows"
   },
   {
     "id": "windows-kiem-tra-ung-dung-ngon-cpu-ram",
@@ -2652,7 +2652,7 @@
     "title": "Kiểm tra ứng dụng chiếm CPU hoặc RAM",
     "keywords": "máy chậm kiểm tra ram cpu cao task manager memory  Xử lý lỗi và bảo vệ dữ liệu",
     "summary": "Khi máy tính chậm, quạt kêu hoặc mở ứng dụng lâu.",
-    "url": "index.html?q=Ki%E1%BB%83m%20tra%20%E1%BB%A9ng%20d%E1%BB%A5ng%20chi%E1%BA%BFm%20CPU%20ho%E1%BA%B7c%20RAM"
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20%E1%BB%A9ng%20d%E1%BB%A5ng%20chi%E1%BA%BFm%20CPU%20ho%E1%BA%B7c%20RAM"
   },
   {
     "id": "windows-chinh-toc-do-chuot",
@@ -2661,7 +2661,7 @@
     "title": "Chỉnh tốc độ con trỏ chuột",
     "keywords": "chuột chạy nhanh chuột lag tốc độ con trỏ mouse speed  Thao tác nhanh và cửa sổ",
     "summary": "Khi chuột di chuyển quá nhanh hoặc quá chậm.",
-    "url": "index.html?q=Ch%E1%BB%89nh%20t%E1%BB%91c%20%C4%91%E1%BB%99%20con%20tr%E1%BB%8F%20chu%E1%BB%99t"
+    "url": "tin-hoc.html?q=Ch%E1%BB%89nh%20t%E1%BB%91c%20%C4%91%E1%BB%99%20con%20tr%E1%BB%8F%20chu%E1%BB%99t"
   },
   {
     "id": "windows-tang-kich-thuoc-con-tro-chuot",
@@ -2670,7 +2670,7 @@
     "title": "Tăng kích thước và đổi màu con trỏ chuột",
     "keywords": "con trỏ chuột quá nhỏ đổi màu con trỏ mouse pointer  Ảnh màn hình và nhập liệu",
     "summary": "Khi khó nhìn thấy con trỏ trên màn hình lớn hoặc nền sáng.",
-    "url": "index.html?q=T%C4%83ng%20k%C3%ADch%20th%C6%B0%E1%BB%9Bc%20v%C3%A0%20%C4%91%E1%BB%95i%20m%C3%A0u%20con%20tr%E1%BB%8F%20chu%E1%BB%99t"
+    "url": "tin-hoc.html?q=T%C4%83ng%20k%C3%ADch%20th%C6%B0%E1%BB%9Bc%20v%C3%A0%20%C4%91%E1%BB%95i%20m%C3%A0u%20con%20tr%E1%BB%8F%20chu%E1%BB%99t"
   },
   {
     "id": "windows-tat-thong-bao-khi-lam-viec",
@@ -2679,7 +2679,7 @@
     "title": "Tạm tắt thông báo khi tập trung làm việc",
     "keywords": "ẩn thông báo không làm phiền do not disturb focus assist  Thao tác nhanh và cửa sổ",
     "summary": "Khi cần tránh thông báo bật lên trong lúc họp hoặc trình chiếu.",
-    "url": "index.html?q=T%E1%BA%A1m%20t%E1%BA%AFt%20th%C3%B4ng%20b%C3%A1o%20khi%20t%E1%BA%ADp%20trung%20l%C3%A0m%20vi%E1%BB%87c"
+    "url": "tin-hoc.html?q=T%E1%BA%A1m%20t%E1%BA%AFt%20th%C3%B4ng%20b%C3%A1o%20khi%20t%E1%BA%ADp%20trung%20l%C3%A0m%20vi%E1%BB%87c"
   },
   {
     "id": "windows-quet-tai-lieu-tu-may-scan",
@@ -2688,7 +2688,7 @@
     "title": "Quét tài liệu bằng máy scan trên Windows",
     "keywords": "scan giấy tờ quét văn bản windows scan máy scan  Thiết bị, mạng và in ấn",
     "summary": "Khi cần lưu giấy tờ thành tệp ảnh từ máy quét tương thích.",
-    "url": "index.html?q=Qu%C3%A9t%20t%C3%A0i%20li%E1%BB%87u%20b%E1%BA%B1ng%20m%C3%A1y%20scan%20tr%C3%AAn%20Windows"
+    "url": "tin-hoc.html?q=Qu%C3%A9t%20t%C3%A0i%20li%E1%BB%87u%20b%E1%BA%B1ng%20m%C3%A1y%20scan%20tr%C3%AAn%20Windows"
   },
   {
     "id": "windows-chuyen-anh-tu-dien-thoai-android",
@@ -2697,7 +2697,7 @@
     "title": "Chép ảnh từ điện thoại Android vào máy tính bằng cáp USB",
     "keywords": "chép ảnh điện thoại vào máy tính android usb file transfer dcim  Tệp và thư mục",
     "summary": "Khi muốn chuyển ảnh từ điện thoại sang máy Windows mà không dùng Internet.",
-    "url": "index.html?q=Ch%C3%A9p%20%E1%BA%A3nh%20t%E1%BB%AB%20%C4%91i%E1%BB%87n%20tho%E1%BA%A1i%20Android%20v%C3%A0o%20m%C3%A1y%20t%C3%ADnh%20b%E1%BA%B1ng%20c%C3%A1p%20USB"
+    "url": "tin-hoc.html?q=Ch%C3%A9p%20%E1%BA%A3nh%20t%E1%BB%AB%20%C4%91i%E1%BB%87n%20tho%E1%BA%A1i%20Android%20v%C3%A0o%20m%C3%A1y%20t%C3%ADnh%20b%E1%BA%B1ng%20c%C3%A1p%20USB"
   },
   {
     "id": "kinh-dich-la-gi",
