@@ -410,6 +410,137 @@ const tests = [
     "expected": "windows-chuyen-anh-tu-dien-thoai-android"
   }
 ];
+const naturalTests = [
+  {
+    "expected": "word-xoa-trang-trang-thua",
+    "query": "word du trang cuoi xoa ko dc"
+  },
+  {
+    "expected": "word-danh-so-trang-bat-dau-tu-trang-3",
+    "query": "làm sao đánh số trang word từ trang thứ ba"
+  },
+  {
+    "expected": "word-xoay-rieng-mot-trang-sang-ngang",
+    "query": "chỉ muốn một trang word nằm ngang"
+  },
+  {
+    "expected": "word-tao-muc-luc-tu-dong",
+    "query": "wrod làm mục lục tự động"
+  },
+  {
+    "expected": "word-gian-dong-va-khoang-cach-giua-cac-doan",
+    "query": "word dong cach nhau xa qua"
+  },
+  {
+    "expected": "word-tat-gach-chan-do-kiem-tra-chinh-ta",
+    "query": "chữ word có gạch đỏ bên dưới"
+  },
+  {
+    "expected": "word-lap-lai-hang-tieu-de-bang-o-trang-sau",
+    "query": "word sang trang sau mất tiêu đề bảng"
+  },
+  {
+    "expected": "word-xuat-tai-lieu-word-thanh-pdf",
+    "query": "chuyen word sang pdf"
+  },
+  {
+    "expected": "excel-xuong-dong-trong-cung-mot-o",
+    "query": "exel xuống dòng trong 1 ô"
+  },
+  {
+    "expected": "excel-co-dinh-hang-va-cot-khi-cuon",
+    "query": "excel cuộn xuống mất hàng đầu"
+  },
+  {
+    "expected": "excel-giu-so-0-dau-ma",
+    "query": "excel nhập số điện thoại mất số 0 đầu"
+  },
+  {
+    "expected": "excel-in-bang-excel-vua-mot-trang-giay",
+    "query": "in excel bi tran sang trang khac"
+  },
+  {
+    "expected": "excel-sua-loi-hien-dau-thang",
+    "query": "excel hien #####"
+  },
+  {
+    "expected": "excel-xoa-du-lieu-trung-lap",
+    "query": "excel xoa dong trung lap"
+  },
+  {
+    "expected": "excel-cong-thuc-khong-tu-tinh",
+    "query": "excel sửa số mà kết quả không đổi"
+  },
+  {
+    "expected": "excel-tao-danh-sach-xo-xuong",
+    "query": "excel tạo ô chọn danh sách"
+  },
+  {
+    "expected": "powerpoint-xoa-nen-anh",
+    "query": "ppt xoa nen anh"
+  },
+  {
+    "expected": "powerpoint-trinh-chieu-tu-dau",
+    "query": "phim tat chieu ppt tu dau"
+  },
+  {
+    "expected": "powerpoint-thay-mot-font-chu-tren-toan-bai",
+    "query": "đổi font tất cả slide powerpoint"
+  },
+  {
+    "expected": "powerpoint-giam-dung-luong-tep-powerpoint",
+    "query": "file ppt nang qua"
+  },
+  {
+    "expected": "powerpoint-chieu-slide-cho-khan-gia-xem-loi-nhac-rieng-tren-laptop",
+    "query": "chiếu ppt mà chỉ mình nhìn thấy ghi chú"
+  },
+  {
+    "expected": "powerpoint-in-nhieu-slide-tren-mot-to-giay",
+    "query": "in 6 slide tren 1 to giay"
+  },
+  {
+    "expected": "powerpoint-xuat-powerpoint-thanh-pdf",
+    "query": "doi ppt sang pdf"
+  },
+  {
+    "expected": "powerpoint-doi-ty-le-man-hinh-16-9-hoac-4-3",
+    "query": "ppt đổi khổ màn hình 16 9"
+  },
+  {
+    "expected": "windows-dong-ung-dung-bi-do-bang-task-manager",
+    "query": "may tinh bi do tat ung dung"
+  },
+  {
+    "expected": "windows-chup-mot-vung-man-hinh",
+    "query": "chup 1 phan man hinh win"
+  },
+  {
+    "expected": "windows-tim-file-vua-tai-tu-trinh-duyet",
+    "query": "file vua download nam o dau"
+  },
+  {
+    "expected": "windows-may-in-bao-offline",
+    "query": "may in bao offline"
+  },
+  {
+    "expected": "windows-sua-loi-go-tieng-viet-khong-ra-dau-hoac-ra-ky-tu-la",
+    "query": "may tinh go tieng viet ko ra dau"
+  },
+  {
+    "expected": "windows-file-qua-lon-khong-chep-duoc-vao-usb",
+    "query": "usb còn trống mà không chép được file lớn"
+  },
+  {
+    "expected": "windows-khoi-phuc-tep-da-xoa-nham-tu-thung-rac",
+    "query": "lỡ xóa file lấy lại thế nào"
+  },
+  {
+    "expected": "windows-chia-doi-man-hinh-de-lam-viec-voi-hai-cua-so",
+    "query": "chia man hinh lam 2"
+  }
+];
+tests.push(...naturalTests);
 let top1=0,top3=0;
 for(const t of tests){const ids=context.lookup(t.query);if(ids[0]===t.expected)top1++;if(ids.slice(0,3).includes(t.expected))top3++;else console.log('MISS',t.query,t.expected,ids.slice(0,3));}
 console.log({total:tests.length,top1,top3});
