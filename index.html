@@ -9,9 +9,28 @@
 #wordGroups,#powerpointGroups,#windowsGroups{margin:12px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap}#wordGroups[hidden],#powerpointGroups[hidden],#windowsGroups[hidden]{display:none}#wordGroup,#powerpointGroup,#windowsGroup{font:inherit;color:var(--ink);background:white;border:1px solid var(--line);border-radius:8px;padding:9px 12px;max-width:100%;min-height:44px}.desc{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.5}.example{background:#edf6ff;border-left:4px solid var(--blue);padding:12px;margin:12px 0}.source{font-size:14px;color:var(--blue)}dialog ol{padding-left:25px}dialog li{margin-bottom:8px}dialog h2{line-height:1.3;clear:both}dialog h3{margin-bottom:6px}dialog .tag{padding-top:8px}dialog button{min-height:44px}#wordGroup:focus-visible,#powerpointGroup:focus-visible,#windowsGroup:focus-visible{outline:3px solid #76b5ef;outline-offset:2px}
 @media(max-width:500px){#wordGroups,#powerpointGroups,#windowsGroups{align-items:stretch;flex-direction:column;gap:4px}header{padding:24px 0}.filters button,.quick button,.actions button{min-height:44px}dialog{padding:16px}}
 .ranked .card:first-child{border:2px solid var(--blue);padding:15px}.ranked .card:first-child .tag{font-weight:bold}.ranked .card:first-child h3{color:var(--navy)}.empty button{margin:4px}
+
+.search-area{position:relative;max-width:760px}
+#autocomplete{position:absolute;top:calc(100% + 4px);left:0;right:0;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 24px #0d2d4c36;z-index:10;overflow:auto;max-height:min(300px,44vh)}
+#autocomplete[hidden]{display:none}
+.suggestion-option{display:flex;align-items:center;gap:10px;padding:11px 14px;min-height:48px;border-bottom:1px solid #edf1f5;cursor:pointer;line-height:1.4}
+.suggestion-option:last-child{border-bottom:0}
+.suggestion-option:hover,.suggestion-option[aria-selected="true"]{background:#e9f3ff}
+.suggestion-option .suggest-app{flex-shrink:0;color:var(--blue);font-size:12px;font-weight:bold;min-width:74px}
+.suggest-title{min-width:0;overflow-wrap:anywhere}
+.ranked .card:first-child{grid-column:1/-1;min-height:0;padding:20px;box-shadow:0 3px 14px #15365b0d}
+.ranked .card:first-child h3{font-size:clamp(18px,3.2vw,22px);margin:7px 0}
+.quick-steps{margin:12px 0;color:var(--ink);border-top:1px solid var(--line);padding-top:10px}
+.quick-steps summary{font-weight:bold;font-size:15px;color:var(--blue);cursor:pointer;padding:8px 0;min-height:40px}
+.quick-steps summary:focus-visible{outline:3px solid #76b5ef;outline-offset:2px}
+.quick-steps ol{padding-left:24px;margin:8px 0 12px;max-width:78ch}
+.quick-steps li{margin-bottom:6px;overflow-wrap:anywhere}
+.quick-steps .note,.quick-steps .example{margin:8px 0;font-size:14px;max-width:82ch}
+.quick-steps .example{background:#f0f6fc}
+@media(max-width:500px){.suggestion-option{gap:7px;padding:10px;align-items:flex-start;font-size:14px}.suggestion-option .suggest-app{min-width:67px;padding-top:3px}.ranked .card:first-child{padding:15px}.quick-steps li{font-size:15px}}
 </style></head><body>
 <header><div class="wrap"><div>HỌC NHANH · LÀM ĐƯỢC NGAY</div><h1>TIN HỌC VĂN PHÒNG 360</h1><p>Gõ vài từ khóa hoặc mô tả vấn đề bằng lời của bạn. Có thể gõ không dấu.</p>
-<div class="search"><input id="q" type="search" maxlength="240" placeholder="Ví dụ: in Excel bị mất cột" aria-label="Tìm kiếm hướng dẫn"><button class="primary" id="go">Tìm</button></div></div></header>
+<div id="searchArea" class="search-area"><div class="search"><input id="q" type="search" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" aria-controls="autocomplete" autocomplete="off" spellcheck="false" maxlength="240" placeholder="Ví dụ: in Excel bị mất cột" aria-label="Tìm kiếm hướng dẫn"><button type="button" class="primary" id="go">Tìm</button></div><div id="autocomplete" role="listbox" aria-label="Gợi ý tìm kiếm" hidden></div></div></div></header>
 <main class="wrap"><div id="suggestions"><b>Tra cứu nhanh</b><div class="quick" id="quick"><button data-q="đánh số trang từ trang 3 Word">Đánh số trang Word</button><button data-q="xóa trang trắng Word">Xóa trang trắng</button><button data-q="căn lề giấy Word">Căn lề Word</button><button data-q="cố định hàng">Cố định hàng Excel</button><button data-q="xóa dữ liệu trùng">Xóa dữ liệu trùng</button><button data-q="in excel vừa một trang">In vừa một trang</button><button data-q="chiếu slide xem lời nhắc riêng laptop PowerPoint">Chiếu kèm lời nhắc</button><button data-q="xuất PowerPoint thành PDF">PowerPoint sang PDF</button><button data-q="chụp màn hình">Chụp màn hình</button><button data-q="giải nén file zip Windows">Giải nén ZIP</button><button data-q="sửa lỗi gõ tiếng Việt Windows">Lỗi gõ tiếng Việt</button></div>
 </div><div class="filters" id="cats"><button class="active" data-cat="Tất cả">Tất cả</button><button data-cat="Word">Word</button><button data-cat="Excel">Excel</button><button data-cat="PowerPoint">PowerPoint</button><button data-cat="Windows">Windows</button></div>
 <div class="filters" id="types"><button class="active" data-type="Tất cả">Tất cả hướng dẫn</button><button data-type="Phím tắt">Phím tắt</button><button data-type="Thủ thuật">Thủ thuật</button><button data-type="Công thức">Công thức</button><button data-type="Đã lưu">♥ Đã lưu</button></div>
@@ -190,31 +209,93 @@ function search(pool,q){
  }
  return result.map(r=>r.d.g);
 }
+let lastResults=[],suggestionList=[],suggestionIndex=-1,composing=false,allowSuggestions=false;
+const input=$("q");
+function hideAutocomplete(){
+  suggestionList=[];suggestionIndex=-1;
+  $("autocomplete").hidden=true;
+  input.setAttribute("aria-expanded","false");
+  input.removeAttribute?.("aria-activedescendant");
+}
+function updateAutocomplete(){
+  if(!allowSuggestions||composing||clean(query).length<2||!lastResults.length){hideAutocomplete();return}
+  suggestionList=lastResults.slice(0,5);
+  suggestionIndex=-1;
+  $("autocomplete").innerHTML=suggestionList.map((g,i)=>`<div class="suggestion-option" id="suggest-${i}" role="option" aria-selected="false" data-suggest="${i}"><span class="suggest-app">${esc(g.cat)}</span><span class="suggest-title">${esc(g.title)}</span></div>`).join("");
+  $("autocomplete").hidden=false;
+  input.setAttribute("aria-expanded","true");
+  input.removeAttribute?.("aria-activedescendant");
+}
+function moveSuggestion(delta){
+  if(!suggestionList.length)return;
+  suggestionIndex=suggestionIndex<0?(delta>0?0:suggestionList.length-1):(suggestionIndex+delta+suggestionList.length)%suggestionList.length;
+  for(let i=0;i<suggestionList.length;i++)$("suggest-"+i)?.setAttribute("aria-selected",String(i===suggestionIndex));
+  input.setAttribute("aria-activedescendant","suggest-"+suggestionIndex);
+  $("suggest-"+suggestionIndex)?.scrollIntoView?.({block:"nearest"});
+}
+function submitSearch(){
+  allowSuggestions=false;hideAutocomplete();
+  query=input.value;render();
+  if(typeof matchMedia==="function"&&matchMedia("(pointer:coarse)").matches)input.blur?.();
+  $("count").scrollIntoView?.({block:"nearest",behavior:"smooth"});
+}
+function selectSuggestion(i){
+  const g=suggestionList[i];if(!g)return;
+  // The chosen title is already known and is ranked first by the existing search.
+  input.value=query=g.title;
+  submitSearch();
+}
+function displaySteps(g,isOpen){
+  return `<details class="quick-steps"${isOpen?" open":""}><summary>Các bước thực hiện</summary><ol>${g.steps.map(step=>`<li>${esc(step)}</li>`).join("")}</ol>${g.example?`<div class="example"><b>Ví dụ:</b> ${esc(g.example)}</div>`:""}${g.note?`<div class="note"><b>Lưu ý:</b> ${esc(g.note)}</div>`:""}</details>`;
+}
 function render(){
   const q=clean(query);
   $("wordGroups").hidden=category!=="Word";
   $("powerpointGroups").hidden=category!=="PowerPoint";
   $("windowsGroups").hidden=category!=="Windows";
   const pool=docs.filter(({g})=>(category==="Tất cả"||g.cat===category)&&(!["Word","PowerPoint","Windows"].includes(category)||group==="Tất cả"||g.group===group)&&(type==="Tất cả"||(type==="Đã lưu"?favorites.includes(g.id):matchesType(g,norm(type)))));
-  const list=search(pool,q);
+  const list=search(pool,q);lastResults=list;
   const ranked=q&&prepare(q).keys.length>0;
   $("suggestions").hidden=!!q;
-  $("results").classList.toggle("ranked",!!ranked);
+  const specific=ranked&&!["in","cong thuc","phim tat","thu thuat"].includes(prepare(q).seq.join(" "));
+  $("results").classList.toggle("ranked",!!specific);
   $("count").textContent=ranked&&list.length?list.length+" hướng dẫn · Xếp theo mức độ liên quan":list.length+" / "+guides.length+" hướng dẫn";
-  $("results").innerHTML=list.length?list.map(g=>`<article class="card"><div class="tag">${esc(g.cat)} · ${esc(g.type)}</div><h3>${esc(g.title)}</h3>${g.when?`<p class="desc">${esc(g.when)}</p>`:""}${g.key?`<div class="key">${esc(g.key)}</div>`:""}<div class="actions"><button class="primary" data-open="${g.id}">Xem hướng dẫn</button><button data-fav="${g.id}" aria-pressed="${favorites.includes(g.id)}">${favorites.includes(g.id)?"♥ Đã lưu":"♡ Lưu"}</button></div></article>`).join(""):`<div class="empty">Chưa tìm thấy hướng dẫn phù hợp. Thử mô tả ngắn hơn, chẳng hạn “mất cột khi in”.<p>${q&&pool.length<guides.length?'<button class="primary" id="widen">Tìm trong tất cả hướng dẫn</button> ':''}<button id="reset">Xóa bộ lọc và tìm kiếm</button></p></div>`
+  $("results").innerHTML=list.length?list.map((g,i)=>`<article class="card"><div class="tag">${esc(g.cat)} · ${esc(g.type)}</div><h3>${esc(g.title)}</h3>${g.when?`<p class="desc">${esc(g.when)}</p>`:""}${g.key?`<div class="key">${esc(g.key)}</div>`:""}${q?displaySteps(g,!!specific&&i===0):""}<div class="actions"><button class="primary" data-open="${g.id}">${q?"Xem chi tiết":"Xem hướng dẫn"}</button><button data-fav="${g.id}" aria-pressed="${favorites.includes(g.id)}">${favorites.includes(g.id)?"♥ Đã lưu":"♡ Lưu"}</button></div></article>`).join(""):`<div class="empty">Chưa tìm thấy hướng dẫn phù hợp. Thử mô tả ngắn hơn, chẳng hạn “mất cột khi in”.<p>${q&&pool.length<guides.length?'<button class="primary" id="widen">Tìm trong tất cả hướng dẫn</button> ':''}<button id="reset">Xóa bộ lọc và tìm kiếm</button></p></div>`
+  updateAutocomplete();
 }
 function toggle(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];try{localStorage.setItem("thvp360-favorites-v3",JSON.stringify(favorites))}catch(e){}}
 function show(id){const g=guides.find(x=>x.id===id);if(!g)return;const d=$("detail");d.innerHTML=`<button class="close" id="close">Đóng ✕</button><div class="tag">${esc(g.cat)} · ${esc(g.type)}</div><h2 id="detailTitle">${esc(g.title)}</h2>${g.when?`<p>${esc(g.when)}</p>`:""}${g.key?`<div class="key">${esc(g.key)}</div><p><button id="copy">Sao chép</button></p>`:""}<h3>Các bước thực hiện</h3><ol>${g.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>${g.example?`<div class="example"><b>Ví dụ:</b> ${esc(g.example)}</div>`:""}${g.note?`<div class="note"><b>${g.example?"Lưu ý:":"Ví dụ / lưu ý:"}</b> ${esc(g.note)}</div>`:""}${g.source?`<p><a class="source" href="${esc(g.source)}" target="_blank" rel="noopener noreferrer">Hướng dẫn tham khảo của Microsoft</a></p>`:""}<p><button id="save">${favorites.includes(id)?"♥ Đã lưu":"♡ Lưu yêu thích"}</button></p>`;if(!d.open)d.showModal();$("close").onclick=()=>d.close();$("save").onclick=()=>{toggle(id);show(id);render()};if($("copy"))$("copy").onclick=async()=>{try{await navigator.clipboard.writeText(g.key);$("copy").textContent="Đã sao chép"}catch(e){$("copy").textContent="Hãy bôi đen và sao chép thủ công"}}}
 $("results").onclick=e=>{const o=e.target.closest("[data-open]"),f=e.target.closest("[data-fav]");if(e.target.closest("#widen")){const keep=query;resetAll();$("q").value=query=keep;render();return}if(e.target.closest("#reset")){resetAll();return}if(o)show(o.dataset.open);if(f){toggle(f.dataset.fav);render()}};
 function resetGroups(){group="Tất cả";$("wordGroup").value=group;$("powerpointGroup").value=group;$("windowsGroup").value=group}
-function resetAll(){category=type="Tất cả";resetGroups();$("q").value=query="";setFilter("cats","cat",category);setFilter("types","type",type);render()}
+function resetAll(){allowSuggestions=false;hideAutocomplete();category=type="Tất cả";resetGroups();$("q").value=query="";setFilter("cats","cat",category);setFilter("types","type",type);render()}
 $("wordGroup").onchange=()=>{group=$("wordGroup").value;render()};
 $("powerpointGroup").onchange=()=>{group=$("powerpointGroup").value;render()};
 $("windowsGroup").onchange=()=>{group=$("windowsGroup").value;render()};
 function setFilter(id,attr,value){document.querySelectorAll(`#${id} button`).forEach(b=>{b.classList.toggle("active",b.dataset[attr]===value);b.setAttribute("aria-pressed",b.dataset[attr]===value)})}
-$("cats").onclick=e=>{const b=e.target.closest("[data-cat]");if(!b)return;category=b.dataset.cat;type="Tất cả";resetGroups();setFilter("cats","cat",category);setFilter("types","type",type);render()};
-$("types").onclick=e=>{const b=e.target.closest("[data-type]");if(!b)return;type=b.dataset.type;setFilter("types","type",type);render()};
-$("q").oninput=()=>{query=$("q").value;render()};$("go").onclick=()=>{query=$("q").value;render();$("count").scrollIntoView?.({block:"nearest"})};$("q").onkeydown=e=>{if(e.key==="Enter")$("go").click()};
-$("quick").onclick=e=>{const b=e.target.closest("[data-q]");if(!b)return;category=type="Tất cả";resetGroups();setFilter("cats","cat",category);setFilter("types","type",type);$("q").value=query=b.dataset.q;render()};
+$("cats").onclick=e=>{allowSuggestions=false;hideAutocomplete();const b=e.target.closest("[data-cat]");if(!b)return;category=b.dataset.cat;type="Tất cả";resetGroups();setFilter("cats","cat",category);setFilter("types","type",type);render()};
+$("types").onclick=e=>{allowSuggestions=false;hideAutocomplete();const b=e.target.closest("[data-type]");if(!b)return;type=b.dataset.type;setFilter("types","type",type);render()};
+input.oninput=e=>{query=input.value;allowSuggestions=true;if(e?.isComposing||composing)return;render()};
+input.oncompositionstart=()=>{composing=true;hideAutocomplete()};
+input.oncompositionend=()=>{composing=false;query=input.value;allowSuggestions=true;render()};
+input.onfocus=()=>{allowSuggestions=true;updateAutocomplete()};
+input.onblur=()=>{allowSuggestions=false;hideAutocomplete()};
+$("go").onclick=submitSearch;
+input.onkeydown=e=>{
+  if(e.isComposing||composing||e.keyCode===229)return;
+  if(e.key==="ArrowDown"||e.key==="ArrowUp"){
+    if(!suggestionList.length){allowSuggestions=true;updateAutocomplete()}
+    if(suggestionList.length){e.preventDefault();moveSuggestion(e.key==="ArrowDown"?1:-1)}
+  }else if(e.key==="Escape"){
+    if(suggestionList.length){e.preventDefault();allowSuggestions=false;hideAutocomplete()}
+  }else if(e.key==="Enter"){
+    e.preventDefault();
+    if(suggestionIndex>=0&&suggestionList.length)selectSuggestion(suggestionIndex);
+    else submitSearch();
+  }
+};
+$("autocomplete").onpointerdown=e=>{if(e.target.closest("[data-suggest]"))e.preventDefault()};
+$("autocomplete").onmousedown=e=>e.preventDefault();
+$("autocomplete").onclick=e=>{const opt=e.target.closest("[data-suggest]");if(opt){selectSuggestion(Number(opt.dataset.suggest));input.blur?.()}};
+$("quick").onclick=e=>{allowSuggestions=false;hideAutocomplete();const b=e.target.closest("[data-q]");if(!b)return;category=type="Tất cả";resetGroups();setFilter("cats","cat",category);setFilter("types","type",type);$("q").value=query=b.dataset.q;render()};
 setFilter("cats","cat",category);setFilter("types","type",type);render();
 </script></body></html>
