@@ -1,0 +1,560 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#17365d">
+<title>Tin học văn phòng 360 - Tra cứu dễ dàng</title>
+<style>
+:root {
+  --blue:#17365d;
+  --blue2:#2463a5;
+  --bg:#f3f6fa;
+  --text:#243247;
+  --muted:#68778c;
+  --border:#e2e8f0;
+  --green:#16834b;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.55;
+}
+header {
+  background:linear-gradient(135deg,#17365d,#245b91);
+  color:white;
+  padding:28px 18px 35px;
+}
+.container {max-width:1050px;margin:auto}
+.brand {display:flex;align-items:center;gap:12px}
+.logo {
+  width:46px;height:46px;border-radius:12px;
+  display:grid;place-items:center;
+  background:white;color:var(--blue);
+  font-size:19px;font-weight:800;
+}
+.brand-name {font-size:19px;font-weight:800}
+.tagline {font-size:13px;color:#dbeafe}
+h1 {font-size:30px;margin:27px 0 5px}
+.subtitle {margin:0 0 20px;color:#e2eaf5}
+.search-box {
+  display:flex;gap:8px;background:white;
+  padding:7px;border-radius:12px;
+  max-width:760px;
+}
+.search-box input {
+  border:0;outline:0;flex:1;min-width:0;
+  padding:12px;font-size:16px;color:var(--text);
+}
+.search-box button {
+  border:0;border-radius:9px;background:var(--blue2);
+  color:white;padding:0 20px;font-weight:bold;cursor:pointer;
+}
+main {padding:25px 16px 50px}
+.section-title {font-size:19px;margin:22px 0 13px}
+.categories {
+  display:grid;grid-template-columns:repeat(4,1fr);gap:12px;
+}
+.category {
+  background:white;border:1px solid var(--border);
+  border-radius:12px;padding:16px;text-align:left;
+  cursor:pointer;color:var(--text);
+}
+.category:hover,.category.active {
+  border-color:var(--blue2);
+  background:#edf5ff;
+}
+.category strong {display:block;font-size:17px}
+.category span {font-size:12px;color:var(--muted)}
+.filters {display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}
+.filter {
+  border:1px solid var(--border);background:white;
+  color:var(--text);border-radius:30px;
+  padding:8px 14px;cursor:pointer;
+}
+.filter.active {background:var(--blue);color:white;border-color:var(--blue)}
+.result-info {color:var(--muted);font-size:13px;margin:15px 0}
+.cards {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:13px;
+}
+.card {
+  background:white;border:1px solid var(--border);
+  border-radius:12px;padding:17px;
+}
+.card-top {display:flex;justify-content:space-between;gap:10px}
+.tag {
+  display:inline-block;background:#edf3fa;color:#31577f;
+  padding:4px 9px;border-radius:20px;font-size:11px;
+}
+.card h3 {font-size:16px;margin:10px 0 6px}
+.card p {font-size:13px;color:var(--muted);margin:0 0 12px}
+.actions {display:flex;gap:8px;flex-wrap:wrap}
+.small-btn {
+  border:1px solid var(--border);background:white;
+  padding:7px 11px;border-radius:8px;cursor:pointer;
+  color:var(--text);font-size:12px;
+}
+.small-btn:hover {background:#edf5ff}
+.small-btn.favorite {color:#c04a36}
+.steps {
+  display:none;border-top:1px solid var(--border);
+  margin-top:13px;padding-top:12px;font-size:14px;
+}
+.steps.open {display:block}
+.steps ol {padding-left:20px}
+.steps li {margin:7px 0}
+.shortcut {
+  display:inline-block;background:#eef2f7;border-radius:5px;
+  padding:3px 7px;font-family:monospace;font-weight:bold;
+}
+.empty {
+  grid-column:1/-1;background:white;padding:30px;
+  text-align:center;border-radius:12px;color:var(--muted);
+}
+footer {
+  text-align:center;padding:22px 15px;color:var(--muted);
+  font-size:12px;border-top:1px solid var(--border);
+}
+@media(max-width:650px) {
+  h1 {font-size:24px}
+  .categories {grid-template-columns:repeat(2,1fr)}
+  .cards {grid-template-columns:1fr}
+  .search-box button {padding:0 13px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="brand">
+      <div class="logo">360</div>
+      <div>
+        <div class="brand-name">TIN HỌC VĂN PHÒNG 360</div>
+        <div class="tagline">Tra cứu nhanh – Làm việc dễ dàng</div>
+      </div>
+    </div>
+    <h1>Bạn đang muốn làm gì?</h1>
+    <p class="subtitle">Gõ điều bạn cần. Chúng tôi giúp bạn tìm cách thực hiện.</p>
+    <div class="search-box">
+      <input id="search" type="search"
+        placeholder="Ví dụ: Đánh số trang từ trang 3..."
+        aria-label="Tìm kiếm hướng dẫn">
+      <button id="searchBtn">Tìm kiếm</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <h2 class="section-title">Chọn phần mềm</h2>
+  <div class="categories">
+    <button class="category active" data-category="Tất cả">
+      <strong>📚 Tất cả</strong><span>Toàn bộ hướng dẫn</span>
+    </button>
+    <button class="category" data-category="Word">
+      <strong>🔵 Word</strong><span>Soạn thảo văn bản</span>
+    </button>
+    <button class="category" data-category="Excel">
+      <strong>🟢 Excel</strong><span>Bảng tính và dữ liệu</span>
+    </button>
+    <button class="category" data-category="PowerPoint">
+      <strong>🟠 PowerPoint</strong><span>Trình chiếu</span>
+    </button>
+    <button class="category" data-category="Windows">
+      <strong>🖥️ Windows</strong><span>Sử dụng máy tính</span>
+    </button>
+  </div>
+
+  <h2 class="section-title">Tra cứu hướng dẫn</h2>
+  <div class="filters">
+    <button class="filter active" data-type="Tất cả">Tất cả</button>
+    <button class="filter" data-type="Phím tắt">Phím tắt</button>
+    <button class="filter" data-type="Thủ thuật">Thủ thuật</button>
+    <button class="filter" data-type="Hàm Excel">Hàm Excel</button>
+    <button class="filter" data-type="Đã lưu">❤️ Đã lưu</button>
+  </div>
+
+  <div class="result-info" id="resultInfo"></div>
+  <div class="cards" id="cards"></div>
+</main>
+
+<footer>
+  TIN HỌC VĂN PHÒNG 360 · Công cụ tra cứu tin học dành cho mọi người
+</footer>
+
+<script>
+const guides = [
+{
+ id:1,app:"Word",type:"Phím tắt",title:"In đậm chữ trong Word",
+ desc:"Làm chữ đậm để nhấn mạnh nội dung.",
+ shortcut:"Ctrl + B",
+ keywords:"in đậm bold chữ đậm",
+ steps:["Bôi đen đoạn chữ cần in đậm.","Nhấn Ctrl + B.","Nhấn lại Ctrl + B nếu muốn bỏ định dạng."]
+},
+{
+ id:2,app:"Word",type:"Phím tắt",title:"In nghiêng chữ trong Word",
+ desc:"Chuyển chữ sang kiểu in nghiêng.",
+ shortcut:"Ctrl + I",
+ keywords:"in nghiêng italic",
+ steps:["Bôi đen nội dung cần chỉnh.","Nhấn Ctrl + I."]
+},
+{
+ id:3,app:"Word",type:"Phím tắt",title:"Gạch chân chữ trong Word",
+ desc:"Tạo đường gạch dưới chữ.",
+ shortcut:"Ctrl + U",
+ keywords:"gạch chân underline",
+ steps:["Bôi đen chữ cần gạch chân.","Nhấn Ctrl + U."]
+},
+{
+ id:4,app:"Word",type:"Phím tắt",title:"Hoàn tác thao tác vừa làm",
+ desc:"Quay lại trạng thái trước đó.",
+ shortcut:"Ctrl + Z",
+ keywords:"undo quay lại hoàn tác",
+ steps:["Nhấn Ctrl + Z để hủy thao tác vừa thực hiện.","Có thể nhấn nhiều lần để quay lại nhiều bước."]
+},
+{
+ id:5,app:"Word",type:"Phím tắt",title:"Tìm kiếm từ trong văn bản",
+ desc:"Tìm nhanh một từ hoặc cụm từ.",
+ shortcut:"Ctrl + F",
+ keywords:"tìm từ tìm kiếm nội dung",
+ steps:["Nhấn Ctrl + F.","Nhập từ cần tìm vào ô tìm kiếm.","Chọn kết quả phù hợp."]
+},
+{
+ id:6,app:"Word",type:"Phím tắt",title:"Thay thế từ trong văn bản",
+ desc:"Tìm một từ và thay bằng từ khác.",
+ shortcut:"Ctrl + H",
+ keywords:"thay thế replace sửa từ",
+ steps:["Nhấn Ctrl + H.","Nhập từ cần tìm.","Nhập từ thay thế.","Chọn Thay thế hoặc Thay thế tất cả."]
+},
+{
+ id:7,app:"Word",type:"Thủ thuật",title:"Đánh số trang bắt đầu từ trang 3",
+ desc:"Tạo số trang từ trang thứ ba của tài liệu.",
+ keywords:"đánh số trang trang 3 bỏ trang đầu section break",
+ steps:["Đặt con trỏ ở cuối trang 2.","Chọn Bố trí (Layout) → Ngắt (Breaks) → Trang tiếp theo (Next Page) trong phần Ngắt phần.","Mở đầu trang hoặc chân trang ở trang 3.","Tắt Liên kết đến phần trước (Link to Previous).","Chọn Chèn (Insert) → Số trang (Page Number).","Vào Định dạng số trang (Format Page Numbers), chọn Bắt đầu từ (Start at): 1 nếu muốn trang 3 mang số 1."]
+},
+{
+ id:8,app:"Word",type:"Thủ thuật",title:"Tạo mục lục tự động",
+ desc:"Tạo mục lục dựa trên tiêu đề trong tài liệu.",
+ keywords:"mục lục tự động table of contents heading",
+ steps:["Bôi đen tên chương, chọn kiểu Tiêu đề 1 (Heading 1).","Chọn các tiêu đề cấp nhỏ hơn bằng Tiêu đề 2, Tiêu đề 3.","Đặt con trỏ tại vị trí muốn chèn mục lục.","Chọn Tham chiếu (References) → Mục lục (Table of Contents).","Chọn mẫu mục lục tự động."]
+},
+{
+ id:9,app:"Word",type:"Phím tắt",title:"Căn đều hai lề văn bản",
+ desc:"Căn chữ thẳng cả lề trái và lề phải.",
+ shortcut:"Ctrl + J",
+ keywords:"căn đều hai lề justify căn chỉnh",
+ steps:["Bôi đen đoạn văn bản.","Nhấn Ctrl + J."]
+},
+{
+ id:10,app:"Word",type:"Phím tắt",title:"Hiện ký tự định dạng",
+ desc:"Hiển thị dấu cách, xuống dòng và ký tự ẩn.",
+ shortcut:"Ctrl + Shift + 8",
+ keywords:"hiện dấu cách ký tự ẩn paragraph",
+ steps:["Mở tài liệu Word.","Nhấn Ctrl + Shift + 8.","Nhấn lại tổ hợp phím để ẩn các ký tự này."]
+},
+{
+ id:11,app:"Word",type:"Thủ thuật",title:"Xuống trang mới nhanh",
+ desc:"Chuyển sang trang mới mà không cần nhấn Enter nhiều lần.",
+ shortcut:"Ctrl + Enter",
+ keywords:"ngắt trang page break trang mới",
+ steps:["Đặt con trỏ tại vị trí muốn sang trang mới.","Nhấn Ctrl + Enter."]
+},
+{
+ id:12,app:"Excel",type:"Phím tắt",title:"Tính tổng nhanh trong Excel",
+ desc:"Tự động chèn hàm tính tổng.",
+ shortcut:"Alt + =",
+ keywords:"tính tổng sum autosum",
+ steps:["Chọn ô ngay dưới hoặc bên cạnh vùng số cần tính.","Nhấn Alt + =.","Kiểm tra vùng dữ liệu được chọn rồi nhấn Enter."]
+},
+{
+ id:13,app:"Excel",type:"Phím tắt",title:"Bật hoặc tắt bộ lọc dữ liệu",
+ desc:"Lọc và tìm dữ liệu trong bảng.",
+ shortcut:"Ctrl + Shift + L",
+ keywords:"lọc filter dữ liệu",
+ steps:["Chọn một ô trong bảng dữ liệu.","Nhấn Ctrl + Shift + L.","Sử dụng mũi tên ở tiêu đề cột để lọc."]
+},
+{
+ id:14,app:"Excel",type:"Phím tắt",title:"Sửa nội dung ngay trong ô",
+ desc:"Chỉnh sửa dữ liệu mà không cần nhập lại.",
+ shortcut:"F2",
+ keywords:"sửa ô chỉnh sửa nội dung",
+ steps:["Chọn ô cần sửa.","Nhấn F2.","Chỉnh sửa nội dung rồi nhấn Enter."]
+},
+{
+ id:15,app:"Excel",type:"Phím tắt",title:"Nhập ngày hiện tại",
+ desc:"Điền ngày hôm nay vào ô đang chọn.",
+ shortcut:"Ctrl + ;",
+ keywords:"ngày hôm nay ngày hiện tại",
+ steps:["Chọn ô cần nhập ngày.","Nhấn Ctrl + dấu chấm phẩy (;)."]
+},
+{
+ id:16,app:"Excel",type:"Phím tắt",title:"Chọn toàn bộ một cột",
+ desc:"Bôi chọn nhanh toàn bộ cột.",
+ shortcut:"Ctrl + Space",
+ keywords:"chọn cột column",
+ steps:["Chọn một ô trong cột cần chọn.","Nhấn Ctrl + Space."]
+},
+{
+ id:17,app:"Excel",type:"Thủ thuật",title:"Cố định hàng đầu tiên",
+ desc:"Giữ hàng tiêu đề hiển thị khi cuộn bảng tính.",
+ keywords:"cố định hàng đầu freeze top row tiêu đề",
+ steps:["Mở bảng tính Excel.","Chọn thẻ Xem (View).","Chọn Cố định ngăn (Freeze Panes).","Chọn Cố định hàng trên cùng (Freeze Top Row)."]
+},
+{
+ id:18,app:"Excel",type:"Thủ thuật",title:"Xóa dữ liệu trùng lặp",
+ desc:"Loại bỏ các dòng có giá trị trùng nhau.",
+ keywords:"xóa trùng duplicate remove duplicates",
+ steps:["Chọn vùng dữ liệu cần kiểm tra.","Mở thẻ Dữ liệu (Data).","Chọn Xóa trùng lặp (Remove Duplicates).","Chọn các cột cần đối chiếu.","Nhấn OK và kiểm tra kết quả."]
+},
+{
+ id:19,app:"Excel",type:"Thủ thuật",title:"Tô màu các giá trị trùng nhau",
+ desc:"Làm nổi bật dữ liệu bị lặp.",
+ keywords:"tô màu trùng lặp conditional formatting duplicate",
+ steps:["Chọn vùng dữ liệu.","Chọn Trang đầu (Home) → Định dạng có điều kiện (Conditional Formatting).","Chọn Quy tắc tô sáng ô (Highlight Cells Rules) → Giá trị trùng lặp (Duplicate Values).","Chọn màu và nhấn OK."]
+},
+{
+ id:20,app:"Excel",type:"Hàm Excel",title:"Hàm SUM – Tính tổng",
+ desc:"Cộng các giá trị trong một vùng dữ liệu.",
+ shortcut:"=SUM(A1:A10)",
+ keywords:"sum tính tổng cộng",
+ steps:["Chọn ô muốn hiển thị kết quả.","Nhập =SUM(A1:A10).","Thay A1:A10 bằng vùng dữ liệu thực tế.","Nhấn Enter."]
+},
+{
+ id:21,app:"Excel",type:"Hàm Excel",title:"Hàm COUNTIF – Đếm theo điều kiện",
+ desc:"Đếm số ô thỏa mãn một điều kiện.",
+ shortcut:'=COUNTIF(A1:A10,"Đạt")',
+ keywords:"countif đếm điều kiện",
+ steps:["Chọn ô muốn hiển thị kết quả.","Nhập công thức =COUNTIF(A1:A10,\"Đạt\").","Thay vùng dữ liệu và điều kiện theo nhu cầu.","Nhấn Enter."]
+},
+{
+ id:22,app:"Excel",type:"Hàm Excel",title:"Hàm IF – Kiểm tra điều kiện",
+ desc:"Trả về kết quả khác nhau tùy điều kiện.",
+ shortcut:'=IF(A1>=5,"Đạt","Không đạt")',
+ keywords:"if điều kiện nếu thì",
+ steps:["Chọn ô muốn hiển thị kết quả.","Nhập công thức =IF(A1>=5,\"Đạt\",\"Không đạt\").","Thay điều kiện và nội dung kết quả theo nhu cầu.","Nhấn Enter."]
+},
+{
+ id:23,app:"PowerPoint",type:"Phím tắt",title:"Bắt đầu trình chiếu từ đầu",
+ desc:"Mở bài trình chiếu toàn màn hình.",
+ shortcut:"F5",
+ keywords:"trình chiếu slideshow bắt đầu",
+ steps:["Mở tệp PowerPoint.","Nhấn F5 để trình chiếu từ trang đầu."]
+},
+{
+ id:24,app:"PowerPoint",type:"Phím tắt",title:"Trình chiếu từ trang hiện tại",
+ desc:"Bắt đầu trình chiếu tại trang đang chọn.",
+ shortcut:"Shift + F5",
+ keywords:"trình chiếu từ trang hiện tại",
+ steps:["Chọn trang chiếu muốn bắt đầu.","Nhấn Shift + F5."]
+},
+{
+ id:25,app:"PowerPoint",type:"Phím tắt",title:"Nhân đôi đối tượng",
+ desc:"Tạo một bản sao của hình ảnh hoặc văn bản.",
+ shortcut:"Ctrl + D",
+ keywords:"nhân đôi duplicate sao chép đối tượng",
+ steps:["Chọn đối tượng cần nhân đôi.","Nhấn Ctrl + D."]
+},
+{
+ id:26,app:"PowerPoint",type:"Thủ thuật",title:"Lưu bài trình chiếu thành PDF",
+ desc:"Chuyển PowerPoint sang tệp PDF để gửi hoặc in.",
+ keywords:"chuyển đổi xuất pdf export",
+ steps:["Mở bài trình chiếu.","Chọn Tệp (File) → Xuất (Export) hoặc Lưu thành (Save As).","Chọn định dạng PDF.","Chọn Xuất hoặc Lưu."]
+},
+{
+ id:27,app:"Windows",type:"Phím tắt",title:"Khóa nhanh máy tính",
+ desc:"Khóa màn hình khi rời khỏi máy tính.",
+ shortcut:"Windows + L",
+ keywords:"khóa màn hình lock máy tính",
+ steps:["Nhấn phím Windows và phím L cùng lúc.","Máy tính chuyển sang màn hình khóa."]
+},
+{
+ id:28,app:"Windows",type:"Phím tắt",title:"Mở nhanh File Explorer",
+ desc:"Mở cửa sổ quản lý tệp và thư mục.",
+ shortcut:"Windows + E",
+ keywords:"mở thư mục file explorer quản lý tệp",
+ steps:["Nhấn Windows + E.","Cửa sổ quản lý tệp sẽ xuất hiện."]
+},
+{
+ id:29,app:"Windows",type:"Phím tắt",title:"Chụp một vùng màn hình",
+ desc:"Chọn khu vực màn hình cần chụp.",
+ shortcut:"Windows + Shift + S",
+ keywords:"chụp màn hình screenshot snipping",
+ steps:["Nhấn Windows + Shift + S.","Chọn kiểu chụp phù hợp.","Kéo chuột chọn vùng cần chụp.","Dán ảnh vào tài liệu hoặc mở thông báo để lưu."]
+},
+{
+ id:30,app:"Windows",type:"Phím tắt",title:"Chuyển đổi giữa các cửa sổ",
+ desc:"Di chuyển nhanh giữa các ứng dụng đang mở.",
+ shortcut:"Alt + Tab",
+ keywords:"chuyển cửa sổ ứng dụng",
+ steps:["Giữ phím Alt.","Nhấn Tab để chọn cửa sổ muốn chuyển đến.","Thả phím Alt."]
+},
+{
+ id:31,app:"Windows",type:"Phím tắt",title:"Mở lịch sử nội dung đã sao chép",
+ desc:"Xem các nội dung đã sao chép trước đó.",
+ shortcut:"Windows + V",
+ keywords:"clipboard lịch sử sao chép dán",
+ steps:["Nhấn Windows + V.","Nếu được yêu cầu, chọn bật lịch sử bảng tạm.","Chọn nội dung muốn dán."]
+},
+{
+ id:32,app:"Windows",type:"Phím tắt",title:"Mở nhanh phần Cài đặt",
+ desc:"Truy cập các thiết lập của Windows.",
+ shortcut:"Windows + I",
+ keywords:"settings cài đặt máy tính",
+ steps:["Nhấn Windows + I.","Cửa sổ Cài đặt sẽ mở ra."]
+}
+];
+
+const searchInput = document.getElementById("search");
+const cards = document.getElementById("cards");
+const resultInfo = document.getElementById("resultInfo");
+let selectedCategory = "Tất cả";
+let selectedType = "Tất cả";
+let query = "";
+let favorites = JSON.parse(localStorage.getItem("thvp360-favorites") || "[]");
+
+function normalize(text) {
+  return String(text).toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g,"")
+    .replace(/đ/g,"d")
+    .trim();
+}
+
+function render() {
+  const filtered = guides.filter(item => {
+    const categoryOK = selectedCategory === "Tất cả" || item.app === selectedCategory;
+    const typeOK = selectedType === "Tất cả" ||
+      (selectedType === "Đã lưu" ? favorites.includes(item.id) : item.type === selectedType);
+    const haystack = normalize([
+      item.title,item.desc,item.app,item.type,
+      item.shortcut || "",item.keywords || "",...(item.steps || [])
+    ].join(" "));
+    const searchOK = !query || haystack.includes(normalize(query));
+    return categoryOK && typeOK && searchOK;
+  });
+
+  resultInfo.textContent = "Tìm thấy " + filtered.length + " hướng dẫn";
+  cards.innerHTML = "";
+
+  if (!filtered.length) {
+    cards.innerHTML = '<div class="empty">Chưa tìm thấy hướng dẫn phù hợp. Bạn hãy thử từ khóa khác nhé.</div>';
+    return;
+  }
+
+  filtered.forEach(item => {
+    const saved = favorites.includes(item.id);
+    const article = document.createElement("article");
+    article.className = "card";
+
+    const top = document.createElement("div");
+    top.className = "card-top";
+    const tag = document.createElement("span");
+    tag.className = "tag";
+    tag.textContent = item.app + " · " + item.type;
+    top.appendChild(tag);
+
+    const title = document.createElement("h3");
+    title.textContent = item.title;
+    const desc = document.createElement("p");
+    desc.textContent = item.desc;
+
+    const actions = document.createElement("div");
+    actions.className = "actions";
+
+    const detailBtn = document.createElement("button");
+    detailBtn.className = "small-btn";
+    detailBtn.textContent = "Xem hướng dẫn";
+    detailBtn.addEventListener("click", () => {
+      steps.classList.toggle("open");
+      detailBtn.textContent = steps.classList.contains("open") ? "Thu gọn" : "Xem hướng dẫn";
+    });
+
+    const favBtn = document.createElement("button");
+    favBtn.className = "small-btn" + (saved ? " favorite" : "");
+    favBtn.textContent = saved ? "♥ Đã lưu" : "♡ Lưu yêu thích";
+    favBtn.addEventListener("click", () => {
+      if (favorites.includes(item.id)) {
+        favorites = favorites.filter(id => id !== item.id);
+      } else {
+        favorites.push(item.id);
+      }
+      localStorage.setItem("thvp360-favorites", JSON.stringify(favorites));
+      render();
+    });
+
+    actions.append(detailBtn, favBtn);
+
+    const steps = document.createElement("div");
+    steps.className = "steps";
+    const list = document.createElement("ol");
+    item.steps.forEach(text => {
+      const li = document.createElement("li");
+      li.textContent = text;
+      list.appendChild(li);
+    });
+    steps.appendChild(list);
+
+    if (item.shortcut) {
+      const shortcut = document.createElement("div");
+      shortcut.style.marginTop = "12px";
+      const code = document.createElement("span");
+      code.className = "shortcut";
+      code.textContent = item.shortcut;
+      const copyBtn = document.createElement("button");
+      copyBtn.className = "small-btn";
+      copyBtn.style.marginLeft = "7px";
+      copyBtn.textContent = "Sao chép";
+      copyBtn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(item.shortcut);
+          copyBtn.textContent = "Đã sao chép";
+        } catch {
+          copyBtn.textContent = "Không sao chép được";
+        }
+      });
+      shortcut.append(code, copyBtn);
+      steps.appendChild(shortcut);
+    }
+
+    article.append(top, title, desc, actions, steps);
+    cards.appendChild(article);
+  });
+}
+
+document.querySelectorAll(".category").forEach(button => {
+  button.addEventListener("click", () => {
+    selectedCategory = button.dataset.category;
+    document.querySelectorAll(".category").forEach(b => b.classList.remove("active"));
+    button.classList.add("active");
+    render();
+  });
+});
+
+document.querySelectorAll(".filter").forEach(button => {
+  button.addEventListener("click", () => {
+    selectedType = button.dataset.type;
+    document.querySelectorAll(".filter").forEach(b => b.classList.remove("active"));
+    button.classList.add("active");
+    render();
+  });
+});
+
+searchInput.addEventListener("input", () => {
+  query = searchInput.value;
+  render();
+});
+
+document.getElementById("searchBtn").addEventListener("click", () => {
+  query = searchInput.value;
+  render();
+});
+
+render();
+</script>
+</body>
+</html>
