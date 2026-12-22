@@ -1,0 +1,58 @@
+name: Website acceptance
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tin-hoc.html'
+      - 'index.html'
+      - '.github/workflows/acceptance.yml'
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 > /tmp/server.log 2>&1 &
+          node <<'JS'
+          const {chromium}=require('playwright');
+          const assert=require('node:assert/strict');
+          const fs=require('node:fs');
+          (async()=>{
+            const browser=await chromium.launch();
+            const base='http://127.0.0.1:8765/';
+            const source=fs.readFileSync('tin-hoc.html','utf8');
+            const start=source.indexOf('const guides=')+13;
+            const guides=JSON.parse(source.slice(start,source.indexOf('];',start)+1));
+            assert.equal(guides.length,300);
+            for(const g of guides){assert(g.steps.length&&g.note&&g.example);assert(fs.existsSync(g.id+'.html'))}
+            for(const width of [390,1280]){
+              const context=await browser.newContext({viewport:{width,height:844},permissions:['clipboard-read','clipboard-write']});
+              const page=await context.newPage();
+              const errors=[];page.on('pageerror',e=>errors.push(e.message));
+              await page.goto(base);
+              await page.locator('#query').fill('kinh dich');
+              await page.locator('#search').click();
+              await page.locator('#hits').getByText(/Kinh Dịch/i).first().waitFor();
+              assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+              await page.goto(base+'tin-hoc.html');
+              await page.locator('#q').fill('tinh tong bang sum');
+              await page.locator('#go').click();
+              await page.locator('[data-open="excel-tinh-tong-bang-sum"]').first().click();
+              await page.locator('#detail[open]').waitFor();
+              await page.locator('#copy').click();
+              await page.waitForFunction(()=>document.querySelector('#copy').textContent==='Đã sao chép');
+              await page.locator('#save').click();
+              assert(await page.evaluate(()=>JSON.parse(localStorage.getItem('thvp360-favorites-v3')).includes('excel-tinh-tong-bang-sum')));
+              await page.locator('#close').click();
+              await page.goto(base+'excel-tinh-tong-bang-sum.html');
+              assert(await page.locator('#saveGuide').textContent().then(t=>t.includes('Đã lưu')));
+              assert.equal(errors.length,0,errors.join('; '));
+              await context.close();
+              console.log('Browser passed width '+width);
+            }
+            await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
