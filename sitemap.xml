@@ -52,10 +52,31 @@
     <loc>https://tracuu365.github.io/chrome-clear-cache.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/chrome-download-folder.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/chrome-incognito.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/chrome-password-check.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/chrome.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/co-ban-backup-test.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/co-ban-file-name.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/co-ban-redaction-check.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/co-ban-share-check.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/co-ban.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/docs-comment.html</loc>
@@ -739,6 +760,12 @@
     <loc>https://tracuu365.github.io/excel.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/firefox-private.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/firefox.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/forms-create.html</loc>
   </url>
   <url>
@@ -776,6 +803,69 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/gmail.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/macos-finder.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/macos-screen-record.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/macos-screenshot.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/macos-tags.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/macos.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/mang-airplane.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/mang-choose-network.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/mang-diagnose.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/mang-forget.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/mang.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/onedrive-offline.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/onedrive-online-only.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/onedrive-status.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/onedrive.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/outlook-appointment.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/outlook-attach-file.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/outlook-attachment-search.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/outlook-find-mail.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/outlook-meeting.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/outlook-save-attachment.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/outlook.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/pdf-extract.html</loc>
@@ -1325,6 +1415,24 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/slides.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/teams-join.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/teams-microphone.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/teams-raise-hand.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/teams-share-audio.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/teams-share-window.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/teams.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/thiet-bi-paper-size.html</loc>
