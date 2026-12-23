@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Tra Cứu 360 article",
+  "title": "Tra Cứu 365 article",
   "type": "object",
   "required": [
     "id",
