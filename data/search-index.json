@@ -831,10 +831,10 @@
     "id": "excel-tinh-ty-le-phan-tram-va-toc-do-tang-truong",
     "domain": "tin-hoc",
     "category": "Excel",
-    "title": "Tính tỷ lệ phần trăm và tốc độ tăng trưởng",
+    "title": "Tính tỷ trọng phần trăm và tốc độ tăng trưởng",
     "keywords": "Tính tỷ lệ phần trăm và tốc độ tăng trưởng Công thức Excel =(C2-B2)/B2 Công thức Excel",
     "summary": "Cần tính mức thay đổi tương đối so với kỳ trước.",
-    "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%B7%20l%E1%BB%87%20ph%E1%BA%A7n%20tr%C4%83m%20v%C3%A0%20t%E1%BB%91c%20%C4%91%E1%BB%99%20t%C4%83ng%20tr%C6%B0%E1%BB%9Fng"
+    "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%B7%20tr%E1%BB%8Dng%20ph%E1%BA%A7n%20tr%C4%83m%20v%C3%A0%20t%E1%BB%91c%20%C4%91%E1%BB%99%20t%C4%83ng%20tr%C6%B0%E1%BB%9Fng"
   },
   {
     "id": "excel-tinh-tong-theo-nhieu-dieu-kien-bang-sumifs",
@@ -2101,7 +2101,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tìm giá trị lớn nhất và nhỏ nhất bằng MAX, MIN",
-    "keywords": "max min điểm cao nhất giá nhỏ nhất tìm cực trị =MAX(B2:B10) / =MIN(B2:B10) Công thức Excel",
+    "keywords": "max min điểm cao nhất giá nhỏ nhất tìm cực trị =MAX(B2:B10) Công thức Excel",
     "summary": "Khi cần tìm điểm cao nhất, thấp nhất hoặc giá trị cực trị.",
     "url": "tin-hoc.html?q=T%C3%ACm%20gi%C3%A1%20tr%E1%BB%8B%20l%E1%BB%9Bn%20nh%E1%BA%A5t%20v%C3%A0%20nh%E1%BB%8F%20nh%E1%BA%A5t%20b%E1%BA%B1ng%20MAX%2C%20MIN"
   },
@@ -2146,7 +2146,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Lấy ngày hiện tại tự động hoặc cố định",
-    "keywords": "today ngày hôm nay chèn ngày tự động ctrl chấm phẩy =TODAY() / Ctrl + ; Công thức Excel",
+    "keywords": "today ngày hôm nay chèn ngày tự động ctrl chấm phẩy =TODAY() Công thức Excel",
     "summary": "Khi cần báo cáo ngày hiện tại hoặc ghi ngày nhập liệu không đổi.",
     "url": "tin-hoc.html?q=L%E1%BA%A5y%20ng%C3%A0y%20hi%E1%BB%87n%20t%E1%BA%A1i%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20ho%E1%BA%B7c%20c%E1%BB%91%20%C4%91%E1%BB%8Bnh"
   },
@@ -2155,7 +2155,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tách tháng và năm từ ngày bằng MONTH, YEAR",
-    "keywords": "month year lấy tháng từ ngày tách năm nhóm tháng =MONTH(A2) / =YEAR(A2) Công thức Excel",
+    "keywords": "month year lấy tháng từ ngày tách năm nhóm tháng =MONTH(A2) Công thức Excel",
     "summary": "Khi cần phân nhóm báo cáo theo tháng hoặc năm.",
     "url": "tin-hoc.html?q=T%C3%A1ch%20th%C3%A1ng%20v%C3%A0%20n%C4%83m%20t%E1%BB%AB%20ng%C3%A0y%20b%E1%BA%B1ng%20MONTH%2C%20YEAR"
   },
@@ -2173,7 +2173,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Lấy ký tự bên phải hoặc ở giữa bằng RIGHT, MID",
-    "keywords": "right mid lấy 3 ký tự cuối cắt chuỗi giữa tách mã cuối =RIGHT(A2,3) / =MID(A2,2,3) Công thức Excel",
+    "keywords": "right mid lấy 3 ký tự cuối cắt chuỗi giữa tách mã cuối =RIGHT(A2,3) Công thức Excel",
     "summary": "Khi cần tách một phần mã hoặc chuỗi ký tự.",
     "url": "tin-hoc.html?q=L%E1%BA%A5y%20k%C3%BD%20t%E1%BB%B1%20b%C3%AAn%20ph%E1%BA%A3i%20ho%E1%BA%B7c%20%E1%BB%9F%20gi%E1%BB%AFa%20b%E1%BA%B1ng%20RIGHT%2C%20MID"
   },
@@ -2191,7 +2191,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Đổi chữ HOA, chữ thường và viết hoa đầu từ",
-    "keywords": "upper lower proper đổi chữ hoa excel viết hoa tên chuẩn hóa tên =UPPER(A2) / =LOWER(A2) / =PROPER(A2) Công thức Excel",
+    "keywords": "upper lower proper đổi chữ hoa excel viết hoa tên chuẩn hóa tên =UPPER(A2) Công thức Excel",
     "summary": "Khi danh sách tên hoặc mã có cách viết hoa không đồng nhất.",
     "url": "tin-hoc.html?q=%C4%90%E1%BB%95i%20ch%E1%BB%AF%20HOA%2C%20ch%E1%BB%AF%20th%C6%B0%E1%BB%9Dng%20v%C3%A0%20vi%E1%BA%BFt%20hoa%20%C4%91%E1%BA%A7u%20t%E1%BB%AB"
   },
@@ -3622,7 +3622,7 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tính tổng lũy kế bằng SCAN",
-    "keywords": "scan =SCAN(0,A2:A10,LAMBDA(a,v,a+v)) Hàm Excel",
+    "keywords": "scan =SCAN(0,A2:A4,LAMBDA(a,v,a+v)) Hàm Excel",
     "summary": "Dãy 2,3,4 cho kết quả 2,5,9.",
     "url": "tin-hoc.html?q=T%C3%ADnh%20t%E1%BB%95ng%20l%C5%A9y%20k%E1%BA%BF%20b%E1%BA%B1ng%20SCAN"
   },
@@ -4090,7 +4090,7 @@
     "domain": "tin-hoc",
     "category": "Word",
     "title": "Tách đôi một bảng dài thành hai bảng riêng biệt",
-    "keywords": "tách bảng split table chia đôi bảng ctrl shift enter chèn chữ giữa bảng Ctrl + Shift + Enter (hoặc Table Layout > Split Table) Bảng biểu nâng cao",
+    "keywords": "tách bảng split table chia đôi bảng ctrl shift enter chèn chữ giữa bảng Table Layout > Split Table Bảng biểu nâng cao",
     "summary": "Khi muốn chèn một dòng tiêu đề mục hoặc đoạn giải thích xen vào giữa một bảng hiện có.",
     "url": "tin-hoc.html?q=T%C3%A1ch%20%C4%91%C3%B4i%20m%E1%BB%99t%20b%E1%BA%A3ng%20d%C3%A0i%20th%C3%A0nh%20hai%20b%E1%BA%A3ng%20ri%C3%AAng%20bi%E1%BB%87t"
   },
@@ -5602,7 +5602,7 @@
     "domain": "tin-hoc",
     "category": "Sheets",
     "title": "Tổng hợp dữ liệu theo nhóm bằng QUERY",
-    "keywords": "Google Sheets Sheets Tổng hợp dữ liệu theo nhóm bằng QUERY Công thức =QUERY(A1:B100,\"select A,sum(B) group by A\",1) Công thức",
+    "keywords": "Google Sheets Sheets Tổng hợp dữ liệu theo nhóm bằng QUERY Công thức =QUERY(A1:B100,\"select A,sum(B) where A is not null group by A\",1) Công thức",
     "summary": "Tạo báo cáo có nhóm và tổng tự động",
     "url": "tin-hoc.html?q=T%E1%BB%95ng%20h%E1%BB%A3p%20d%E1%BB%AF%20li%E1%BB%87u%20theo%20nh%C3%B3m%20b%E1%BA%B1ng%20QUERY"
   },
