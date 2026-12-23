@@ -4,9 +4,9 @@
   "stats": {
     "articles": 550,
     "platform_articles": 74,
-    "articles_with_specific_evidence": 73,
-    "articles_remaining_claim_level_review": 477,
-    "source_urls_updated": 58,
+    "articles_with_specific_evidence": 74,
+    "articles_remaining_claim_level_review": 476,
+    "source_urls_updated": 59,
     "distinct_urls": 118,
     "failed_urls_replaced": 4,
     "current_chat_single_case_trials": 7,
@@ -29,7 +29,7 @@
     {
       "id": "ai-ai-nguon-trung-ten",
       "old": "https://search.crossref.org/",
-      "replacement": "https://support.crossref.org/hc/en-us/articles/213420286-Looking-up-metadata-and-identifiers",
+      "replacement": "https://www.crossref.org/documentation/retrieve-metadata/",
       "status": "Đã mở được và đối chiếu nội dung nguồn thay thế trong lượt này; kiểm HTTP runner sau commit"
     },
     {
@@ -3256,7 +3256,7 @@
       "statement_block": "Tiêu đề gần giống không xác định duy nhất tài liệu. DOI phải trỏ đúng công trình, không chỉ đúng chủ đề.",
       "example": "Bài tổng quan và bài nghiên cứu gốc có tiêu đề tương tự.",
       "note": "Không tự tạo DOI từ mẫu ký tự.",
-      "source": "https://support.crossref.org/hc/en-us/articles/213420286-Looking-up-metadata-and-identifiers",
+      "source": "https://www.crossref.org/documentation/retrieve-metadata/",
       "source_scope": "topic",
       "evidence": [
         {
@@ -3264,6 +3264,12 @@
           "claim_supported": "Tra cứu metadata theo tiêu đề, tác giả, DOI và các trường thư mục; đối chiếu nhiều trường thay vì chọn theo tên gần giống.",
           "scope_limit": "Metadata không tự xác nhận nội dung hay tính đúng của bài.",
           "method": "Đối chiếu nội dung nguồn công khai trong lượt rà soát 23/12/2026"
+        },
+        {
+          "source": "https://www.crossref.org/documentation/retrieve-metadata/",
+          "claim_supported": "Crossref cung cấp metadata bibliographic, DOI, tác giả, tiêu đề và công cụ truy vấn/matching; dùng nhiều trường để đối chiếu tài liệu.",
+          "scope_limit": "Metadata không chứng minh nội dung bài phù hợp. Trang support trước đó mở được qua tìm kiếm nhưng runner trả 403.",
+          "method": "Đối chiếu nội dung nguồn công khai và sửa sau lần kiểm HTTP"
         }
       ],
       "claim_review": "Đã đối chiếu các nhận định nêu cụ thể trong evidence; phần còn lại chưa chứng nhận",
@@ -6438,10 +6444,17 @@
       "statement_block": "Thông tin có thể tồn tại ngoài phần nhìn thấy. Xuất bản sao đã xử lý và kiểm tra bản cuối thay vì chỉ che chữ trực quan.",
       "example": "Bảng tính có sheet ẩn chứa dữ liệu nguồn cần xem xét.",
       "note": "Không coi đặt hình đen lên chữ là xóa dữ liệu an toàn.",
-      "source": "https://support.microsoft.com/en-us/office",
+      "source": "https://support.microsoft.com/en-us/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Chưa đối chiếu từng nhận định; chỉ kế thừa sàng lọc biên tập",
+      "evidence": [
+        {
+          "source": "https://support.microsoft.com/en-us/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks",
+          "claim_supported": "Document Inspector giúp kiểm tra dữ liệu ẩn và thông tin cá nhân trong tài liệu, workbook và slide; làm trên bản sao trước khi chia sẻ.",
+          "scope_limit": "Không bảo đảm phát hiện mọi nội dung nhạy cảm; tính năng phụ thuộc định dạng và phiên bản.",
+          "method": "Đối chiếu nội dung nguồn công khai và sửa sau lần kiểm HTTP"
+        }
+      ],
+      "claim_review": "Đã đối chiếu các nhận định nêu cụ thể trong evidence; phần còn lại chưa chứng nhận",
       "platform_trial": "Chưa thực nghiệm riêng"
     },
     {
@@ -7714,5 +7727,31 @@
       "claim_review": "Chưa đối chiếu từng nhận định; chỉ kế thừa sàng lọc biên tập",
       "platform_trial": "Chưa thực nghiệm riêng"
     }
-  ]
+  ],
+  "http_followup": {
+    "run": 51273657805,
+    "checked": 118,
+    "reachable": 116,
+    "unresolved": [
+      {
+        "url": "https://support.crossref.org/hc/en-us/articles/213420286-Looking-up-metadata-and-identifiers",
+        "http": 403
+      },
+      {
+        "url": "https://support.microsoft.com/en-us/office",
+        "http": 403
+      }
+    ],
+    "replacements": [
+      {
+        "id": "ai-ai-nguon-trung-ten",
+        "url": "https://www.crossref.org/documentation/retrieve-metadata/"
+      },
+      {
+        "id": "ai-ai-bao-mat-ban-chia-se",
+        "url": "https://support.microsoft.com/en-us/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks"
+      }
+    ],
+    "new_run_status": "Chưa kiểm sau commit"
+  }
 }

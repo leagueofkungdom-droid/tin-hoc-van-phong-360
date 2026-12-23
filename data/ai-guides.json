@@ -3658,8 +3658,8 @@
     "explanation": "Tiêu đề gần giống không xác định duy nhất tài liệu. DOI phải trỏ đúng công trình, không chỉ đúng chủ đề.",
     "example": "Bài tổng quan và bài nghiên cứu gốc có tiêu đề tương tự.",
     "note": "Không tự tạo DOI từ mẫu ký tự.",
-    "source": "https://support.crossref.org/hc/en-us/articles/213420286-Looking-up-metadata-and-identifiers",
-    "sourceLabel": "Nguồn theo chủ đề đã đối chiếu phần nhận định được ghi trong hồ sơ chuyên môn; ví dụ do Tra Cứu 365 biên soạn, chưa thử trên mọi nền tảng.",
+    "source": "https://www.crossref.org/documentation/retrieve-metadata/",
+    "sourceLabel": "Nguồn theo chủ đề đã đối chiếu phần nhận định ghi trong hồ sơ; cần kiểm tra bản cuối trước sử dụng.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -7274,8 +7274,8 @@
     "explanation": "Thông tin có thể tồn tại ngoài phần nhìn thấy. Xuất bản sao đã xử lý và kiểm tra bản cuối thay vì chỉ che chữ trực quan.",
     "example": "Bảng tính có sheet ẩn chứa dữ liệu nguồn cần xem xét.",
     "note": "Không coi đặt hình đen lên chữ là xóa dữ liệu an toàn.",
-    "source": "https://support.microsoft.com/en-us/office",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.microsoft.com/en-us/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks",
+    "sourceLabel": "Nguồn theo chủ đề đã đối chiếu phần nhận định ghi trong hồ sơ; cần kiểm tra bản cuối trước sử dụng.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
