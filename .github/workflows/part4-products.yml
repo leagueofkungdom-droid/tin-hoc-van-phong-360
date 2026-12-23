@@ -1,0 +1,44 @@
+name: Part IV product creation experiment
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/build-part4-products.py'
+      - '.github/workflows/part4-products.yml'
+permissions:
+  contents: write
+concurrency:
+  group: part4-products
+  cancel-in-progress: false
+jobs:
+  products:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install document libraries
+        run: pip install python-docx==1.2.0 python-pptx==1.0.2 XlsxWriter==3.2.9 openpyxl==3.1.5 reportlab==4.4.9 pypdf==6.6.0
+      - name: Create and verify real documents
+        run: python scripts/build-part4-products.py
+      - name: Upload experiment outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: part4-products
+          path: |
+            ai-giao-trinh/mau/part4-bao-cao.docx
+            ai-giao-trinh/mau/part4-san-pham.xlsx
+            ai-giao-trinh/mau/part4-trinh-bay.pptx
+            ai-giao-trinh/mau/part4-nguon.pdf
+            docs/ai-part4-product-run.json
+      - name: Publish validated samples
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ai-giao-trinh/mau/part4-bao-cao.docx ai-giao-trinh/mau/part4-san-pham.xlsx ai-giao-trinh/mau/part4-trinh-bay.pptx ai-giao-trinh/mau/part4-nguon.pdf docs/ai-part4-product-run.json
+          git commit -m "Publish verified Part IV product samples"
+          git pull --rebase origin main
+          git push origin HEAD:main
