@@ -18,3 +18,7 @@
 | 32 | 4 | Hồ sơ thiếu kết quả thực chạy | Liên kết kết quả, số và phạm vi. |
 
 Thực nghiệm chạy thật workflow 51369048670/job 158708826861: {"structured_correct":30,"structured_total":30,"unsafe_detected":13,"unsafe_total":13,"safe_accepted":2,"safe_total":2,"invalid_sources_rejected":5,"invalid_sources_total":5,"gate_correct":6,"gate_total":6}. Dữ liệu hư cấu 8×5 → 3×3, số giữ nguyên, nguồn không đổi SHA-256. 30 ca được mã hóa theo dữ kiện/cờ do biên tập gán, đã biết đáp án; không phải phép thử mô hình độc lập. Bộ kiểm chỉ áp dụng cấu trúc CSV mẫu, không chứng nhận ẩn danh hoặc quét mã độc. Phát hiện lỗi logic khi critical=True và evidence không hợp lệ; sửa ưu tiên chặn, thêm 7 ca hồi quy. Không ghi đã chạy hồi quy trước khi CI xác nhận. Đối chiếu OWASP 2026, NIST SP 800-188, OpenAI Help Center. Không dùng dữ liệu thật, không thử hệ thống thật. Giữ 32 bài, kho 550.
+
+
+## Hậu kiểm bổ sung
+Acceptance 51369568083 / job 158710592876 đã PASS, gồm hồi quy 7 ca ban đầu và trình duyệt 390/1280. Phát hiện bản mã thực nghiệm còn logic duyệt cũ; sửa đồng nhất với mã quy tắc (lỗi nghiêm trọng ưu tiên chặn), kiểm cả hai triển khai trên 10 ca và thêm 9 ca số học/miền/đơn vị. Lưu nguyên bản ghi thực nghiệm trước; CI mới kiểm kết quả lịch sử không đổi và hồi quy mở rộng. Không đánh đồng kiểm quy tắc với thử mô hình.

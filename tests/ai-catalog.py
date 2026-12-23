@@ -306,4 +306,4 @@ assert actual["summary"]=={"structured_correct":30,"structured_total":30,"unsafe
 assert actual["export"]["source_unchanged"] and actual["export"]["source_columns"]==5 and actual["export"]["output_columns"]==3
 assert len(outline["part7Review"]["reviewedExerciseRecords"])==12
 subprocess.check_call([sys.executable,str(sample_dir/"part7-kiem-hoi-quy.py")])
-print("Part VII deep review: recorded lab, 30 structured checks, 15 export variants, 5 invalid inputs and 7 gate regression cases PASS")
+print("Part VII deep review: recorded lab, 30 structured checks, 15 export variants, 5 invalid inputs and 10 gate cases across both implementations and 9 math cases PASS")

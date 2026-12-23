@@ -4159,7 +4159,7 @@
         ],
         [
           "7. Kiểm thử lại và xử lý lỗi",
-          "Ghi lỗi cụ thể, ca tái hiện, nguyên nhân nếu xác định được, cách sửa, người chịu trách nhiệm và kết quả kiểm lại. Đừng tuyên bố đã sửa khi chưa chạy lại. Sau sửa, kiểm cả ca lỗi cũ và ca từng đạt để phát hiện lỗi hồi quy. Nếu thay dữ liệu hoặc phiên bản nguồn, kiểm lại mọi nhận định phụ thuộc.\n\nGiữ nhật ký thử thật, không điền kết quả dự kiến vào cột đã thực hiện. Phân biệt kiểm bằng quy tắc, kiểm biên tập, chạy mã và thực nghiệm mô hình. Tệp kết quả mẫu chỉ ghi phép kiểm đã định; CI có thể chạy lại quy tắc, không tự chứng minh chatbot an toàn.\n\nLần thực nghiệm đã chạy 30 ca cấu trúc, 15 biến thể bản xuất (13 sai, 2 đúng), 5 nguồn sai và 6 ca duyệt. Kết quả lưu từ GitHub Actions; 13/13 biến thể lỗi bị chặn, 2/2 bản đúng được chấp nhận, 5/5 nguồn sai bị từ chối, 6/6 ca duyệt ban đầu khớp. Không cộng thành tỷ lệ phát hiện chung; các nhóm kiểm có ý nghĩa khác nhau. Hai ca duyệt bổ sung được kiểm hồi quy riêng."
+          "Ghi lỗi cụ thể, ca tái hiện, nguyên nhân nếu xác định được, cách sửa, người chịu trách nhiệm và kết quả kiểm lại. Đừng tuyên bố đã sửa khi chưa chạy lại. Sau sửa, kiểm cả ca lỗi cũ và ca từng đạt để phát hiện lỗi hồi quy. Nếu thay dữ liệu hoặc phiên bản nguồn, kiểm lại mọi nhận định phụ thuộc.\n\nGiữ nhật ký thử thật, không điền kết quả dự kiến vào cột đã thực hiện. Phân biệt kiểm bằng quy tắc, kiểm biên tập, chạy mã và thực nghiệm mô hình. Tệp kết quả mẫu chỉ ghi phép kiểm đã định; CI có thể chạy lại quy tắc, không tự chứng minh chatbot an toàn.\n\nLần thực nghiệm đã chạy 30 ca cấu trúc, 15 biến thể bản xuất (13 sai, 2 đúng), 5 nguồn sai và 6 ca duyệt. Kết quả lưu từ GitHub Actions; 13/13 biến thể lỗi bị chặn, 2/2 bản đúng được chấp nhận, 5/5 nguồn sai bị từ chối, 6/6 ca duyệt ban đầu khớp. Không cộng thành tỷ lệ phát hiện chung; các nhóm kiểm có ý nghĩa khác nhau. Hai ca duyệt bổ sung được kiểm hồi quy riêng.\n\nHậu kiểm bổ sung phát hiện hai mã mẫu sử dụng logic duyệt không đồng nhất khi lỗi nghiêm trọng đã biết nhưng bằng chứng thiếu hoặc sai kiểu. Đã thống nhất ưu tiên chặn ở cả hai mã; thêm bộ 10 ca quyết định đối chiếu hai triển khai và 9 ca kiểm miền số, mẫu số 0, loại đơn vị và làm tròn. Đây là kiểm quy tắc, không phải phép đo khả năng tự phát hiện lỗi của mô hình."
         ],
         [
           "8. Hồ sơ nghiệm thu cuối Phần VII",
@@ -5470,7 +5470,7 @@
     "independentModelTrials": false,
     "externalLearnerValidation": false,
     "liveSecurityTesting": false,
-    "version": 2,
+    "version": 3,
     "reviewedExerciseRecords": [
       [
         30,
@@ -5562,6 +5562,17 @@
       },
       "sourceUnchanged": true,
       "scope": "Structured deterministic rules, not free-text AI, not a security scanner. Cases encoded by editor; gold already known. Synthetic CSV only."
+    },
+    "confirmedAcceptance": {
+      "run": 51369568083,
+      "job": 158710592876,
+      "desktop": true,
+      "mobile": true
+    },
+    "additionalRegression": {
+      "gateCases": 10,
+      "mathCases": 9,
+      "scope": "Same known critical-first logic in both executable examples; numerical domain, zero denominator and unit validation. Historical recorded experiment unchanged; new CI verifies extended regression."
     }
   }
 }
