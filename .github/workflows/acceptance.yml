@@ -260,6 +260,13 @@ jobs:
               for(const n of ['part6-anh-goc.svg','part6-anh-sua.svg','part6-infographic.svg','part6-storyboard.json','part6-noi-dung-mau.txt']){
                 assert((await page.request.get(base+'ai-giao-trinh/mau/'+n)).ok());
               }
+              await page.locator('#part6VideoPreview summary').click();
+              assert(await page.locator('#part6Video').isVisible());
+              assert.equal(await page.locator('#part6Video source').getAttribute('src'),'mau/part6-video.mp4');
+              assert.equal(await page.locator('#part6Video track').getAttribute('src'),'mau/part6-mo-ta.vtt');
+              for(const n of ['part6-video.mp4','part6-anh-goc.png','part6-anh-sua.png','part6-infographic.png','part6-mo-ta.vtt','part6-phu-de-mau.srt','part6-anh-vuong.svg','part6-infographic-cap-nhat.svg']){
+                assert((await page.request.get(base+'ai-giao-trinh/mau/'+n)).ok());
+              }
               await page.goto(base+'ai-giao-trinh/bai-08.html');
               const sample=await page.request.get(base+'ai-giao-trinh/mau/copilot-excel-mau.csv');
               assert(sample.ok()&&(await sample.text()).includes('005;B;'));

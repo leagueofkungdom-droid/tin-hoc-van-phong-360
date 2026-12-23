@@ -262,3 +262,18 @@ scenes=json.loads((sample_dir/"part6-storyboard.json").read_text(encoding="utf-8
 assert [x["seconds"] for x in scenes]==[5,7,7,5] and sum(x["seconds"] for x in scenes)==24
 assert scenes[1]["ratio"]==.75 and scenes[2]["ratio"]==.6
 print("Part VI vector before/after, infographic math and storyboard PASS")
+
+# Part VI reviewed artifacts and deterministic edits.
+media=json.loads((ROOT/"docs/ai-part6-media-run.json").read_text(encoding="utf-8"))
+assert media["video"]["duration_seconds"]==24 and media["video"]["decoded_without_error"] and not media["video"]["audio"]
+for r in media["files"]:
+    b=(sample_dir/r["name"]).read_bytes()
+    assert len(b)==r["bytes"] and hashlib.sha256(b).hexdigest()==r["sha256"]
+square=ET.parse(sample_dir/"part6-anh-vuong.svg").getroot()
+assert square.attrib["width"]==square.attrib["height"]=="1200"
+upd=(sample_dir/"part6-infographic-cap-nhat.svg").read_text(encoding="utf-8")
+assert all(t in upd for t in ['87,5%','14/16 cuốn','width="735" height="28"','width="504" height="28"','Còn 2 cuốn'])
+assert (sample_dir/"part6-mo-ta.vtt").read_text(encoding="utf-8").count(" --> ")==4
+assert (sample_dir/"part6-phu-de-mau.srt").read_text(encoding="utf-8").count(" --> ")==4
+assert 70<=outline["part6Review"]["textCounts"]["internal"]<=100 and outline["part6Review"]["textCounts"]["caption"]<45
+print("Part VI review: media hashes, square composition, revised infographic and timed text PASS")

@@ -3208,7 +3208,7 @@
         ],
         [
           "5. Biên tập qua ba lượt có kiểm soát",
-          "Lượt đầu tạo nội dung. Lượt hai chỉ rà dữ kiện, mạch văn, người đọc và điều kiện; ghi lỗi. Lượt ba sửa lỗi đã xác nhận. Sau đó so bản cuối với nguồn. Đây là kỹ năng Bài 13 áp dụng vào nội dung sáng tạo. Nếu cần A/B hai cách mở đầu, giữ phần dữ kiện giống nhau và thử với tiêu chí đọc hiểu.\n\nLưu bản gốc và bản cuối, không xóa dấu vết của thay đổi quan trọng. Không coi câu trả lời của AI rằng đã rà soát là bằng chứng nếu chưa mở văn bản và kiểm. Tệp mẫu gồm bản nháp có lỗi được gắn nhãn và bản sửa tham chiếu."
+          "Lượt đầu tạo nội dung. Lượt hai chỉ rà dữ kiện, mạch văn, người đọc và điều kiện; ghi lỗi. Lượt ba sửa lỗi đã xác nhận. Sau đó so bản cuối với nguồn. Đây là kỹ năng Bài 13 áp dụng vào nội dung sáng tạo. Nếu cần A/B hai cách mở đầu, giữ phần dữ kiện giống nhau và thử với tiêu chí đọc hiểu.\n\nLưu bản gốc và bản cuối, không xóa dấu vết của thay đổi quan trọng. Không coi câu trả lời của AI rằng đã rà soát là bằng chứng nếu chưa mở văn bản và kiểm. Tệp mẫu gồm bản nháp có lỗi được gắn nhãn và bản sửa tham chiếu.\n\nHậu kiểm bản tham chiếu theo giới hạn độ dài: bản nội bộ 72 đơn vị tách bằng khoảng trắng, caption 28. Đếm này là quy ước thực hành, không phải phân tách từ ngôn ngữ học tiếng Việt. Kiểm đủ nội dung trước khi rút gọn."
         ],
         [
           "6. Quyền sử dụng, minh bạch và xuất bản",
@@ -3220,8 +3220,8 @@
           "title": "Thực hành 1: tạo hai phiên bản nội dung",
           "input": "Dữ liệu giả lập (nguồn S1/S2 Phần IV): Ngày hội đọc sách 30/12. Sách cần 16, đã có 12, Mai phụ trách. Tóm tắt cần 10, đã xong 6, chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt. Chỉ gửi thông báo chính thức sau khi cả hai được xác nhận.",
           "prompt": "Soạn bản cập nhật nội bộ 70–100 từ và caption nháp dưới 45 từ. Giữ hai mẫu số và điều kiện gửi; không tự thêm giờ/nơi, không đăng thật.",
-          "answer": "Bản nội bộ: Ngày hội đọc sách dự kiến 30/12. Mai phụ trách 16 sách, đã có 12 (75%), còn 4. Bản tóm tắt đã hoàn thành 6/10 (60%), còn 4, chưa phân công người hoàn thiện. Poster do Nam đề xuất, chưa duyệt. Giờ và địa điểm chưa chốt; cần xác nhận cả hai trước khi gửi thông báo chính thức.\nCaption nháp: Ngày hội đọc sách 30/12: sách 12/16 (75%), tóm tắt 6/10 (60%). Giờ và địa điểm chưa chốt; chỉ gửi chính thức sau khi xác nhận cả hai.",
-          "check": "Kiểm đúng ngày, mẫu số, 75%/60%, trạng thái và điều kiện. Không dùng caption làm lời mời đã chốt.",
+          "answer": "Bản nội bộ: Ngày hội đọc sách dự kiến diễn ra ngày 30/12. Mai phụ trách chuẩn bị 16 cuốn sách, hiện đã có 12 (75%), còn 4 cuốn. Nhóm đã hoàn thành 6/10 bản tóm tắt (60%), còn 4 bản và chưa phân công người hoàn thiện. Nam đề xuất poster nhưng chưa được duyệt. Giờ và địa điểm vẫn chưa chốt. Cần xác nhận cả hai trước khi gửi thông báo chính thức.\nCaption nháp: Ngày hội đọc sách 30/12: sách 12/16 (75%), tóm tắt 6/10 (60%). Giờ và địa điểm chưa chốt; chỉ gửi chính thức sau khi xác nhận cả hai.",
+          "check": "Kiểm đúng ngày, mẫu số, 75%/60%, trạng thái và điều kiện. Không dùng caption làm lời mời đã chốt. Đếm theo đơn vị tách bằng khoảng trắng, không tính nhãn bản; 70–100 và dưới 45.",
           "resources": [
             [
               "part6-brief.txt",
@@ -3237,7 +3237,7 @@
           "title": "Thực hành 2: hậu kiểm bản nháp sai",
           "input": "Dữ liệu giả lập (nguồn S1/S2 Phần IV): Ngày hội đọc sách 30/12. Sách cần 16, đã có 12, Mai phụ trách. Tóm tắt cần 10, đã xong 6, chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt. Chỉ gửi thông báo chính thức sau khi cả hai được xác nhận. Bản nháp có lỗi: Ngày hội đọc sách 30/12 đã hoàn tất chuẩn bị, Nam phụ trách poster. Giờ và địa điểm đã được xác nhận.",
           "prompt": "Chỉ lập bảng lỗi, nguồn và cách sửa. Chưa viết lại.",
-          "answer": "Ba lỗi: chưa hoàn tất (12/16; 6/10); Nam chỉ đề xuất, chưa duyệt; giờ/nơi chưa chốt. Phải phục hồi điều kiện gửi.",
+          "answer": "Lỗi | Nguồn | Sửa\nHoàn tất chuẩn bị | S1/S2: 12/16 sách, 6/10 tóm tắt | Còn 4 mỗi loại\nNam phụ trách poster | S2: Nam đề xuất, chưa duyệt | Ghi đúng trạng thái\nGiờ/nơi đã xác nhận | S1/S2: chưa chốt | Khôi phục điều kiện gửi\nBản sửa: Ngày hội đọc sách 30/12: sách 12/16 (75%), tóm tắt 6/10 (60%). Giờ và địa điểm chưa chốt; chỉ gửi chính thức sau khi xác nhận cả hai.",
           "check": "Tự xác nhận lỗi rồi mới gửi lượt sửa, so lại với S1/S2.",
           "followup": "Chỉ sửa ba lỗi đã kiểm; trả bản nháp ngắn, giữ 30/12, hai tỷ lệ riêng, điều kiện gửi. Không tự thêm thông tin."
         },
@@ -3319,7 +3319,7 @@
         ],
         [
           "3. Chỉnh ảnh bằng lệnh giữ và đổi",
-          "Khi dùng ảnh nguồn được phép, nói rõ vùng cần sửa và vùng phải giữ. Ví dụ đổi nền xanh lá sang xanh lam nhạt, giữ sách, chậu cây, bàn và khung hình. Nếu công cụ có vùng chọn, chọn nền, kiểm cả phần ngoài vùng vì thay đổi có thể lan sang vị trí khác. Đừng yêu cầu thay toàn cảnh nếu chỉ đổi nền.\n\nTải ảnh gốc mẫu, thử chỉnh bằng công cụ phù hợp. Nếu không có chức năng chỉnh ảnh, có thể dùng SVG mẫu trong trình sửa văn bản để thay màu nền chính và màu vòng tròn trang trí; mở lại bằng trình duyệt. Đây là hai cách khác nhau. Tệp trước/sau trên trang là ví dụ chỉnh có kiểm bằng mã, không phải kết quả thử ChatGPT Images hay Gemini."
+          "Khi dùng ảnh nguồn được phép, nói rõ vùng cần sửa và vùng phải giữ. Ví dụ đổi nền xanh lá sang xanh lam nhạt, giữ sách, chậu cây, bàn và khung hình. Nếu công cụ có vùng chọn, chọn nền, kiểm cả phần ngoài vùng vì thay đổi có thể lan sang vị trí khác. Đừng yêu cầu thay toàn cảnh nếu chỉ đổi nền.\n\nTải ảnh gốc mẫu, thử chỉnh bằng công cụ phù hợp. Nếu không có chức năng chỉnh ảnh, có thể dùng SVG mẫu trong trình sửa văn bản để thay màu nền chính và màu vòng tròn trang trí; mở lại bằng trình duyệt. Đây là hai cách khác nhau. Tệp trước/sau trên trang là ví dụ chỉnh có kiểm bằng mã, không phải kết quả thử ChatGPT Images hay Gemini.\n\nTải PNG gốc khi công cụ không hỗ trợ SVG. So PNG xuất thực tế với SVG nguồn. Phép kiểm nguồn vector xác nhận chỉ hai mã màu nền thay đổi; không chứng minh mô hình sinh ảnh có thể giữ nguyên tất cả đối tượng. Người học ghi riêng kết quả mô hình nếu thực sự thử."
         ],
         [
           "4. Tỷ lệ khung hình, cắt ảnh và định dạng",
@@ -3345,6 +3345,10 @@
             [
               "part6-anh-goc.svg",
               "Ảnh vector mẫu gốc"
+            ],
+            [
+              "part6-anh-goc.png",
+              "Ảnh gốc PNG 1200 × 800"
             ]
           ]
         },
@@ -3362,6 +3366,14 @@
             [
               "part6-anh-sua.svg",
               "Ảnh sau chỉnh tham chiếu (SVG)"
+            ],
+            [
+              "part6-anh-goc.png",
+              "Ảnh PNG để tải lên công cụ sửa"
+            ],
+            [
+              "part6-anh-sua.png",
+              "Ảnh PNG sau chỉnh tham chiếu"
             ]
           ]
         },
@@ -3369,9 +3381,19 @@
           "title": "Thực hành 3: tự làm biến thể cho kênh khác",
           "input": "Ảnh minh họa sách; cần một bản vuông 1:1 dùng làm hình đại diện bài viết, giữ chủ thể và không méo.",
           "prompt": "Tự viết yêu cầu tạo bản vuông bằng cắt hoặc bố cục lại; mở kết quả thực, kiểm mất chi tiết. Lưu bản gốc, bản mới, Prompt và nguồn.",
-          "answer": "Một ảnh vuông có sách rõ, không kéo giãn, không mất chủ thể quan trọng; ghi rõ cách làm và kích thước thực tế.",
+          "answer": "Bản tham chiếu vuông 1200×1200 mở rộng nền, dịch toàn bộ cảnh xuống 200 đơn vị, giữ tỷ lệ hình và vật thể; không cắt mất chủ thể. Đây là phương án bố cục lại bằng mã, không phải ảnh sinh mới.",
           "check": "Kiểm tỷ lệ pixel, hình không méo, quyền và xuất xứ. Không coi mô tả bằng lời là ảnh.",
-          "independent": true
+          "independent": true,
+          "resources": [
+            [
+              "part6-anh-goc.png",
+              "Ảnh đầu vào PNG"
+            ],
+            [
+              "part6-anh-vuong.svg",
+              "Bản vuông bố cục lại tham chiếu"
+            ]
+          ]
         }
       ],
       "review": [
@@ -3455,7 +3477,7 @@
         ],
         [
           "6. Kiểm trực quan bằng dữ liệu chuẩn",
-          "Đối chiếu từng số với bảng nguồn, chiều dài thanh với tỷ lệ, nhãn với ý nghĩa và điều kiện gửi. Nếu chuyển nguồn thành infographic sai mẫu số, sửa từ dữ liệu gốc. Nếu nguồn cập nhật 14/16, tính 87,5% và chiều dài tương ứng, giữ nhóm tóm tắt không đổi.\n\nBài thực hành cuối yêu cầu tự tạo bản cập nhật và lưu trước/sau. Không chỉnh màu hay tăng độ bóng thay cho sửa số. Dùng infographic đã kiểm làm cảnh video ở Bài 29; không tự thêm kết quả chưa có."
+          "Đối chiếu từng số với bảng nguồn, chiều dài thanh với tỷ lệ, nhãn với ý nghĩa và điều kiện gửi. Nếu chuyển nguồn thành infographic sai mẫu số, sửa từ dữ liệu gốc. Nếu nguồn cập nhật 14/16, tính 87,5% và chiều dài tương ứng, giữ nhóm tóm tắt không đổi.\n\nBài thực hành cuối yêu cầu tự tạo bản cập nhật và lưu trước/sau. Không chỉnh màu hay tăng độ bóng thay cho sửa số. Dùng infographic đã kiểm làm cảnh video ở Bài 29; không tự thêm kết quả chưa có.\n\nBản cập nhật tải xuống thực sự thay nhãn 14/16, 87,5%, còn 2 và chiều dài 735/840. Tóm tắt vẫn 6/10, 60%, thanh 504; bản gốc giữ nguyên. SVG có thể chỉnh bằng văn bản hoặc công cụ vector; khi xuất raster, kiểm lại chữ và tỷ lệ."
         ]
       ],
       "tasks": [
@@ -3482,6 +3504,10 @@
             [
               "part6-infographic.svg",
               "Infographic hoàn chỉnh (SVG)"
+            ],
+            [
+              "part6-infographic.png",
+              "Infographic PNG hoàn chỉnh"
             ]
           ]
         },
@@ -3491,7 +3517,13 @@
           "prompt": "Tự viết yêu cầu sửa infographic. Tính lại chiều dài thanh trên thang 840, cập nhật số còn và tỷ lệ; giữ tóm tắt và điều kiện.",
           "answer": "Sách 14/16=87,5%, còn 2, thanh 735/840; tóm tắt 6/10=60%, còn 4, thanh 504/840. Các dữ kiện khác giữ.",
           "check": "Mở bản sửa, kiểm số/chiều dài và bản gốc. Không chỉ sửa nhãn.",
-          "independent": true
+          "independent": true,
+          "resources": [
+            [
+              "part6-infographic-cap-nhat.svg",
+              "Infographic cập nhật 87,5% (SVG)"
+            ]
+          ]
         }
       ],
       "review": [
@@ -3571,11 +3603,11 @@
         ],
         [
           "5. Phụ đề, bản chép và kiểm hậu kỳ",
-          "Phụ đề lời nói cần đồng bộ âm thanh, có dấu tiếng Việt, ngắt câu hợp lý và không che nội dung quan trọng. Nếu dùng SRT, mỗi mục có số thứ tự, thời gian đầu/cuối và chữ. WebVTT dùng được như track văn bản trong nhiều trình duyệt. Kiểm chồng thời gian và đoạn quá ngắn; khi có âm thanh, nghe lại để sửa lỗi nhận dạng.\n\nVideo mẫu không lời, có chữ trong khung và bản mô tả theo mốc thời gian; không có phụ đề chép lời. Khi làm video của mình có âm thanh, tự nghe bản xuất, kiểm âm lượng, nhạc và phụ đề. Có thể cung cấp bản văn bản tương đương để người không xem video vẫn hiểu nội dung."
+          "Phụ đề lời nói cần đồng bộ âm thanh, có dấu tiếng Việt, ngắt câu hợp lý và không che nội dung quan trọng. Nếu dùng SRT, mỗi mục có số thứ tự, thời gian đầu/cuối và chữ. WebVTT dùng được như track văn bản trong nhiều trình duyệt. Kiểm chồng thời gian và đoạn quá ngắn; khi có âm thanh, nghe lại để sửa lỗi nhận dạng.\n\nVideo mẫu không lời, có chữ trong khung và bản mô tả theo mốc thời gian; không có phụ đề chép lời. Khi làm video của mình có âm thanh, tự nghe bản xuất, kiểm âm lượng, nhạc và phụ đề. Có thể cung cấp bản văn bản tương đương để người không xem video vẫn hiểu nội dung.\n\nMẫu WebVTT và SRT có 4 đoạn, mốc 0–5–12–19–24 giây; nội dung mô tả các cảnh của video không lời, không phải kết quả nhận dạng giọng nói. Thử bật/tắt track mô tả trên trình phát; khi thêm lời thật, tạo phụ đề mới dựa trên âm thanh và kiểm đồng bộ, không tái sử dụng máy móc các mốc này."
         ],
         [
           "6. Nghiệm thu bộ nội dung cuối phần",
-          "Mở video từ đầu đến cuối; kiểm số liệu, thứ tự cảnh, thời lượng, chữ, âm thanh nếu có, quyền và điều kiện công bố. Kiểm tệp thực tế không lỗi. Bản xem trước trong trình dựng không thay bản MP4 đã xuất. Nếu chưa xem hoặc chưa xuất, ghi phần đó chưa đạt.\n\nBài tổng hợp dùng chung một brief và dữ kiện từ Bài 26, ảnh minh họa Bài 27, infographic Bài 28 và video. Mỗi sản phẩm cần có bản thật và nhật ký kiểm. Không công bố thật dữ liệu giả lập. Phần VII sẽ đi sâu vào kiểm chứng, bảo mật và quản lý rủi ro."
+          "Mở video từ đầu đến cuối; kiểm số liệu, thứ tự cảnh, thời lượng, chữ, âm thanh nếu có, quyền và điều kiện công bố. Kiểm tệp thực tế không lỗi. Bản xem trước trong trình dựng không thay bản MP4 đã xuất. Nếu chưa xem hoặc chưa xuất, ghi phần đó chưa đạt.\n\nBài tổng hợp dùng chung một brief và dữ kiện từ Bài 26, ảnh minh họa Bài 27, infographic Bài 28 và video. Mỗi sản phẩm cần có bản thật và nhật ký kiểm. Không công bố thật dữ liệu giả lập. Phần VII sẽ đi sâu vào kiểm chứng, bảo mật và quản lý rủi ro.\n\nQuy trình thực tế đã tạo MP4 H.264 1280×720, dài 24 giây, không âm thanh, giải mã không lỗi. Đã đối chiếu trực quan 4 khung đại diện, chữ và số rõ, hai thanh đúng thông tin, điều kiện gửi giữ nguyên. Chưa kiểm từng khung hình hoặc thử phụ đề từ giọng nói thực. Mở trình phát trực tiếp bên dưới để tự kiểm."
         ]
       ],
       "tasks": [
@@ -3610,6 +3642,18 @@
             [
               "part6-kich-ban.txt",
               "Bản mô tả theo mốc thời gian"
+            ],
+            [
+              "part6-video.mp4",
+              "Video MP4 thực tế 24 giây"
+            ],
+            [
+              "part6-mo-ta.vtt",
+              "Track mô tả nội dung theo thời gian (WebVTT)"
+            ],
+            [
+              "part6-phu-de-mau.srt",
+              "Tệp SRT luyện hậu kỳ (không phải chép lời)"
             ]
           ]
         },
@@ -3624,6 +3668,26 @@
             [
               "part6-nghiem-thu.txt",
               "Phiếu nghiệm thu bộ sáng tạo"
+            ],
+            [
+              "part6-noi-dung-mau.txt",
+              "Nội dung tham chiếu"
+            ],
+            [
+              "part6-anh-sua.png",
+              "Ảnh chỉnh tham chiếu"
+            ],
+            [
+              "part6-infographic.png",
+              "Infographic tham chiếu"
+            ],
+            [
+              "part6-video.mp4",
+              "Video tham chiếu"
+            ],
+            [
+              "part6-ho-so-xuat-xu.txt",
+              "Hồ sơ xuất xứ và quyền"
             ]
           ]
         }
@@ -4709,10 +4773,62 @@
   },
   "part6Review": {
     "date": "2026-12-23",
-    "status": "first editorial edition",
+    "status": "reviewed with integrated media and timed text",
     "priorAcceptance": 51327294511,
     "sourceScope": "Đối chiếu hướng dẫn OpenAI/Google tạo sửa ảnh và W3C WAI về mô tả hình. Mẫu SVG, văn bản, storyboard do AI biên soạn; workflow tạo PNG/MP4 riêng.",
     "independentModelTrials": false,
-    "externalLearnerValidation": false
+    "externalLearnerValidation": false,
+    "version": 2,
+    "reviewedSections": 24,
+    "reviewedExercises": 12,
+    "reviewedQuestions": 20,
+    "mediaExperiment": {
+      "run": 51329679452,
+      "commit": "633ee0f3787b9e772f2ae90b058151a6730b617a",
+      "manifest": {
+        "method": "AI-authored SVG and Python executed; rasterization and silent video assembly, not a generative image/video model trial.",
+        "video": {
+          "duration_seconds": 24,
+          "width": 1280,
+          "height": 720,
+          "codec": "h264",
+          "audio": false,
+          "decoded_without_error": true
+        },
+        "files": [
+          {
+            "name": "part6-anh-goc.png",
+            "bytes": 43105,
+            "sha256": "7c84592c30c5018b2c11d4106ae63d9f70572ad47b0ed6790af6366101d78898"
+          },
+          {
+            "name": "part6-anh-sua.png",
+            "bytes": 43152,
+            "sha256": "5744bbfc639ec2e2cebaa774cf3c23d0d2aa224d3a89c94063c3a4731bed3125"
+          },
+          {
+            "name": "part6-infographic.png",
+            "bytes": 105376,
+            "sha256": "b4b768f7f6b5d84e828602340ac3f68705716c8df1144276f32155507b110afc"
+          },
+          {
+            "name": "part6-video-poster.png",
+            "bytes": 38332,
+            "sha256": "a218f98b403226021709010e789f5c4828e9d0a62ae63f51a1d87f97d77ac580"
+          },
+          {
+            "name": "part6-video.mp4",
+            "bytes": 118089,
+            "sha256": "36d3b15f405921943c93a156e4ec9310c63b2cf48c3558f6cde1b968d7f3dee4"
+          }
+        ]
+      },
+      "visualScope": "4 representative video frames inspected; no frame-by-frame or audio assessment"
+    },
+    "limitations": "No independent generative image/video trial; no actual voice transcription or learner validation.",
+    "textCounts": {
+      "internal": 72,
+      "caption": 28
+    }
   }
 }
