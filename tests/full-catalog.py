@@ -43,7 +43,7 @@ guides,_=json.JSONDecoder().raw_decode(raw[raw.index("const guides=")+13:])
 index=json.loads((ROOT/"data/search-index.json").read_text())
 indexed={x["id"]:x for x in index}
 urls={el.text for el in ET.parse(ROOT/"sitemap.xml").getroot().iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
-assert len(guides)>=747
+assert len(guides)>=791
 assert len({x["id"] for x in guides})==len(guides)
 assert len({(x["cat"],slug(x["title"])) for x in guides})==len(guides)
 assert len([x for x in index if x["domain"]=="tin-hoc"])==len(guides)
