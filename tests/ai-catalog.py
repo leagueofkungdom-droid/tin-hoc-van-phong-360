@@ -80,7 +80,7 @@ print("Learning path and distinct article formats: PASS")
 
 # Textbook is an independent learning layer, not extra entries in the 550-item reference catalog.
 textbook=sorted((ROOT/"ai-giao-trinh").glob("bai-*.html"))
-assert len(textbook)==25
+assert len(textbook)==29
 for p in textbook:
     s=p.read_text(encoding="utf-8")
     assert "data-textbook-id=" in s and "id=\"textbookDone\"" in s and "data-copy=" in s
@@ -95,11 +95,11 @@ print("Textbook pages and links: PASS")
 from html import escape
 outline=json.loads((ROOT/"data/ai-textbook-outline.json").read_text(encoding="utf-8"))
 assert len(outline["parts"])==8 and sum(len(p["titles"]) for p in outline["parts"])==36
-assert len(outline["published"])==25
-assert [c['n'] for c in outline['published']]==list(range(1,26))
-assert sum(len(c["tasks"]) for c in outline["published"])==71
+assert len(outline["published"])==29
+assert [c['n'] for c in outline['published']]==list(range(1,30))
+assert sum(len(c["tasks"]) for c in outline["published"])==83
 assert all(len(c["tasks"])==3 for c in outline["published"] if c["n"]>=5)
-assert sum(len(c["review"]) for c in outline["published"])==116
+assert sum(len(c["review"]) for c in outline["published"])==136
 for c in outline["published"]:
     p=ROOT/"ai-giao-trinh"/f'bai-{c["n"]:02d}.html'
     s=p.read_text(encoding="utf-8")
@@ -137,7 +137,7 @@ assert 12/40==.3 and 18/20==.9 and 9/12==.75
 assert sum([5,15,7,3])==30 and sum([2,7,4,2])==15
 assert sum([10,20])==30 and sum([5,15])==20 and 30+20==50
 assert len(outline["part2Comparison"])==5
-print("Parts I–V: 25 chapters, 71 exercises, 116 review questions; data/page parity and numerical examples PASS")
+print("Parts I–VI: 29 chapters, 83 exercises, 136 review questions; data/page parity and numerical examples PASS")
 
 import csv
 sample_dir=ROOT/"ai-giao-trinh"/"mau"
@@ -245,3 +245,20 @@ subprocess.check_call([sys.executable,str(sample_dir/"part5-kiem-thu-thong-ke.py
 report=(sample_dir/"part5-bao-cao-mau.html").read_text(encoding="utf-8")
 assert all(s in report for s in ["841","66,7%","14,1421","giả lập","part5-ma-tran-kiem-mau.csv"])
 print("Part V live search record, citation audit and sample report PASS")
+
+# Part VI actual vector assets and storyboard consistency.
+import xml.etree.ElementTree as ET
+part6=[c for c in outline["published"] if 26<=c["n"]<=29]
+assert len(part6)==4 and all(len(c["sections"])==6 and len(c["tasks"])==3 and len(c["review"])==5 for c in part6)
+assert len(part6[-1]["rubric"])==6
+orig=(sample_dir/"part6-anh-goc.svg").read_text(encoding="utf-8")
+edit=(sample_dir/"part6-anh-sua.svg").read_text(encoding="utf-8")
+assert orig.replace("#E9F1E9","#E3EEF9").replace("#6D9B7B","#729FC7")==edit
+assert ET.fromstring(orig).attrib["width"]=="1200"
+info=ET.parse(sample_dir/"part6-infographic.svg").getroot()
+assert info.attrib["width"]=="1080" and info.attrib["height"]=="1350"
+assert 840*12/16==630 and 840*6/10==504 and 840*14/16==735
+scenes=json.loads((sample_dir/"part6-storyboard.json").read_text(encoding="utf-8"))
+assert [x["seconds"] for x in scenes]==[5,7,7,5] and sum(x["seconds"] for x in scenes)==24
+assert scenes[1]["ratio"]==.75 and scenes[2]["ratio"]==.6
+print("Part VI vector before/after, infographic math and storyboard PASS")
