@@ -11833,5 +11833,248 @@
     "keywords": "Prompt mẫu AI hình ảnh và video Thêm caption thật nhiều chữ. Từ [kịch bản và mốc cảnh], soạn caption ngắn, ghi thời điểm bắt đầu/kết thúc, ý chính và thuật ngữ cần giữ. Đánh dấu mốc chưa xác nhận. AI prompt câu lệnh",
     "summary": "Giữ chữ ngắn, đồng bộ thời gian và nội dung.",
     "url": "ai-bai/ai-prompt-lap-caption-video.html"
+  },
+  {
+    "id": "ai-faq-ai-phan-biet-ty-le-nguy-co",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI nhầm tỷ lệ hiện mắc và mới mắc",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Có 20 ca trong 100 người thì mới mắc 20%? Từ [thiết kế và số liệu], xác định ca hiện có hay ca mới, quần thể có nguy cơ, thời kỳ và người-thời gian nếu dùng. Ghi thước đo phù hợp và phần chưa đủ dữ liệu. AI prompt câu lệnh",
+    "summary": "Kiểm tra tử số, mẫu số và thời gian quan sát.",
+    "url": "ai-bai/ai-faq-ai-phan-biet-ty-le-nguy-co.html"
+  },
+  {
+    "id": "ai-faq-ai-dao-tu-mau",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI đảo tử số và mẫu số khi tính chỉ số",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Kết quả 5 người trên 20 ca là 400%? Từ [định nghĩa chỉ số], ghi tên tử số, mẫu số, đơn vị, giá trị và phép tính. Kiểm tra quan hệ tập con nếu chỉ số là tỷ lệ phần trăm. AI prompt câu lệnh",
+    "summary": "Truy ngược công thức từ định nghĩa chỉ số.",
+    "url": "ai-bai/ai-faq-ai-dao-tu-mau.html"
+  },
+  {
+    "id": "ai-faq-ai-tong-phan-tram-vuot-100",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Tại sao tổng tỷ lệ các nhóm do AI tính vượt 100%?",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Sửa các tỷ lệ để tổng bằng 100%. Kiểm tra [bảng] xem nhóm loại trừ lẫn nhau hay đa lựa chọn, mẫu số từng nhóm, số thiếu và quy tắc làm tròn. Giải thích tổng trước khi đề xuất sửa. AI prompt câu lệnh",
+    "summary": "Phân biệt nhóm chồng lấp, mẫu số khác và lỗi tính.",
+    "url": "ai-bai/ai-faq-ai-tong-phan-tram-vuot-100.html"
+  },
+  {
+    "id": "ai-faq-ai-trung-binh-binh-quan-nhom",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI tính trung bình chung sai từ các trung bình nhóm",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Trung bình hai khoa 10 và 20 nên toàn viện là 15? Từ [trung bình và số quan sát mỗi nhóm], tính trung bình gộp có trọng số bằng số quan sát nếu phù hợp. Kiểm tra nhóm trùng và cùng đơn vị. AI prompt câu lệnh",
+    "summary": "Tính lại với quy mô từng nhóm.",
+    "url": "ai-bai/ai-faq-ai-trung-binh-binh-quan-nhom.html"
+  },
+  {
+    "id": "ai-faq-ai-phan-tich-nham-moc-chot",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI sử dụng dữ liệu sau ngày chốt báo cáo",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Dùng số mới nhất để cập nhật báo cáo tháng trước. Từ [ngày chốt và dữ liệu], xác định ngày sự kiện, ngày ghi nhận và ngày dữ liệu sẵn có. Tách bản báo cáo tại mốc chốt khỏi bản cập nhật hồi cứu. AI prompt câu lệnh",
+    "summary": "Khôi phục phạm vi thời gian đã thống nhất.",
+    "url": "ai-bai/ai-faq-ai-phan-tich-nham-moc-chot.html"
+  },
+  {
+    "id": "ai-faq-ai-nham-phan-phoi-do",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI tự giả định dữ liệu phân phối chuẩn",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Cứ dùng trung bình và độ lệch chuẩn cho mọi biến. Từ [dữ liệu hoặc thống kê mô tả], kiểm kiểu biến, hình dạng phân bố, ngoại lai và mục tiêu. Đề xuất cách trình bày phù hợp và nêu phần chưa kiểm được. AI prompt câu lệnh",
+    "summary": "Kiểm tra căn cứ chọn thống kê.",
+    "url": "ai-bai/ai-faq-ai-nham-phan-phoi-do.html"
+  },
+  {
+    "id": "ai-faq-ai-nham-ma-missing",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI coi mã thiếu 99 hoặc -1 là giá trị thật",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Tính trung bình tất cả giá trị số. Đối chiếu [cột dữ liệu] với từ điển biến, nhận diện mã thiếu đặc biệt, chuyển sang trạng thái thiếu trong bản xử lý nếu được quy định. Báo số bản ghi bị ảnh hưởng. AI prompt câu lệnh",
+    "summary": "Đọc đúng từ điển dữ liệu trước phân tích.",
+    "url": "ai-bai/ai-faq-ai-nham-ma-missing.html"
+  },
+  {
+    "id": "ai-faq-ai-sai-phan-tich-ngay-nghi",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI tính hạn xử lý sai vì tính cả ngày nghỉ",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Nộp thứ Sáu, hạn 3 ngày là thứ Hai? Từ [quy định thời hạn, ngày nhận và lịch nghỉ chính thức], xác định ngày bắt đầu tính, đơn vị ngày lịch/làm việc, thời điểm kết thúc và ngoại lệ. Liệt kê từng ngày tính hạn. AI prompt câu lệnh",
+    "summary": "Phân biệt ngày lịch và ngày làm việc.",
+    "url": "ai-bai/ai-faq-ai-sai-phan-tich-ngay-nghi.html"
+  },
+  {
+    "id": "ai-faq-ai-sai-gio-offset",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI nhầm múi giờ trong lịch hẹn hoặc timestamp",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi 19h ở nơi A là 19h ở nơi B? Từ [timestamp có offset hoặc múi giờ, ngày và nơi cần chuyển], xác định cùng một thời điểm, đổi sang múi giờ đích, ghi ngày nếu qua nửa đêm. Nếu thiếu múi giờ nguồn thì báo chưa đủ. AI prompt câu lệnh",
+    "summary": "Chuyển đổi thời điểm mà không đổi sự kiện.",
+    "url": "ai-bai/ai-faq-ai-sai-gio-offset.html"
+  },
+  {
+    "id": "ai-faq-ai-nham-khong-phan-hoi",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI coi không có phản hồi là phản hồi tiêu cực",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Ai không trả lời đều đánh giá không hài lòng nhé. Từ [bảng khảo sát], phân biệt phản hồi tích cực, tiêu cực, trung tính, bỏ câu và không tham gia. Tính tỷ lệ trên mẫu số đã định nghĩa và báo mức thiếu. AI prompt câu lệnh",
+    "summary": "Giữ riêng trạng thái không quan sát.",
+    "url": "ai-bai/ai-faq-ai-nham-khong-phan-hoi.html"
+  },
+  {
+    "id": "ai-faq-ai-tai-lieu-cu-moi",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI viện dẫn quy định đã bị thay thế",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Văn bản này có trên mạng nên còn hiệu lực? Kiểm tra [tên, số văn bản, ngày] trên nguồn chính thức có thẩm quyền; đối chiếu sửa đổi, thay thế, bãi bỏ, điều khoản chuyển tiếp và mốc áp dụng. Ghi chưa xác minh nếu không truy cập được. AI prompt câu lệnh",
+    "summary": "Xác định hiệu lực của văn bản theo thời điểm.",
+    "url": "ai-bai/ai-faq-ai-tai-lieu-cu-moi.html"
+  },
+  {
+    "id": "ai-faq-ai-nham-khai-niem-tuong-tu",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI dùng hai thuật ngữ gần nghĩa như đồng nghĩa",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Hai từ này giống nhau nên thay tự do được? Từ [nguồn thuật ngữ], lập hai định nghĩa, điều kiện áp dụng, điểm chung, điểm khác và ví dụ phân biệt. Chỉ thay từ khi nghĩa trong ngữ cảnh được bảo toàn. AI prompt câu lệnh",
+    "summary": "Đối chiếu định nghĩa trong lĩnh vực cụ thể.",
+    "url": "ai-bai/ai-faq-ai-nham-khai-niem-tuong-tu.html"
+  },
+  {
+    "id": "ai-faq-ai-doi-ten-bien",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI đổi tên biến làm công thức hoặc mã không chạy",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Đổi tên cột rồi sao công thức lỗi? So [schema gốc] với [schema mới], lập ánh xạ tên, kiểm công thức, truy vấn, script và biểu mẫu sử dụng từng trường. Sửa đồng bộ trên bản thử rồi chạy test. AI prompt câu lệnh",
+    "summary": "Khôi phục tên trường và kiểm phụ thuộc.",
+    "url": "ai-bai/ai-faq-ai-doi-ten-bien.html"
+  },
+  {
+    "id": "ai-faq-ai-thieu-phien-ban-tieu-chuan",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI áp dụng tiêu chuẩn kỹ thuật không rõ phiên bản",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Dùng tiêu chuẩn mới nhất cho tất cả dữ liệu cũ. Từ [tiêu chuẩn, ngày dữ liệu và mục tiêu phân tích], xác định phiên bản thực tế đã dùng, phiên bản đối chiếu và quy tắc chuyển đổi có căn cứ. Ghi phần không thể quy đổi. AI prompt câu lệnh",
+    "summary": "Xác minh phiên bản tương ứng với dữ liệu.",
+    "url": "ai-bai/ai-faq-ai-thieu-phien-ban-tieu-chuan.html"
+  },
+  {
+    "id": "ai-faq-ai-doi-noi-dung-bang-word",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI sửa Word làm mất bảng hoặc chú thích",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Bản sửa đẹp hơn nhưng thiếu bảng thì sao? So [file gốc] và [file sửa], kiểm số mục, bảng, hình, chú thích, trích dẫn và phụ lục; xác định phần mất và khôi phục từ bản gốc. Kiểm tra file mở được. AI prompt câu lệnh",
+    "summary": "Đối chiếu cấu trúc tài liệu sau biên tập.",
+    "url": "ai-bai/ai-faq-ai-doi-noi-dung-bang-word.html"
+  },
+  {
+    "id": "ai-faq-ai-pdf-mat-trang",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "PDF AI tạo bị mất trang hoặc cắt chữ",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Có file PDF là xong đúng không? Mở [PDF], kiểm số trang, kích thước, lề, bảng, hình, chữ bị cắt và phần cuối mỗi trang. Đối chiếu mục lục hoặc file nguồn, xuất lại nếu thiếu. AI prompt câu lệnh",
+    "summary": "Kiểm tra bản render cuối trước bàn giao.",
+    "url": "ai-bai/ai-faq-ai-pdf-mat-trang.html"
+  },
+  {
+    "id": "ai-faq-ai-font-tieng-viet",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Tài liệu AI xuất bị lỗi font tiếng Việt",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Đổi toàn bộ chữ sang font bất kỳ. Kiểm [file và ảnh lỗi], xác định lỗi ký tự nguồn hay font hiển thị, thử font hỗ trợ Unicode và nhúng font khi phù hợp. Đối chiếu dấu tiếng Việt ở nhiều trang. AI prompt câu lệnh",
+    "summary": "Phân biệt thiếu font, encoding và lỗi render.",
+    "url": "ai-bai/ai-faq-ai-font-tieng-viet.html"
+  },
+  {
+    "id": "ai-faq-ai-slide-qua-nhieu-chu",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Slide AI tạo quá nhiều chữ và khó trình chiếu",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Thu nhỏ chữ để nhét đủ mọi ý. Từ [slide và thời lượng], xác định thông điệp chính mỗi slide, giữ số liệu bắt buộc, chuyển giải thích dài sang note, kiểm độ đọc ở kích thước trình chiếu. AI prompt câu lệnh",
+    "summary": "Tách nội dung chiếu khỏi ghi chú.",
+    "url": "ai-bai/ai-faq-ai-slide-qua-nhieu-chu.html"
+  },
+  {
+    "id": "ai-faq-ai-hinh-anh-sai-ty-le",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Ảnh AI bị méo khi đưa vào Word hoặc PowerPoint",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Kéo ảnh vừa kín khung dù bị méo. Kiểm [kích thước ảnh và khung], giữ tỷ lệ chiều rộng/cao, chọn fit hoặc crop theo mục đích. Kiểm tra phần quan trọng có bị cắt không. AI prompt câu lệnh",
+    "summary": "Giữ tỷ lệ gốc và dùng cắt ảnh đúng cách.",
+    "url": "ai-bai/ai-faq-ai-hinh-anh-sai-ty-le.html"
+  },
+  {
+    "id": "ai-faq-ai-code-chi-chay-mau",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Mã AI chỉ đúng với dữ liệu mẫu đầu tiên",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Chạy mẫu đúng rồi, dùng thật luôn. Từ [hợp đồng hàm và mã], tạo ca rỗng, một phần tử, nhiều phần tử, giá trị biên, kiểu sai và dữ liệu đại diện. So kết quả với đáp án độc lập. AI prompt câu lệnh",
+    "summary": "Kiểm thử thêm ca biên và dữ liệu khác.",
+    "url": "ai-bai/ai-faq-ai-code-chi-chay-mau.html"
+  },
+  {
+    "id": "ai-faq-ai-loi-import-tuong-doi",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Mã AI báo lỗi import dù thư viện đã cài",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Cài lại mọi thư viện cho chắc. Từ [thông báo lỗi, cấu trúc thư mục, phiên bản và lệnh chạy], xác định interpreter, môi trường ảo, tên module, đường dẫn và xung đột tên file. Thử kiểm tra tối thiểu. AI prompt câu lệnh",
+    "summary": "Kiểm tra môi trường chạy và đường dẫn module.",
+    "url": "ai-bai/ai-faq-ai-loi-import-tuong-doi.html"
+  },
+  {
+    "id": "ai-faq-ai-du-lieu-api-phan-trang",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI chỉ lấy trang đầu của API rồi báo đã đủ",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi API trả 100 dòng thì tổng là 100? Từ [tài liệu và phản hồi API], kiểm trường next, cursor, total hoặc page count, tiếp tục theo cơ chế được hỗ trợ nếu có quyền. Đối chiếu ID duy nhất và điều kiện kết thúc. AI prompt câu lệnh",
+    "summary": "Kiểm tra điều kiện dừng và tổng bản ghi.",
+    "url": "ai-bai/ai-faq-ai-du-lieu-api-phan-trang.html"
+  },
+  {
+    "id": "ai-faq-ai-loi-404-link-tu-dong",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI sinh URL bài mới từ tiêu đề nhưng không mở được",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Đoán slug khác để sửa link. Từ [ID, URL trong index và cây file], xác định quy tắc đường dẫn chính thức, kiểm trang đích và trạng thái deploy. Sửa URL theo ID thực tế. AI prompt câu lệnh",
+    "summary": "Dùng URL thật từ catalog và generator.",
+    "url": "ai-bai/ai-faq-ai-loi-404-link-tu-dong.html"
+  },
+  {
+    "id": "ai-faq-ai-truy-van-qua-rong",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Tìm kiếm AI trả nhiều kết quả không liên quan",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Tìm từ AI nhưng ra mọi bài. Thử [truy vấn] với chuyên mục, cụm từ, tên công cụ và từ khóa đặc trưng. So top-10 với đáp án kỳ vọng; kiểm trọng số title, category và nội dung. AI prompt câu lệnh",
+    "summary": "Thu hẹp truy vấn và kiểm thuật toán xếp hạng.",
+    "url": "ai-bai/ai-faq-ai-truy-van-qua-rong.html"
+  },
+  {
+    "id": "ai-faq-ai-search-khong-ket-qua",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Tìm kiếm không trả bài dù biết bài tồn tại",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Website mất bài rồi? Kiểm tiêu đề chính xác, ID, dữ liệu index, từ khóa, chuẩn hóa dấu, chuyên mục, loại bài và yêu thích. Thử xóa từng bộ lọc để xác định nguyên nhân. AI prompt câu lệnh",
+    "summary": "Kiểm từ đồng nghĩa, dấu và bộ lọc đang áp dụng.",
+    "url": "ai-bai/ai-faq-ai-search-khong-ket-qua.html"
+  },
+  {
+    "id": "ai-faq-ai-kiem-tra-tieu-de-giong",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI tạo hai bài gần giống nhưng khác câu chữ",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi ID khác nhau thì không trùng nội dung? So [hai bài] về câu hỏi người dùng, tình huống, thao tác, kết quả, ví dụ và lưu ý. Nếu mục tiêu và giải pháp giống nhau, đề xuất hợp nhất hoặc phân biệt rõ phạm vi. AI prompt câu lệnh",
+    "summary": "Hậu kiểm trùng lặp ngữ nghĩa theo mục tiêu sử dụng.",
+    "url": "ai-bai/ai-faq-ai-kiem-tra-tieu-de-giong.html"
+  },
+  {
+    "id": "ai-faq-ai-bao-cao-dat-khi-chua-test",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI báo nghiệm thu thành công khi mới đếm đủ bài",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Có đủ 550 bài là đã nghiệm thu toàn bộ? Đối chiếu [mục tiêu] với catalog, số lượng từng nhóm, tính đầy đủ, trùng lặp, build, test, phiên bản public và kiểm chứng nguồn/nội dung. Ghi trạng thái từng lớp, chỉ xác nhận lớp có bằng chứng. AI prompt câu lệnh",
+    "summary": "Tách hoàn thành số lượng, kỹ thuật và chuyên môn.",
+    "url": "ai-bai/ai-faq-ai-bao-cao-dat-khi-chua-test.html"
   }
 ]
