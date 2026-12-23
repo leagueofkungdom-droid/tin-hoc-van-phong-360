@@ -41,6 +41,8 @@ jobs:
             const guides=JSON.parse(source.slice(start,source.indexOf('];',start)+1));
             assert(guides.length>=791); assert.equal(new Set(guides.map(g=>g.id)).size,guides.length);
             const index=JSON.parse(fs.readFileSync('data/search-index.json','utf8'));
+            const ai=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
+            const promptCount=ai.filter(x=>x.category==='Kỹ thuật Prompt').length;
             assert.equal(index.filter(x=>x.domain==='tin-hoc').length,guides.length); assert(new Set(guides.map(g=>g.cat)).size>=35); assert(!fs.readFileSync('sitemap.xml','utf8').includes('leagueofkungdom'));
             const sitemap=fs.readFileSync('sitemap.xml','utf8');
             for(const g of guides){assert(g.steps.length&&g.note&&g.example);assert(fs.existsSync(g.id+'.html'));const html=fs.readFileSync(g.id+'.html','utf8');assert(html.includes('data-guide-id="'+g.id+'"'));assert(html.includes('id="saveGuide"'));assert(sitemap.includes('/'+g.id+'.html'));assert(fs.readFileSync(g.cat.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/[^a-z0-9]+/g,'-')+'.html','utf8').includes('href="'+g.id+'.html"'))}
@@ -123,9 +125,11 @@ jobs:
               await page.goto(base+'web-js-button.html');
               assert(await page.locator('#guideKey').textContent().then(t=>t.includes('</script>')));
               await page.goto(base+'ai-hoc.html');
-              await page.locator('#status').getByText(/53 bài/).waitFor();
+              await page.locator('#status').getByText(new RegExp('^'+ai.length+' bài')).waitFor();
               await page.locator('#group').selectOption('Kỹ thuật Prompt');
-              assert(await page.locator('#results article').count()===7);
+              await page.locator('#status').getByText(new RegExp('^'+promptCount+' bài')).waitFor();
+              assert.equal(await page.locator('#results article').count(),Math.min(12,promptCount));
+              if(promptCount>12){await page.locator('#more').click();assert.equal(await page.locator('#results article').count(),Math.min(24,promptCount));}
               await page.locator('#q').fill('cau truc prompt');
               await page.locator('[data-id="ai-cau-truc"]').waitFor();
               await page.locator('[data-id="ai-cau-truc"] a').click();
@@ -134,7 +138,7 @@ jobs:
               assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),await page.locator('#promptText').textContent());
               await page.locator('#savePrompt').click();
               await page.goto(base+'ai-hoc.html');
-              await page.locator('#status').getByText(/53 bài/).waitFor();
+              await page.locator('#status').getByText(new RegExp('^'+ai.length+' bài')).waitFor();
               await page.locator('#favorites').check();
               assert.equal(await page.locator('#results article').count(),1);
               await page.locator('#preset').selectOption('research');
