@@ -17,6 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/build-search-index.py
+      - run: python3 tests/full-catalog.py
       - run: node tests/search-test.cjs
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
