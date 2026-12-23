@@ -465,6 +465,6 @@ $("autocomplete").onpointerdown=e=>{if(e.target.closest("[data-suggest]"))e.prev
 $("autocomplete").onmousedown=e=>e.preventDefault();
 $("autocomplete").onclick=e=>{const opt=e.target.closest("[data-suggest]");if(opt){selectSuggestion(Number(opt.dataset.suggest));input.blur?.()}};
 $("quick").onclick=e=>{allowSuggestions=false;hideAutocomplete();const b=e.target.closest("[data-q]");if(!b)return;category=type="Tất cả";resetGroups();setFilter("cats","cat",category);setFilter("types","type",type);$("q").value=query=b.dataset.q;render()};
-const initialQuery=new URLSearchParams(location.search).get("q");if(initialQuery){input.value=query=initialQuery.slice(0,240);}
+const initialParams=new URLSearchParams(location.search);if(initialParams.get("fix")==="1"){$("troubleshootFilter").checked=true;}const initialQuery=initialParams.get("q");if(initialQuery){input.value=query=initialQuery.slice(0,240);}
 setFilter("cats","cat",category);setFilter("types","type",type);applyScreen();render();
 </script></body></html>
