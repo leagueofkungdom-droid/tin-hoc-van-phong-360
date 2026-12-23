@@ -61,7 +61,7 @@ jobs:
               assert(await page.locator('#saveGuide').textContent().then(t=>t.includes('Đã lưu')));
               await page.goto(base+'sheets-query.html');
               assert(await page.locator('h1').textContent().then(t=>t.includes('QUERY')));
-              assert(await page.locator('a[href="https://support.google.com/docs/table/25273"]').count());
+              assert(await page.locator('a[href="https://support.google.com/docs/answer/3093343"]').count());
               await page.goto(base+'tin-hoc.html');
               await page.locator('#cats [data-cat="Sheets"]').click();
               await page.locator('#q').fill('QUERY');
