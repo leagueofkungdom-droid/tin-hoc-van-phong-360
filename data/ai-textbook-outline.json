@@ -2881,7 +2881,7 @@
         ],
         [
           "Có DOI là chắc nội dung đúng?",
-          "Không, phải đối chiếu metadata và nội dung."
+          "Không, phải đối chiếu thông tin mô tả tài liệu và nội dung."
         ],
         [
           "PRISMA có thay phương pháp tổng quan?",
@@ -3199,7 +3199,7 @@
       "review": [
         [
           "DOI đúng nhưng tiêu đề sai có chấp nhận được không?",
-          "Không, metadata phải khớp."
+          "Không, thông tin mô tả tài liệu phải khớp."
         ],
         [
           "Tài liệu không có DOI có chắc giả?",
@@ -4407,7 +4407,7 @@
         ],
         [
           "Sửa lỗi có cần kiểm ca cũ?",
-          "Có, kiểm lại và kiểm hồi quy."
+          "Có, kiểm lại và kiểm lại lỗi cũ và phần từng đúng sau khi sửa."
         ],
         [
           "Hồ sơ nghiệm thu có cần nhật ký thật?",
