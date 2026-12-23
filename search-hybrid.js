@@ -3,7 +3,7 @@
 "use strict";
 const norm=s=>String(s??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/[^a-z0-9]+/g," ").trim();
 const stop=new Set("toi minh em anh chi ban muon lam the nao de cach huong dan cho hoi xin giup voi nhu trong khi bi phai bang cua mot cac nhung nay do la tu va tren tai co duoc khong thi sao hay rat".split(" "));
-const aliases={wrod:"word",exel:"excel",excell:"excel",ppt:"powerpoint",powerpoin:"powerpoint",pp:"powerpoint",win:"windows",chatgpt:"ai",gemini:"ai",ko:"khong",k:"khong",kg:"khong",file:"tep",files:"tep",folder:"thu muc",download:"tai",upload:"tai len",prompt:"prompt"};
+const aliases={wrod:"word",exel:"excel",excell:"excel",ppt:"powerpoint",powerpoin:"powerpoint",pp:"powerpoint",win:"windows",ko:"khong",k:"khong",kg:"khong",file:"tep",files:"tep",folder:"thu muc",download:"tai",upload:"tai len",prompt:"prompt"};
 const raw=s=>norm(s).split(" ").filter(Boolean);
 const normalized=s=>raw(s).flatMap(w=>(aliases[w]||w).split(" ")).join(" ");
 const tokens=s=>[...new Set(normalized(s).split(" ").filter(w=>w&&!stop.has(w)))];
@@ -19,10 +19,10 @@ const intents=[
 [/\b(?:may|may tinh|laptop).*(?:mo len|khoi dong).*(?:cham|lau)\b/,"windows kiem tra han che ung dung chay khoi dong"],
 [/\b(?:may|may tinh|windows).*(?:go|danh).*(?:tieng viet|dau).*(?:khong|loi|sai|mat)|\b(?:khong go|khong danh).*(?:tieng viet|co dau)\b/,"windows sua loi go tieng viet khong ra dau"],
 [/\b(?:chia|tach).*(?:man hinh).*(?:2|hai|doi)\b/,"windows chia doi man hinh hai cua so"],
-[/\b(?:ai).*(?:bia|tu nghi|tu che|tu tao).*(?:thong tin|du kien|so lieu|nguon|tai lieu|trich dan)\b/,"ai bia thong tin ao giac kiem chung"],
+[/\b(?:ai).*(?:bia|tu nghi|tu che|tu tao).*(?:thong tin|du kien|so lieu|nguon|tai lieu|trich dan)\b/,"ai bia thong tin"],
 [/\b(?:ai).*(?:khong|loi|khong the).*(?:doc|mo).*(?:tep|pdf|tai lieu)\b/,"ai khong doc duoc tep"],
 [/\b(?:ai).*(?:hua|noi|bao|tao).*(?:tep).*(?:khong co|khong tai|mat|rong)\b/,"ai hua tao tep khong co tep tai xuong"],
-[/\b(?:ai).*(?:hoi|giao viec|viet yeu cau).*(?:dung|ro|hieu|y)\b/,"cau truc prompt muc tieu boi canh du lieu"],
+[/\b(?:ai).*(?:hoi|giao viec|viet yeu cau).*(?:dung|ro|hieu|y)\b|\b(?:hoi|giao viec|viet yeu cau).*(?:ai).*(?:dung|ro|hieu|y)\b/,"cau truc prompt"],
 [/\b(?:chu dich|64 que|bat quai)\b/,"kinh dich"]
 ];
 // Sparse weighted word vectors plus character trigrams (word-boundary aware).
@@ -57,16 +57,18 @@ function create(rows){
  function search(value,domain=""){
   const original=queryVector(String(value??"").slice(0,240));
   if(!original.ts.length)return [];
-  const expansions=intents.filter(([re])=>re.test(original.s)).map(([,s])=>queryVector(s));
+  const intentText=original.s.replace(/\b(?:chatgpt|gemini|claude|copilot)\b/g,"ai");
+  const named=original.ts.filter(w=>apps.has(w));
+  const expansions=intents.filter(([re])=>re.test(intentText)).map(([,s])=>queryVector(s)).filter(q=>!named.length||!q.ts.some(w=>apps.has(w))||q.ts.some(w=>named.includes(w)));
   // Intent expansions are only used when the original query has a recognizable pattern.
   const result=[];
   for(const d of docs){if(domain&&d.x.domain!==domain)continue;let best=score(d,original),mode="keyword";for(const q of expansions){const v=score(d,q);if(v.score*.88>best.score){best={...v,score:v.score*.88};mode="related"}}
-   if(best.score>0)result.push({x:d.x,score:best.score,coverage:best.coverage,mode});
+   if(best.score>0){const exact=d.title===original.s||d.cat+" "+d.title===original.s||d.title+" "+d.cat===original.s;result.push({x:d.x,score:best.score,coverage:best.coverage,mode,exact});}
   }
-  result.sort((a,b)=>b.score-a.score||a.x.title.localeCompare(b.x.title,"vi"));
+  result.sort((a,b)=>Number(b.exact)-Number(a.exact)||b.score-a.score||a.x.title.localeCompare(b.x.title,"vi"));
   if(!result.length||result[0].score<24)return [];
   const floor=Math.max(20,result[0].score*.31);
-  return result.filter((r,i)=>i===0||r.score>=floor);
+  return result.filter((r,i)=>i===0||r.exact||r.score>=floor);
  }
  return {search,size:docs.length};
 }

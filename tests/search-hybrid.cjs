@@ -104,4 +104,7 @@ const cases=[
   ]
 ];
 let top1=0,top3=0;for(const [q,id] of cases){const r=s.search(q).slice(0,3).map(v=>v.x.id);if(r[0]===id)top1++;if(r.includes(id))top3++;else console.error('MISS',q,id,r)}
-assert(top3>=24);assert(top1>=23);assert.equal(s.search('zzqxvvnonsense').length,0);assert.equal(s.search('').length,0);assert(s.search('prompt','ai').every(r=>r.x.domain==='ai'));console.log(JSON.stringify({cases:cases.length,top1,top3}));
+assert.equal(top3,25);assert(top1>=24);assert.equal(s.search('zzqxvvnonsense').length,0);assert.equal(s.search('').length,0);assert(s.search('prompt','ai').every(r=>r.x.domain==='ai'));console.log(JSON.stringify({cases:cases.length,top1,top3}));
+
+// Each unique category + title must retrieve its exact article first in its own domain.
+let exact=0;for(const row of data){const result=s.search(row.category+' '+row.title,row.domain);assert.equal(result[0]?.x.id,row.id,row.id);exact++}console.log(JSON.stringify({categoryTitleChecks:exact,passed:exact}));
