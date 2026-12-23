@@ -29,12 +29,16 @@ const intents=[
 const gram=s=>{const set=new Set();for(const w of tokens(s))if(w.length>=3){const v="^"+w+"$";for(let i=0;i<v.length-2;i++)set.add(v.slice(i,i+3))}return set};
 const apps=new Set("word excel powerpoint windows sheets docs slides forms drive calendar gmail outlook teams pdf zotero python sql chrome firefox iphone android macos notebooklm claude copilot".split(" "));
 const inc=(m,k,n)=>m.set(k,(m.get(k)||0)+n);
-function create(rows){
+function create(rows,full=null){
+ const bodies=new Map((full?.items||[]).map(x=>[x.id,x.passages]));
+ const ids=new Set(rows.map(x=>x.id));rows=[...rows,...(full?.extra||[]).filter(x=>!ids.has(x.id))];
  const df=new Map(),gdf=new Map(),docs=rows.map(x=>{
   const title=normalized(x.title),cat=normalized(x.category),terms=new Map();
   for(const [s,w] of [[x.title,5],[x.category,3],[x.summary,2],[x.keywords,1]])for(const k of tokens(s))inc(terms,k,w);
   const gs=gram(x.title+" "+x.category);for(const k of terms.keys())inc(df,k,1);for(const k of gs)inc(gdf,k,1);
-  return {x,title,cat,terms,gs,titleTokens:new Set(tokens(x.title)),catTokens:new Set(tokens(x.category))};
+  const passages=(bodies.get(x.id)||[]).filter(s=>typeof s==="string"&&s.trim()).map(text=>({text,n:normalized(text),words:new Set(tokens(text))}));
+  const bodyWords=new Set(passages.flatMap(p=>[...p.words]));
+  return {x,title,cat,terms,gs,titleTokens:new Set(tokens(x.title)),catTokens:new Set(tokens(x.category)),passages,bodyWords};
  });
  const N=docs.length,idf=(k,m)=>Math.log(1+(N-(m.get(k)||0)+.5)/((m.get(k)||0)+.5)),wIdf=new Map([...df].map(([k])=>[k,idf(k,df)])),gIdf=new Map([...gdf].map(([k])=>[k,idf(k,gdf)]));
  for(const d of docs){d.vector=new Map([...d.terms].map(([k,v])=>[k,(1+Math.log(v))*wIdf.get(k)]));d.length=Math.sqrt([...d.vector.values()].reduce((s,v)=>s+v*v,0))||1;d.gLength=Math.sqrt([...d.gs].reduce((s,k)=>s+(gIdf.get(k)||0)**2,0))||1;}
@@ -54,16 +58,42 @@ function create(rows){
   const admitted=coverage>=.42&&(coverage>=.68||title>0||cos>.22)||coverage>=.25&&gc>.40&&q.ts.length>=2||coverage===0&&gc>.72&&q.ts.length===1&&q.ts[0].length>=5;
   return {score:admitted?score:0,coverage,gc};
  }
- function search(value,domain=""){
+ const bodyDf=new Map();for(const d of docs)for(const w of d.bodyWords)inc(bodyDf,w,1);
+ function bodyMatch(d,q,weights,total){
+  if(!d.passages.length)return null;
+  const potential=weights.reduce((a,[w,v])=>a+(d.bodyWords.has(w)||d.catTokens.has(w)?v:0),0)/total;
+  if(potential<.48)return null;
+  let best=null;
+  for(const p of d.passages){
+   let covered=0,actual=0,hits=0;
+   for(const [w,v] of weights){if(p.words.has(w)){covered+=v;actual+=v;hits++}else if(d.catTokens.has(w))covered+=v;}
+   if(!hits)continue;
+   const coverage=covered/total,phrase=q.ts.length>=2&&(" "+p.n+" ").includes(" "+q.s+" ");
+   if(!phrase&&(coverage<.72||hits<Math.min(2,q.ts.length)))continue;
+   if(q.ts.length===1&&q.ts[0].length<3)continue;
+   const score=phrase?95+Math.min(12,q.ts.length*2):48*coverage+20*actual/total+Math.min(10,hits*2);
+   if(!best||score>best.score)best={score,coverage,text:p.text};
+  }
+  return best;
+ }
+ function snippet(text,q){
+  const words=text.split(/\s+/),wanted=new Set(q.ts),i=words.findIndex(w=>tokens(w).some(t=>wanted.has(t)));
+  const start=Math.max(0,i-7);let end=start,len=0;
+  while(end<words.length&&(len+words[end].length+1<=240||end===start)){len+=words[end++].length+1}
+  return (start?"… ":"")+words.slice(start,end).join(" ")+(end<words.length?" …":"");
+ }
+ function search(value,domain="",allowed=null){
   const original=queryVector(String(value??"").slice(0,240));
   if(!original.ts.length)return [];
   const intentText=original.s.replace(/\b(?:chatgpt|gemini|claude|copilot)\b/g,"ai");
   const named=original.ts.filter(w=>apps.has(w));
   const expansions=intents.filter(([re])=>re.test(intentText)).map(([,s])=>queryVector(s)).filter(q=>!named.length||!q.ts.some(w=>apps.has(w))||q.ts.some(w=>named.includes(w)));
   // Intent expansions are only used when the original query has a recognizable pattern.
-  const result=[];
-  for(const d of docs){if(domain&&d.x.domain!==domain)continue;let best=score(d,original),mode="keyword";for(const q of expansions){const v=score(d,q);if(v.score*.88>best.score){best={...v,score:v.score*.88};mode="related"}}
-   if(best.score>0){const exact=d.title===original.s||d.cat+" "+d.title===original.s||d.title+" "+d.cat===original.s;result.push({x:d.x,score:best.score,coverage:best.coverage,mode,exact});}
+  const result=[],weights=original.ts.map(w=>[w,idf(w,bodyDf)]),total=weights.reduce((a,x)=>a+x[1],0)||1;
+  for(const d of docs){if(domain&&d.x.domain!==domain||allowed&&!allowed.has(d.x.id))continue;let best=score(d,original),mode="keyword";for(const q of expansions){const v=score(d,q);if(v.score*.88>best.score){best={...v,score:v.score*.88};mode="related"}}
+   const body=bodyMatch(d,original,weights,total);
+   if(body&&body.score>best.score){best={score:body.score,coverage:body.coverage};mode="content";}
+   if(best.score>0){const exact=d.title===original.s||d.cat+" "+d.title===original.s||d.title+" "+d.cat===original.s;result.push({x:d.x,score:best.score,coverage:best.coverage,mode,exact,snippet:body?snippet(body.text,original):""});}
   }
   result.sort((a,b)=>Number(b.exact)-Number(a.exact)||b.score-a.score||a.x.title.localeCompare(b.x.title,"vi"));
   if(!result.length||result[0].score<24)return [];
@@ -72,6 +102,7 @@ function create(rows){
  }
  return {search,size:docs.length};
 }
-const api={create,norm};
+function aiPassages(x){return [x.bad,x.prompt,x.explanation,x.example,x.note,...(x.lesson?.objectives||[]),...(x.lesson?.sections||[]).flatMap(s=>[s.title,s.text]),...["exercise","answer","question","solution"].map(k=>x.lesson?.[k]),x.lesson?.workshop?.prompt].filter(s=>typeof s==="string"&&s.trim())}
+const api={create,norm,aiPassages};
 if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.TraCuuSearch=api;
 })(typeof globalThis!=="undefined"?globalThis:this);

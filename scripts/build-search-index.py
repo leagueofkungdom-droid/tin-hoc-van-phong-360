@@ -1,5 +1,5 @@
 import json
-from html import escape
+from html import escape, unescape
 import xml.etree.ElementTree as ET
 import re
 import unicodedata
@@ -137,6 +137,47 @@ def sync_ai():
     print(f"Synchronized {len(data)} AI lessons and {len({a['category'] for a in data})} learning categories")
     return rows, urls
 
+
+def compact_passages(values):
+    return list(dict.fromkeys(re.sub(r"\s+", " ", x).strip() for x in values if isinstance(x, str) and x.strip()))
+
+def ai_passages(a):
+    lesson = a.get("lesson") or {}
+    return compact_passages([a.get(k) for k in ("bad", "prompt", "explanation", "example", "note")]
+        + lesson.get("objectives", []) + [v for s in lesson.get("sections", []) for v in (s["title"], s["text"])]
+        + [lesson.get(k) for k in ("exercise", "answer", "question", "solution")]
+        + [(lesson.get("workshop") or {}).get("prompt")])
+
+def textbook_passages(text):
+    article = re.search(r"<article\b[^>]*>([\s\S]*?)</article>", text, re.I)
+    if not article:
+        raise ValueError("Missing textbook article")
+    body = re.sub(r"<(nav|script|style|button)\b[^>]*>[\s\S]*?</\1>", " ", article[1], flags=re.I)
+    body = re.sub(r"</(?:p|li|h[1-6]|pre|td|th|summary|figcaption|blockquote|dd|dt|div|section|details|tr)>", "\n", body, flags=re.I)
+    return compact_passages([unescape(re.sub(r"<[^>]+>", " ", s)) for s in body.split("\n") if len(unescape(re.sub(r"<[^>]+>", " ", s)).strip())>3])
+
+def build_content_index(guides):
+    items = [{"id": g["id"], "passages": compact_passages([g.get("key"), *g["steps"], g["example"], g["note"], g.get("compatibility"), *g.get("platform", []), *g.get("versions", [])])} for g in guides]
+    ai = json.loads((ROOT/"data/ai-guides.json").read_text(encoding="utf-8"))
+    items += [{"id": a["id"], "passages": ai_passages(a)} for a in ai]
+    for path in sorted((ROOT/"data/articles").glob("*.json")):
+        a = json.loads(path.read_text(encoding="utf-8"))
+        items.append({"id": a["id"], "passages": compact_passages([v for s in a["sections"] for v in (s["heading"], s["text"])])})
+    extra = []
+    outline = json.loads((ROOT/"data/ai-textbook-outline.json").read_text(encoding="utf-8"))
+    for c in outline["published"]:
+        n = c["n"]
+        ident = f"textbook-{n:02d}"
+        url = f"ai-giao-trinh/bai-{n:02d}.html"
+        passages = textbook_passages((ROOT/url).read_text(encoding="utf-8"))
+        if not passages:
+            raise ValueError(f"Empty textbook: {n}")
+        extra.append({"id": ident, "domain": "ai", "category": "Giáo trình AI", "title": f"Bài {n}. {c['title']}", "summary": c["lead"], "keywords": f"Giáo trình AI phần {c.get('part','')} {c['title']}", "url": url})
+        items.append({"id": ident, "passages": passages})
+    assert len({r["id"] for r in items}) == len(items) and all(r["passages"] for r in items)
+    (ROOT/"data/search-content.json").write_text(json.dumps({"version": 1, "items": items, "extra": extra}, ensure_ascii=False, separators=(",", ":"))+"\n", encoding="utf-8")
+    print(f"Full-text search: {len(items)} articles, {sum(len(r['passages']) for r in items)} passages")
+
 def build():
     html = (ROOT / "tin-hoc.html").read_text(encoding="utf-8")
     match = re.search(r"const guides\s*=\s*", html)
@@ -177,6 +218,7 @@ def build():
         raise ValueError("Office dataset unexpectedly reduced")
     target = ROOT / "data/search-index.json"
     target.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    build_content_index(guides)
     update_sitemap(urls)
     print(f"Indexed {len(rows)} articles")
 

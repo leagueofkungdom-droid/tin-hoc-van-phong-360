@@ -1,6 +1,6 @@
 // Curated regression queries; not an independent benchmark.
 const assert=require('node:assert/strict'),fs=require('node:fs'),{create}=require('../search-hybrid.js');
-const data=JSON.parse(fs.readFileSync('data/search-index.json','utf8')),s=create(data);
+const data=JSON.parse(fs.readFileSync('data/search-index.json','utf8')),s=create(data,JSON.parse(fs.readFileSync('data/search-content.json','utf8')));
 const cases=[
   [
     "word có trang cuối thừa không xóa được",
@@ -108,3 +108,6 @@ assert.equal(top3,25);assert(top1>=24);assert.equal(s.search('zzqxvvnonsense').l
 
 // Each unique category + title must retrieve its exact article first in its own domain.
 let exact=0;for(const row of data){const result=s.search(row.category+' '+row.title,row.domain);assert.equal(result[0]?.x.id,row.id,row.id);exact++}console.log(JSON.stringify({categoryTitleChecks:exact,passed:exact}));
+
+const full=JSON.parse(fs.readFileSync('data/search-content.json','utf8'));assert.equal(full.extra.length,36);assert.equal(full.items.length,data.length+full.extra.length);assert(full.items.every(x=>x.passages.length));for(const row of full.extra)assert.equal(s.search(row.category+' '+row.title,'ai')[0]?.x.id,row.id);
+const bodyQueries=[["Nhấn Ctrl + Y để làm lại thao tác vừa hoàn tác","word-hoan-tac-thao-tac-vua-lam"],["Tám quái gồm ba hào","kinh-dich-la-gi"],["An kiểm 10 hồ sơ trước 25","ai-ai-la-gi"],["Ngày họp 25/12 không phải hạn chuẩn bị","textbook-01"]];for(const [q,id] of bodyQueries){const r=s.search(q).slice(0,5).find(x=>x.x.id===id);assert(r?.snippet,q+' '+id)}console.log('Full-text evidence tests: '+bodyQueries.length+'; '+full.items.length+' indexed articles');

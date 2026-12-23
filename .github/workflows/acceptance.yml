@@ -18,6 +18,7 @@ on:
       - 'index.html'
       - 'search-hybrid.js'
       - 'data/search-index.json'
+      - 'data/search-content.json'
       - 'guide-actions.js'
       - 'tests/**'
       - 'huong-dan.css'
