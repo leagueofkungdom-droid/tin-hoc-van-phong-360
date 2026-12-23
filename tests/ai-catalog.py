@@ -80,7 +80,7 @@ print("Learning path and distinct article formats: PASS")
 
 # Textbook is an independent learning layer, not extra entries in the 550-item reference catalog.
 textbook=sorted((ROOT/"ai-giao-trinh").glob("bai-*.html"))
-assert len(textbook)==4
+assert len(textbook)==9
 for p in textbook:
     s=p.read_text(encoding="utf-8")
     assert "data-textbook-id=" in s and "id=\"textbookDone\"" in s and "data-copy=" in s
@@ -95,14 +95,15 @@ print("Textbook pages and links: PASS")
 from html import escape
 outline=json.loads((ROOT/"data/ai-textbook-outline.json").read_text(encoding="utf-8"))
 assert len(outline["parts"])==8 and sum(len(p["titles"]) for p in outline["parts"])==36
-assert len(outline["published"])==4
-assert sum(len(c["tasks"]) for c in outline["published"])==8
-assert sum(len(c["review"]) for c in outline["published"])==16
+assert len(outline["published"])==9
+assert [c['n'] for c in outline['published']]==list(range(1,10))
+assert sum(len(c["tasks"]) for c in outline["published"])==18
+assert sum(len(c["review"]) for c in outline["published"])==36
 for c in outline["published"]:
     p=ROOT/"ai-giao-trinh"/f'bai-{c["n"]:02d}.html'
     s=p.read_text(encoding="utf-8")
     esc=lambda t:escape(t,quote=True).replace("&#x27;","&#39;")
-    assert esc(c["title"]) in s and len(c["sections"])==4
+    assert esc(c["title"]) in s and len(c["sections"])>=4
     assert len(c["takeaways"])==3 and len(c["ready"])==3
     for t,body in c["sections"]:
         assert esc(t) in s and all(esc(para) in s for para in body.split("\n\n")), (p,t)
@@ -121,4 +122,6 @@ for c in outline["published"]:
     assert "Điều cần nhớ" in s and "Tự kiểm tra" in s
 assert 12/40==.3 and 18/20==.9 and 9/12==.75
 assert sum([5,15,7,3])==30 and sum([2,7,4,2])==15
-print("Part I: 4 chapters, 8 exercises, 16 review questions; data/page parity and numerical examples PASS")
+assert sum([10,20])==30 and sum([5,15])==20 and 30+20==50
+assert len(outline["part2Comparison"])==5
+print("Parts I–II: 9 chapters, 18 exercises, 36 review questions; data/page parity and numerical examples PASS")

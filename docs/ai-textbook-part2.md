@@ -1,0 +1,5 @@
+# Giáo trình AI – Phần II: Làm quen các công cụ phổ biến
+
+Xuất bản Bài 5–9 theo cấu trúc 8 phần/36 bài. Kế thừa Phần I đã qua Website acceptance 51308660572. Không thay nội dung 550 mục tham khảo. 5 bài mới, 26 mục giảng giải, 10 bài thực hành, 20 câu tự kiểm, 15 ý ghi nhớ và 15 tiêu chí tự đối chiếu. Có 4 tệp mẫu tải xuống, sơ đồ quy trình thao tác (không phải ảnh chụp giao diện), đường dẫn trang chính thức, bảng so sánh 5 công cụ và bài tổng hợp tự viết yêu cầu. Tiến độ 9 bài giữ khóa localStorage cũ; nối Bài 4 đến Bài 5.
+
+Hướng dẫn không gắn cứng giá, tên gói, vị trí nút hoặc cam kết mọi tài khoản có chức năng. Phân biệt Copilot chat với Microsoft 365; phân biệt trò chuyện với thao tác tệp thật; NotebookLM hỏi theo nguồn và kiểm dẫn chứng. Dữ liệu mẫu do ban biên soạn tạo, đáp án tham chiếu không phải kết quả thực nghiệm độc lập. Nguồn chính thức dẫn để kiểm điều kiện; cần hậu kiểm khả năng truy cập và nội dung từng trang trước nghiệm thu. Chưa có ảnh chụp giao diện thật, chưa có đánh giá người học hoặc thử thao tác trên đủ 5 nền tảng.
