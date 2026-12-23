@@ -16,6 +16,8 @@ on:
       - 'data/ai-textbook-outline.json'
       - 'ai-bai/**'
       - 'index.html'
+      - 'search-hybrid.js'
+      - 'data/search-index.json'
       - 'guide-actions.js'
       - 'tests/**'
       - 'huong-dan.css'
@@ -31,6 +33,7 @@ jobs:
       - run: python3 tests/ai-catalog.py
       - run: node tests/ai-application-cases.cjs
       - run: node tests/search-test.cjs
+      - run: node tests/search-hybrid.cjs
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - run: |

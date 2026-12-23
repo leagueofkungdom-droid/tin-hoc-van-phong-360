@@ -1,0 +1,107 @@
+// Curated regression queries; not an independent benchmark.
+const assert=require('node:assert/strict'),fs=require('node:fs'),{create}=require('../search-hybrid.js');
+const data=JSON.parse(fs.readFileSync('data/search-index.json','utf8')),s=create(data);
+const cases=[
+  [
+    "word có trang cuối thừa không xóa được",
+    "word-xoa-trang-trang-thua"
+  ],
+  [
+    "Excel kéo xuống bị mất tiêu đề",
+    "excel-co-dinh-hang-va-cot-khi-cuon"
+  ],
+  [
+    "word chữ có gạch đỏ bên dưới",
+    "word-tat-gach-chan-do-kiem-tra-chinh-ta"
+  ],
+  [
+    "exel số điện thoại mất số 0 đầu",
+    "excel-giu-so-0-dau-ma"
+  ],
+  [
+    "in excel bị tràn sang trang khác",
+    "excel-in-bang-excel-vua-mot-trang-giay"
+  ],
+  [
+    "ppt xoa nen anh",
+    "powerpoint-xoa-nen-anh"
+  ],
+  [
+    "ppt file nặng quá",
+    "powerpoint-giam-dung-luong-tep-powerpoint"
+  ],
+  [
+    "máy tính khởi động quá chậm",
+    "windows-kiem-tra-va-han-che-ung-dung-chay-khi-khoi-dong"
+  ],
+  [
+    "khong go duoc tieng viet",
+    "windows-sua-loi-go-tieng-viet-khong-ra-dau-hoac-ra-ky-tu-la"
+  ],
+  [
+    "chia man hinh lam 2",
+    "windows-chia-doi-man-hinh-de-lam-viec-voi-hai-cua-so"
+  ],
+  [
+    "AI tự nghĩ ra thông tin",
+    "ai-ao-giac"
+  ],
+  [
+    "AI không đọc được file",
+    "ai-file-khong-doc"
+  ],
+  [
+    "AI nói tạo file nhưng không có file tải xuống",
+    "ai-khong-tao-file"
+  ],
+  [
+    "làm sao hỏi AI cho đúng ý",
+    "ai-cau-truc"
+  ],
+  [
+    "64 quẻ",
+    "kinh-dich-la-gi"
+  ],
+  [
+    "cấu trúc prompt",
+    "ai-cau-truc"
+  ],
+  [
+    "đánh số trang word từ trang 3",
+    "word-danh-so-trang-bat-dau-tu-trang-3"
+  ],
+  [
+    "chuyển word sang pdf",
+    "word-xuat-tai-lieu-word-thanh-pdf"
+  ],
+  [
+    "xóa dữ liệu trùng lặp excel",
+    "excel-xoa-du-lieu-trung-lap"
+  ],
+  [
+    "cố định hàng và cột khi cuộn",
+    "excel-co-dinh-hang-va-cot-khi-cuon"
+  ],
+  [
+    "tính tổng bằng sum",
+    "excel-tinh-tong-bang-sum"
+  ],
+  [
+    "doi ppt sang pdf",
+    "powerpoint-xuat-powerpoint-thanh-pdf"
+  ],
+  [
+    "kinh dich",
+    "kinh-dich-la-gi"
+  ],
+  [
+    "time machine",
+    "macos-time-machine"
+  ],
+  [
+    "excel FILTER",
+    "excel-filter"
+  ]
+];
+let top1=0,top3=0;for(const [q,id] of cases){const r=s.search(q).slice(0,3).map(v=>v.x.id);if(r[0]===id)top1++;if(r.includes(id))top3++;else console.error('MISS',q,id,r)}
+assert(top3>=24);assert(top1>=23);assert.equal(s.search('zzqxvvnonsense').length,0);assert.equal(s.search('').length,0);assert(s.search('prompt','ai').every(r=>r.x.domain==='ai'));console.log(JSON.stringify({cases:cases.length,top1,top3}));
