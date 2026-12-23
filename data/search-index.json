@@ -6678,6 +6678,51 @@
     "url": "tin-hoc.html?q=Kh%C3%B4i%20ph%E1%BB%A5c%20thanh%20Zotero%20b%E1%BB%8B%20m%E1%BA%A5t%20trong%20Word"
   },
   {
+    "id": "bao-mat-phishing-check",
+    "domain": "tin-hoc",
+    "category": "Bảo mật",
+    "title": "Nhận diện email và đường dẫn giả mạo",
+    "keywords": "Bảo mật Nhận diện email và đường dẫn giả mạo An toàn tài khoản  An toàn tài khoản",
+    "summary": "Nhận thư yêu cầu đăng nhập, chuyển tiền hoặc cung cấp mã xác minh",
+    "url": "tin-hoc.html?q=Nh%E1%BA%ADn%20di%E1%BB%87n%20email%20v%C3%A0%20%C4%91%C6%B0%E1%BB%9Dng%20d%E1%BA%ABn%20gi%E1%BA%A3%20m%E1%BA%A1o"
+  },
+  {
+    "id": "outlook-report-phishing",
+    "domain": "tin-hoc",
+    "category": "Outlook",
+    "title": "Báo cáo email nghi lừa đảo trong Outlook",
+    "keywords": "Outlook Báo cáo email nghi lừa đảo trong Outlook Bảo mật thư  Bảo mật thư",
+    "summary": "Cần xử lý thư đáng ngờ mà không mở tệp đính kèm",
+    "url": "tin-hoc.html?q=B%C3%A1o%20c%C3%A1o%20email%20nghi%20l%E1%BB%ABa%20%C4%91%E1%BA%A3o%20trong%20Outlook"
+  },
+  {
+    "id": "onedrive-manage-access",
+    "domain": "tin-hoc",
+    "category": "OneDrive",
+    "title": "Kiểm tra và thu hồi quyền chia sẻ trên OneDrive",
+    "keywords": "OneDrive Kiểm tra và thu hồi quyền chia sẻ trên OneDrive Chia sẻ  Chia sẻ",
+    "summary": "Tài liệu đã gửi nhưng không còn muốn người cũ truy cập",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20v%C3%A0%20thu%20h%E1%BB%93i%20quy%E1%BB%81n%20chia%20s%E1%BA%BB%20tr%C3%AAn%20OneDrive"
+  },
+  {
+    "id": "excel-evaluate-formula",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tìm nguyên nhân công thức lồng nhau cho kết quả sai bằng Evaluate Formula",
+    "keywords": "Excel Tìm nguyên nhân công thức lồng nhau cho kết quả sai bằng Evaluate Formula Khắc phục lỗi  Khắc phục lỗi",
+    "summary": "Công thức IF lồng hàm trả kết quả không mong muốn",
+    "url": "tin-hoc.html?q=T%C3%ACm%20nguy%C3%AAn%20nh%C3%A2n%20c%C3%B4ng%20th%E1%BB%A9c%20l%E1%BB%93ng%20nhau%20cho%20k%E1%BA%BFt%20qu%E1%BA%A3%20sai%20b%E1%BA%B1ng%20Evaluate%20Formula"
+  },
+  {
+    "id": "excel-broken-links-check",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Kiểm tra tham chiếu workbook khác trước khi sửa lỗi liên kết",
+    "keywords": "Excel Kiểm tra tham chiếu workbook khác trước khi sửa lỗi liên kết Khắc phục lỗi  Khắc phục lỗi",
+    "summary": "Mở bảng tính thấy cảnh báo nguồn ngoài hoặc dữ liệu chưa cập nhật",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20tham%20chi%E1%BA%BFu%20workbook%20kh%C3%A1c%20tr%C6%B0%E1%BB%9Bc%20khi%20s%E1%BB%ADa%20l%E1%BB%97i%20li%C3%AAn%20k%E1%BA%BFt"
+  },
+  {
     "id": "kinh-dich-la-gi",
     "domain": "kinh-dich",
     "category": "Kinh Dịch",
