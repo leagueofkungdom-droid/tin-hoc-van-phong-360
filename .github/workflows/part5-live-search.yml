@@ -1,0 +1,21 @@
+name: Part V live PubMed search
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/part5-live-search.py'
+      - '.github/workflows/part5-live-search.yml'
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/part5-live-search.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part5-live-search
+          path: part5-live-search.json
