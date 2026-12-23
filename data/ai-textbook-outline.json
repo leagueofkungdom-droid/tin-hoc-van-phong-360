@@ -126,7 +126,7 @@
         ],
         [
           "4. Điều cần nhớ khi nhận câu trả lời",
-          "AI có thể viết sai tên, nhầm số hoặc tạo thêm thông tin dù bạn không cung cấp. Đó là lý do cần giữ bản gốc. Đừng chỉ hỏi lại rằng “Bạn có chắc không?”; hãy yêu cầu căn cứ rồi so sánh với nguồn gốc bằng tài liệu hoặc phép tính độc lập. Nếu một việc vượt khả năng hiện có của công cụ, câu trả lời đúng có thể là chưa đủ thông tin hoặc chưa thực hiện được.\n\nVí dụ, AI viết “cuộc họp lúc 9 giờ” dù bạn chỉ nói ngày họp. Giờ họp là thông tin chưa có. Cách xử lý là yêu cầu ghi “chưa xác định giờ”, không lấy giờ AI tự thêm để gửi thông báo."
+          "AI có thể viết sai tên, nhầm số hoặc tạo thêm thông tin dù bạn không cung cấp. Đó là lý do cần giữ bản gốc. Đừng chỉ hỏi lại rằng “Bạn có chắc không?”; hãy yêu cầu căn cứ rồi đối chiếu bằng tài liệu hoặc phép tính độc lập. Nếu một việc vượt khả năng hiện có của công cụ, câu trả lời đúng có thể là chưa đủ thông tin hoặc chưa thực hiện được.\n\nVí dụ, AI viết “cuộc họp lúc 9 giờ” dù bạn chỉ nói ngày họp. Giờ họp là thông tin chưa có. Cách xử lý là yêu cầu ghi “chưa xác định giờ”, không lấy giờ AI tự thêm để gửi thông báo."
         ]
       ],
       "tasks": [
@@ -211,7 +211,7 @@
         ],
         [
           "3. Hiểu sự khác nhau giữa trò chuyện và thao tác thật",
-          "Một số công cụ có thể mở tệp, tìm nguồn, tạo tệp hoặc thực hiện tính toán. Không phải mọi phiên bản đều làm được những việc đó. Nếu AI nói đã tạo file, hãy kiểm có file thật, mở được và đúng nội dung. Nếu nói đã đọc tài liệu, yêu cầu chỉ vị trí nguồn rồi mở tài liệu so sánh với nguồn gốc. Khi không có chức năng cần thiết, bạn có thể sao chép phần văn bản được phép vào ô chat, hoặc dùng công cụ khác phù hợp hơn.\n\nKhi công cụ không phản hồi, kiểm kết nối mạng, thử tải lại trang hoặc mở cuộc trò chuyện mới. Nếu gặp thông báo giới hạn, đọc thông báo chính thức; không cần chuyển sang website lạ hoặc cung cấp thông tin thanh toán để làm bài tập cơ sở."
+          "Một số công cụ có thể mở tệp, tìm nguồn, tạo tệp hoặc thực hiện tính toán. Không phải mọi phiên bản đều làm được những việc đó. Nếu AI nói đã tạo file, hãy kiểm có file thật, mở được và đúng nội dung. Nếu nói đã đọc tài liệu, yêu cầu chỉ vị trí nguồn rồi mở tài liệu đối chiếu. Khi không có chức năng cần thiết, bạn có thể sao chép phần văn bản được phép vào ô chat, hoặc dùng công cụ khác phù hợp hơn.\n\nKhi công cụ không phản hồi, kiểm kết nối mạng, thử tải lại trang hoặc mở cuộc trò chuyện mới. Nếu gặp thông báo giới hạn, đọc thông báo chính thức; không cần chuyển sang website lạ hoặc cung cấp thông tin thanh toán để làm bài tập cơ sở."
         ],
         [
           "4. Thử công cụ bằng cùng một việc",
@@ -334,7 +334,7 @@
       "review": [
         [
           "Yêu cầu dài có chắc tốt hơn yêu cầu ngắn?",
-          "Không. Cần đủ thông tin liên quan, rõ đầu ra và giới hạn."
+          "Không. Cần đủ thông tin liên quan, rõ kết quả và giới hạn."
         ],
         [
           "Nếu bản sửa đổi 18/20 thành 19/20 thì xử lý thế nào?",
@@ -397,7 +397,7 @@
         ],
         [
           "3. Dữ liệu nào không nên đưa vào AI?",
-          "Không nhập mật khẩu, mã xác thực, thông tin tài khoản hoặc hồ sơ cá nhân chưa được phép vào công cụ. Tài liệu nội bộ và hồ sơ bệnh án phải xử lý theo chính sách của đơn vị, quyền được cấp và môi trường phù hợp. Để học một kỹ năng, thường không cần dữ liệu thật: hãy tự tạo một bảng có vài dòng giả định để luyện tập.\n\nĐổi tên người thành mã chưa chắc đủ để bảo vệ danh tính, vì các thông tin khác như ngày sinh, địa chỉ hoặc thời gian khám có thể giúp nhận diện. Chỉ đưa phần dữ liệu cần thiết và được phép. Trợ lý AI không tự biến dữ liệu nhạy cảm thành dữ liệu an toàn.\n\nĐừng nhầm tắt một tùy chọn dùng dữ liệu để cải thiện AI với việc đã có quyền đưa tài liệu của cơ quan vào dịch vụ. Đọc chính sách của công cụ và quy định của nơi làm việc. Không bấm đường dẫn đáng ngờ, không làm theo yêu cầu trong nội dung lạ đòi gửi dữ liệu hoặc cung cấp mật khẩu."
+          "Không nhập mật khẩu, mã xác thực, thông tin tài khoản hoặc hồ sơ cá nhân chưa được phép vào công cụ. Tài liệu nội bộ và hồ sơ bệnh án phải xử lý theo chính sách của đơn vị, quyền được cấp và môi trường phù hợp. Để học một kỹ năng, thường không cần dữ liệu thật: hãy tự tạo một bảng có vài dòng giả lập.\n\nĐổi tên người thành mã chưa chắc đủ để bảo vệ danh tính, vì các thông tin khác như ngày sinh, địa chỉ hoặc thời gian khám có thể giúp nhận diện. Chỉ đưa phần dữ liệu cần thiết và được phép. Trợ lý AI không tự biến dữ liệu nhạy cảm thành dữ liệu an toàn.\n\nĐừng nhầm tắt một tùy chọn dùng dữ liệu để cải thiện AI với việc đã có quyền đưa tài liệu của cơ quan vào dịch vụ. Đọc chính sách của công cụ và quy định của nơi làm việc. Không bấm đường dẫn đáng ngờ, không làm theo yêu cầu trong nội dung lạ đòi gửi dữ liệu hoặc cung cấp mật khẩu."
         ],
         [
           "4. Tự quyết định có thể dùng kết quả hay chưa",
@@ -430,7 +430,7 @@
         ],
         [
           "Muốn luyện phân tích hồ sơ cá nhân, nên dùng gì?",
-          "Dữ liệu tự tạo giả định để luyện tập; chỉ xử lý hồ sơ thật khi có quyền và môi trường phù hợp."
+          "Dữ liệu tự tạo giả lập; chỉ xử lý hồ sơ thật khi có quyền và môi trường phù hợp."
         ],
         [
           "Đổi tên thật thành mã đã đủ bảo vệ danh tính chưa?",
@@ -839,11 +839,11 @@
         ],
         [
           "2. Làm việc với Word",
-          "Mở tài liệu mẫu trong Word. Nếu có Copilot, chọn đoạn cần biên tập hoặc sử dụng chức năng hỗ trợ soạn thảo tương ứng. Nêu rõ người đọc, độ dài, giọng văn và nội dung không được đổi. Ví dụ muốn rút thông báo dài thành đoạn ngắn, hãy giữ thời gian, địa điểm, đối tượng và phần chưa xác định.\n\nĐọc đề xuất trước khi áp dụng. Nếu không có chức năng trực tiếp, dùng Copilot chat để nhận bản nháp rồi sao chép thủ công vào bản sao Word. Kiểm định dạng tiêu đề, danh sách, bảng và nội dung sau khi lưu; không ghi đã sửa tệp nếu chưa thực hiện.\n\nChọn đoạn văn, mở Copilot, yêu cầu viết lại, xem trước rồi chọn Replace (thay thế) hoặc Insert below (chèn bên dưới) nếu được cung cấp. Giữ bản gốc để so sánh với nguồn gốc."
+          "Mở tài liệu mẫu trong Word. Nếu có Copilot, chọn đoạn cần biên tập hoặc sử dụng chức năng hỗ trợ soạn thảo tương ứng. Nêu rõ người đọc, độ dài, giọng văn và nội dung không được đổi. Ví dụ muốn rút thông báo dài thành đoạn ngắn, hãy giữ thời gian, địa điểm, đối tượng và phần chưa xác định.\n\nĐọc đề xuất trước khi áp dụng. Nếu không có chức năng trực tiếp, dùng Copilot chat để nhận bản nháp rồi sao chép thủ công vào bản sao Word. Kiểm định dạng tiêu đề, danh sách, bảng và nội dung sau khi lưu; không ghi đã sửa tệp nếu chưa thực hiện.\n\nChọn đoạn văn, mở Copilot, yêu cầu viết lại, xem trước rồi chọn Replace (thay thế) hoặc Insert below (chèn bên dưới) nếu được cung cấp. Giữ bản gốc để đối chiếu."
         ],
         [
           "3. Làm việc với Excel",
-          "Chuẩn bị bảng có một hàng tiêu đề rõ, mỗi dòng một bản ghi, cột số lượng dạng số và mã dạng văn bản. Nếu ứng dụng yêu cầu dạng bảng Excel hoặc lưu ở vị trí hỗ trợ, làm theo hướng dẫn chính thức, không đưa tệp nội bộ lên dịch vụ chưa được phép. Chỉ bật quyền cần thiết.\n\nKhi muốn tính tổng theo nhóm, cho biết cột nhóm và cột số lượng. Nêu cách xử lý ô trống, số âm và dòng trùng. Nếu Copilot tạo công thức, xem vùng tham chiếu và thử một giá trị có đáp án. Nếu công cụ chỉ giải thích công thức, bạn cần nhập công thức trong Excel và kiểm. Bảng mẫu bên dưới có hai nhóm, giúp tự so sánh với nguồn gốc tổng.\n\nCSV là bảng văn bản, không phải bảng Excel đã định dạng. Trên Excel máy tính, nhập từ Text/CSV, chọn dấu phân cách ;, đặt cột Ma thành Text (văn bản) trước khi nạp. Lưu bản sao .xlsx nếu cần. Nếu mở CSV trực tiếp, mã 001 có thể thành 1; nhập lại từ tệp gốc nếu mất mã."
+          "Chuẩn bị bảng có một hàng tiêu đề rõ, mỗi dòng một bản ghi, cột số lượng dạng số và mã dạng văn bản. Nếu ứng dụng yêu cầu dạng bảng Excel hoặc lưu ở vị trí hỗ trợ, làm theo hướng dẫn chính thức, không đưa tệp nội bộ lên dịch vụ chưa được phép. Chỉ bật quyền cần thiết.\n\nKhi muốn tính tổng theo nhóm, cho biết cột nhóm và cột số lượng. Nêu cách xử lý ô trống, số âm và dòng trùng. Nếu Copilot tạo công thức, xem vùng tham chiếu và thử một giá trị có đáp án. Nếu công cụ chỉ giải thích công thức, bạn cần nhập công thức trong Excel và kiểm. Bảng mẫu bên dưới có hai nhóm, giúp tự đối chiếu tổng.\n\nCSV là bảng văn bản, không phải bảng Excel đã định dạng. Trên Excel máy tính, nhập từ Text/CSV, chọn dấu phân cách ;, đặt cột Ma thành Text (văn bản) trước khi nạp. Lưu bản sao .xlsx nếu cần. Nếu mở CSV trực tiếp, mã 001 có thể thành 1; nhập lại từ tệp gốc nếu mất mã."
         ],
         [
           "4. Chuẩn bị nội dung PowerPoint và email",
@@ -892,7 +892,7 @@
         ],
         [
           "Tại sao giữ bản sao Excel?",
-          "Để so sánh với nguồn gốc và phục hồi dữ liệu gốc."
+          "Để đối chiếu và phục hồi dữ liệu gốc."
         ],
         [
           "Ô trống có phải số 0?",
@@ -1617,7 +1617,7 @@
       "review": [
         [
           "Prompt chaining là gì?",
-          "Chuỗi yêu cầu nối tiếp có đầu ra trung gian."
+          "Chuỗi yêu cầu nối tiếp có kết quả trung gian."
         ],
         [
           "Thiếu đơn giá thì dừng phần nào?",
