@@ -16,6 +16,9 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-ai-bao-loi-json-escape.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-ai-bao-mat-ban-chia-se.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-ai-bi-gioi-han-dau-ra.html</loc>
   </url>
   <url>
@@ -109,6 +112,9 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-ai-mean-median.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-ai-minimize-upload.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-ai-nguon-trung-ten.html</loc>
   </url>
   <url>
@@ -137,6 +143,9 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-ai-nham-ty-le-phan-tram.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-ai-phan-biet-source-trust.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-ai-phan-loai-khong-nhat-quan.html</loc>
@@ -223,6 +232,9 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-bang-quyet-dinh.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-bang-so-sanh-thu-nghiem.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-bang-tien-do.html</loc>
   </url>
   <url>
@@ -283,6 +295,9 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-chuyen-ghi-chu-thanh-viec.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-class-imbalance.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-classification-regression.html</loc>
   </url>
   <url>
@@ -338,6 +353,9 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-doc-bang-2x2.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-doc-bang-chu-giai.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-doc-bang-phan-tich.html</loc>
@@ -424,6 +442,12 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-excel-kiem-tra-bang.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-excel-kiem-tra-ten-cot.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-f1-score.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-file-khong-doc.html</loc>
   </url>
   <url>
@@ -445,7 +469,13 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-gop-y-ban-thao.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-gradient-descent.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-grounding.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-hallucination-vs-error.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-hoc-tu-vung.html</loc>
@@ -488,6 +518,9 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-accessibility.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-ban-rut-gon.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-bang-tinh-nguoc.html</loc>
@@ -548,6 +581,9 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-pham-vi.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-phan-hoi-doi-thoai.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-pvalue.html</loc>
@@ -622,6 +658,9 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-lich-giao-hang.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-lich-su-chu-de.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-phan-bo-ngan-sach.html</loc>
   </url>
   <url>
@@ -694,6 +733,9 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-latency-throughput.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-learning-rate.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-lich-on-tap.html</loc>
   </url>
   <url>
@@ -709,10 +751,16 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-loi-encoding.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-loss-function.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-luu-dau-vet.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-luu-do-chon-mau.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-luyen-giai-thich-lai.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-ma-hoa-muc.html</loc>
@@ -742,6 +790,12 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-multilingual-ai.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-multimodal-limit.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-neural-network.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-ngoai-le.html</loc>
   </url>
   <url>
@@ -749,6 +803,9 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-nguon-chon.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-nguon-hinh-bang.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-nguon-mau-thuan.html</loc>
@@ -1108,6 +1165,9 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-so-sanh.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-so-tay-nguon-theo-chu-de.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-soan-cv.html</loc>
   </url>
   <url>
@@ -1133,6 +1193,9 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-tao-anh.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-tao-bai-luyen-tu-anh.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-tao-bai-tap-theo-loi.html</loc>
@@ -1286,6 +1349,9 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-viet-unit-test.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-word-gop-y-track.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-word-kiem-tra-muc-luc.html</loc>
