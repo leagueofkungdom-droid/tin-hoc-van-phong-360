@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """Synthetic teaching data only. Standard library, no external services."""
-import csv,json,statistics,math
+import csv,json,statistics,math,sys,re
 from pathlib import Path
-path=Path(__file__).with_name("part5-du-lieu.csv")
+path=Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).with_name("part5-du-lieu.csv")
 with path.open(encoding="utf-8",newline="") as f:
-    raw=list(csv.DictReader(f,delimiter=";"))
-assert len({r["Ma"] for r in raw})==len(raw)
+    reader=csv.DictReader(f,delimiter=";")
+    if reader.fieldnames!=["Ma","Nhom","Diem"]: raise ValueError("Sai cấu trúc cột")
+    raw=list(reader)
+if any(set(r)!={"Ma","Nhom","Diem"} or any(v is None for v in r.values()) for r in raw): raise ValueError("Sai cấu trúc dòng")
+if any(not re.fullmatch(r"[0-9]{3}",r["Ma"]) or r["Nhom"] not in ("A","B") for r in raw): raise ValueError("Mã hoặc nhóm không hợp lệ")
+if len({r["Ma"] for r in raw})!=len(raw): raise ValueError("Mã trùng")
 rows=[]
 for r in raw:
     s=r["Diem"].strip(); v=None

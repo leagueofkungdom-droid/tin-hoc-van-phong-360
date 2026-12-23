@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-23",
+  "method": "Bản ghi quan sát được từ PubMed và trang tạp chí; chuẩn hóa dấu câu/hoa thường; đối chiếu tiêu đề, họ tác giả đầu và năm. DOI chưa có trong bộ nguồn là chưa xác minh, không xác định giả. Nhận định do biên tập đối chiếu đoạn nguồn; không đánh giá toàn văn hoặc mọi tình trạng rút bài.",
+  "sources": [
+    {
+      "id": "S1",
+      "doi": "10.1177/1529100612453266",
+      "pmid": "26173288",
+      "title": "Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology",
+      "author": "Dunlosky",
+      "year": 2013,
+      "journal": "Psychol Sci Public Interest",
+      "citation": "Dunlosky J, Rawson KA, Marsh EJ, Nathan MJ, Willingham DT. Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology. Psychol Sci Public Interest. 2013;14(1):4–58.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26173288/",
+      "level": "Tóm tắt PubMed",
+      "finding": "Tổng quan 10 kỹ thuật; luyện kiểm tra và ôn phân bố được đánh giá có tính hữu ích cao.",
+      "limit": "Không phải thử nghiệm chatbot hoặc một ước lượng tăng điểm chung."
+    },
+    {
+      "id": "S2",
+      "doi": "10.3389/feduc.2021.581216",
+      "pmid": null,
+      "title": "A Meta-Analysis of Ten Learning Techniques",
+      "author": "Donoghue",
+      "year": 2021,
+      "journal": "Front Educ",
+      "citation": "Donoghue GM, Hattie JAC. A Meta-Analysis of Ten Learning Techniques. Front Educ. 2021;6:581216.",
+      "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2021.581216/full",
+      "level": "Tóm tắt và đoạn mở đầu trên trang tạp chí",
+      "finding": "Phân tích gộp 10 kỹ thuật trên cơ sở tài liệu tổng quan trước; luyện phân bố và luyện kiểm tra nổi bật.",
+      "limit": "Không coi là bằng chứng độc lập hoàn toàn với S1; không suy sang mọi mục tiêu học sâu hay hiệu quả chatbot."
+    },
+    {
+      "id": "S3",
+      "doi": "10.1111/j.1467-9280.2006.01693.x",
+      "pmid": "16507066",
+      "title": "Test-enhanced learning: taking memory tests improves long-term retention",
+      "author": "Roediger",
+      "year": 2006,
+      "journal": "Psychol Sci",
+      "citation": "Roediger HL, Karpicke JD. Test-enhanced learning: taking memory tests improves long-term retention. Psychol Sci. 2006;17(3):249–255.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+      "level": "Tóm tắt PubMed",
+      "finding": "Hai thí nghiệm với đoạn văn: đọc lại có lợi ở phép đo 5 phút, luyện nhớ lại có lợi hơn ở phép đo trì hoãn.",
+      "limit": "Kết quả phụ thuộc nhiệm vụ và thời điểm đo; không chứng minh ưu thế ở mọi tình huống."
+    },
+    {
+      "id": "S4",
+      "doi": "10.1037/0033-2909.132.3.354",
+      "pmid": "16719566",
+      "title": "Distributed practice in verbal recall tasks: A review and quantitative synthesis",
+      "author": "Cepeda",
+      "year": 2006,
+      "journal": "Psychol Bull",
+      "citation": "Cepeda NJ, Pashler H, Vul E, Wixted JT, Rohrer D. Distributed practice in verbal recall tasks: A review and quantitative synthesis. Psychol Bull. 2006;132(3):354–380.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+      "level": "Tóm tắt PubMed",
+      "finding": "Tổng hợp 839 đánh giá thuộc 317 thí nghiệm; khoảng cách lần học và khoảng cách đến lần kiểm tra cùng ảnh hưởng khả năng nhớ.",
+      "limit": "Chủ yếu phạm vi nhớ lại bằng lời; không chỉ định lịch 0–1–3–7 tối ưu cho tất cả."
+    },
+    {
+      "id": "S5",
+      "doi": "10.1136/bmj.n71",
+      "pmid": "33782057",
+      "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+      "author": "Page",
+      "year": 2021,
+      "journal": "BMJ",
+      "citation": "Page MJ, McKenzie JE, Bossuyt PM, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ. 2021;372:n71.",
+      "url": "https://www.bmj.com/content/372/bmj.n71",
+      "level": "Tóm tắt và đoạn giới thiệu BMJ; metadata PubMed",
+      "finding": "Hướng dẫn báo cáo tổng quan hệ thống gồm danh sách kiểm 27 mục.",
+      "limit": "Không phải thử nghiệm hiệu quả AI; không thay phương pháp hoặc đánh giá sai lệch."
+    }
+  ],
+  "metadataCases": [
+    {
+      "id": "C01",
+      "doi": "10.1177/1529100612453266",
+      "title": "Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology",
+      "author": "Dunlosky",
+      "year": 2013,
+      "expected": "match",
+      "observed": "match",
+      "mismatches": [],
+      "source": "S1"
+    },
+    {
+      "id": "C02",
+      "doi": "10.3389/feduc.2021.581216",
+      "title": "A Meta-Analysis of Ten Learning Techniques",
+      "author": "Donoghue",
+      "year": 2021,
+      "expected": "match",
+      "observed": "match",
+      "mismatches": [],
+      "source": "S2"
+    },
+    {
+      "id": "C03",
+      "doi": "10.1136/bmj.n71",
+      "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+      "author": "Page",
+      "year": 2021,
+      "expected": "match",
+      "observed": "match",
+      "mismatches": [],
+      "source": "S5"
+    },
+    {
+      "id": "C04",
+      "doi": "10.1136/bmj.n71",
+      "title": "AI improves exam scores",
+      "author": "Page",
+      "year": 2021,
+      "expected": "mismatch",
+      "observed": "mismatch",
+      "mismatches": [
+        "title"
+      ],
+      "source": "S5"
+    },
+    {
+      "id": "C05",
+      "doi": "10.1111/j.1467-9280.2006.01693.x",
+      "title": "Test-enhanced learning: taking memory tests improves long-term retention",
+      "author": "Dunlosky",
+      "year": 2006,
+      "expected": "mismatch",
+      "observed": "mismatch",
+      "mismatches": [
+        "author"
+      ],
+      "source": "S3"
+    },
+    {
+      "id": "C06",
+      "doi": "10.1037/0033-2909.132.3.354",
+      "title": "Distributed practice in verbal recall tasks: A review and quantitative synthesis",
+      "author": "Cepeda",
+      "year": 2024,
+      "expected": "mismatch",
+      "observed": "mismatch",
+      "mismatches": [
+        "year"
+      ],
+      "source": "S4"
+    },
+    {
+      "id": "C07",
+      "doi": "",
+      "title": "Tài liệu chưa đủ thông tin",
+      "author": "",
+      "year": null,
+      "expected": "unverified",
+      "observed": "unverified",
+      "mismatches": [],
+      "source": null
+    },
+    {
+      "id": "C08",
+      "doi": "10.0000/tra-cuu-365-demo-not-verified",
+      "title": "CA GIẢ LẬP chưa xác minh",
+      "author": "Unknown",
+      "year": 2026,
+      "expected": "unverified",
+      "observed": "unverified",
+      "mismatches": [],
+      "source": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "K1",
+      "claim": "Luyện tự kiểm tra và ôn phân bố là kỹ thuật có bằng chứng hỗ trợ.",
+      "source": "S1,S2",
+      "location": "Tóm tắt, đánh giá 10 kỹ thuật",
+      "status": "supported_in_scope",
+      "action": "Không suy ra hiệu quả chatbot."
+    },
+    {
+      "id": "K2",
+      "claim": "Luyện nhớ lại luôn tốt hơn đọc lại, kể cả ngay sau học.",
+      "source": "S3",
+      "location": "Tóm tắt, hai thời điểm",
+      "status": "contradicted",
+      "action": "Sửa: ở 5 phút, đọc lại có lợi hơn; ở lần đo trì hoãn, luyện nhớ lại có lợi hơn."
+    },
+    {
+      "id": "K3",
+      "claim": "Lịch ôn 0–1–3–7 là tối ưu cho mọi người.",
+      "source": "S4",
+      "location": "Tóm tắt, tương tác khoảng cách học và lần đo",
+      "status": "unsupported",
+      "action": "Chỉ xem là ví dụ lịch."
+    },
+    {
+      "id": "K4",
+      "claim": "S1 chứng minh ChatGPT làm tăng điểm 20%.",
+      "source": "S1",
+      "location": "Tóm tắt, phạm vi 10 kỹ thuật",
+      "status": "unsupported",
+      "action": "Không đưa vào báo cáo."
+    },
+    {
+      "id": "K5",
+      "claim": "PRISMA 2020 là hướng dẫn báo cáo tổng quan hệ thống.",
+      "source": "S5",
+      "location": "Tóm tắt và giới thiệu",
+      "status": "supported_in_scope",
+      "action": "Không coi là phương pháp hoặc chứng nhận chất lượng."
+    },
+    {
+      "id": "K6",
+      "claim": "S1 và S2 là hai bộ bằng chứng độc lập hoàn toàn.",
+      "source": "S2",
+      "location": "Đoạn mở đầu, nguồn tổng quan S1",
+      "status": "contradicted",
+      "action": "Nêu S2 dựa trên tài liệu của S1; không đếm đôi."
+    }
+  ]
+}

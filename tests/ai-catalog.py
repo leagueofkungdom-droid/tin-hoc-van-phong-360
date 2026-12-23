@@ -232,3 +232,16 @@ with (sample_dir/"part5-kiem-trich-dan.csv").open(encoding="utf-8",newline="") a
 assert len(r)==3 and r[1]["DOI"]==r[2]["DOI"]=="10.1136/bmj.n71" and r[1]["TieuDe"]!=r[2]["TieuDe"]
 assert all(not x["Metadata"] and not x["NoiDung"] for x in r)
 print("Part V: actual synthetic-data analysis, reference fixtures and blank learner checks PASS")
+
+# Part V revised review: executed retrieval evidence, rule cases and reproducible stats.
+assert len(outline["part5Review"]["reviewedExerciseRecords"])==12
+live=json.loads((sample_dir/"part5-tim-kiem-thuc.json").read_text(encoding="utf-8"))
+assert live["status"]=="retrieved" and live["count"]==841 and len(live["records"])==5
+audit=json.loads((sample_dir/"part5-hau-kiem-trich-dan.json").read_text(encoding="utf-8"))
+assert len(audit["sources"])==5 and len(audit["metadataCases"])==8 and len(audit["claims"])==6
+assert all(r["expected"]==r["observed"] for r in audit["metadataCases"])
+assert {s:sum(r["observed"]==s for r in audit["metadataCases"]) for s in ("match","mismatch","unverified")}=={"match":3,"mismatch":3,"unverified":2}
+subprocess.check_call([sys.executable,str(sample_dir/"part5-kiem-thu-thong-ke.py")])
+report=(sample_dir/"part5-bao-cao-mau.html").read_text(encoding="utf-8")
+assert all(s in report for s in ["841","66,7%","14,1421","giả lập","part5-ma-tran-kiem-mau.csv"])
+print("Part V live search record, citation audit and sample report PASS")

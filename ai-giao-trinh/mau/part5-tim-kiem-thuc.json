@@ -1,0 +1,45 @@
+{
+  "date_utc": "2026-12-23T11:57:51.139658+00:00",
+  "database": "PubMed",
+  "query": "(\"retrieval practice\"[tiab] OR \"practice testing\"[tiab] OR \"test-enhanced learning\"[tiab]) AND (learning[tiab] OR memory[tiab])",
+  "filters": [],
+  "status": "retrieved",
+  "count": 841,
+  "ids": [
+    "16507066",
+    "29399621",
+    "21252317",
+    "33006925",
+    "38461899"
+  ],
+  "records": [
+    {
+      "pmid": "16507066",
+      "title": "Test-enhanced learning: taking memory tests improves long-term retention.",
+      "pubdate": "2006 Mar"
+    },
+    {
+      "pmid": "29399621",
+      "title": "Teaching the science of learning.",
+      "pubdate": "2018"
+    },
+    {
+      "pmid": "21252317",
+      "title": "Retrieval practice produces more learning than elaborative studying with concept mapping.",
+      "pubdate": "2011 Feb 11"
+    },
+    {
+      "pmid": "33006925",
+      "title": "Practicing Retrieval Facilitates Learning.",
+      "pubdate": "2021 Jan 4"
+    },
+    {
+      "pmid": "38461899",
+      "title": "Active recall strategies associated with academic achievement in young adults: A systematic review.",
+      "pubdate": "2024 Jun 1"
+    }
+  ],
+  "query_translation": "(\"retrieval practice\"[Title/Abstract] OR \"practice testing\"[Title/Abstract] OR \"test-enhanced learning\"[Title/Abstract]) AND (\"learning\"[Title/Abstract] OR \"memory\"[Title/Abstract])",
+  "run": 51326418431,
+  "job": 158562345183
+}
