@@ -10033,5 +10033,230 @@
     "keywords": "Bài học AI cơ bản AI có dẫn link thì đã grounded? Giải thích grounding bằng câu hỏi từ [tài liệu]. Lập bảng nhận định, đoạn nguồn hỗ trợ và phần suy luận; đánh dấu nhận định không có căn cứ. AI prompt câu lệnh",
     "summary": "Liên kết nhận định với dữ liệu và nguồn.",
     "url": "ai-bai/ai-grounding.html"
+  },
+  {
+    "id": "ai-prompt-doi-tuong-phan-tich",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Xác định đối tượng và quần thể suy rộng",
+    "keywords": "Bài học Kỹ thuật Prompt Phân tích rồi kết luận cho mọi người. Từ [mẫu], mô tả quần thể đích, cách chọn mẫu, đối tượng thực tế và phạm vi suy rộng có căn cứ. Tách kết quả mẫu khỏi kết luận chung. AI prompt câu lệnh",
+    "summary": "Ngăn kết luận vượt phạm vi mẫu.",
+    "url": "ai-bai/ai-prompt-doi-tuong-phan-tich.html"
+  },
+  {
+    "id": "ai-prompt-chuan-hoa-tien-te",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Khai báo loại tiền và quy tắc quy đổi",
+    "keywords": "Bài học Kỹ thuật Prompt Tổng hợp mọi khoản chi. Từ [bảng], giữ số tiền gốc và mã tiền tệ, quy đổi theo [tỷ giá, ngày, nguồn] được cung cấp. Tách khoản chưa có tỷ giá. AI prompt câu lệnh",
+    "summary": "Tránh cộng nhầm đơn vị tiền.",
+    "url": "ai-bai/ai-prompt-chuan-hoa-tien-te.html"
+  },
+  {
+    "id": "ai-prompt-thu-tu-tieu-chi",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Sắp xếp tiêu chí lựa chọn theo mức bắt buộc",
+    "keywords": "Bài học Kỹ thuật Prompt Chọn phương án có tổng điểm cao nhất. Lọc [phương án] theo tiêu chí bắt buộc trước. Chỉ chấm trọng số cho phương án đủ điều kiện; ghi lý do loại và trường chưa rõ. AI prompt câu lệnh",
+    "summary": "Loại phương án không đủ điều kiện trước khi chấm.",
+    "url": "ai-bai/ai-prompt-thu-tu-tieu-chi.html"
+  },
+  {
+    "id": "ai-prompt-cau-truc-thu-muc",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Khai báo cấu trúc thư mục và tên file đầu ra",
+    "keywords": "Bài học Kỹ thuật Prompt Tạo hết file cho tôi. Tạo [sản phẩm] theo cây thư mục [mẫu], đặt tên theo [quy ước], lập manifest gồm file, mục đích, phiên bản và trạng thái kiểm tra. AI prompt câu lệnh",
+    "summary": "Giảm nhầm lẫn khi bàn giao nhiều sản phẩm.",
+    "url": "ai-bai/ai-prompt-cau-truc-thu-muc.html"
+  },
+  {
+    "id": "ai-prompt-tach-thao-tac-doc-ghi",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Tách quyền đọc và ghi trong yêu cầu tự động hóa",
+    "keywords": "Bài học Kỹ thuật Prompt Đọc và sửa toàn bộ kho. Bước 1 chỉ đọc và lập danh sách sai khác. Bước 2 chỉ ghi vào [đường dẫn được phép], giữ nguyên phần khác. Báo diff, kiểm thử và kết quả ghi thực tế. AI prompt câu lệnh",
+    "summary": "Kiểm tra trước khi thay đổi dữ liệu.",
+    "url": "ai-bai/ai-prompt-tach-thao-tac-doc-ghi.html"
+  },
+  {
+    "id": "ai-prompt-tap-mau-phan-tang",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu chọn mẫu kiểm tra theo nhóm",
+    "keywords": "Bài học Kỹ thuật Prompt Kiểm tra vài dòng đầu. Từ [catalog], chọn mẫu theo nhóm, loại, thời điểm, độ dài và ca ngoại lệ; ghi quy tắc chọn và kết quả từng ca. Kiểm toàn bộ ràng buộc tự động nếu có thể. AI prompt câu lệnh",
+    "summary": "Bảo đảm bao phủ loại bản ghi khác nhau.",
+    "url": "ai-bai/ai-prompt-tap-mau-phan-tang.html"
+  },
+  {
+    "id": "ai-prompt-khong-bat-buoc-doi",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu bảo toàn nội dung khi không có lỗi",
+    "keywords": "Bài học Kỹ thuật Prompt Sửa tất cả các đoạn. Chỉ sửa lỗi có căn cứ trong [văn bản]. Với đoạn đạt tiêu chí, giữ nguyên. Liệt kê vị trí sửa, lý do và phần giữ nguyên quan trọng. AI prompt câu lệnh",
+    "summary": "Tránh sửa để tạo cảm giác có thay đổi.",
+    "url": "ai-bai/ai-prompt-khong-bat-buoc-doi.html"
+  },
+  {
+    "id": "ai-prompt-kiem-tra-tong-dong",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu đối chiếu số bản ghi qua từng bước",
+    "keywords": "Bài học Kỹ thuật Prompt Lọc bảng rồi tính kết quả. Sau mỗi bước nhập, lọc, ghép, nhóm, xuất, ghi số dòng và số ID duy nhất. Giải thích biến động bằng bảng giữ, loại hoặc nhân bản. AI prompt câu lệnh",
+    "summary": "Phát hiện mất hoặc nhân bản dữ liệu.",
+    "url": "ai-bai/ai-prompt-kiem-tra-tong-dong.html"
+  },
+  {
+    "id": "ai-prompt-doi-chieu-nguong",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Khai báo chính xác dấu lớn nhỏ tại ngưỡng",
+    "keywords": "Bài học Kỹ thuật Prompt Chia nhóm theo mốc 10. Phân nhóm [biến] theo [x<10, 10≤x<20, x≥20]. Kiểm thử x=9,10,19,20 và giá trị thiếu; ghi quy tắc đơn vị. AI prompt câu lệnh",
+    "summary": "Tránh phân loại sai giá trị biên.",
+    "url": "ai-bai/ai-prompt-doi-chieu-nguong.html"
+  },
+  {
+    "id": "ai-prompt-dinh-nghia-zero-null",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Phân biệt số 0, null và không áp dụng",
+    "keywords": "Bài học Kỹ thuật Prompt Điền 0 vào mọi ô trống. Từ [bảng], phân biệt 0 quan sát, null chưa biết, không áp dụng và không thu thập. Giữ trạng thái riêng; chỉ tính theo quy tắc đã nêu. AI prompt câu lệnh",
+    "summary": "Bảo toàn ý nghĩa dữ liệu thiếu.",
+    "url": "ai-bai/ai-prompt-dinh-nghia-zero-null.html"
+  },
+  {
+    "id": "ai-prompt-kiem-tra-nguon-cap",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Ưu tiên nguồn sơ cấp theo loại câu hỏi",
+    "keywords": "Bài học Kỹ thuật Prompt Tìm nguồn nào có thông tin này. Với [nhận định], ưu tiên văn bản gốc, bộ dữ liệu hoặc tài liệu nhà phát hành phù hợp. Ghi loại nguồn, ngày, đoạn hỗ trợ và lý do nếu dùng nguồn thứ cấp. AI prompt câu lệnh",
+    "summary": "Chọn bằng chứng phù hợp nhận định.",
+    "url": "ai-bai/ai-prompt-kiem-tra-nguon-cap.html"
+  },
+  {
+    "id": "ai-prompt-giu-thu-tu-nguon",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Giữ thứ tự bản ghi hoặc mục tài liệu khi trích xuất",
+    "keywords": "Bài học Kỹ thuật Prompt Sắp xếp trích xuất theo ý bạn. Trích [tài liệu] theo thứ tự gốc, ghi số thứ tự nguồn. Nếu cần sắp xếp, tạo bảng thứ hai và giữ khóa liên kết. AI prompt câu lệnh",
+    "summary": "Bảo toàn khả năng so sánh với bản gốc.",
+    "url": "ai-bai/ai-prompt-giu-thu-tu-nguon.html"
+  },
+  {
+    "id": "ai-prompt-phan-loai-yeu-cau",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Tách yêu cầu chức năng và phi chức năng",
+    "keywords": "Bài học Kỹ thuật Prompt Viết danh sách chức năng website. Từ [yêu cầu], tách chức năng, hiệu năng, khả năng truy cập, bảo mật, tương thích và ràng buộc vận hành. Mỗi mục có cách kiểm tra. AI prompt câu lệnh",
+    "summary": "Định nghĩa nghiệm thu sản phẩm rõ hơn.",
+    "url": "ai-bai/ai-prompt-phan-loai-yeu-cau.html"
+  },
+  {
+    "id": "ai-prompt-kiem-tra-tinh-kha-thi",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu đánh giá khả thi trước khi cam kết",
+    "keywords": "Bài học Kỹ thuật Prompt Khẳng định kế hoạch này sẽ hoàn thành. Từ [kế hoạch], lập bảng sản phẩm, dữ liệu, công cụ, nhân lực, quyền và phụ thuộc. Đánh dấu đã có, chưa có, chưa thử; đề xuất phép thử nhỏ cho điểm chưa rõ. AI prompt câu lệnh",
+    "summary": "Đối chiếu nguồn lực với sản phẩm dự kiến.",
+    "url": "ai-bai/ai-prompt-kiem-tra-tinh-kha-thi.html"
+  },
+  {
+    "id": "ai-prompt-tieu-chi-lua-chon-bieu-do",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu giải thích vì sao chọn loại biểu đồ",
+    "keywords": "Bài học Kỹ thuật Prompt Vẽ biểu đồ bất kỳ. Từ [biến và câu hỏi], đề xuất loại biểu đồ, trục, đơn vị, nhóm, mẫu số và lý do. Nêu loại không phù hợp và kiểm tra bảng nguồn trước khi vẽ. AI prompt câu lệnh",
+    "summary": "Tránh biểu đồ đẹp nhưng không phù hợp dữ liệu.",
+    "url": "ai-bai/ai-prompt-tieu-chi-lua-chon-bieu-do.html"
+  },
+  {
+    "id": "ai-prompt-kiem-tra-dieu-kien-thong-ke",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu kiểm tra điều kiện áp dụng phép thống kê",
+    "keywords": "Bài học Kỹ thuật Prompt Chạy t-test cho bảng này. Từ [thiết kế, biến, nhóm], xác định câu hỏi, độc lập hay ghép cặp, phân bố, cỡ mẫu, phương sai và dữ liệu thiếu. Đề xuất phương pháp cùng căn cứ, chỉ chạy khi đủ điều kiện. AI prompt câu lệnh",
+    "summary": "Không chọn phép kiểm chỉ vì quen dùng.",
+    "url": "ai-bai/ai-prompt-kiem-tra-dieu-kien-thong-ke.html"
+  },
+  {
+    "id": "ai-prompt-danh-muc-quyet-dinh",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu lưu quyết định đã chốt theo mã",
+    "keywords": "Bài học Kỹ thuật Prompt Nhớ tất cả những gì tôi đã nói. Tạo sổ quyết định gồm mã, nội dung, ngày nếu biết, trạng thái, căn cứ và quyết định thay thế. Khi sửa, đối chiếu quyết định còn hiệu lực. AI prompt câu lệnh",
+    "summary": "Duy trì nhất quán dự án qua nhiều lần sửa.",
+    "url": "ai-bai/ai-prompt-danh-muc-quyet-dinh.html"
+  },
+  {
+    "id": "ai-prompt-so-sanh-cung-dieu-kien",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu so sánh theo điều kiện tương đương",
+    "keywords": "Bài học Kỹ thuật Prompt So sánh hai kết quả và chọn tốt hơn. Đối chiếu [A,B] về dữ liệu, thời gian, phiên bản, tiêu chí, đơn vị và môi trường. Chỉ so trực tiếp phần tương đương; phần khác ghi giới hạn. AI prompt câu lệnh",
+    "summary": "Ngăn kết luận từ hai phép đo không cùng nền.",
+    "url": "ai-bai/ai-prompt-so-sanh-cung-dieu-kien.html"
+  },
+  {
+    "id": "ai-prompt-lap-ke-hoach-hoan-tac",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu phương án hoàn tác trước thay đổi hệ thống",
+    "keywords": "Bài học Kỹ thuật Prompt Cập nhật ngay bản đang chạy. Trước khi đổi [hệ thống], ghi trạng thái gốc, phạm vi, điểm sao lưu, cách kiểm tra và điều kiện hoàn tác. Sau cập nhật ghi kết quả thực tế. AI prompt câu lệnh",
+    "summary": "Giữ khả năng phục hồi khi sửa lỗi.",
+    "url": "ai-bai/ai-prompt-lap-ke-hoach-hoan-tac.html"
+  },
+  {
+    "id": "ai-prompt-kiem-tra-link-noi-bo",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu kiểm tra liên kết nội bộ và điều hướng",
+    "keywords": "Bài học Kỹ thuật Prompt Xem website có đủ trang không. Từ [danh sách trang và link], kiểm tra mục đích, đường dẫn tương đối, anchor, trang đích tồn tại và khả năng quay lại. Ghi lỗi theo URL. AI prompt câu lệnh",
+    "summary": "Phát hiện trang mồ côi và đường dẫn sai.",
+    "url": "ai-bai/ai-prompt-kiem-tra-link-noi-bo.html"
+  },
+  {
+    "id": "ai-prompt-kiem-tra-do-dai",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Đặt ngân sách độ dài theo từng phần",
+    "keywords": "Bài học Kỹ thuật Prompt Rút còn một trang. Tóm tắt [tài liệu] trong [giới hạn], phân bổ độ dài cho vấn đề, phương pháp, kết quả, giới hạn. Giữ số liệu và điều kiện quan trọng; báo phần không thể rút thêm. AI prompt câu lệnh",
+    "summary": "Kiểm soát văn bản dài mà không cắt ý bắt buộc.",
+    "url": "ai-bai/ai-prompt-kiem-tra-do-dai.html"
+  },
+  {
+    "id": "ai-prompt-trich-nguyen-van-ngan",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu trích đoạn ngắn đủ ngữ cảnh",
+    "keywords": "Bài học Kỹ thuật Prompt Chép nguyên mọi đoạn liên quan. Với [câu hỏi], trích đoạn ngắn cần thiết từ [nguồn được phép], ghi trang hoặc mục, sau đó giải thích quan hệ với nhận định. Giữ dấu phủ định và điều kiện. AI prompt câu lệnh",
+    "summary": "Kiểm chứng nhận định mà không sao chép cả tài liệu.",
+    "url": "ai-bai/ai-prompt-trich-nguyen-van-ngan.html"
+  },
+  {
+    "id": "ai-prompt-kiem-tra-phan-hoi-doc-lap",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Tách lượt tạo kết quả và lượt đánh giá",
+    "keywords": "Bài học Kỹ thuật Prompt Tự chấm bài bạn vừa viết thật cao. Tạo tiêu chí và đáp án kỳ vọng từ [yêu cầu]. Ở lượt đánh giá, đối chiếu [sản phẩm] với tiêu chí và nguồn, không ưu tiên vì ai tạo. AI prompt câu lệnh",
+    "summary": "Giảm ảnh hưởng của cách giải ban đầu.",
+    "url": "ai-bai/ai-prompt-kiem-tra-phan-hoi-doc-lap.html"
+  },
+  {
+    "id": "ai-prompt-thu-tu-uu-tien-loi",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu kế hoạch sửa theo phụ thuộc giữa lỗi",
+    "keywords": "Bài học Kỹ thuật Prompt Sửa từng lỗi theo thứ tự tìm thấy. Từ [bảng lỗi], xác định lỗi gốc, lỗi phụ thuộc, mức ảnh hưởng và thao tác sửa. Sửa lỗi gốc trước, chạy lại kiểm thử liên quan, rồi xử lý phần còn lại. AI prompt câu lệnh",
+    "summary": "Giảm sửa đi sửa lại khi nhiều lỗi liên quan.",
+    "url": "ai-bai/ai-prompt-thu-tu-uu-tien-loi.html"
+  },
+  {
+    "id": "ai-prompt-kiem-tra-khoang-trang",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Khai báo quy tắc xử lý khoảng trắng và ký tự đặc biệt",
+    "keywords": "Bài học Kỹ thuật Prompt Xóa hết dấu và khoảng trắng. Chuẩn hóa [cột] theo quy tắc bỏ khoảng trắng đầu cuối, giữ khoảng trắng giữa từ, giữ dấu gốc và tạo khóa tìm kiếm riêng nếu cần. Kiểm thử ký tự tiếng Việt và xuống dòng. AI prompt câu lệnh",
+    "summary": "Giữ đúng dữ liệu khi chuẩn hóa chuỗi.",
+    "url": "ai-bai/ai-prompt-kiem-tra-khoang-trang.html"
   }
 ]
