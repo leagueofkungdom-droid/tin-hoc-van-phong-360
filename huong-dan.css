@@ -196,3 +196,6 @@ a:focus-visible{outline:3px solid #76b5ef;outline-offset:2px}
 .article-foot{margin:18px 0;padding:0 2px;font-size:13px;color:var(--muted);background:transparent}
 .article-foot p{margin:7px 0}
 @media(max-width:600px){.article-main{padding:11px 11px 28px}.article-top{padding:12px 0}.article-body,.category-body{padding:15px}.article-top .wrap{gap:4px}.home-action{font-size:13px;padding:5px 9px}.article-body .key-row{flex-wrap:wrap}.article-body .key-row code{flex-basis:100%}.article-body .key-row button{min-height:44px}}
+
+/* Preserve indentation in executable examples. */
+#guideKey{white-space:pre-wrap;overflow-wrap:anywhere;min-width:0;tab-size:4}
