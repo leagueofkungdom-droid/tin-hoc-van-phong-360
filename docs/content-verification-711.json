@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "method": "All 711 records inventoried. 169 expression cases from 164 guides evaluated or classified with independent formulas 1.3.3 engine. Official-source review is limited to recorded scope; no native product UI test. Engine mismatches are not proof of a guide error. Full step-by-step and published-example verification remains pending.",
+  "method": "All 711 records inventoried. 169 expression cases from 164 guides evaluated or classified with independent formulas 1.3.3 engine. Official-source review is limited to recorded scope; no native product UI test. Engine mismatches are not proof of a guide error. Full step-by-step and published-example verification remains pending. Bổ sung đối chiếu các chức năng Google Workspace theo các trang trợ giúp đã mở; phạm vi cụ thể được ghi theo từng ID. Không đánh dấu nghiệm thu toàn bài.",
   "summary": {
     "records": 711,
     "formulaRecords": 164,
     "expressions": 169,
     "independentEnginePass": 148,
     "independentEngineNonPass": 21,
-    "officialSourceReviewRecords": 46,
+    "officialSourceReviewRecords": 85,
     "fullProductVerification": 0,
-    "corrections": 15
+    "corrections": 20
   },
   "records": [
     {
@@ -8409,7 +8409,10 @@
       "category": "Sheets",
       "title": "Lọc danh sách mà không làm mất dữ liệu",
       "source": "https://support.google.com/docs/answer/3540681",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/3540681",
+        "scope": "Đối chiếu tạo bộ lọc và điều kiện áp dụng."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8421,10 +8424,13 @@
       "category": "Sheets",
       "title": "Tạo bộ lọc riêng khi nhiều người cùng dùng bảng",
       "source": "https://support.google.com/docs/answer/3540681",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/3540681",
+        "scope": "Đối chiếu tạo và lưu chế độ xem bộ lọc."
+      },
       "formulaChecks": [],
       "currentFormula": null,
-      "change": null,
+      "change": "Hiệu chỉnh theo tài liệu Google trong đợt đối chiếu bổ sung.",
       "fullStepsAndExampleVerified": false,
       "status": "Full product-specific step/example verification pending"
     },
@@ -8433,7 +8439,10 @@
       "category": "Sheets",
       "title": "Sắp xếp bảng mà không làm lệch các cột",
       "source": "https://support.google.com/docs/answer/3540681",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/3540681",
+        "scope": "Đối chiếu phạm vi, hàng tiêu đề và thứ tự sắp xếp."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8445,7 +8454,10 @@
       "category": "Sheets",
       "title": "Tổng hợp số liệu theo nhóm bằng Pivot table",
       "source": "https://support.google.com/docs/answer/1272900",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/1272900",
+        "scope": "Đối chiếu tạo Pivot table, Rows và Values."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8457,7 +8469,10 @@
       "category": "Sheets",
       "title": "Tạo danh sách lựa chọn trong ô",
       "source": "https://support.google.com/docs/answer/186103",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/186103",
+        "scope": "Đối chiếu Data validation, Dropdown và các giới hạn."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8676,7 +8691,10 @@
       "category": "Docs",
       "title": "Dùng Heading để tổ chức tài liệu dài",
       "source": "https://support.google.com/docs/answer/116338",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/116338",
+        "scope": "Đối chiếu cách dùng tiêu đề có cấp."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8688,10 +8706,13 @@
       "category": "Docs",
       "title": "Tạo mục lục tự động từ tiêu đề",
       "source": "https://support.google.com/docs/answer/116338",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/116338",
+        "scope": "Đối chiếu đúng đường dẫn Insert > Page elements > Table of contents và cách làm mới."
+      },
       "formulaChecks": [],
       "currentFormula": null,
-      "change": null,
+      "change": "Hiệu chỉnh theo tài liệu Google trong đợt đối chiếu bổ sung.",
       "fullStepsAndExampleVerified": false,
       "status": "Full product-specific step/example verification pending"
     },
@@ -8700,7 +8721,10 @@
       "category": "Docs",
       "title": "Góp ý sửa nội dung mà không ghi đè bản gốc",
       "source": "https://support.google.com/docs/answer/6033474",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/6033474",
+        "scope": "Đối chiếu vai trò Commenter/Editor và chế độ Suggesting."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8712,7 +8736,10 @@
       "category": "Docs",
       "title": "Gắn nhận xét vào đoạn cần sửa",
       "source": "https://support.google.com/a/users/answer/9299931",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/a/users/answer/9299931",
+        "scope": "Đối chiếu khả năng thêm và xử lý bình luận ở mức hướng dẫn chung."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8724,10 +8751,13 @@
       "category": "Docs",
       "title": "Xem và khôi phục phiên bản trước",
       "source": "https://support.google.com/docs/answer/190843",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/190843",
+        "scope": "Đối chiếu xem và khôi phục lịch sử phiên bản; quyền sửa là điều kiện."
+      },
       "formulaChecks": [],
       "currentFormula": null,
-      "change": null,
+      "change": "Hiệu chỉnh theo tài liệu Google trong đợt đối chiếu bổ sung.",
       "fullStepsAndExampleVerified": false,
       "status": "Full product-specific step/example verification pending"
     },
@@ -8736,7 +8766,10 @@
       "category": "Docs",
       "title": "Đặt tên phiên bản đã duyệt",
       "source": "https://support.google.com/docs/answer/190843",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/190843",
+        "scope": "Đối chiếu chức năng đặt tên phiên bản và quyền truy cập."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8748,7 +8781,10 @@
       "category": "Docs",
       "title": "Tải tài liệu Google Docs về Word hoặc PDF",
       "source": "https://support.google.com/a/users/answer/9299931",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/a/users/answer/9299931",
+        "scope": "Đối chiếu chức năng tải bản DOCX/PDF; chưa thử bố cục xuất."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8760,7 +8796,10 @@
       "category": "Docs",
       "title": "Chia sẻ tài liệu cho người chỉ được nhận xét",
       "source": "https://support.google.com/drive/answer/7166529",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/drive/answer/7166529",
+        "scope": "Đối chiếu vai trò Commenter và chia sẻ theo tài khoản."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8772,7 +8811,10 @@
       "category": "Slides",
       "title": "Chọn bố cục slide nhất quán",
       "source": "https://support.google.com/a/users/answer/10665800",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/a/users/answer/10665800",
+        "scope": "Đối chiếu Layout và lựa chọn bố cục."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8784,10 +8826,13 @@
       "category": "Slides",
       "title": "Đổi chủ đề bài trình chiếu",
       "source": "https://support.google.com/a/users/answer/10665800",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/a/users/answer/10665800",
+        "scope": "Đối chiếu đường dẫn Slide > Change theme."
+      },
       "formulaChecks": [],
       "currentFormula": null,
-      "change": null,
+      "change": "Hiệu chỉnh theo tài liệu Google trong đợt đối chiếu bổ sung.",
       "fullStepsAndExampleVerified": false,
       "status": "Full product-specific step/example verification pending"
     },
@@ -8795,8 +8840,11 @@
       "id": "slides-duplicate",
       "category": "Slides",
       "title": "Nhân bản slide để tái sử dụng bố cục",
-      "source": "https://support.google.com/a/users/answer/9300133",
-      "sourceReview": null,
+      "source": "https://support.google.com/a/users/answer/10665800",
+      "sourceReview": {
+        "url": "https://support.google.com/a/users/answer/10665800",
+        "scope": "Đối chiếu lệnh Duplicate slide."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8807,8 +8855,11 @@
       "id": "slides-reorder",
       "category": "Slides",
       "title": "Sắp xếp lại thứ tự trình chiếu",
-      "source": "https://support.google.com/a/users/answer/9300133",
-      "sourceReview": null,
+      "source": "https://support.google.com/a/users/answer/10665800",
+      "sourceReview": {
+        "url": "https://support.google.com/a/users/answer/10665800",
+        "scope": "Đối chiếu kéo slide đến vị trí mới."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8820,7 +8871,10 @@
       "category": "Slides",
       "title": "Trình chiếu toàn màn hình trên trình duyệt",
       "source": "https://support.google.com/a/users/answer/9310270",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/a/users/answer/9310270",
+        "scope": "Đối chiếu Slideshow, phím mũi tên và Esc."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8831,8 +8885,11 @@
       "id": "slides-notes",
       "category": "Slides",
       "title": "Thêm ghi chú người trình bày",
-      "source": "https://support.google.com/a/users/answer/9300133",
-      "sourceReview": null,
+      "source": "https://support.google.com/a/users/answer/10665800",
+      "sourceReview": {
+        "url": "https://support.google.com/a/users/answer/10665800",
+        "scope": "Đối chiếu tài liệu hướng dẫn thêm speaker notes; chưa thử chia sẻ màn hình thực."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8844,7 +8901,10 @@
       "category": "Slides",
       "title": "Gửi bản trình chiếu chỉ để xem",
       "source": "https://support.google.com/drive/answer/7166529",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/drive/answer/7166529",
+        "scope": "Đối chiếu quyền Viewer và giới hạn chia sẻ."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8856,7 +8916,10 @@
       "category": "Slides",
       "title": "Xuất Slides sang PowerPoint",
       "source": "https://support.google.com/a/users/answer/9300133",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/a/users/answer/9300133",
+        "scope": "Đối chiếu xuất bản PowerPoint; chưa thử chuyển tệp thực."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8868,7 +8931,10 @@
       "category": "Forms",
       "title": "Tạo biểu mẫu thu thập thông tin",
       "source": "https://support.google.com/docs/answer/6281888",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/6281888",
+        "scope": "Đối chiếu tạo biểu mẫu trống."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8879,8 +8945,11 @@
       "id": "forms-required",
       "category": "Forms",
       "title": "Bắt buộc trả lời trường quan trọng",
-      "source": "https://support.google.com/docs/answer/6281888",
-      "sourceReview": null,
+      "source": "https://support.google.com/docs/answer/2839737",
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/2839737",
+        "scope": "Đối chiếu Required cho câu hỏi."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8891,8 +8960,11 @@
       "id": "forms-quiz",
       "category": "Forms",
       "title": "Tạo bài kiểm tra có đáp án",
-      "source": "https://support.google.com/docs/answer/6281888",
-      "sourceReview": null,
+      "source": "https://support.google.com/docs/answer/7032287",
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/7032287",
+        "scope": "Đối chiếu Make this a quiz, Answer key và điểm."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8904,10 +8976,13 @@
       "category": "Forms",
       "title": "Đưa câu trả lời Forms vào Sheets",
       "source": "https://support.google.com/docs/answer/2917686",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/2917686",
+        "scope": "Đối chiếu Responses và vị trí lưu phản hồi."
+      },
       "formulaChecks": [],
       "currentFormula": null,
-      "change": null,
+      "change": "Hiệu chỉnh theo tài liệu Google trong đợt đối chiếu bổ sung.",
       "fullStepsAndExampleVerified": false,
       "status": "Full product-specific step/example verification pending"
     },
@@ -8916,7 +8991,10 @@
       "category": "Forms",
       "title": "Công bố biểu mẫu và kiểm tra quyền người trả lời",
       "source": "https://support.google.com/docs/answer/2839588",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/docs/answer/2839588",
+        "scope": "Đối chiếu Publish, cài đặt phản hồi và quyền người trả lời."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8928,7 +9006,10 @@
       "category": "Gmail",
       "title": "Tìm thư có tệp đính kèm theo loại",
       "source": "https://support.google.com/mail/answer/7190",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/mail/answer/7190",
+        "scope": "Đối chiếu toán tử tìm kiếm Gmail; chưa chạy tìm kiếm trong tài khoản thật."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8940,7 +9021,10 @@
       "category": "Gmail",
       "title": "Tìm thư trong khoảng ngày cụ thể",
       "source": "https://support.google.com/mail/answer/7190",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/mail/answer/7190",
+        "scope": "Đối chiếu toán tử tìm kiếm Gmail; chưa chạy tìm kiếm trong tài khoản thật."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8952,7 +9036,10 @@
       "category": "Gmail",
       "title": "Tìm thư dung lượng lớn",
       "source": "https://support.google.com/mail/answer/7190",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/mail/answer/7190",
+        "scope": "Đối chiếu toán tử tìm kiếm Gmail; chưa chạy tìm kiếm trong tài khoản thật."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8964,7 +9051,10 @@
       "category": "Gmail",
       "title": "Tự động gắn nhãn cho thư đến",
       "source": "https://support.google.com/mail/answer/6579",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/mail/answer/6579",
+        "scope": "Đối chiếu Create filter, Apply the label."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8976,7 +9066,10 @@
       "category": "Gmail",
       "title": "Lưu trữ email thay vì xóa",
       "source": "https://support.google.com/mail/answer/9259770",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/mail/answer/9259770",
+        "scope": "Đối chiếu Archive và All mail."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -8988,7 +9081,10 @@
       "category": "Gmail",
       "title": "Tăng thời gian hoàn tác gửi thư",
       "source": "https://support.google.com/mail/answer/2819488",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/mail/answer/2819488",
+        "scope": "Đối chiếu Undo Send và thời gian hủy."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -9000,7 +9096,10 @@
       "category": "Drive",
       "title": "Tải tệp lên Google Drive",
       "source": "https://support.google.com/drive/answer/2424368",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/drive/answer/2424368",
+        "scope": "Đối chiếu File upload/Folder upload."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -9012,7 +9111,10 @@
       "category": "Drive",
       "title": "Tổ chức thư mục dự án",
       "source": "https://support.google.com/drive/answer/2424384",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/drive/answer/2424384",
+        "scope": "Đối chiếu tổ chức và quản lý file ở mức hướng dẫn chung."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -9024,7 +9126,10 @@
       "category": "Drive",
       "title": "Giới hạn quyền truy cập một tệp",
       "source": "https://support.google.com/drive/answer/7166529",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/drive/answer/7166529",
+        "scope": "Đối chiếu quyền truy cập và giới hạn chia sẻ."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -9036,7 +9141,10 @@
       "category": "Drive",
       "title": "Phân biệt Viewer Commenter và Editor",
       "source": "https://support.google.com/drive/answer/7166529",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/drive/answer/7166529",
+        "scope": "Đối chiếu quyền truy cập và giới hạn chia sẻ."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -9048,7 +9156,10 @@
       "category": "Drive",
       "title": "Thu hồi quyền của người đã nghỉ dự án",
       "source": "https://support.google.com/drive/answer/7166529",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/drive/answer/7166529",
+        "scope": "Đối chiếu quyền truy cập và giới hạn chia sẻ."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -9060,7 +9171,10 @@
       "category": "Drive",
       "title": "Quản lý phiên bản PDF hoặc ảnh trên Drive",
       "source": "https://support.google.com/drive/answer/2409045",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/drive/answer/2409045",
+        "scope": "Đối chiếu quản lý phiên bản file tải lên, không phải lịch sử chỉnh sửa Docs/Sheets."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
@@ -9672,7 +9786,10 @@
       "category": "Cơ bản",
       "title": "Kiểm tra quyền link trước khi gửi tài liệu",
       "source": "https://support.google.com/drive/answer/7166529",
-      "sourceReview": null,
+      "sourceReview": {
+        "url": "https://support.google.com/drive/answer/7166529",
+        "scope": "Đối chiếu quyền truy cập và giới hạn chia sẻ."
+      },
       "formulaChecks": [],
       "currentFormula": null,
       "change": null,
