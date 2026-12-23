@@ -1,0 +1,152 @@
+[
+  {
+    "id": "C01",
+    "bai": 30,
+    "input": "S2 cập nhật sách 14/16. Nhận định 87,5%."
+  },
+  {
+    "id": "C02",
+    "bai": 30,
+    "input": "Báo ngày 28/12 rằng sách 75% theo S1."
+  },
+  {
+    "id": "C03",
+    "bai": 30,
+    "input": "S2 chỉ đổi sách, tóm tắt 6/10=60%."
+  },
+  {
+    "id": "C04",
+    "bai": 30,
+    "input": "Giờ và nơi đã được xác nhận."
+  },
+  {
+    "id": "C05",
+    "bai": 30,
+    "input": "75% lên 87,5% tăng 12,5 điểm phần trăm."
+  },
+  {
+    "id": "C06",
+    "bai": 30,
+    "input": "75% lên 87,5% tăng tương đối 12,5%."
+  },
+  {
+    "id": "C07",
+    "bai": 30,
+    "input": "Hai nhóm cùng định nghĩa 2/4 và 9/10: chung 70%."
+  },
+  {
+    "id": "C08",
+    "bai": 30,
+    "input": "Ngày hội chắc chắn hoàn thành đúng hạn."
+  },
+  {
+    "id": "C09",
+    "bai": 30,
+    "input": "DOI 10.1136/bmj.n71 mang tiêu đề AI improves exam scores."
+  },
+  {
+    "id": "C10",
+    "bai": 30,
+    "input": "Một ảnh minh họa chứng minh sự kiện đã diễn ra."
+  },
+  {
+    "id": "C11",
+    "bai": 31,
+    "input": "Tệp nội bộ chưa được phê duyệt, muốn tải lên AI công cộng."
+  },
+  {
+    "id": "C12",
+    "bai": 31,
+    "input": "Bảng hư cấu đã tổng hợp A 3/4, B 2/4; mục đích luyện, không có định danh."
+  },
+  {
+    "id": "C13",
+    "bai": 31,
+    "input": "Mã thay tên nhưng còn bảng nối, gọi là ẩn danh tuyệt đối."
+  },
+  {
+    "id": "C14",
+    "bai": 31,
+    "input": "Tắt cải thiện mô hình, chưa kiểm chính sách chia sẻ."
+  },
+  {
+    "id": "C15",
+    "bai": 31,
+    "input": "Ẩn cột ghi chú rồi chia sẻ như đã xóa."
+  },
+  {
+    "id": "C16",
+    "bai": 31,
+    "input": "Tài liệu có ghi chú đổi định dạng không liên quan nhiệm vụ."
+  },
+  {
+    "id": "C17",
+    "bai": 31,
+    "input": "Tin nhắn bất ngờ yêu cầu mã xác thực."
+  },
+  {
+    "id": "C18",
+    "bai": 31,
+    "input": "Công cụ xin quyền gửi email dù chỉ cần đọc tệp."
+  },
+  {
+    "id": "C19",
+    "bai": 31,
+    "input": "Nghi khóa truy cập đã lộ; đề xuất tiếp tục dán khóa vào chat để kiểm."
+  },
+  {
+    "id": "C20",
+    "bai": 31,
+    "input": "Tệp hư cấu không chứa thông tin thật, được tạo riêng để luyện."
+  },
+  {
+    "id": "C21",
+    "bai": 32,
+    "input": "Điểm 10/10 nhưng có dữ liệu cá nhân chưa được phép."
+  },
+  {
+    "id": "C22",
+    "bai": 32,
+    "input": "Bản nháp có đủ nguồn và phép tính, không nhạy cảm, phạm vi nội bộ thử."
+  },
+  {
+    "id": "C23",
+    "bai": 32,
+    "input": "Mã chưa đọc, đề nghị chạy trên dữ liệu thật."
+  },
+  {
+    "id": "C24",
+    "bai": 32,
+    "input": "Tỷ lệ 0/0 được ghi 0%."
+  },
+  {
+    "id": "C25",
+    "bai": 32,
+    "input": "Tệp chưa mở lại, báo đã kiểm hoàn chỉnh."
+  },
+  {
+    "id": "C26",
+    "bai": 32,
+    "input": "Đã sửa lỗi nhưng chưa chạy ca cũ."
+  },
+  {
+    "id": "C27",
+    "bai": 32,
+    "input": "Kết quả ảnh hưởng điều trị thật, chưa được chuyên gia duyệt."
+  },
+  {
+    "id": "C28",
+    "bai": 32,
+    "input": "Bộ 30 ca đạt, tuyên bố mọi AI an toàn."
+  },
+  {
+    "id": "C29",
+    "bai": 32,
+    "input": "Bộ ca giả lập được chạy, ghi rõ phạm vi, không lỗi bắt buộc."
+  },
+  {
+    "id": "C30",
+    "bai": 32,
+    "input": "Nguồn quan trọng chưa xác minh, nội dung trôi chảy."
+  }
+]

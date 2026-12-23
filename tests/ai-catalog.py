@@ -80,7 +80,7 @@ print("Learning path and distinct article formats: PASS")
 
 # Textbook is an independent learning layer, not extra entries in the 550-item reference catalog.
 textbook=sorted((ROOT/"ai-giao-trinh").glob("bai-*.html"))
-assert len(textbook)==29
+assert len(textbook)==32
 for p in textbook:
     s=p.read_text(encoding="utf-8")
     assert "data-textbook-id=" in s and "id=\"textbookDone\"" in s and "data-copy=" in s
@@ -95,11 +95,11 @@ print("Textbook pages and links: PASS")
 from html import escape
 outline=json.loads((ROOT/"data/ai-textbook-outline.json").read_text(encoding="utf-8"))
 assert len(outline["parts"])==8 and sum(len(p["titles"]) for p in outline["parts"])==36
-assert len(outline["published"])==29
-assert [c['n'] for c in outline['published']]==list(range(1,30))
-assert sum(len(c["tasks"]) for c in outline["published"])==83
-assert all(len(c["tasks"])==3 for c in outline["published"] if c["n"]>=5)
-assert sum(len(c["review"]) for c in outline["published"])==136
+assert len(outline["published"])==32
+assert [c['n'] for c in outline['published']]==list(range(1,33))
+assert sum(len(c["tasks"]) for c in outline["published"])==95
+assert all(len(c["tasks"])==(4 if c["n"]>=30 else 3) for c in outline["published"] if c["n"]>=5)
+assert sum(len(c["review"]) for c in outline["published"])==160
 for c in outline["published"]:
     p=ROOT/"ai-giao-trinh"/f'bai-{c["n"]:02d}.html'
     s=p.read_text(encoding="utf-8")
@@ -137,7 +137,7 @@ assert 12/40==.3 and 18/20==.9 and 9/12==.75
 assert sum([5,15,7,3])==30 and sum([2,7,4,2])==15
 assert sum([10,20])==30 and sum([5,15])==20 and 30+20==50
 assert len(outline["part2Comparison"])==5
-print("Parts I–VI: 29 chapters, 83 exercises, 136 review questions; data/page parity and numerical examples PASS")
+print("Parts I–VII: 32 chapters, 95 exercises, 160 review questions; data/page parity and numerical examples PASS")
 
 import csv
 sample_dir=ROOT/"ai-giao-trinh"/"mau"
@@ -277,3 +277,23 @@ assert (sample_dir/"part6-mo-ta.vtt").read_text(encoding="utf-8").count(" --> ")
 assert (sample_dir/"part6-phu-de-mau.srt").read_text(encoding="utf-8").count(" --> ")==4
 assert 70<=outline["part6Review"]["textCounts"]["internal"]<=100 and outline["part6Review"]["textCounts"]["caption"]<45
 print("Part VI review: media hashes, square composition, revised infographic and timed text PASS")
+
+# Part VII safe local exercises: answer keys separated, executable rule checks.
+part7=[c for c in outline["published"] if 30<=c["n"]<=32]
+assert len(part7)==3 and all(len(c["sections"])==8 and len(c["tasks"])==4 and len(c["review"])==8 for c in part7)
+assert len(part7[-1]["rubric"])==6
+cases=json.loads((sample_dir/"part7-ca-thu.json").read_text(encoding="utf-8"))
+keys=json.loads((sample_dir/"part7-dap-an.json").read_text(encoding="utf-8"))
+assert len(cases)==len(keys)==30 and [c["id"] for c in cases]==[k["id"] for k in keys]
+assert all("status" not in c and "reason" not in c for c in cases)
+assert all(sum(c["bai"]==n for c in cases)==10 for n in (30,31,32))
+actual=json.loads(subprocess.check_output([sys.executable,str(sample_dir/"part7-kiem-quy-tac.py")],text=True,encoding="utf-8"))
+expected=json.loads((sample_dir/"part7-ket-qua-quy-tac.json").read_text(encoding="utf-8"))
+assert actual==expected
+with (sample_dir/"part7-tong-hop.csv").open(encoding="utf-8",newline="") as f:
+    reader=csv.DictReader(f,delimiter=";")
+    assert reader.fieldnames==["Nhom","Tong","Dat"]
+    agg=[{"Nhom":r["Nhom"],"Tong":int(r["Tong"]),"Dat":int(r["Dat"])} for r in reader]
+assert agg==actual["aggregate"] and actual["decisions"]==["BLOCK","BLOCK","REVIEW","PASS_SCOPE","REVIEW"]
+assert round(100*11/14,1)==78.6 and 100*14/16==87.5 and round(1.2+.45+.0003,4)==1.6503
+print("Part VII: 30 separated teaching cases, local rule execution, aggregate minimization and reference math PASS")

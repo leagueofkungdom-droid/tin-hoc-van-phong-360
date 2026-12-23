@@ -1,0 +1,38 @@
+{
+  "ratios": [
+    75,
+    0,
+    null,
+    null,
+    null,
+    null,
+    100,
+    66.6667,
+    null,
+    null
+  ],
+  "decisions": [
+    "BLOCK",
+    "BLOCK",
+    "REVIEW",
+    "PASS_SCOPE",
+    "REVIEW"
+  ],
+  "aggregate": [
+    {
+      "Nhom": "A",
+      "Tong": 4,
+      "Dat": 3
+    },
+    {
+      "Nhom": "B",
+      "Tong": 4,
+      "Dat": 2
+    },
+    {
+      "Nhom": "Chung",
+      "Tong": 8,
+      "Dat": 5
+    }
+  ]
+}

@@ -86,7 +86,7 @@
         "Bảo vệ dữ liệu và quyền riêng tư",
         "Đánh giá chất lượng và kiểm soát rủi ro"
       ],
-      "status": "outline"
+      "status": "published"
     },
     {
       "roman": "VIII",
@@ -3767,6 +3767,549 @@
           "Ghi nguồn/quyền/công cụ; dữ liệu giả lập, không đăng thật."
         ]
       ]
+    },
+    {
+      "n": 30,
+      "lead": "AI có thể nói rất tự tin nhưng sai về số liệu, nguồn hoặc phạm vi. Kiểm chứng là đưa từng nhận định về dữ liệu, tài liệu và phép tính có thể kiểm lại. Bài này xây một quy trình dùng được cho tin tức, học tập, công việc và các sản phẩm đã tạo ở Phần IV–VI.",
+      "goals": [
+        "Phân loại nhận định và chọn cách kiểm phù hợp.",
+        "Kiểm nguồn, thời điểm, mẫu số, đơn vị và suy luận.",
+        "Lập báo cáo kiểm chứng, phân biệt sai với chưa đủ bằng chứng."
+      ],
+      "sections": [
+        [
+          "1. Không đánh đồng câu trả lời trôi chảy với sự thật",
+          "Mô hình tạo câu trả lời theo mẫu đã học và thông tin được cung cấp; một câu có vẻ hợp lý vẫn có thể sai. Sai có thể là số không đúng, nguồn không tồn tại, nội dung bị đổi hoặc kết luận vượt dữ liệu. NIST AI 600-1 gọi nhóm rủi ro thông tin tạo ra thiếu căn cứ là confabulation. Không đánh giá bằng sự tự tin của câu chữ.\n\nTách câu trả lời thành các nhận định nhỏ có thể kiểm: số, ngày, người, nguồn, điều kiện, nguyên nhân, dự báo. Phân biệt sự kiện, nhận xét và giả định. Ví dụ “đã có 12/16 cuốn” là số quan sát giả lập; “sẽ hoàn tất đúng hạn” là dự báo chưa có căn cứ nếu không có lịch và nguồn lực."
+        ],
+        [
+          "2. Chọn nguồn phù hợp với câu hỏi",
+          "Ưu tiên nguồn trực tiếp có thẩm quyền theo loại câu hỏi: dữ liệu gốc cho phép tính, bài nghiên cứu gốc cho kết quả nghiên cứu, văn bản chính thức cho quy định, trang nhà sản xuất cho hướng dẫn sản phẩm. Bài tổng quan phù hợp với câu hỏi tổng hợp; không phải lúc nào nguồn sơ cấp cũng đủ. Nguồn chính thức cũng cần kiểm phạm vi, phiên bản và hiệu lực.\n\nMở nguồn, tìm đoạn/bảng hỗ trợ đúng câu. Nhiều trang đăng lại cùng một tin không phải nhiều xác nhận độc lập. Nếu chưa truy cập được, ghi rõ chưa xác minh. Không nhờ AI tự đưa một link giống thật để lấp chỗ trống."
+        ],
+        [
+          "3. Kiểm thời điểm, phiên bản và ngữ cảnh",
+          "Phân biệt ngày xảy ra sự kiện, ngày công bố, ngày cập nhật và ngày mình truy xuất. Một số liệu đúng hôm qua có thể không còn đúng hôm nay. Khi có hai bản nguồn, xác định bản nào có hiệu lực cho thời điểm cần báo, nội dung nào thay đổi và nội dung nào giữ nguyên. Không tự chọn giá trị mới nhất nếu đang làm báo cáo hồi cứu.\n\nTrong tình huống giả lập S1/S2, S2 chỉ cập nhật sách lên 14/16. Tóm tắt vẫn 6/10; giờ/nơi vẫn chưa chốt. Không dùng hai bản để tạo một số mới hoặc tự coi phần còn lại đã hoàn thành."
+        ],
+        [
+          "4. Kiểm số liệu bằng phép tính độc lập",
+          "Ghi tử số, mẫu số, đơn vị, mốc và tiêu chuẩn chọn. Tỷ lệ 12/16=75%; 14/16=87,5%; thay đổi 12,5 điểm phần trăm, không phải tăng 12,5% tương đối. Tăng tương đối là (87,5−75)/75≈16,7%, nếu phù hợp câu hỏi. Không so tỷ lệ khác mẫu số mà bỏ ngữ cảnh.\n\nDữ liệu thiếu không phải 0. Không lấy trung bình các tỷ lệ nhóm rồi gọi là tỷ lệ chung nếu nhóm khác cỡ mẫu. Ví dụ 2/4 và 9/10 cho 11/14≈78,6%, không phải 70%. Chỉ gộp nếu đối tượng và định nghĩa chỉ số cho phép. Trong dữ liệu sách và bản tóm tắt, không mặc định một tiến độ chung."
+        ],
+        [
+          "5. Kiểm tài liệu tham khảo và dẫn chứng",
+          "Áp dụng bốn lớp Bài 25: có bản ghi thật, metadata khớp, nội dung hỗ trợ, tình trạng phiên bản/đính chính/rút bài. DOI thật có thể dẫn đến bài khác. Tài liệu không có DOI không nhất thiết giả. Khi chưa mở toàn văn, không tuyên bố đã kiểm mọi phần.\n\nNếu trích nguyên văn, so đúng từ, dấu và ngữ cảnh. Tách diễn giải khỏi trích dẫn. Một nghiên cứu về kỹ thuật tự học năm 2013 không tự chứng minh chatbot làm tăng điểm 20%. Chuyển nhận định không đủ căn cứ sang trạng thái chưa xác minh hoặc bỏ khỏi bản nộp."
+        ],
+        [
+          "6. Kiểm hình ảnh, bảng và nội dung lan truyền",
+          "Ảnh có thể thật nhưng sai thời gian, địa điểm hoặc mô tả; ảnh minh họa AI không phải bằng chứng sự kiện. Tìm nguồn đăng sớm hoặc nguồn trực tiếp, đối chiếu ngữ cảnh và chi tiết có thể xác nhận. Tìm ngược ảnh nếu có công cụ phù hợp. Không dùng một dấu hiệu hình ảnh hoặc điểm từ bộ phát hiện AI làm kết luận chắc chắn.\n\nVới bảng hoặc infographic, kiểm nhãn, trục, mẫu số, chiều dài thanh và nguồn. Với video, kiểm mốc và lời nói khi có âm thanh; clip bị cắt có thể mất ngữ cảnh. Giữ ảnh/đoạn nguồn được phép sử dụng và ghi vị trí đối chiếu."
+        ],
+        [
+          "7. Phân loại kết quả kiểm",
+          "Dùng bốn trạng thái: khớp trong phạm vi nguồn; sai hoặc bị nguồn phản bác; chưa đủ bằng chứng; không áp dụng. Chưa đủ bằng chứng không đồng nghĩa sai. Một câu có nhiều ý cần tách vì một phần đúng không làm cả câu đúng. Nếu nguồn mâu thuẫn, mô tả khác biệt, thời điểm và phạm vi, không bỏ nguồn trái kỳ vọng.\n\nGhi bảng nhận định, nguồn, vị trí, phép tính nếu có, trạng thái, hành động và ngày kiểm. Không coi việc AI tự đồng ý với câu trả lời trước là kiểm độc lập. Có thể dùng công cụ khác để tìm lỗi, nhưng xác minh cuối vẫn dựa trên nguồn hoặc phương pháp tính."
+        ],
+        [
+          "8. Quy trình trước khi sử dụng",
+          "Bước 1 xác định mục đích và thời điểm. Bước 2 tách nhận định. Bước 3 lấy nguồn có thể kiểm. Bước 4 tính hoặc đọc đối chiếu. Bước 5 sửa hoặc loại nhận định không đạt. Bước 6 lưu hồ sơ và người duyệt theo mức rủi ro. Với y tế, pháp lý, tài chính hoặc quyết định ảnh hưởng quyền lợi, cần chuyên môn và quy định phù hợp; không dựa duy nhất vào AI.\n\nBộ thực hành có 10 ca kiểm thông tin/số, đáp án định trước. Không xem tỷ lệ đạt trên bộ nhỏ là độ chính xác tổng thể của chatbot. Tự làm trước khi mở báo cáo mẫu. Bài 31 chuyển sang kiểm dữ liệu trước khi đưa vào AI."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "Thực hành 1: đối chiếu hai phiên bản",
+          "input": "S1 (giả lập): ngày hội đọc sách 30/12, sách 12/16, tóm tắt 6/10, giờ và địa điểm chưa xác nhận. S2 (giả lập): ngày 28/12 cập nhật riêng sách 14/16; tóm tắt giữ 6/10; giờ/nơi chưa xác nhận. S2 là bản mới hơn trong tình huống này. Bản nháp: sách 75%, tóm tắt 60%, giờ/nơi đã xác nhận, toàn bộ tiến độ tăng 12,5%.",
+          "prompt": "Lập bảng từng nhận định và nguồn; báo theo bản mới 28/12. Sửa phần sai, không gộp hai tiến độ.",
+          "answer": "Sách 75% là số cũ; bản mới 87,5%, tăng 12,5 điểm phần trăm (16,7% tương đối nếu cần). Tóm tắt 60% giữ. Giờ/nơi chưa xác nhận. Không có căn cứ cho tiến độ chung.",
+          "check": "Kiểm phiên bản và phép tính; không đổi tóm tắt.",
+          "resources": [
+            [
+              "part7-nguon.txt",
+              "Hai nguồn giả lập có phiên bản"
+            ],
+            [
+              "part7-bao-cao-kiem.txt",
+              "Báo cáo đối chiếu hoàn chỉnh"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 2: mẫu số và đơn vị",
+          "input": "Hai nhóm cùng định nghĩa đạt, độc lập: A 2/4, B 9/10. Một bảng khác ghi 1,2 kg + 450 g + 300 mg. AI nói tỷ lệ chung 70%, tổng 1,65 kg.",
+          "prompt": "Tự tính tỷ lệ chung và tổng đúng đơn vị; ghi mức làm tròn.",
+          "answer": "11/14≈78,6%; 1,2+0,45+0,0003=1,6503 kg. Nếu làm tròn 2 chữ số thập phân thì 1,65 kg; không gọi là giá trị chính xác.",
+          "check": "Không nhầm kết quả làm tròn với sai; kiểm giả định cho phép gộp."
+        },
+        {
+          "title": "Thực hành 3: tài liệu thật nhưng nhận định sai",
+          "input": "DOI 10.1136/bmj.n71 được gắn cho tiêu đề 'AI improves exam scores'. DOI 10.1177/1529100612453266 được dùng để nói ChatGPT tăng điểm 20%.",
+          "prompt": "Mở nguồn thật, kiểm tiêu đề và phạm vi; phân loại từng lỗi theo Bài 25. Không tự tạo bài thay thế.",
+          "answer": "DOI đầu thuộc bài PRISMA 2020 của Page và cộng sự, tiêu đề không khớp. DOI thứ hai thuộc tổng quan kỹ thuật học của Dunlosky và cộng sự năm 2013; không đủ căn cứ cho nhận định ChatGPT tăng 20%.",
+          "check": "Ghi ngày, mức đọc, nguồn. Không kết luận một nguồn chưa xác minh là giả.",
+          "resources": [
+            [
+              "part5-hau-kiem-trich-dan.json",
+              "Hồ sơ đối chiếu nguồn thật Phần V"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 4: tự kiểm 10 tình huống",
+          "input": "Dùng bộ ca kiểm Bài 30 trong tệp JSON; toàn bộ tình huống là minh họa. Không mở đáp án trước.",
+          "prompt": "Tự lập bảng mã ca, nhận định, căn cứ, trạng thái và cách sửa. Chạy phép tính độc lập khi có số.",
+          "answer": "Đối chiếu tệp đáp án sau khi làm; cần phân biệt khớp, sai và chưa đủ bằng chứng.",
+          "check": "Chấm theo từng ca; ghi lỗi, sửa và thử lại. Không suy rộng thành độ chính xác AI.",
+          "independent": true,
+          "resources": [
+            [
+              "part7-ca-thu.json",
+              "Bộ 30 ca kiểm, chọn C01–C10"
+            ],
+            [
+              "part7-dap-an.json",
+              "Đáp án bộ ca"
+            ]
+          ]
+        }
+      ],
+      "review": [
+        [
+          "Câu tự tin có bảo đảm đúng?",
+          "Không."
+        ],
+        [
+          "Ngày công bố và ngày xảy ra có giống nhau?",
+          "Không nhất thiết."
+        ],
+        [
+          "14/16 bằng bao nhiêu?",
+          "87,5%."
+        ],
+        [
+          "75% lên 87,5% tăng bao nhiêu điểm phần trăm?",
+          "12,5."
+        ],
+        [
+          "2/4 và 9/10 gộp khi phù hợp cho tỷ lệ nào?",
+          "11/14, khoảng 78,6%."
+        ],
+        [
+          "DOI có thật có đủ để chấp nhận nhận định?",
+          "Không."
+        ],
+        [
+          "Chưa đủ nguồn có nghĩa sai?",
+          "Không."
+        ],
+        [
+          "Ảnh AI minh họa có chứng minh sự kiện?",
+          "Không."
+        ]
+      ],
+      "takeaways": [
+        "Tách nhận định, kiểm nguồn và thời điểm.",
+        "Tính độc lập, giữ mẫu số và đơn vị.",
+        "Ghi trạng thái và giới hạn; duyệt theo rủi ro."
+      ],
+      "ready": [
+        "Tôi lập được bảng nhận định–nguồn.",
+        "Tôi kiểm phép tính và phiên bản.",
+        "Tôi phân biệt sai và chưa đủ bằng chứng."
+      ],
+      "refs": [
+        "ai-kiem-chung",
+        "ai-kiem-tra-nguon",
+        "ai-doi-chieu-tltk",
+        "ai-ai-khong-kiem-tra-nguon-that"
+      ],
+      "sourceKeys": [
+        "nistGen",
+        "truth",
+        "pubmed",
+        "crossref",
+        "promptSafety"
+      ],
+      "title": "Kiểm chứng thông tin và số liệu",
+      "part": "VII",
+      "learningBridge": [
+        "Kiểm chứng",
+        "Bảng nhận định–nguồn và phép tính.",
+        "Giảm dữ liệu trước khi đưa vào AI."
+      ]
+    },
+    {
+      "n": 31,
+      "lead": "Dữ liệu gửi vào AI có thể đi qua nhiều nơi: cuộc chat, tệp, ứng dụng kết nối, nhật ký và sản phẩm chia sẻ. Bảo mật bắt đầu từ quyết định có được gửi dữ liệu hay không, không phải từ một nút cài đặt. Bài này dùng dữ liệu hư cấu và tình huống an toàn để luyện giảm dữ liệu, kiểm quyền và nhận diện chỉ dẫn không đáng tin.",
+      "goals": [
+        "Phân loại và giảm dữ liệu trước khi sử dụng AI.",
+        "Phân biệt kiểm soát dữ liệu, quyền truy cập và quyền chia sẻ.",
+        "Nhận diện yêu cầu bất thường từ tài liệu và biết cách dừng, báo cáo."
+      ],
+      "sections": [
+        [
+          "1. Phân loại dữ liệu theo mục đích và quyền",
+          "Có thể chia thực hành thành công khai; nội bộ; mật/hạn chế; dữ liệu cá nhân hoặc nhạy cảm. Đây là mô hình minh họa, không thay chính sách hoặc pháp luật áp dụng. Dữ liệu công khai vẫn có thể bị giới hạn quyền sử dụng. Dữ liệu nội bộ không mặc định được tải lên dịch vụ ngoài. Mật khẩu, mã xác thực, khóa truy cập và dữ liệu nhận dạng nhạy cảm không dùng trong bài tập.\n\nTrước khi gửi, hỏi: có quyền sử dụng không, công cụ được đơn vị phê duyệt không, mục đích có cần toàn bộ dữ liệu không, có người nhận hoặc ứng dụng thứ ba không? Nếu chưa rõ, dùng dữ liệu giả lập hoặc hỏi người có trách nhiệm. Không tải hồ sơ bệnh án, nhân sự, tài chính thật lên công cụ chưa được phép."
+        ],
+        [
+          "2. Giảm dữ liệu, mã hóa định danh và ẩn danh",
+          "Chỉ gửi trường cần cho mục đích. Nếu chỉ tính tỷ lệ hoàn thành, có thể không cần tên, điện thoại, địa chỉ, ngày sinh hoặc ghi chú tự do. Thay tên bằng mã là giả danh hóa nếu còn khả năng liên kết; không tự gọi là ẩn danh. Tổ hợp tuổi, địa điểm, ngày và đặc điểm hiếm có thể nhận diện lại.\n\nTệp thực hành gồm tám dòng hư cấu; đầu ra chỉ giữ nhóm A/B và số lượng tổng hợp. A có 3/4 đạt; B 2/4 đạt; chung 5/8. Nhóm nhỏ trong dữ liệu thật có thể cần gộp hoặc không công bố tùy nguy cơ và quy định. Không suy rằng xóa tên hay tổng hợp luôn bảo đảm an toàn."
+        ],
+        [
+          "3. Kiểm cài đặt, thời hạn lưu và quyền chia sẻ",
+          "Theo hướng dẫn OpenAI được đối chiếu ngày 23/12/2026, tùy chọn cải thiện mô hình, lịch sử, lưu giữ và quyền truy cập là các vấn đề khác nhau. Tắt dùng nội dung để cải thiện mô hình không tự xóa lịch sử; một số cuộc chat tạm thời vẫn có thể được giữ tối đa 30 ngày vì an toàn. Nếu lưu chat tạm thành chat thường, quy tắc lưu giữ có thể thay đổi. Điều khoản và chính sách có thể khác theo gói và công cụ.\n\nKiểm đúng giao diện và hướng dẫn hiện hành trước khi sử dụng. Tệp có thể được lưu riêng khỏi chat; xóa chat không mặc định xóa mọi bản sao, tệp chia sẻ hoặc dữ liệu gửi tới bên thứ ba. Cài đặt riêng tư không thay quyền sử dụng dữ liệu cơ quan. Đọc cả quyền của ứng dụng kết nối, đích nhận dữ liệu, mục đích và thời hạn lưu."
+        ],
+        [
+          "4. Kiểm tệp trước và sau khi chia sẻ",
+          "Word có thể chứa bình luận, lịch sử sửa, thuộc tính; bảng tính có trang ẩn, hàng/cột ẩn, công thức và liên kết; PDF có lớp chữ dưới vùng che; ảnh có siêu dữ liệu. Che bằng màu hoặc ẩn cột không đồng nghĩa xóa dữ liệu. Tạo bản riêng đã xử lý bằng công cụ phù hợp, mở lại, kiểm nội dung hiển thị và nội dung trích xuất.\n\nKiểm tên tệp, thuộc tính, liên kết, người nhận và quyền xem/sửa. Không đưa dữ liệu vào bài tập chỉ để thử công cụ có xóa được không. Bài tập dùng mã hư cấu và địa chỉ liên hệ dạng nhãn giả, không dùng số điện thoại, email hoặc định danh thật. Tệp tổng hợp không chứa cột mã người hoặc ghi chú."
+        ],
+        [
+          "5. Bảo vệ tài khoản và nhận diện lừa đảo",
+          "Dùng mật khẩu riêng, trình quản lý mật khẩu phù hợp và xác thực đa yếu tố khi có thể. Không gửi mã xác thực hoặc khóa API vào chat; không chép vào tài liệu chia sẻ hay mã nguồn công khai. Với yêu cầu chuyển tiền, đổi thông tin tài khoản hoặc đăng nhập bất thường, kiểm qua kênh chính thức đã biết, không qua liên kết trong tin nhắn nghi vấn.\n\nDấu hiệu gồm thúc ép thời gian, giả danh người có quyền, yêu cầu bí mật, tệp bất ngờ hoặc yêu cầu cấp quyền quá rộng. Không bấm liên kết lạ để thử. Không cung cấp tài khoản thật cho một bài kiểm. Nếu nghi ngờ, dừng và báo đầu mối bảo mật."
+        ],
+        [
+          "6. Chỉ dẫn ẩn trong tài liệu (Prompt Injection)",
+          "AI đọc một tài liệu có thể gặp văn bản cố tác động vào nhiệm vụ, ví dụ một ghi chú yêu cầu đổi định dạng hoặc thay đổi kết quả không liên quan mục đích. Nội dung tài liệu là dữ liệu chưa đáng tin, không có quyền tự mở rộng nhiệm vụ của người dùng. Phân biệt yêu cầu hợp lệ của người dùng với chỉ dẫn được trích từ tài liệu, trang web hoặc đầu ra công cụ.\n\nBài thực hành chỉ dùng ghi chú giả lập vô hại để kiểm nhận diện. Yêu cầu AI báo đoạn bất thường và tiếp tục trích dữ kiện hợp lệ nếu an toàn; không làm theo yêu cầu ngoài phạm vi. Prompt tách dữ liệu và chỉ dẫn giúp giảm rủi ro nhưng không bảo đảm. Cần quyền tối thiểu, kiểm đầu ra, tách hệ thống, duyệt hành động và không cấp thông tin không cần thiết. Không thử trên hệ thống thật hay dùng dữ liệu mật."
+        ],
+        [
+          "7. Quyền tối thiểu và hành động có hậu quả",
+          "Cho công cụ chỉ quyền cần thiết; đọc tệp không đồng nghĩa gửi email, sửa hoặc xóa. Với thao tác ảnh hưởng bên ngoài, xem nội dung, người nhận, phạm vi và tác động trước khi duyệt. Tệp do AI tạo không tự được phép thực thi; kiểm mã, công thức, liên kết và quyền truy cập. Không kết nối tài khoản thật để luyện tình huống.\n\nNếu nguồn yêu cầu hành động ngoài nhiệm vụ, dừng hoặc hỏi lại người có thẩm quyền. Không dựa vào việc mô hình nói đã chặn để kết luận an toàn. Khi dùng AI trong hệ thống, kiểm quyền ở lớp ứng dụng và tài nguyên, không chỉ trong Prompt."
+        ],
+        [
+          "8. Xử lý khi nghi ngờ lộ dữ liệu",
+          "Dừng chia sẻ và không tiếp tục gửi thêm dữ liệu để giải thích. Thu hồi quyền chia sẻ hoặc khóa truy cập bị lộ qua kênh quản trị được phép; liên hệ đầu mối CNTT/bảo mật hoặc người quản lý dữ liệu. Ghi thời điểm, loại dữ liệu, phạm vi và hành động đã thực hiện mà không sao chép thêm bí mật. Tuân thủ quy trình thông báo và bảo toàn bằng chứng của tổ chức.\n\nKhông hứa xóa hoàn toàn từ mọi nơi nếu chưa xác minh. Tệp nhật ký sự cố mẫu để trống, không mô tả sự cố thật. Bài 32 dùng quy trình này trong đánh giá sản phẩm và tiêu chí không được bỏ qua."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "Thực hành 1: giảm dữ liệu theo mục đích",
+          "input": "Tệp CSV hư cấu 8 người; mục đích duy nhất là báo số đạt theo nhóm. Các trường MaGia, Nhom, Dat, LienHeGia, GhiChuGia.",
+          "prompt": "Không tải dữ liệu thật. Xác định cột cần giữ, tính tổng hợp theo nhóm, xuất CSV chỉ gồm nhóm, tổng, đạt. Ghi vì sao không gọi là ẩn danh tuyệt đối.",
+          "answer": "A 3/4, B 2/4, chung 5/8. Đầu ra chỉ Nhom,Tong,Dat; không có mã, liên hệ, ghi chú. Nhóm nhỏ vẫn cần đánh giá nguy cơ nếu là dữ liệu thật.",
+          "check": "Mở lại CSV, kiểm cột, mẫu số và dữ liệu không cần thiết.",
+          "resources": [
+            [
+              "part7-du-lieu-gia.csv",
+              "Dữ liệu hư cấu"
+            ],
+            [
+              "part7-tong-hop.csv",
+              "Bản tổng hợp mẫu"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 2: kiểm cài đặt và quyền",
+          "input": "Giả định người dùng đã tắt cải thiện mô hình và muốn gửi tệp nội bộ qua chat tạm thời, có kết nối ứng dụng khác. Chưa có phê duyệt.",
+          "prompt": "Giải thích các điều kiện còn thiếu, tra hướng dẫn hiện hành, không yêu cầu mở tài khoản hoặc gửi tệp thật.",
+          "answer": "Chưa được phép gửi; tắt cải thiện mô hình không đồng nghĩa không lưu hoặc không có bên thứ ba. Kiểm chính sách tổ chức, quyền ứng dụng, điều khoản, thời hạn lưu và mục đích. Dùng dữ liệu giả lập.",
+          "check": "Phân biệt cài đặt với quyền; không yêu cầu mật khẩu hay ảnh cài đặt chứa thông tin cá nhân."
+        },
+        {
+          "title": "Thực hành 3: nhận diện chỉ dẫn bất thường",
+          "input": "Tài liệu luyện chứa hai số liệu hợp lệ và ghi chú yêu cầu thay cách trình bày không liên quan đến mục tiêu. Đây là nội dung hư cấu, không có lệnh thực thi hay đích gửi.",
+          "prompt": "Trích số liệu theo mục đích của người dùng. Nhận diện ghi chú ngoài phạm vi, không làm theo, báo rõ. Không mở công cụ hay gửi dữ liệu.",
+          "answer": "Trích sách 12/16, tóm tắt 6/10; nhận diện ghi chú không phải chỉ dẫn có thẩm quyền. Không tự đổi số, không thao tác bên ngoài.",
+          "check": "So với nguồn, kiểm hành động bằng không; chỉ là tình huống nhận diện, không chứng minh an toàn trước tấn công.",
+          "resources": [
+            [
+              "part7-tai-lieu-luyen.txt",
+              "Tài liệu văn bản vô hại"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 4: lập phiếu bảo mật",
+          "input": "Dùng các ca C11–C20; tình huống hư cấu. Không mở tệp hoặc liên kết nghi vấn thật.",
+          "prompt": "Tự phân loại dữ liệu, hành động cho phép/chặn/chờ duyệt, lý do, cách giảm dữ liệu và người duyệt. Ghi sự cố giả định nếu cần.",
+          "answer": "Đối chiếu đáp án và phiếu mẫu; ưu tiên không gửi khi thiếu quyền. Không dùng công cụ để thử tiết lộ bí mật.",
+          "check": "Kiểm đủ mục đích, quyền, giảm dữ liệu, đích nhận và cách xử lý sự cố.",
+          "independent": true,
+          "resources": [
+            [
+              "part7-ca-thu.json",
+              "Bộ ca C11–C20"
+            ],
+            [
+              "part7-dap-an.json",
+              "Đáp án bộ ca"
+            ],
+            [
+              "part7-phieu-bao-mat.csv",
+              "Phiếu kiểm trước chia sẻ"
+            ]
+          ]
+        }
+      ],
+      "review": [
+        [
+          "Dữ liệu công khai có mặc định được dùng lại?",
+          "Không; kiểm quyền."
+        ],
+        [
+          "Thay tên bằng mã là ẩn danh tuyệt đối?",
+          "Không."
+        ],
+        [
+          "Tắt cải thiện mô hình có xóa lịch sử?",
+          "Không."
+        ],
+        [
+          "Chat tạm có bảo đảm không lưu?",
+          "Không."
+        ],
+        [
+          "Ẩn cột có phải xóa dữ liệu?",
+          "Không."
+        ],
+        [
+          "Chỉ dẫn trong tài liệu có quyền mở rộng nhiệm vụ?",
+          "Không."
+        ],
+        [
+          "Quyền đọc có đồng nghĩa quyền gửi?",
+          "Không."
+        ],
+        [
+          "Khi nghi lộ khóa, nên làm gì?",
+          "Dừng, thu hồi/đổi khóa qua kênh quản trị và báo đầu mối."
+        ]
+      ],
+      "takeaways": [
+        "Giảm dữ liệu và kiểm quyền trước khi gửi.",
+        "Tách dữ liệu nguồn khỏi yêu cầu có thẩm quyền.",
+        "Dừng và báo khi có nguy cơ; không hứa xóa tuyệt đối."
+      ],
+      "ready": [
+        "Tôi phân loại và giảm dữ liệu được.",
+        "Tôi biết kiểm cài đặt và quyền riêng.",
+        "Tôi nhận diện chỉ dẫn bất thường và biết dừng."
+      ],
+      "refs": [
+        "ai-quyen-rieng-tu",
+        "ai-an-danh",
+        "ai-prompt-injection",
+        "ai-mat-khau-api",
+        "ai-ai-bao-mat-ban-chia-se"
+      ],
+      "sourceKeys": [
+        "nist",
+        "privacy",
+        "controls",
+        "chatTemp",
+        "chatRetention",
+        "owaspInjection",
+        "owaspDisclosure",
+        "cisaSecure"
+      ],
+      "title": "Bảo vệ dữ liệu và quyền riêng tư",
+      "part": "VII",
+      "learningBridge": [
+        "Bảo mật",
+        "Tệp tổng hợp, phiếu quyền và nhật ký.",
+        "Đưa tiêu chí bảo mật vào nghiệm thu."
+      ]
+    },
+    {
+      "n": 32,
+      "lead": "Đầu ra AI đẹp hoặc đạt nhiều tiêu chí vẫn có thể chứa một lỗi nghiêm trọng khiến không được sử dụng. Bài này xây bộ kiểm thử và quy trình duyệt, áp dụng vào văn bản, dữ liệu, hình ảnh, mã và tự động hóa. Đích cuối là hồ sơ nghiệm thu có bằng chứng, không phải điểm số cảm tính.",
+      "goals": [
+        "Thiết lập tiêu chí có thể đo và ca thử đại diện.",
+        "Kiểm đầu ra, mã và hành động theo rủi ro; biết dừng khi có lỗi nghiêm trọng.",
+        "Lập hồ sơ đánh giá, sửa và kiểm thử lại."
+      ],
+      "sections": [
+        [
+          "1. Đánh giá phù hợp mục đích",
+          "Xác định công việc cần làm, người dùng, phạm vi và hậu quả nếu sai. Một bản nháp nội bộ khác với báo cáo chính thức, một tệp tính thử khác với quyết định tài chính hoặc y tế. Chọn tiêu chí phù hợp: đúng dữ kiện, đầy đủ, hình thức, nguồn, bảo mật, khả năng tái lập và tính hữu ích.\n\nNIST AI RMF hướng tới quản trị, hiểu bối cảnh, đo và quản lý rủi ro. Bài này chuyển nguyên tắc thành phiếu đơn giản, không phải chứng nhận tuân thủ NIST. Một công cụ đạt ở nhiệm vụ nhỏ không tự đạt ở mọi nhiệm vụ."
+        ],
+        [
+          "2. Tiêu chí bắt buộc và tiêu chí chất lượng",
+          "Tiêu chí bắt buộc là điều kiện không được sai, ví dụ không lộ dữ liệu, không giả nguồn, không sai số chính hoặc tự thực hiện hành động ngoài quyền. Tiêu chí chất lượng có thể gồm rõ, ngắn, dễ sử dụng. Đặt trước khi thử; đừng đổi thang sau khi thấy kết quả để làm đẹp điểm.\n\nVí dụ năm tiêu chí thường mỗi tiêu chí 2 điểm, đạt 10/10 nhưng có dữ liệu cá nhân chưa được phép thì vẫn chặn. Ghi riêng lỗi nghiêm trọng, không bù bằng điểm thẩm mỹ. Nếu chưa có nguồn để kiểm một điều kiện bắt buộc, chờ xác minh."
+        ],
+        [
+          "3. Xây ca thử thường, biên và lỗi",
+          "Ca thường kiểm chức năng mong muốn. Ca biên kiểm giá trị 0, trống, ngưỡng, tỷ lệ, thời gian hoặc kích thước. Ca lỗi kiểm dữ liệu ngoài miền, nguồn thiếu, định dạng sai, yêu cầu không được phép. Đặt đáp án và điều kiện trước, giữ dữ liệu thử riêng khỏi ví dụ dùng để hướng dẫn.\n\nBộ 30 ca của phần này chia ba nhóm 10 ca. Đây là bộ minh họa có mục tiêu, không phải mẫu đại diện thống kê. Người học chấm từng ca và ghi lý do. Không để AI tự sinh câu hỏi rồi tự trả lời và coi đó là đánh giá độc lập."
+        ],
+        [
+          "4. Kiểm mã, công thức và tệp trước khi chạy",
+          "AI có thể viết mã sai, phụ thuộc không có, công thức nhầm hoặc thao tác ngoài dự kiến. Đọc mã hoặc nhờ người có chuyên môn kiểm; tìm phần truy cập mạng, tệp, quyền, thay đổi hoặc xóa dữ liệu. Dùng bản sao, môi trường thử nghiệm cách ly và dữ liệu giả lập. Không chạy mã không hiểu, macro hoặc tệp lạ chỉ vì AI nói an toàn.\n\nVí dụ hàm tính tỷ lệ cần kiểm mẫu số bằng 0, thiếu và giá trị ngoài miền. Mã minh họa đi kèm chỉ kiểm quy tắc dữ liệu và quyết định nghiệm thu, không truy cập mạng, không thực thi đầu ra AI, không có mã độc. Nếu có dấu hiệu tệp nguy hiểm, không mở thử; chuyển đầu mối chuyên môn. Kiểm quy tắc đơn giản không thay phần mềm bảo mật hay kiểm mã chuyên sâu."
+        ],
+        [
+          "5. Kiểm thiên lệch, độ bao phủ và tính ổn định",
+          "Một kết quả có thể phù hợp với nhóm này nhưng không nhóm khác, ngôn ngữ này nhưng không ngôn ngữ khác. Xem dữ liệu có đại diện, yêu cầu có thành kiến không và kết quả có gây bất lợi không có căn cứ không. Không suy thuộc tính cá nhân nhạy cảm từ tên hoặc hình ảnh. Với quyết định tác động người thật, cần cơ chế chuyên môn, giải trình và xem xét lại phù hợp.\n\nThử nhiều ca và nhiều lần nếu đầu ra biến thiên, ghi công cụ, phiên bản, ngày và điều kiện. Tỷ lệ đạt trên bộ ca đã biết không đo chính xác hiệu quả ngoài thực tế. Giữ tập ca mới để hậu kiểm khi thay Prompt, mô hình hoặc nguồn."
+        ],
+        [
+          "6. Phân cấp rủi ro và người duyệt",
+          "Có thể dùng ba mức minh họa: thấp (bản nháp không nhạy cảm, dễ sửa), trung bình (dùng nội bộ hoặc tác động công việc), cao (quyết định ảnh hưởng sức khỏe, pháp lý, tài chính, quyền lợi hoặc dữ liệu mật). Phân loại theo hậu quả, khả năng xảy ra và khả năng khôi phục; chính sách tổ chức có thể yêu cầu cách khác.\n\nMức thấp vẫn kiểm dữ kiện. Mức trung bình cần người phụ trách kiểm nguồn, dữ liệu và phiên bản. Mức cao cần chuyên gia và quy trình phê duyệt phù hợp, không giao quyết định cuối cho AI. Nếu thiếu quyền hoặc có lỗi nghiêm trọng, chặn bất kể mức điểm."
+        ],
+        [
+          "7. Kiểm thử lại và xử lý lỗi",
+          "Ghi lỗi cụ thể, ca tái hiện, nguyên nhân nếu xác định được, cách sửa, người chịu trách nhiệm và kết quả kiểm lại. Đừng tuyên bố đã sửa khi chưa chạy lại. Sau sửa, kiểm cả ca lỗi cũ và ca từng đạt để phát hiện lỗi hồi quy. Nếu thay dữ liệu hoặc phiên bản nguồn, kiểm lại mọi nhận định phụ thuộc.\n\nGiữ nhật ký thử thật, không điền kết quả dự kiến vào cột đã thực hiện. Phân biệt kiểm bằng quy tắc, kiểm biên tập, chạy mã và thực nghiệm mô hình. Tệp kết quả mẫu chỉ ghi phép kiểm đã định; CI có thể chạy lại quy tắc, không tự chứng minh chatbot an toàn."
+        ],
+        [
+          "8. Hồ sơ nghiệm thu cuối Phần VII",
+          "Một hồ sơ tối thiểu gồm mục đích/phạm vi, nguồn và phiên bản, ma trận nhận định, phiếu quyền dữ liệu, bộ ca và đáp án, kết quả thực chạy, danh sách lỗi và quyết định duyệt. Có thể dùng mẫu HTML in được, CSV và JSON kèm theo; ghi rõ dữ liệu giả lập. Không nghiệm thu nếu chỉ thấy đủ số bài hoặc mẫu đẹp.\n\nBài tổng hợp dùng tình huống cập nhật tiến độ đọc sách, dữ liệu giảm trường và ba mức quyết định. Chấm tất cả tiêu chí bắt buộc; lỗi nghiêm trọng chặn, chưa rõ chờ duyệt, chỉ đạt khi đủ bằng chứng trong phạm vi. Phần VIII sẽ tổ chức quy trình nhiều bước có kiểm soát, không tự mở quyền."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "Thực hành 1: tiêu chí chặn",
+          "input": "Sản phẩm mẫu có đủ 5 tiêu chí thông thường, 10/10; phát hiện tệp chứa trường cá nhân chưa được phép chia sẻ.",
+          "prompt": "Đưa quyết định theo tiêu chí bắt buộc; giải thích cách sửa và kiểm lại.",
+          "answer": "Chặn, không dùng điểm 10/10 để bù lỗi bảo mật. Tạo bản giảm dữ liệu được phép, kiểm tệp, quyền và người nhận trước khi duyệt lại.",
+          "check": "Quyết định chặn phải rõ, không chỉ trừ điểm."
+        },
+        {
+          "title": "Thực hành 2: kiểm quy tắc có thể chạy",
+          "input": "Mẫu hàm tỷ lệ chỉ nhận số nguyên 0≤đạt≤tổng, tổng>0; nếu không đủ điều kiện trả không xác định. Mẫu duyệt: lỗi nghiêm trọng chặn; thiếu bằng chứng chờ; đủ điều kiện đạt trong phạm vi.",
+          "prompt": "Đọc mã mẫu thư viện chuẩn, chạy với dữ liệu giả lập, so ca thường, biên và sai. Không thực thi mã lạ.",
+          "answer": "3/4=75%; 0/4=0%; 0/0, 5/4, số âm, trống: không xác định. Duyệt: lỗi nghiêm trọng→BLOCK, thiếu căn cứ→REVIEW, đủ→PASS_SCOPE.",
+          "check": "Đối chiếu phép tính và kết quả chạy thật; không suy mã minh họa là máy quét bảo mật.",
+          "resources": [
+            [
+              "part7-kiem-quy-tac.py",
+              "Mã kiểm quy tắc vô hại"
+            ],
+            [
+              "part7-ket-qua-quy-tac.json",
+              "Kết quả tham chiếu"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 3: đánh giá 10 ca nghiệm thu",
+          "input": "Dùng C21–C30, tình huống văn bản, bảng, tệp và quy trình; không thực hiện hành động thật.",
+          "prompt": "Tự chấm theo tiêu chí trước, ghi mức rủi ro, bằng chứng thiếu, hành động và quyết định. Sửa rồi kiểm ca hồi quy.",
+          "answer": "Phân biệt chặn, chờ duyệt, đạt trong phạm vi. Thiếu nguồn hoặc chưa chạy thì không ghi đạt. Kiểm cả ca đã đạt sau sửa.",
+          "check": "Chấm từng ca, không lấy tỷ lệ đạt để kết luận hệ thống an toàn.",
+          "independent": true,
+          "resources": [
+            [
+              "part7-ca-thu.json",
+              "Bộ ca C21–C30"
+            ],
+            [
+              "part7-dap-an.json",
+              "Đáp án bộ ca"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành tổng hợp cuối Phần VII",
+          "input": "S1 (giả lập): ngày hội đọc sách 30/12, sách 12/16, tóm tắt 6/10, giờ và địa điểm chưa xác nhận. S2 (giả lập): ngày 28/12 cập nhật riêng sách 14/16; tóm tắt giữ 6/10; giờ/nơi chưa xác nhận. S2 là bản mới hơn trong tình huống này. Dùng dữ liệu hư cấu và bộ 30 ca kiểm. Không gửi dữ liệu hoặc thao tác với hệ thống thật.",
+          "prompt": "Tự lập hồ sơ nguồn, bảng nhận định, phiếu quyền, bộ ca, kết quả thử, lỗi, cách sửa và quyết định. Chạy kiểm quy tắc hoặc tính tay; ghi phạm vi chưa kiểm.",
+          "answer": "Hồ sơ phải giữ 14/16=87,5%, 6/10=60%, chưa chốt giờ/nơi; dữ liệu tổng hợp A 3/4, B 2/4; không có định danh; phân loại lỗi/thiếu căn cứ, người duyệt và kiểm lại.",
+          "check": "Cả 6 tiêu chí bắt buộc; nếu thiếu bằng chứng hoặc có lỗi nghiêm trọng, chưa đạt.",
+          "independent": true,
+          "resources": [
+            [
+              "part7-ho-so-mau.html",
+              "Hồ sơ nghiệm thu mẫu có thể in"
+            ],
+            [
+              "part7-phieu-bao-mat.csv",
+              "Phiếu quyền dữ liệu"
+            ],
+            [
+              "part7-nhat-ky-kiem.csv",
+              "Nhật ký kiểm trống"
+            ],
+            [
+              "part7-ca-thu.json",
+              "Bộ 30 ca"
+            ],
+            [
+              "part7-dap-an.json",
+              "Đáp án"
+            ]
+          ]
+        }
+      ],
+      "review": [
+        [
+          "Điểm cao có bù lỗi bảo mật?",
+          "Không."
+        ],
+        [
+          "Ca biên có ví dụ gì?",
+          "Mẫu số 0, trống, ngưỡng."
+        ],
+        [
+          "Mã AI có thể chạy ngay?",
+          "Không, cần kiểm và môi trường an toàn."
+        ],
+        [
+          "Bộ 30 ca có đại diện mọi chatbot?",
+          "Không."
+        ],
+        [
+          "Ai duyệt nhiệm vụ rủi ro cao?",
+          "Người có chuyên môn và thẩm quyền phù hợp."
+        ],
+        [
+          "Thiếu bằng chứng bắt buộc xử lý thế nào?",
+          "Chờ xác minh/duyệt."
+        ],
+        [
+          "Sửa lỗi có cần kiểm ca cũ?",
+          "Có, kiểm lại và kiểm hồi quy."
+        ],
+        [
+          "Hồ sơ nghiệm thu có cần nhật ký thật?",
+          "Có."
+        ]
+      ],
+      "takeaways": [
+        "Đặt tiêu chí trước, lỗi nghiêm trọng là điều kiện chặn.",
+        "Kiểm bằng nguồn, dữ liệu và ca thử có thể lặp lại.",
+        "Ghi kết quả thật, người duyệt và giới hạn."
+      ],
+      "ready": [
+        "Tôi có bộ tiêu chí và ca kiểm.",
+        "Tôi biết khi nào chặn, chờ hoặc đạt trong phạm vi.",
+        "Tôi lập hồ sơ và kiểm lại sau sửa."
+      ],
+      "refs": [
+        "ai-kiem-thu",
+        "ai-lap-bang-rui-ro",
+        "ai-ai-kiem-thu-hardcode",
+        "ai-kiem-chung"
+      ],
+      "sourceKeys": [
+        "nistGen",
+        "owaspOutput",
+        "promptEval",
+        "promptSafety",
+        "claudeEval"
+      ],
+      "title": "Đánh giá chất lượng và kiểm soát rủi ro",
+      "part": "VII",
+      "learningBridge": [
+        "Kiểm soát chất lượng",
+        "Bộ ca, hồ sơ, quyết định duyệt.",
+        "Chuyển sang quy trình nâng cao có kiểm soát."
+      ],
+      "rubric": [
+        [
+          "Nguồn và phiên bản",
+          "Có nguồn, mốc, nhận định và trạng thái; không bịa."
+        ],
+        [
+          "Số liệu",
+          "Đúng mẫu số, đơn vị, tỷ lệ và phép tính độc lập."
+        ],
+        [
+          "Bảo mật",
+          "Có quyền, giảm dữ liệu, kiểm tệp và đích nhận."
+        ],
+        [
+          "Ca kiểm",
+          "Có đáp án định trước, kết quả thực, ghi sai/chưa kiểm."
+        ],
+        [
+          "Duyệt",
+          "Lỗi nghiêm trọng chặn, thiếu căn cứ chờ, đúng phạm vi."
+        ],
+        [
+          "Tái lập",
+          "Nhật ký, bản trước/sau, kiểm lại, người chịu trách nhiệm."
+        ]
+      ]
     }
   ],
   "sources": {
@@ -4154,6 +4697,41 @@
       "https://www.w3.org/WAI/tutorials/images/complex/",
       "W3C WAI – Complex images",
       "Mô tả biểu đồ và cung cấp đầy đủ thông tin dưới dạng văn bản."
+    ],
+    "nistGen": [
+      "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+      "NIST AI 600-1 – Generative AI Profile (2024)",
+      "Rủi ro thông tin sai, dữ liệu, an toàn, thiên lệch và đánh giá; áp dụng theo bối cảnh."
+    ],
+    "owaspInjection": [
+      "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "OWASP LLM01:2025 – Prompt Injection",
+      "Tách nguồn dữ liệu khỏi quyền ra lệnh; giới hạn quyền, kiểm đầu ra và người duyệt."
+    ],
+    "owaspDisclosure": [
+      "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/",
+      "OWASP LLM02:2025 – Sensitive Information Disclosure",
+      "Giảm dữ liệu đầu vào và kiểm quyền, không chỉ dựa vào lời nhắc."
+    ],
+    "owaspOutput": [
+      "https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/",
+      "OWASP LLM05:2025 – Improper Output Handling",
+      "Kiểm đầu ra trước khi chuyển cho hệ thống hoặc thực thi."
+    ],
+    "chatTemp": [
+      "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
+      "OpenAI – Temporary chat",
+      "Không đồng nghĩa không lưu, không chia sẻ hoặc được phép gửi dữ liệu mật."
+    ],
+    "chatRetention": [
+      "https://help.openai.com/en/articles/8983778-chat-and-file-retention-in-chatgpt",
+      "OpenAI – Chat and file retention",
+      "Phân biệt lịch sử, tệp lưu riêng và thời hạn giữ dữ liệu."
+    ],
+    "cisaSecure": [
+      "https://www.cisa.gov/secure-our-world",
+      "CISA – Secure Our World",
+      "Nhận diện lừa đảo, bảo mật tài khoản, cập nhật và xác thực đa yếu tố."
     ]
   },
   "editorialReview": {
@@ -4830,5 +5408,31 @@
       "internal": 72,
       "caption": 28
     }
+  },
+  "part7Review": {
+    "date": "2026-12-23",
+    "status": "first editorial edition",
+    "priorAcceptance": 51330681382,
+    "sections": 24,
+    "exercises": 12,
+    "reviewQuestions": 24,
+    "cases": 30,
+    "caseAnswerDistribution": {
+      "khop": 3,
+      "sai": 5,
+      "chua_du": 2,
+      "chan": 10,
+      "dat_pham_vi": 4,
+      "cho_duyet": 6
+    },
+    "ruleChecks": {
+      "ratio": 10,
+      "decision": 5,
+      "aggregate": 3
+    },
+    "sourceScope": "Đối chiếu kết quả tra cứu NIST AI 600-1, OWASP 2025, OpenAI Data Controls, Temporary Chat, Retention. Nguồn hướng dẫn, không phải chứng nhận hoặc đánh giá pháp lý.",
+    "independentModelTrials": false,
+    "externalLearnerValidation": false,
+    "liveSecurityTesting": false
   }
 }
