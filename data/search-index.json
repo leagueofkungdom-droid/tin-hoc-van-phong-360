@@ -7603,5 +7603,95 @@
     "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Bạn đã làm xong file chưa? Hãy cung cấp tệp thực tế nếu công cụ hiện tại cho phép tạo và đính kèm. Kiểm tra tệp tồn tại và có nội dung đúng. Nếu không có khả năng tạo tệp, trả nội dung sẵn sao chép và nói rõ giới hạn, không hứa gửi sau. AI prompt câu lệnh",
     "summary": "Phân biệt nội dung dự thảo với tệp đã tạo.",
     "url": "ai-bai/ai-khong-tao-file.html"
+  },
+  {
+    "id": "ai-kiem-tra-don-vi",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Kiểm soát đơn vị trong câu lệnh phân tích",
+    "keywords": "Bài học Kỹ thuật Prompt Tính tổng các số này. Từ bảng [dữ liệu], lập danh sách đơn vị từng cột. Chỉ cộng các đại lượng cùng đơn vị; trình bày hệ số quy đổi và tổng trước, sau quy đổi. Nếu thiếu đơn vị, dừng phép tính tương ứng. AI prompt câu lệnh",
+    "summary": "Yêu cầu ghi đơn vị ở từng biến và kết quả.",
+    "url": "ai-bai/ai-kiem-tra-don-vi.html"
+  },
+  {
+    "id": "ai-phan-biet-trich-dan",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Tách trích dẫn nguyên văn khỏi diễn giải",
+    "keywords": "Bài học Kỹ thuật Prompt Trích ý hay nhất. Từ đoạn [nguồn], chọn tối đa ba trích dẫn ngắn, giữ nguyên chữ và ghi vị trí. Sau mỗi trích dẫn, viết diễn giải riêng, không đặt diễn giải trong ngoặc kép. AI prompt câu lệnh",
+    "summary": "Giữ ranh giới giữa lời nguồn và nhận xét.",
+    "url": "ai-bai/ai-phan-biet-trich-dan.html"
+  },
+  {
+    "id": "ai-du-lieu-mau",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Tạo dữ liệu kiểm thử có kết quả kỳ vọng",
+    "keywords": "Bài học Kỹ thuật Prompt Cho ví dụ bất kỳ. Tạo bảng giả lập 6 dòng để kiểm thử [quy tắc]. Bao gồm trường hợp bình thường, giá trị biên, ô trống và mã trùng. Ghi kết quả kỳ vọng từng dòng trước khi đề xuất công thức. AI prompt câu lệnh",
+    "summary": "Kiểm tra công thức bằng trường hợp đã biết đáp án.",
+    "url": "ai-bai/ai-du-lieu-mau.html"
+  },
+  {
+    "id": "ai-uu-tien-yeu-cau",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Xử lý yêu cầu có thứ tự ưu tiên",
+    "keywords": "Bài học Kỹ thuật Prompt Viết thật ngắn nhưng đầy đủ mọi thứ. Ưu tiên bắt buộc: giữ số liệu, kết luận và điều kiện áp dụng. Ưu tiên thứ hai: dễ đọc. Mục tiêu độ dài 150 từ; nếu xung đột, giữ nội dung bắt buộc và báo số từ thực tế. AI prompt câu lệnh",
+    "summary": "Tránh hy sinh tính chính xác để đạt độ dài.",
+    "url": "ai-bai/ai-uu-tien-yeu-cau.html"
+  },
+  {
+    "id": "ai-kiem-tra-pham-vi",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu xác định phạm vi trước khi kết luận",
+    "keywords": "Bài học Kỹ thuật Prompt Kết luận chung từ bảng này. Xác định đối tượng, thời gian, địa điểm và tiêu chí chọn dữ liệu trong bảng [dữ liệu]. Chỉ kết luận trong phạm vi đó; tách nhận xét mô tả khỏi giả thuyết cần kiểm tra. AI prompt câu lệnh",
+    "summary": "Tránh khái quát quá mức từ dữ liệu hạn chế.",
+    "url": "ai-bai/ai-kiem-tra-pham-vi.html"
+  },
+  {
+    "id": "ai-doi-chieu-hoa-don",
+    "domain": "ai",
+    "category": "AI trong công việc",
+    "title": "Prompt đối chiếu bảng hóa đơn",
+    "keywords": "Prompt mẫu AI trong công việc Kiểm tra tiền giúp tôi. Đối chiếu hai bảng giả lập A và B theo mã hóa đơn. Báo mã thiếu, mã trùng, chênh lệch số tiền và tổng từng bảng. Không tự ghép theo tên gần giống; giữ nguyên dữ liệu gốc. AI prompt câu lệnh",
+    "summary": "Tìm sai lệch giữa hai bảng giao dịch.",
+    "url": "ai-bai/ai-doi-chieu-hoa-don.html"
+  },
+  {
+    "id": "ai-luu-do-chon-mau",
+    "domain": "ai",
+    "category": "AI trong nghiên cứu",
+    "title": "Prompt kiểm tra lưu đồ lựa chọn mẫu",
+    "keywords": "Prompt mẫu AI trong nghiên cứu Vẽ lưu đồ nghiên cứu. Từ số liệu [đầu vào], lập bảng từng bước sàng lọc, số loại trừ theo lý do và số còn lại. Kiểm tra phép trừ ở mỗi bước; đánh dấu lý do chồng lấp hoặc số chưa có. Chỉ vẽ lưu đồ sau khi số liệu khớp. AI prompt câu lệnh",
+    "summary": "Kiểm tra số lượng ở các bước tuyển chọn.",
+    "url": "ai-bai/ai-luu-do-chon-mau.html"
+  },
+  {
+    "id": "ai-hoc-tu-vung",
+    "domain": "ai",
+    "category": "Thư viện Prompt",
+    "title": "Prompt luyện từ vựng theo ngữ cảnh",
+    "keywords": "Prompt mẫu Thư viện Prompt Cho tôi nhiều từ tiếng Anh. Tạo bài luyện 8 từ về [chủ đề] ở trình độ [mức]. Mỗi từ có nghĩa, ví dụ và một câu điền khuyết. Đặt đáp án cuối bài, giải thích các từ dễ nhầm. AI prompt câu lệnh",
+    "summary": "Học từ qua ví dụ và kiểm tra chủ động.",
+    "url": "ai-bai/ai-hoc-tu-vung.html"
+  },
+  {
+    "id": "ai-mat-dinh-dang-bang",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Vì sao bảng AI bị lệch khi dán vào Excel?",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Làm bảng đẹp hơn. Xuất bảng trên thành TSV, mỗi dòng một bản ghi, đúng số cột, không dùng ký tự tab trong nội dung ô. Giữ mã định danh dạng văn bản và ghi số dòng dự kiến. AI prompt câu lệnh",
+    "summary": "Chọn định dạng trung gian phù hợp.",
+    "url": "ai-bai/ai-mat-dinh-dang-bang.html"
+  },
+  {
+    "id": "ai-sai-phien-ban",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI hướng dẫn menu không có trên máy thì làm gì?",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Tìm lại nút đó. Tôi dùng [ứng dụng, phiên bản, hệ điều hành]. Menu [tên] không xuất hiện. Hãy phân biệt tính năng chưa hỗ trợ, khác giao diện và thiếu quyền. Dẫn tài liệu chính thức đúng phiên bản hoặc ghi chưa xác minh. AI prompt câu lệnh",
+    "summary": "Xác định phiên bản và nền tảng trước khi sửa.",
+    "url": "ai-bai/ai-sai-phien-ban.html"
   }
 ]
