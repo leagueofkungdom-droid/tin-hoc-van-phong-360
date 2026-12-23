@@ -17,7 +17,9 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   const copy=async selector=>{
     const b=page.locator(selector).first();const id=await b.getAttribute('data-copy');
     const expected=await page.locator('[id='+JSON.stringify(id)+']').textContent();
-    await b.click();
+    // Some examples deliberately collapse their reference prompt inside a details panel.
+    await b.evaluate(el=>{for(let p=el.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true});
+    await b.click({timeout:10000});
     await page.waitForFunction(({id})=>[...document.querySelectorAll('[data-copy]')].find(x=>x.dataset.copy===id)?.nextElementSibling?.textContent.includes('Đã sao chép'),{id});
     assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),expected);copied++;
   };
@@ -28,7 +30,7 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
    assert(await page.locator('#tu-hoc-nhanh').isVisible(),id);
    assert.equal(await page.locator('#practice > .textbook-practice').count(),n<=4?2:n<=29?3:4,id);
    await overflow();
-   await copy('[data-copy="practice0"]');
+   try{await copy('[data-copy="practice0"]')}catch(e){throw new Error(id+' copy: '+e.message)}
    const urls=await page.locator('a[download], a[href^="mau/"]').evaluateAll(a=>a.map(x=>x.href));
    urls.forEach(u=>files.add(u.split('#')[0]));
    await page.locator('#textbookDone').click();
@@ -45,6 +47,11 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   assert.equal(await page.locator('#textbookStatus').textContent(),'35/36 bài đã tự học');
   assert((await page.locator('#textbookContinue').getAttribute('href')).endsWith('bai-36.html'));
   await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Nhập từ khóa để tra cứu'));
+  // Progress sync across two already-open tabs.
+  const other=await context.newPage();await other.goto(base+'ai-giao-trinh/bai-36.html');
+  await other.locator('#textbookDone').click();
+  await page.waitForFunction(()=>document.getElementById('textbookStatus').textContent==='36/36 bài đã tự học');
+  await other.close();
   // Catalog search: exact title and accent-free title for representative types.
   const norm=s=>s.normalize('NFD').replace(/\p{M}/gu,'').replace(/đ/g,'d').replace(/Đ/g,'D');
   for(const row of [catalog.find(x=>x.type==='Hỏi đáp'),catalog.find(x=>x.type==='Prompt mẫu'),catalog.find(x=>x.category==='Kỹ thuật Prompt'),catalog.find(x=>x.lesson)]){
@@ -53,6 +60,8 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
     assert(await page.locator('[data-id='+JSON.stringify(row.id)+']').count(),'Search: '+row.id+' '+query);
    }
   }
+  // Saved FAQ remains retrievable without a search; ordinary FAQs are still hidden.
+  const faq=catalog.find(x=>x.type==='Hỏi đáp');await page.goto(base+'ai-bai/'+faq.id+'.html');await page.locator('#savePrompt').click();await page.goto(base+'ai-hoc.html');await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Nhập từ khóa để tra cứu'));await page.locator('#favorites').check();assert(await page.locator('[data-id='+JSON.stringify(faq.id)+']').count());
   // Saved items, builder, and no-match state.
   await page.locator('#clear').click();await page.locator('#q').fill('zzzxxyynonexistent');
   assert.equal(await page.locator('#results article').count(),0);
