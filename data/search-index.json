@@ -7693,5 +7693,185 @@
     "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Tìm lại nút đó. Tôi dùng [ứng dụng, phiên bản, hệ điều hành]. Menu [tên] không xuất hiện. Hãy phân biệt tính năng chưa hỗ trợ, khác giao diện và thiếu quyền. Dẫn tài liệu chính thức đúng phiên bản hoặc ghi chưa xác minh. AI prompt câu lệnh",
     "summary": "Xác định phiên bản và nền tảng trước khi sửa.",
     "url": "ai-bai/ai-sai-phien-ban.html"
+  },
+  {
+    "id": "ai-ngon-ngu-mo-hinh",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Mô hình ngôn ngữ lớn (LLM) hoạt động ra sao?",
+    "keywords": "Bài học AI cơ bản AI tìm câu trả lời trong kho dữ liệu nào? Minh họa cách mô hình dự đoán phần tiếp theo của câu bằng ba cách hoàn thành câu “Ngày mai tôi sẽ…”. Giải thích vì sao câu trả lời hợp ngữ cảnh vẫn có thể sai, và phân biệt kiến thức mô hình với kết quả tra cứu trực tiếp. AI prompt câu lệnh",
+    "summary": "Phân biệt dự đoán token với truy xuất thông tin từ cơ sở dữ liệu.",
+    "url": "ai-bai/ai-ngon-ngu-mo-hinh.html"
+  },
+  {
+    "id": "ai-cua-so-ngu-canh",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Cửa sổ ngữ cảnh và giới hạn thông tin AI xử lý",
+    "keywords": "Bài học AI cơ bản Hãy nhớ chính xác mọi thứ tôi từng nói. Từ nội dung [dán bản tóm tắt dự án], lập bảng quyết định đã chốt, yêu cầu đang mở và dữ liệu cần bổ sung. Chỉ dùng thông tin có trong bản tóm tắt này; ghi rõ mục chưa xác định. AI prompt câu lệnh",
+    "summary": "Hiểu vì sao một phần hội thoại dài có thể không được sử dụng đầy đủ.",
+    "url": "ai-bai/ai-cua-so-ngu-canh.html"
+  },
+  {
+    "id": "ai-embedding-la-gi",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Embedding và tìm kiếm theo ngữ nghĩa",
+    "keywords": "Bài học AI cơ bản Vector có phải từ khóa được mã hóa không? Giải thích embedding bằng ba câu: “xóa bản ghi trùng”, “loại dữ liệu lặp” và “đổi màu chữ”. Minh họa cặp nào có thể gần nhau về ngữ nghĩa và cách kết hợp tìm kiếm vector với từ khóa chính xác. Không tự tạo điểm tương đồng như kết quả đo thật. AI prompt câu lệnh",
+    "summary": "Hiểu cách biểu diễn văn bản bằng vector để tìm nội dung gần nghĩa.",
+    "url": "ai-bai/ai-embedding-la-gi.html"
+  },
+  {
+    "id": "ai-rag-la-gi",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "RAG: AI trả lời dựa trên tài liệu truy xuất",
+    "keywords": "Bài học AI cơ bản Cho AI học hết các tài liệu này vĩnh viễn. Từ các đoạn tài liệu [nội dung], trả lời câu hỏi [câu hỏi] và chỉ rõ đoạn nào hỗ trợ từng nhận định. Nếu các đoạn không đủ thông tin, ghi chưa đủ căn cứ. AI prompt câu lệnh",
+    "summary": "Phân biệt cung cấp tài liệu lúc trả lời với huấn luyện lại mô hình.",
+    "url": "ai-bai/ai-rag-la-gi.html"
+  },
+  {
+    "id": "ai-phan-loai-du-lieu",
+    "domain": "ai",
+    "category": "Bảo mật và kiểm chứng",
+    "title": "Phân loại dữ liệu trước khi gửi cho AI",
+    "keywords": "Bài học Bảo mật và kiểm chứng Tải toàn bộ hồ sơ lên cho AI phân tích. Tạo checklist phân loại dữ liệu cho [loại công việc] theo bốn mức: công khai, nội bộ, hạn chế, nhạy cảm. Nêu ví dụ giả lập và biện pháp giảm dữ liệu cho từng mức. Không yêu cầu tôi cung cấp hồ sơ thật. AI prompt câu lệnh",
+    "summary": "Chọn dữ liệu được phép sử dụng và loại thông tin phải bảo vệ.",
+    "url": "ai-bai/ai-phan-loai-du-lieu.html"
+  },
+  {
+    "id": "ai-dinh-nghia-tieu-chi",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Định nghĩa tiêu chí đánh giá trước khi yêu cầu AI làm",
+    "keywords": "Bài học Kỹ thuật Prompt Viết báo cáo thật chất lượng. Soạn báo cáo từ [dữ liệu] theo năm tiêu chí: đúng số liệu, đủ ba mục bắt buộc, mỗi kết luận có căn cứ, không thêm dữ kiện mới, dưới 400 từ. Kèm bảng tự đối chiếu từng tiêu chí với vị trí trong báo cáo. AI prompt câu lệnh",
+    "summary": "Biến yêu cầu mơ hồ thành điều kiện có thể đối chiếu.",
+    "url": "ai-bai/ai-dinh-nghia-tieu-chi.html"
+  },
+  {
+    "id": "ai-dinh-dang-json",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu đầu ra JSON có cấu trúc",
+    "keywords": "Bài học Kỹ thuật Prompt Trả lời bằng JSON đẹp. Chuyển [dữ liệu] thành mảng JSON; mỗi phần tử có id dạng chuỗi, title dạng chuỗi, tags là mảng chuỗi, quantity là số nguyên hoặc null nếu thiếu. Chỉ xuất JSON hợp lệ, không markdown, không thêm khóa ngoài danh sách. AI prompt câu lệnh",
+    "summary": "Tạo kết quả dễ nhập vào phần mềm và kiểm tra tự động.",
+    "url": "ai-bai/ai-dinh-dang-json.html"
+  },
+  {
+    "id": "ai-phan-bien-phuong-an",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu phản biện theo giả định và bằng chứng",
+    "keywords": "Bài học Kỹ thuật Prompt Hãy phản biện mạnh vào. Đọc [phương án]. Với mỗi điểm yếu, ghi nhận định đang xét, giả định liên quan, bằng chứng còn thiếu, hậu quả nếu giả định sai và đề xuất kiểm tra. Phân biệt lỗi thực sự với rủi ro chưa xác nhận. AI prompt câu lệnh",
+    "summary": "Tìm điểm yếu có thể sửa thay vì phê bình chung chung.",
+    "url": "ai-bai/ai-phan-bien-phuong-an.html"
+  },
+  {
+    "id": "ai-yeu-cau-khong-biet",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Cho phép AI trả lời chưa đủ thông tin",
+    "keywords": "Bài học Kỹ thuật Prompt Phải trả lời hết tất cả câu hỏi. Điền bảng [các trường] chỉ bằng thông tin có trong [tài liệu]. Trường thiếu ghi “chưa có dữ liệu”, trường mâu thuẫn ghi “cần xác minh” và chỉ rõ hai vị trí mâu thuẫn. Không tự suy ra giá trị. AI prompt câu lệnh",
+    "summary": "Giảm động cơ điền dữ liệu còn thiếu bằng phỏng đoán.",
+    "url": "ai-bai/ai-yeu-cau-khong-biet.html"
+  },
+  {
+    "id": "ai-kiem-tra-thay-doi",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Sửa tài liệu bằng danh sách thay đổi",
+    "keywords": "Bài học Kỹ thuật Prompt Sửa cho hay hơn. Chỉ sửa mục 2 và 4 của [văn bản] theo [yêu cầu]. Giữ nguyên các mục khác, số liệu và thuật ngữ đã chốt. Xuất bản đầy đủ sau sửa và bảng gồm vị trí, nội dung trước, nội dung sau, lý do. AI prompt câu lệnh",
+    "summary": "Giữ nội dung đã duyệt và truy vết phần chỉnh sửa.",
+    "url": "ai-bai/ai-kiem-tra-thay-doi.html"
+  },
+  {
+    "id": "ai-lich-on-tap",
+    "domain": "ai",
+    "category": "Thư viện Prompt",
+    "title": "Prompt lập lịch ôn tập theo mức độ thành thạo",
+    "keywords": "Prompt mẫu Thư viện Prompt Lập lịch học cho tôi. Lập kế hoạch 14 ngày cho [chủ đề], mỗi ngày [số phút]. Chia nội dung thành kiến thức mới, ôn lại và câu hỏi tự kiểm tra. Dành thời gian nhiều hơn cho mục tôi làm sai trong [kết quả tự đánh giá]. AI prompt câu lệnh",
+    "summary": "Tạo kế hoạch học có bài tự kiểm tra.",
+    "url": "ai-bai/ai-lich-on-tap.html"
+  },
+  {
+    "id": "ai-thong-bao-noi-bo",
+    "domain": "ai",
+    "category": "Thư viện Prompt",
+    "title": "Prompt soạn thông báo nội bộ rõ hành động",
+    "keywords": "Prompt mẫu Thư viện Prompt Viết thông báo cho nhân viên. Soạn thông báo từ [nội dung đã duyệt]. Ghi đối tượng nhận, việc cần làm, thời hạn, địa điểm hoặc kênh thực hiện và đầu mối liên hệ. Thông tin chưa có đặt trong ngoặc vuông, không tự đặt ngày hoặc người phụ trách. AI prompt câu lệnh",
+    "summary": "Viết thông báo có đối tượng, thời hạn và người liên hệ.",
+    "url": "ai-bai/ai-thong-bao-noi-bo.html"
+  },
+  {
+    "id": "ai-bang-tien-do",
+    "domain": "ai",
+    "category": "AI trong công việc",
+    "title": "Prompt tạo bảng theo dõi tiến độ dự án",
+    "keywords": "Prompt mẫu AI trong công việc Lập kế hoạch dự án chi tiết. Từ [phạm vi và mốc thời gian], lập bảng mã công việc, đầu ra, người phụ trách nếu đã biết, hạn, phụ thuộc, tiêu chí hoàn thành và trạng thái. Đánh dấu người phụ trách chưa phân công; không tự xác nhận việc đã hoàn tất. AI prompt câu lệnh",
+    "summary": "Chuyển kế hoạch thành danh sách công việc có điều kiện hoàn thành.",
+    "url": "ai-bai/ai-bang-tien-do.html"
+  },
+  {
+    "id": "ai-phan-loai-phan-hoi",
+    "domain": "ai",
+    "category": "AI trong công việc",
+    "title": "Prompt mã hóa phản hồi khách hàng",
+    "keywords": "Prompt mẫu AI trong công việc Phân tích khách hàng nghĩ gì. Từ [phản hồi đã loại dữ liệu nhận dạng], lập bảng mã phản hồi, trích đoạn làm căn cứ, chủ đề, mức độ rõ ràng và hành động đề xuất. Một phản hồi có thể có nhiều chủ đề; ghi tổng số phản hồi riêng với tổng lượt gán nhãn. AI prompt câu lệnh",
+    "summary": "Phân nhóm ý kiến và giữ nguyên căn cứ phân loại.",
+    "url": "ai-bai/ai-phan-loai-phan-hoi.html"
+  },
+  {
+    "id": "ai-tu-dien-bien",
+    "domain": "ai",
+    "category": "AI trong nghiên cứu",
+    "title": "Prompt xây dựng từ điển biến nghiên cứu",
+    "keywords": "Prompt mẫu AI trong nghiên cứu Liệt kê các biến cần nghiên cứu. Dựa vào [mục tiêu và phương pháp đã chốt], lập từ điển biến gồm tên biến, định nghĩa thao tác, kiểu dữ liệu, đơn vị, giá trị hợp lệ, nguồn thu thập và quy tắc dữ liệu thiếu. Đánh dấu biến chưa đủ căn cứ định nghĩa, không thêm mục tiêu mới. AI prompt câu lệnh",
+    "summary": "Mô tả biến đủ rõ để thu thập và phân tích nhất quán.",
+    "url": "ai-bai/ai-tu-dien-bien.html"
+  },
+  {
+    "id": "ai-bang-ket-qua-rong",
+    "domain": "ai",
+    "category": "AI trong nghiên cứu",
+    "title": "Prompt thiết kế bảng kết quả dự kiến",
+    "keywords": "Prompt mẫu AI trong nghiên cứu Tạo kết quả nghiên cứu dự kiến đầy đủ số liệu. Từ [mục tiêu và kế hoạch phân tích], tạo các bảng kết quả rỗng, ghi tiêu đề, biến hàng, biến cột, đơn vị, mẫu số và chú thích thống kê phù hợp. Không điền số liệu minh họa vào ô kết quả. AI prompt câu lệnh",
+    "summary": "Xây dựng bảng khung trước khi thu thập hoặc phân tích.",
+    "url": "ai-bai/ai-bang-ket-qua-rong.html"
+  },
+  {
+    "id": "ai-review-thay-doi-ma",
+    "domain": "ai",
+    "category": "AI lập trình",
+    "title": "Prompt rà soát thay đổi mã trước khi hợp nhất",
+    "keywords": "Prompt mẫu AI lập trình Xem code này có ổn không? Rà soát [git diff] theo yêu cầu [mô tả]. Chỉ ra lỗi có thể tái hiện, đường dẫn và đoạn liên quan, ảnh hưởng, cách kiểm thử và đề xuất sửa. Tách lỗi bắt buộc sửa khỏi góp ý phong cách; không tuyên bố đã chạy test nếu chưa chạy. AI prompt câu lệnh",
+    "summary": "Đánh giá diff theo chức năng, an toàn và hồi quy.",
+    "url": "ai-bai/ai-review-thay-doi-ma.html"
+  },
+  {
+    "id": "ai-chu-thich-hinh",
+    "domain": "ai",
+    "category": "AI hình ảnh và video",
+    "title": "Prompt soạn chú thích và văn bản thay thế cho ảnh",
+    "keywords": "Prompt mẫu AI hình ảnh và video Mô tả bức ảnh thật sinh động. Từ [ảnh], viết một chú thích ngắn phù hợp mục đích [mục đích] và một đoạn alt text mô tả thông tin thị giác cần thiết. Với chữ khó đọc hoặc chi tiết không xác định, ghi không rõ. Không suy đoán danh tính, tình trạng sức khỏe hoặc cảm xúc của người trong ảnh. AI prompt câu lệnh",
+    "summary": "Tăng khả năng tiếp cận và tránh suy diễn từ ảnh.",
+    "url": "ai-bai/ai-chu-thich-hinh.html"
+  },
+  {
+    "id": "ai-json-khong-hop-le",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Vì sao JSON do AI tạo không đọc được?",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Sửa JSON này đi. Đây là JSON [nội dung] và lỗi parser [thông báo]. Xác định vị trí lỗi, sửa tối thiểu cú pháp, giữ nguyên giá trị dữ liệu. Trả JSON hợp lệ và ghi riêng những vấn đề schema chưa giải quyết. AI prompt câu lệnh",
+    "summary": "Xử lý lỗi cú pháp và cấu trúc riêng biệt.",
+    "url": "ai-bai/ai-json-khong-hop-le.html"
+  },
+  {
+    "id": "ai-ma-khong-chay",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI viết code nhưng chạy báo thiếu thư viện",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Code lỗi, sửa hết cho tôi. Tôi chạy [lệnh] trong [hệ điều hành, phiên bản ngôn ngữ, môi trường ảo] và nhận [lỗi nguyên văn]. Hãy phân biệt thiếu gói, sai môi trường và sai tên import; đề xuất cách kiểm tra phiên bản và tài liệu cài đặt chính thức trước khi sửa mã. AI prompt câu lệnh",
+    "summary": "Chẩn đoán môi trường thay vì cài đặt tùy tiện.",
+    "url": "ai-bai/ai-ma-khong-chay.html"
   }
 ]
