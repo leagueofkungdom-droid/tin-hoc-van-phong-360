@@ -6,7 +6,17 @@ ROOT = Path(__file__).resolve().parents[1]
 data = json.loads((ROOT/"data/ai-guides.json").read_text(encoding="utf-8"))
 index = json.loads((ROOT/"data/search-index.json").read_text(encoding="utf-8"))
 sitemap = {x.text for x in ET.parse(ROOT/"sitemap.xml").getroot().iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
-assert len(data) >= 53
+from collections import Counter
+def target_group(a):
+    if a["category"] == "Kỹ thuật Prompt":
+        return "technique"
+    return {"Bài học":"knowledge","Prompt mẫu":"templates","Hỏi đáp":"faq"}[a["type"]]
+counts = Counter(target_group(a) for a in data)
+targets = {"knowledge":150,"technique":100,"templates":200,"faq":100}
+assert all(counts[k] >= v for k,v in targets.items()), (counts,targets)
+required = ("id","category","title","type","summary","bad","prompt","explanation","example","note","source","sourceLabel","updated")
+assert all(all(isinstance(a.get(k),str) and a[k].strip() for k in required) for a in data)
+assert len({a["title"] for a in data}) == len(data)
 assert len({a["category"] for a in data}) == 14
 assert len({a["id"] for a in data}) == len(data)
 assert len({a["prompt"] for a in data}) == len(data)
@@ -42,4 +52,4 @@ for a in data:
         if not url.startswith("https://") and not url.startswith("#"):
             assert ((ROOT/path).parent/url.split("#")[0]).exists(),(a["id"],url)
 assert "https://tracuu365.github.io/ai-hoc.html" in sitemap
-print(json.dumps({"ai_guides":len(data),"categories":len({a["category"] for a in data}),"prompts":len(data),"page_content_parity":"PASS","source_links_present":len(data),"index_records":len(index)},ensure_ascii=False))
+print(json.dumps({"ai_guides":len(data),"target_counts":dict(counts),"minimum_targets":targets,"categories":len({a["category"] for a in data}),"prompts":len(data),"page_content_parity":"PASS","source_links_present":len(data),"index_records":len(index)},ensure_ascii=False))
