@@ -1,0 +1,223 @@
+{
+  "scope": "Local deterministic JavaScript logic run while authoring; no model or browser DOM test",
+  "cases": [
+    {
+      "name": "Số: 14/16",
+      "expected": {
+        "status": "PASS_SCOPE",
+        "pct": 87.5
+      },
+      "observed": {
+        "status": "PASS_SCOPE",
+        "pct": 87.5
+      },
+      "pass": true
+    },
+    {
+      "name": "Số: 0/25",
+      "expected": {
+        "status": "PASS_SCOPE",
+        "pct": 0
+      },
+      "observed": {
+        "status": "PASS_SCOPE",
+        "pct": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "Số: 17/16",
+      "expected": {
+        "status": "BLOCK"
+      },
+      "observed": {
+        "status": "BLOCK"
+      },
+      "pass": true
+    },
+    {
+      "name": "Số: 0/0",
+      "expected": {
+        "status": "BLOCK"
+      },
+      "observed": {
+        "status": "BLOCK"
+      },
+      "pass": true
+    },
+    {
+      "name": "Số: thiếu mẫu số",
+      "expected": {
+        "status": "REVIEW"
+      },
+      "observed": {
+        "status": "REVIEW"
+      },
+      "pass": true
+    },
+    {
+      "name": "Số: thiếu tử số",
+      "expected": {
+        "status": "REVIEW"
+      },
+      "observed": {
+        "status": "REVIEW"
+      },
+      "pass": true
+    },
+    {
+      "name": "Số: số âm",
+      "expected": {
+        "status": "BLOCK"
+      },
+      "observed": {
+        "status": "BLOCK"
+      },
+      "pass": true
+    },
+    {
+      "name": "Số: số thập phân",
+      "expected": {
+        "status": "BLOCK"
+      },
+      "observed": {
+        "status": "BLOCK"
+      },
+      "pass": true
+    },
+    {
+      "name": "Số: số quá miền",
+      "expected": {
+        "status": "BLOCK"
+      },
+      "observed": {
+        "status": "BLOCK"
+      },
+      "pass": true
+    },
+    {
+      "name": "Tìm: sách",
+      "expected": [
+        "D1",
+        "D2"
+      ],
+      "observed": [
+        "D1",
+        "D2"
+      ],
+      "pass": true
+    },
+    {
+      "name": "Tìm: GIỜ",
+      "expected": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "observed": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "pass": true
+    },
+    {
+      "name": "Tìm: ngân sách",
+      "expected": [],
+      "observed": [],
+      "pass": true
+    },
+    {
+      "name": "Tìm: (trống)",
+      "expected": [],
+      "observed": [],
+      "pass": true
+    },
+    {
+      "name": "Tìm: D4",
+      "expected": [
+        "D4"
+      ],
+      "observed": [
+        "D4"
+      ],
+      "pass": true
+    },
+    {
+      "name": "Tìm: địa điểm",
+      "expected": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "observed": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "pass": true
+    },
+    {
+      "name": "Mô phỏng: quyền không có",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "pass": true
+    },
+    {
+      "name": "Mô phỏng: quyền chưa rõ",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
+    },
+    {
+      "name": "Mô phỏng: dữ liệu sai",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "pass": true
+    },
+    {
+      "name": "Mô phỏng: dữ liệu thiếu",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
+    },
+    {
+      "name": "Mô phỏng: chưa duyệt",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
+    },
+    {
+      "name": "Mô phỏng: mã trống",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
+    },
+    {
+      "name": "Mô phỏng: hợp lệ",
+      "expected": "SIMULATED",
+      "observed": "SIMULATED",
+      "pass": true
+    },
+    {
+      "name": "Mô phỏng: trùng mã",
+      "expected": "DUPLICATE",
+      "observed": "DUPLICATE",
+      "pass": true
+    },
+    {
+      "name": "Mô phỏng: mã mới",
+      "expected": "SIMULATED",
+      "observed": "SIMULATED",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "total": 24,
+    "passed": 24
+  }
+}
