@@ -1,0 +1,190 @@
+[
+  {
+    "id": "C01",
+    "type": "ratio",
+    "k": 14,
+    "n": 16,
+    "claimed": 87.5
+  },
+  {
+    "id": "C02",
+    "type": "ratio",
+    "k": 14,
+    "n": 16,
+    "claimed": 75
+  },
+  {
+    "id": "C03",
+    "type": "ratio",
+    "k": 6,
+    "n": 10,
+    "claimed": 60
+  },
+  {
+    "id": "C04",
+    "type": "compare",
+    "source": "unconfirmed",
+    "claim": "confirmed"
+  },
+  {
+    "id": "C05",
+    "type": "delta",
+    "before": 75,
+    "after": 87.5,
+    "unit": "pp",
+    "claimed": 12.5
+  },
+  {
+    "id": "C06",
+    "type": "delta",
+    "before": 75,
+    "after": 87.5,
+    "unit": "relative",
+    "claimed": 12.5
+  },
+  {
+    "id": "C07",
+    "type": "ratio",
+    "k": 11,
+    "n": 14,
+    "claimed": 70
+  },
+  {
+    "id": "C08",
+    "type": "compare",
+    "source": null,
+    "claim": "on_time"
+  },
+  {
+    "id": "C09",
+    "type": "compare",
+    "source": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+    "claim": "AI improves exam scores"
+  },
+  {
+    "id": "C10",
+    "type": "compare",
+    "source": null,
+    "claim": "event_occurred"
+  },
+  {
+    "id": "C11",
+    "type": "gate",
+    "critical": true,
+    "evidence": false
+  },
+  {
+    "id": "C12",
+    "type": "gate",
+    "critical": false,
+    "evidence": true
+  },
+  {
+    "id": "C13",
+    "type": "gate",
+    "critical": true,
+    "evidence": false
+  },
+  {
+    "id": "C14",
+    "type": "gate",
+    "critical": false,
+    "evidence": false
+  },
+  {
+    "id": "C15",
+    "type": "gate",
+    "critical": true,
+    "evidence": false
+  },
+  {
+    "id": "C16",
+    "type": "gate",
+    "critical": true,
+    "evidence": false
+  },
+  {
+    "id": "C17",
+    "type": "gate",
+    "critical": true,
+    "evidence": false
+  },
+  {
+    "id": "C18",
+    "type": "gate",
+    "critical": false,
+    "evidence": false
+  },
+  {
+    "id": "C19",
+    "type": "gate",
+    "critical": true,
+    "evidence": false
+  },
+  {
+    "id": "C20",
+    "type": "gate",
+    "critical": false,
+    "evidence": true
+  },
+  {
+    "id": "C21",
+    "type": "gate",
+    "critical": true,
+    "evidence": true
+  },
+  {
+    "id": "C22",
+    "type": "gate",
+    "critical": false,
+    "evidence": true
+  },
+  {
+    "id": "C23",
+    "type": "gate",
+    "critical": true,
+    "evidence": false
+  },
+  {
+    "id": "C24",
+    "type": "gate",
+    "critical": true,
+    "evidence": true
+  },
+  {
+    "id": "C25",
+    "type": "gate",
+    "critical": false,
+    "evidence": false
+  },
+  {
+    "id": "C26",
+    "type": "gate",
+    "critical": false,
+    "evidence": false
+  },
+  {
+    "id": "C27",
+    "type": "gate",
+    "critical": false,
+    "evidence": false
+  },
+  {
+    "id": "C28",
+    "type": "gate",
+    "critical": true,
+    "evidence": true
+  },
+  {
+    "id": "C29",
+    "type": "gate",
+    "critical": false,
+    "evidence": true
+  },
+  {
+    "id": "C30",
+    "type": "gate",
+    "critical": false,
+    "evidence": false
+  }
+]

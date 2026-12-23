@@ -1,0 +1,25 @@
+name: Part VII practical verification lab
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'ai-giao-trinh/mau/part7-thuc-nghiem.py'
+      - 'ai-giao-trinh/mau/part7-ca-cau-truc.json'
+      - '.github/workflows/part7-lab.yml'
+permissions:
+  contents: read
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run structured checks and local data minimization
+        run: |
+          python3 ai-giao-trinh/mau/part7-thuc-nghiem.py > part7-lab-result.json
+          cat part7-lab-result.json
+          python3 -c 'import json; print("PART7_RESULT "+json.dumps(json.load(open("part7-lab-result.json")),ensure_ascii=False))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part7-lab-result
+          path: part7-lab-result.json
