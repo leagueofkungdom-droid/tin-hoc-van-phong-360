@@ -47,6 +47,8 @@ def guide_page(g, guides):
     source = g.get("source", "")
     label = "Tài liệu tổng quan chính thức" if g.get("sourceKind") == "general" else "Tài liệu tham khảo"
     src = '<p>Nguồn: <a href="'+e(source)+'" rel="noopener noreferrer">'+e(label)+'</a></p>' if isinstance(source,str) and source.startswith("https://") else ""
+    if g.get("relatedSource", "").startswith("https://"):
+        src += '<p><a href="'+e(g["relatedSource"])+'" rel="noopener noreferrer">Thông báo thay đổi sản phẩm</a></p>'
     scope = " · ".join(g.get("platform", []) + g.get("versions", []))
     scope_row = "<p><strong>Nền tảng / phiên bản đã nêu:</strong> "+e(scope)+". "+e(g.get("compatibility","Kiểm tra phiên bản thực tế trước khi áp dụng."))+"</p>" if scope else ""
     keyrow = '<div class="key-row"><code id="guideKey">'+key+'</code><button id="copyKey" type="button" hidden>Sao chép</button></div>' if key else ""
@@ -88,6 +90,10 @@ def build():
         raise ValueError("Duplicate office guide ID")
     if any(not isinstance(g["steps"], list) or any(not isinstance(t,str) or not t.strip() for t in g["steps"]) or not g["source"].startswith("https://") for g in guides):
         raise ValueError("Invalid guide steps or reference")
+    if len({(g["cat"], cat_slug(g["title"])) for g in guides}) != len(guides):
+        raise ValueError("Duplicate normalized title within category")
+    if len({cat_slug(g["cat"]) for g in guides}) != len({g["cat"] for g in guides}):
+        raise ValueError("Category URL collision")
     sync_office(guides)
     rows = [{"id": g["id"], "domain": "tin-hoc", "category": g["cat"],
              "title": g["title"], "keywords": " ".join(str(g.get(k, "")) for k in ("aliases", "key", "group")),
@@ -104,7 +110,7 @@ def build():
                      "summary": a["summary"], "url": url})
     if len({r["id"] for r in rows}) != len(rows):
         raise ValueError("Duplicate article ID")
-    if len(guides) < 605:
+    if len(guides) < 747:
         raise ValueError("Office dataset unexpectedly reduced")
     target = ROOT / "data/search-index.json"
     target.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
