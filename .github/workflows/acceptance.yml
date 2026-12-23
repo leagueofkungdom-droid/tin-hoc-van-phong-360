@@ -129,8 +129,8 @@ jobs:
               await page.locator('#status').getByText(/^250 bài/).waitFor();
               assert.equal(await page.locator('#results article[data-kind="Hỏi đáp"]').count(),0);
               assert.equal(await page.locator('#results article[data-kind="Prompt mẫu"]').count(),0);
-              assert.equal(await page.locator('#courseModules li').count(),12);
-              assert.equal(await page.locator('#courseStatus').textContent(),'0/12 bài đã tự học');
+              assert.equal(await page.locator('#courseModules li').count(),24);
+              assert.equal(await page.locator('#courseStatus').textContent(),'0/24 bài đã tự học');
               await page.locator('#group').selectOption('Kỹ thuật Prompt');
               await page.locator('#status').getByText(new RegExp('^'+promptCount+' bài')).waitFor();
               assert.equal(await page.locator('#results article').count(),Math.min(12,promptCount));
@@ -149,7 +149,7 @@ jobs:
               await page.locator('#status').getByText(/^250 bài/).waitFor();
               assert.equal(await page.locator('#results article[data-kind="Hỏi đáp"]').count(),0);
               assert.equal(await page.locator('#results article[data-kind="Prompt mẫu"]').count(),0);
-              assert.equal(await page.locator('#courseStatus').textContent(),'1/12 bài đã tự học');
+              assert.equal(await page.locator('#courseStatus').textContent(),'1/24 bài đã tự học');
               await page.locator('#kind').selectOption('Hỏi đáp');
               await page.locator('#status').getByText(/Nhập từ khóa/).waitFor();
               assert.equal(await page.locator('#results article').count(),0);
@@ -177,6 +177,13 @@ jobs:
               assert.equal(await page.locator('#results article[data-kind="Prompt mẫu"]').count(),0);
               await page.locator('#favorites').check();
               assert.equal(await page.locator('#results article').count(),1);
+              await page.goto(base+'ai-bai/ai-ngoai-le.html');
+              await page.locator('#copyWorkshop').click();
+              await page.waitForFunction(()=>document.querySelector('#workshopStatus').textContent.startsWith('Đã sao chép'));
+              assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),await page.locator('#workshopPrompt').textContent());
+              await page.locator('.workshop summary').click();
+              assert(await page.locator('.workshop details').evaluate(e=>e.open));
+              await page.goto(base+'ai-hoc.html');
               await page.locator('#preset').selectOption('research');
               await page.locator('#build').click();
               assert((await page.locator('#output').inputValue()).includes('Nhiệm vụ: Rà soát tài liệu nghiên cứu'));

@@ -57,14 +57,18 @@ assert "https://tracuu365.github.io/ai-hoc.html" in sitemap
 print(json.dumps({"ai_guides":len(data),"target_counts":dict(counts),"minimum_targets":targets,"categories":len({a["category"] for a in data}),"prompts":len(data),"page_content_parity":"PASS","source_links_present":len(data),"index_records":len(index)},ensure_ascii=False))
 
 course=sorted([a for a in data if a.get("lesson")],key=lambda a:a["lesson"]["order"])
-assert len(course)==12 and [a["lesson"]["order"] for a in course]==list(range(1,13))
-assert len({a["lesson"]["module"] for a in course})==4
+assert len(course)==24 and [a["lesson"]["order"] for a in course]==list(range(1,25))
+assert sum(bool(a["lesson"].get("workshop")) for a in course)==12
+assert len({a["lesson"]["module"] for a in course})==8
 for a in data:
     s=(ROOT/"ai-bai"/(a["id"]+".html")).read_text(encoding="utf-8")
     if a.get("lesson"):
         l=a["lesson"]
         assert len(l["objectives"])>=2 and len(l["sections"])>=3 and all(len(t["text"].split())>=40 for t in l["sections"]),a["id"]
         assert all(l.get(k) for k in ("exercise","answer","question","solution"))
+        if l.get("workshop"):
+            assert l["workshop"]["fixture"] in l["workshop"]["prompt"] and len(l["workshop"]["prompt"])>100
+            assert 'id="workshopPrompt"' in s and 'id="copyWorkshop"' in s and s.index('id="workshopPrompt"')<s.index('id="promptText"')
         assert 'data-format="Bài học đầy đủ"' in s and 'id="completeLesson"' in s and "Mục tiêu bài học" in s and "Tự kiểm tra" in s
     elif a["type"]=="Hỏi đáp":
         assert 'data-format="Trả lời nhanh"' in s and s.index('id="explanation"')<s.index('id="promptText"') and 'class="quick-details"' in s,a["id"]

@@ -111,7 +111,11 @@ def sync_ai():
             forward = '<a class="button" href="'+e(course[pos+1]["id"])+'.html">Bài tiếp theo →</a>' if pos+1<len(course) else '<a class="button" href="../ai-hoc.html#course">Về lộ trình học</a>'
             title = lesson["title"]
             heading = f'Bài {lesson["order"]}/{len(course)} · {e(lesson["module"])} · {lesson["minutes"]} phút đọc và thực hành (ước tính)'
-            content = f'<div class="lesson-objectives"><h2>Mục tiêu bài học</h2><ul>{objectives}</ul></div>{sections}<h2>Ghi nhớ</h2>{explanation}<section class="lesson-practice"><h2>Thực hành</h2><p>{e(lesson["exercise"])}</p><details><summary>Xem đáp án đối chiếu</summary><p>{e(lesson["answer"])}</p></details></section>{weak}{prompt}{example}{caution}<section class="lesson-practice"><h2>Tự kiểm tra</h2><p>{e(lesson["question"])}</p><details><summary>Xem giải thích</summary><p>{e(lesson["solution"])}</p></details></section>'
+            workshop = ""
+            if lesson.get("workshop"):
+                w = lesson["workshop"]
+                workshop = f'<section class="lesson-practice workshop"><h2>Bắt tay vào làm</h2><p>Dữ liệu giả lập, dùng để học và thử công cụ. Không nhập thông tin thật.</p><pre class="prompt" id="workshopPrompt">{e(w["prompt"])}</pre><button class="primary" id="copyWorkshop">Sao chép và thử Prompt</button><span class="small" id="workshopStatus" role="status"></span><details><summary>Đầu ra kỳ vọng để đối chiếu</summary><p>{e(lesson["answer"])}</p></details></section>'
+            content = f'<div class="lesson-objectives"><h2>Mục tiêu bài học</h2><ul>{objectives}</ul></div>{workshop}{sections}<h2>Ghi nhớ</h2>{explanation}<section class="lesson-practice"><h2>Thực hành</h2><p>{e(lesson["exercise"])}</p><details><summary>Xem đáp án đối chiếu</summary><p>{e(lesson["answer"])}</p></details></section>{weak}{prompt}{example}{caution}<section class="lesson-practice"><h2>Tự kiểm tra</h2><p>{e(lesson["question"])}</p><details><summary>Xem giải thích</summary><p>{e(lesson["solution"])}</p></details></section>'
             lesson_nav = f'<div class="lesson-nav"><button id="completeLesson" aria-pressed="false">Đánh dấu đã học</button>{back}{forward}</div><span class="small completion-status" id="completionStatus" role="status">Tiến độ tự học, không phải kết quả kiểm tra năng lực.</span>'
         elif a["type"]=="Hỏi đáp":
             title = a["title"]
