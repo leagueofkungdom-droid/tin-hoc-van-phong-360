@@ -4,15 +4,15 @@
   "stats": {
     "articles": 550,
     "platform_articles": 74,
-    "articles_with_specific_evidence": 266,
-    "articles_remaining_claim_level_review": 284,
+    "articles_with_specific_evidence": 299,
+    "articles_remaining_claim_level_review": 251,
     "source_urls_updated": 59,
-    "distinct_urls": 124,
+    "distinct_urls": 128,
     "failed_urls_replaced": 4,
     "current_chat_single_case_trials": 7,
     "external_platform_trials": 0,
     "independent_expert_review": false,
-    "source_urls_updated_cumulative": 200
+    "source_urls_updated_cumulative": 227
   },
   "link_repairs": [
     {
@@ -93,15 +93,22 @@
       "statement_block": "Tách mệnh đề và đối chiếu độc lập giúp phát hiện sai sót. Việc hỏi lại AI không thay thế nguồn gốc.",
       "example": "Tìm DOI và tiêu đề bài báo trên trang nhà xuất bản.",
       "note": "Không sử dụng trích dẫn do AI tạo nếu chưa mở và xác nhận nguồn.",
-      "source": "https://support.microsoft.com/en-us/microsoft-365-copilot/frequently-asked-questions-about-microsoft-365-copilot-chat",
+      "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+          "claim_supported": "Mô hình có thể tạo thông tin không chính xác và nguồn không có thật; cần mở nguồn để kiểm chứng.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "further_specialist_source_needed",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần đối chiếu định nghĩa với giáo trình hoặc tài liệu kỹ thuật chuyên biệt; không dùng nguồn Prompt để chứng minh kiến trúc/hiệu năng.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Tách mệnh đề và đối chiếu độc lập giúp phát hiện sai sót. Việc hỏi lại AI không thay thế nguồn gốc."
       }
     },
@@ -1110,15 +1117,22 @@
       "statement_block": "Xác định mốc thời gian tuyệt đối; mở nguồn chính thức, kiểm tra phiên bản.",
       "example": "Kiểm tra tính năng có hỗ trợ theo gói đang dùng hay không.",
       "note": "Không dùng dữ kiện cũ làm quyết định hiện tại mà chưa xác minh.",
-      "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-      "source_scope": "method",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+      "source_scope": "topic",
+      "evidence": [
+        {
+          "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+          "claim_supported": "Thông tin mới cần nguồn truy cập được và kiểm chứng thời điểm, vì mô hình có thể thiếu dữ liệu cập nhật.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần nguồn chuẩn bảo mật hoặc chính sách đúng dịch vụ và phạm vi pháp lý; không coi hướng dẫn tổng quan là bảo đảm an toàn.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Xác định mốc thời gian tuyệt đối; mở nguồn chính thức, kiểm tra phiên bản."
       }
     },
@@ -1449,15 +1463,22 @@
       "statement_block": "LLM học các mẫu trong dữ liệu huấn luyện để sinh token theo ngữ cảnh. Khi được kết nối công cụ tra cứu, mô hình có thể nhận thêm thông tin bên ngoài, nhưng khả năng này tùy hệ thống. Hãy xác định nguồn gốc thông tin trước khi sử dụng.",
       "example": "Câu “Thủ đô của Pháp là…” có thể được hoàn thành từ kiến thức đã học; giá cổ phiếu hiện tại cần nguồn mới.",
       "note": "Không đồng nhất mô hình ngôn ngữ với cơ sở dữ liệu chính xác hoặc công cụ tìm kiếm.",
-      "source": "https://www.ibm.com/think/topics/large-language-models",
+      "source": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+          "claim_supported": "LLM học mẫu từ dữ liệu và dự đoán token; các mô hình tạo sinh dùng xác suất để sinh chuỗi.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "further_specialist_source_needed",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần đối chiếu định nghĩa với giáo trình hoặc tài liệu kỹ thuật chuyên biệt; không dùng nguồn Prompt để chứng minh kiến trúc/hiệu năng.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "LLM học các mẫu trong dữ liệu huấn luyện để sinh token theo ngữ cảnh. Khi được kết nối công cụ tra cứu, mô hình có thể nhận thêm thông tin bên ngoài, nhưng khả năng này tùy hệ thống. Hãy xác định nguồn gốc thông tin trước khi sử dụng."
       }
     },
@@ -1785,15 +1806,22 @@
       "statement_block": "Review diff giúp tập trung phần thay đổi và nguy cơ hồi quy. Cần đọc thêm ngữ cảnh mã nếu diff chưa đủ để kết luận.",
       "example": "Thay đổi bộ lọc có thể làm mất kết quả khi giá trị nhập rỗng.",
       "note": "Không hợp nhất mã chỉ dựa trên nhận xét AI; chạy kiểm thử thực tế.",
-      "source": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews",
+      "source": "https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request",
+          "claim_supported": "Rà soát pull request bằng diff, commit, nội dung thay đổi và phản hồi trước khi hợp nhất.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tài liệu đúng thư viện/phiên bản, ca chạy và kết quả mong đợi; không suy ra code đã chạy từ mô tả.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Review diff giúp tập trung phần thay đổi và nguy cơ hồi quy. Cần đọc thêm ngữ cảnh mã nếu diff chưa đủ để kết luận."
       }
     },
@@ -1874,15 +1902,22 @@
       "statement_block": "Token có thể là một phần từ, dấu câu hoặc chuỗi ký tự. Cách tách phụ thuộc tokenizer; độ dài token ảnh hưởng giới hạn đầu vào và đầu ra.",
       "example": "Hai câu cùng số từ có thể có số token khác nhau.",
       "note": "Không tính chi phí API chỉ dựa vào số từ.",
-      "source": "https://platform.openai.com/tokenizer",
+      "source": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens",
+          "claim_supported": "Token và cách đếm phụ thuộc mô hình, encoding và ngôn ngữ; giới hạn tính theo token.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "further_specialist_source_needed",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần đối chiếu định nghĩa với giáo trình hoặc tài liệu kỹ thuật chuyên biệt; không dùng nguồn Prompt để chứng minh kiến trúc/hiệu năng.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Token có thể là một phần từ, dấu câu hoặc chuỗi ký tự. Cách tách phụ thuộc tokenizer; độ dài token ảnh hưởng giới hạn đầu vào và đầu ra."
       }
     },
@@ -1968,15 +2003,22 @@
       "statement_block": "Ở hệ thống hỗ trợ, temperature điều chỉnh phân bố lấy mẫu. Giá trị thấp thường giảm biến thiên nhưng không bảo đảm đúng hoặc tái lập tuyệt đối.",
       "example": "Trích mã đơn hàng cần ổn định hơn đặt tên sáng tạo.",
       "note": "Tham số và phạm vi tùy API.",
-      "source": "https://platform.openai.com/docs/api-reference/chat/create",
+      "source": "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create",
+          "claim_supported": "Temperature thấp thường làm đầu ra tập trung hơn, cao làm tăng ngẫu nhiên; hỗ trợ tùy mô hình.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "further_specialist_source_needed",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần đối chiếu định nghĩa với giáo trình hoặc tài liệu kỹ thuật chuyên biệt; không dùng nguồn Prompt để chứng minh kiến trúc/hiệu năng.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Ở hệ thống hỗ trợ, temperature điều chỉnh phân bố lấy mẫu. Giá trị thấp thường giảm biến thiên nhưng không bảo đảm đúng hoặc tái lập tuyệt đối."
       }
     },
@@ -1987,15 +2029,22 @@
       "statement_block": "Trọng số có thể tải không đồng nghĩa giấy phép cho mọi mục đích. Tự chạy cần tài nguyên và bảo trì.",
       "example": "Mô hình nhỏ có thể chạy CPU; mô hình lớn cần tài nguyên hơn.",
       "note": "Đọc giấy phép đúng phiên bản.",
-      "source": "https://www.ibm.com/think/topics/artificial-intelligence",
+      "source": "https://huggingface.co/docs/hub/repositories-licenses",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://huggingface.co/docs/hub/repositories-licenses",
+          "claim_supported": "Giấy phép của repo xác định quyền sử dụng; tải được trọng số không đồng nghĩa được sử dụng không giới hạn.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "further_specialist_source_needed",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần đối chiếu định nghĩa với giáo trình hoặc tài liệu kỹ thuật chuyên biệt; không dùng nguồn Prompt để chứng minh kiến trúc/hiệu năng.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Trọng số có thể tải không đồng nghĩa giấy phép cho mọi mục đích. Tự chạy cần tài nguyên và bảo trì."
       }
     },
@@ -2025,15 +2074,22 @@
       "statement_block": "Mã phía trình duyệt có thể bị xem; giữ khóa ở môi trường tin cậy với quyền tối thiểu.",
       "example": "File .env.example chỉ chứa giá trị mẫu.",
       "note": "Khóa đã lộ cần thu hồi, xóa commit không đủ.",
-      "source": "https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning",
+      "source": "https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety",
+          "claim_supported": "Không triển khai API key ở môi trường client; định tuyến qua backend được bảo vệ.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "further_specialist_source_needed",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần nguồn chuẩn bảo mật hoặc chính sách đúng dịch vụ và phạm vi pháp lý; không coi hướng dẫn tổng quan là bảo đảm an toàn.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Mã phía trình duyệt có thể bị xem; giữ khóa ở môi trường tin cậy với quyền tối thiểu."
       }
     },
@@ -2069,15 +2125,22 @@
       "statement_block": "Con số đúng ở thời kỳ hoặc mẫu số khác vẫn có thể không phù hợp. Kiểm tra định nghĩa chỉ số.",
       "example": "20% của 50 mẫu là 10 mẫu.",
       "note": "Không ghi đã xác minh khi chưa đọc nguồn.",
-      "source": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+          "claim_supported": "Kiểm tra thông tin, số liệu và nguồn quan trọng bằng nguồn tin cậy.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần nguồn chuẩn bảo mật hoặc chính sách đúng dịch vụ và phạm vi pháp lý; không coi hướng dẫn tổng quan là bảo đảm an toàn.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Con số đúng ở thời kỳ hoặc mẫu số khác vẫn có thể không phù hợp. Kiểm tra định nghĩa chỉ số."
       }
     },
@@ -2563,15 +2626,22 @@
       "statement_block": "STROBE hướng dẫn báo cáo, không thay thế đánh giá sai lệch.",
       "example": "Mục xử lý dữ liệu thiếu cần vị trí cụ thể.",
       "note": "Dùng checklist chính thức đúng thiết kế.",
-      "source": "https://www.strobe-statement.org/checklists/",
+      "source": "https://www.strobe-statement.org/",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://www.strobe-statement.org/",
+          "claim_supported": "STROBE là checklist báo cáo nghiên cứu quan sát, không phải công cụ đánh giá chất lượng nghiên cứu.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "further_specialist_source_needed",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần nguồn phương pháp/nguyên lý nghiên cứu phù hợp thiết kế, quy định và kết quả đối chứng; không suy rộng nguồn tổng quan.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "STROBE hướng dẫn báo cáo, không thay thế đánh giá sai lệch."
       }
     },
@@ -2847,15 +2917,22 @@
       "statement_block": "Đầu ra có thể đổi do lấy mẫu, ngữ cảnh, phiên bản hoặc truy xuất.",
       "example": "Ba bản tóm tắt khác văn phong nhưng phải giữ cùng số liệu.",
       "note": "Một lần đúng không chứng minh ổn định.",
-      "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-      "source_scope": "method",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "source": "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create",
+      "source_scope": "topic",
+      "evidence": [
+        {
+          "source": "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create",
+          "claim_supported": "Lấy mẫu, phiên bản/cấu hình có thể ảnh hưởng độ biến thiên đầu ra.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tái hiện nguyên nhân trên môi trường đúng và xác nhận biện pháp xử lý bằng đầu ra hoặc nguồn kỹ thuật.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Đầu ra có thể đổi do lấy mẫu, ngữ cảnh, phiên bản hoặc truy xuất."
       }
     },
@@ -3308,15 +3385,22 @@
       "statement_block": "Chat, API và dịch vụ bên thứ ba có thể tính phí riêng. Đọc bảng giá đúng thời điểm, tính cả lưu trữ và hạ tầng nếu liên quan.",
       "example": "Token đầu vào và đầu ra có thể khác giá.",
       "note": "Không lấy giá cũ làm mức hiện hành.",
-      "source": "https://openai.com/api/pricing/",
+      "source": "https://openai.com/business/pricing/",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://openai.com/business/pricing/",
+          "claim_supported": "Giá dịch vụ và API có thể tách nhau; kiểm giá và điều kiện đang áp dụng.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần đối chiếu định nghĩa với giáo trình hoặc tài liệu kỹ thuật chuyên biệt; không dùng nguồn Prompt để chứng minh kiến trúc/hiệu năng.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Chat, API và dịch vụ bên thứ ba có thể tính phí riêng. Đọc bảng giá đúng thời điểm, tính cả lưu trữ và hạ tầng nếu liên quan."
       }
     },
@@ -3762,13 +3846,20 @@
       "note": "Không nâng thư viện vô cớ.",
       "source": "https://refactoring.com/",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://refactoring.com/",
+          "claim_supported": "Refactoring thay đổi cấu trúc trong mà không đổi hành vi bên ngoài; kiểm thử thường xuyên.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tài liệu đúng thư viện/phiên bản, ca chạy và kết quả mong đợi; không suy ra code đã chạy từ mô tả.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Refactor tập trung cấu trúc, không thêm chức năng; dùng test cũ và dữ liệu biên để phát hiện hồi quy."
       }
     },
@@ -3880,15 +3971,22 @@
       "statement_block": "Giọng tự tin không phản ánh xác suất đúng; phân loại căn cứ giúp chọn phần cần kiểm tra.",
       "example": "Ngày công bố không nguồn cần ghi chưa xác minh.",
       "note": "Cam đoan của AI không phải bằng chứng.",
-      "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-      "source_scope": "method",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+      "source_scope": "topic",
+      "evidence": [
+        {
+          "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+          "claim_supported": "Giọng điệu tự tin không bảo đảm nội dung đúng; cần đối chiếu nguồn.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tái hiện nguyên nhân trên môi trường đúng và xác nhận biện pháp xử lý bằng đầu ra hoặc nguồn kỹ thuật.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Giọng tự tin không phản ánh xác suất đúng; phân loại căn cứ giúp chọn phần cần kiểm tra."
       }
     },
@@ -4808,15 +4906,22 @@
       "statement_block": "Lockfile giúp tái lập phiên bản. Cập nhật có thể thay API hoặc kéo phụ thuộc khác; đọc changelog và cảnh báo từ nguồn chính thức.",
       "example": "Nâng phiên bản major có thể cần sửa lời gọi hàm.",
       "note": "Không tuyên bố lỗ hổng hoặc phiên bản mới nhất khi chưa tra nguồn hiện hành.",
-      "source": "https://docs.github.com/en",
+      "source": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependency-graph-data",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependency-graph-data",
+          "claim_supported": "Lockfile xác định phiên bản phụ thuộc trực tiếp và gián tiếp; thay phiên bản cần review.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tài liệu đúng thư viện/phiên bản, ca chạy và kết quả mong đợi; không suy ra code đã chạy từ mô tả.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Lockfile giúp tái lập phiên bản. Cập nhật có thể thay API hoặc kéo phụ thuộc khác; đọc changelog và cảnh báo từ nguồn chính thức."
       }
     },
@@ -6227,15 +6332,22 @@
       "statement_block": "Học tăng cường tối ưu phần thưởng kỳ vọng qua tương tác. Phần thưởng không nhất thiết phản ánh đầy đủ mục tiêu con người.",
       "example": "Thưởng số việc xử lý có thể làm giảm chất lượng nếu không kiểm soát lỗi.",
       "note": "Học tăng cường không nhất thiết cần tác nhân tương tác trực tiếp với môi trường thật; có thể sử dụng mô phỏng hoặc dữ liệu thu trước. Không mặc định phần thưởng là mục tiêu cuối cùng của con người.",
-      "source": "https://www.ibm.com/think/topics/artificial-intelligence",
+      "source": "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml",
+          "claim_supported": "Học tăng cường học theo phần thưởng/phản hồi; khác học có giám sát dùng dữ liệu nhãn.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần đối chiếu định nghĩa với giáo trình hoặc tài liệu kỹ thuật chuyên biệt; không dùng nguồn Prompt để chứng minh kiến trúc/hiệu năng.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Học tăng cường tối ưu phần thưởng kỳ vọng qua tương tác. Phần thưởng không nhất thiết phản ánh đầy đủ mục tiêu con người."
       }
     },
@@ -6864,15 +6976,22 @@
       "statement_block": "Công khai truy cập không đồng nghĩa được sao chép, phân phối hoặc huấn luyện tùy ý. Kiểm tra điều khoản và quyền của bên thứ ba.",
       "example": "Một trang có thể cho đọc nhưng hạn chế tái phân phối hình ảnh.",
       "note": "Nhờ tư vấn phù hợp với việc sử dụng có rủi ro pháp lý.",
-      "source": "https://creativecommons.org/share-your-work/cclicenses/",
+      "source": "https://creativecommons.org/cc-licenses/",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://creativecommons.org/cc-licenses/",
+          "claim_supported": "Giấy phép Creative Commons khác nhau về quyền sao chép, sửa đổi và điều kiện sử dụng; công khai không mặc nhiên cấp mọi quyền.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần nguồn chuẩn bảo mật hoặc chính sách đúng dịch vụ và phạm vi pháp lý; không coi hướng dẫn tổng quan là bảo đảm an toàn.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Công khai truy cập không đồng nghĩa được sao chép, phân phối hoặc huấn luyện tùy ý. Kiểm tra điều khoản và quyền của bên thứ ba."
       }
     },
@@ -6927,15 +7046,22 @@
       "statement_block": "Dữ liệu giả lập được tạo mới giúp thử logic; dữ liệu đã giả danh vẫn có thể liên kết lại. Đánh giá mức đại diện bằng tiêu chí riêng.",
       "example": "Mã TEST001 và ngày giả định đủ để kiểm thử phép ghép.",
       "note": "Không sao chép mẫu hiếm có thể nhận diện người thật.",
-      "source": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "source": "https://csrc.nist.gov/pubs/sp/800/188/final",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://csrc.nist.gov/pubs/sp/800/188/final",
+          "claim_supported": "Dữ liệu tổng hợp/giả lập và kỹ thuật giảm định danh có các đặc điểm, mức rủi ro khác nhau; cần đánh giá theo bối cảnh.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần nguồn chuẩn bảo mật hoặc chính sách đúng dịch vụ và phạm vi pháp lý; không coi hướng dẫn tổng quan là bảo đảm an toàn.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Dữ liệu giả lập được tạo mới giúp thử logic; dữ liệu đã giả danh vẫn có thể liên kết lại. Đánh giá mức đại diện bằng tiêu chí riêng."
       }
     },
@@ -7036,15 +7162,22 @@
       "statement_block": "Grounding nhằm gắn câu trả lời với nguồn hoặc dữ liệu cụ thể. Có trích dẫn chưa đủ nếu đoạn trích không hỗ trợ nhận định.",
       "example": "Nguồn ghi số mẫu 120 không chứng minh tỷ lệ 30% nếu thiếu số ca.",
       "note": "Kiểm tra sự phù hợp của từng nguồn, không chỉ sự tồn tại của link.",
-      "source": "https://www.ibm.com/think/topics/artificial-intelligence",
+      "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+          "claim_supported": "Có link nguồn không bảo đảm mệnh đề chính xác; cần kiểm tra trực tiếp nội dung.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần đối chiếu định nghĩa với giáo trình hoặc tài liệu kỹ thuật chuyên biệt; không dùng nguồn Prompt để chứng minh kiến trúc/hiệu năng.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Grounding nhằm gắn câu trả lời với nguồn hoặc dữ liệu cụ thể. Có trích dẫn chưa đủ nếu đoạn trích không hỗ trợ nhận định."
       }
     },
@@ -7427,15 +7560,22 @@
       "statement_block": "Hoàn tác cần bản gốc hoặc phiên bản có thể khôi phục. Kiểm thử bản mới trước khi bỏ bản cũ.",
       "example": "Lưu commit trước cập nhật catalog để có thể revert.",
       "note": "Không dùng lệnh ghi đè phá hủy lịch sử khi không cần.",
-      "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-      "source_scope": "method",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "source": "https://git-scm.com/docs/git-revert",
+      "source_scope": "topic",
+      "evidence": [
+        {
+          "source": "https://git-scm.com/docs/git-revert",
+          "claim_supported": "Git revert tạo thay đổi đảo commit; hoàn tác cần xét lịch sử và xung đột.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Đánh giá khả năng sử dụng bằng ca thử có đầu vào, đầu ra kỳ vọng, ca thiếu và ca biên; nguồn chung không chứng minh hiệu quả kỹ thuật riêng.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Hoàn tác cần bản gốc hoặc phiên bản có thể khôi phục. Kiểm thử bản mới trước khi bỏ bản cũ."
       }
     },
@@ -8370,15 +8510,22 @@
       "statement_block": "Phân trang phải theo hợp đồng API; dữ liệu thay đổi trong khi đọc có thể gây lệch nếu không có snapshot hoặc thứ tự ổn định.",
       "example": "Cursor mới phải khác cursor cũ để tránh vòng lặp.",
       "note": "Không vượt quyền truy cập hoặc giới hạn dịch vụ.",
-      "source": "https://docs.github.com/en",
+      "source": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api",
+          "claim_supported": "REST API có thể trả về tập con và chỉ dẫn trang tiếp theo; phải đọc hết theo giao thức.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tài liệu đúng thư viện/phiên bản, ca chạy và kết quả mong đợi; không suy ra code đã chạy từ mô tả.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Phân trang phải theo hợp đồng API; dữ liệu thay đổi trong khi đọc có thể gây lệch nếu không có snapshot hoặc thứ tự ổn định."
       }
     },
@@ -8389,15 +8536,22 @@
       "statement_block": "Lưu thời điểm có thông tin múi giờ hoặc UTC và chuyển đúng khi hiển thị. Ngày lịch không đồng nhất với timestamp.",
       "example": "23:30 UTC có thể là ngày hôm sau tại Việt Nam.",
       "note": "Không tự gán múi giờ cho chuỗi mơ hồ.",
-      "source": "https://docs.github.com/en",
+      "source": "https://www.iana.org/time-zones",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://www.iana.org/time-zones",
+          "claim_supported": "Cơ sở dữ liệu múi giờ chứa lịch sử UTC offset và quy tắc daylight saving.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tài liệu đúng thư viện/phiên bản, ca chạy và kết quả mong đợi; không suy ra code đã chạy từ mô tả.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Lưu thời điểm có thông tin múi giờ hoặc UTC và chuyển đúng khi hiển thị. Ngày lịch không đồng nhất với timestamp."
       }
     },
@@ -8408,15 +8562,22 @@
       "statement_block": "Khả năng truy cập cần cả kiểm tự động và thao tác thực tế. Nhãn và focus giúp người dùng không dùng chuột.",
       "example": "Nút chỉ có biểu tượng cần tên truy cập phù hợp.",
       "note": "Không tuyên bố đạt WCAG đầy đủ chỉ từ một công cụ.",
-      "source": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "source": "https://www.w3.org/WAI/test-evaluate/",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://www.w3.org/WAI/test-evaluate/",
+          "claim_supported": "Đánh giá khả năng tiếp cận cần kết hợp công cụ và người đánh giá hiểu chuyên môn.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tài liệu đúng thư viện/phiên bản, ca chạy và kết quả mong đợi; không suy ra code đã chạy từ mô tả.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Khả năng truy cập cần cả kiểm tự động và thao tác thực tế. Nhãn và focus giúp người dùng không dùng chuột."
       }
     },
@@ -8429,13 +8590,20 @@
       "note": "Mô phỏng viewport không thay hoàn toàn thử thiết bị thật.",
       "source": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+          "claim_supported": "Responsive design điều chỉnh bố cục theo thiết bị, kích thước và điều kiện hiển thị.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tài liệu đúng thư viện/phiên bản, ca chạy và kết quả mong đợi; không suy ra code đã chạy từ mô tả.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Responsive không chỉ thu nhỏ bố cục; tương tác và nội dung phải dùng được ở các kích thước."
       }
     },
@@ -8446,15 +8614,22 @@
       "statement_block": "Cache có nhiều lớp; cần xác định lớp giữ bản cũ trước sửa. Đổi version tài nguyên có thể giúp tránh dùng bản cũ.",
       "example": "HTML mới nhưng JSON cũ có thể do cache khác nhau.",
       "note": "Không xóa dữ liệu người dùng vô cớ.",
-      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+          "claim_supported": "HTTP caching có thể giữ tài nguyên, cơ chế revalidation/cache busting giúp cập nhật.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tài liệu đúng thư viện/phiên bản, ca chạy và kết quả mong đợi; không suy ra code đã chạy từ mô tả.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Cache có nhiều lớp; cần xác định lớp giữ bản cũ trước sửa. Đổi version tài nguyên có thể giúp tránh dùng bản cũ."
       }
     },
@@ -8467,13 +8642,20 @@
       "note": "Không lưu dữ liệu nhạy cảm nếu không cần.",
       "source": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation",
+          "claim_supported": "Kiểm phía client giúp UX nhưng không thay xác thực phía server.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tài liệu đúng thư viện/phiên bản, ca chạy và kết quả mong đợi; không suy ra code đã chạy từ mô tả.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Kiểm phía trình duyệt cải thiện trải nghiệm nhưng không thay xác thực tại hệ thống tin cậy khi gửi dữ liệu."
       }
     },
@@ -9600,15 +9782,22 @@
       "statement_block": "Bịa nguồn là tạo thông tin không có căn cứ; lỗi số học và hiểu sai nguồn có cơ chế khác. Cả ba cần kiểm tra nhưng bằng công cụ khác nhau.",
       "example": "DOI cần đối chiếu thư mục, tổng số cần tính lại.",
       "note": "Không suy đoán mô hình cố tình nói dối.",
-      "source": "https://www.ibm.com/think/topics/artificial-intelligence",
+      "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+          "claim_supported": "AI có thể sinh thông tin, trích dẫn và kết quả sai; cần xác minh bằng nguồn và công cụ thích hợp.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần đối chiếu định nghĩa với giáo trình hoặc tài liệu kỹ thuật chuyên biệt; không dùng nguồn Prompt để chứng minh kiến trúc/hiệu năng.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Bịa nguồn là tạo thông tin không có căn cứ; lỗi số học và hiểu sai nguồn có cơ chế khác. Cả ba cần kiểm tra nhưng bằng công cụ khác nhau."
       }
     },
@@ -10196,15 +10385,22 @@
       "statement_block": "Schema, trùng ID và link có thể kiểm tự động; tính chính xác khoa học và phù hợp hướng dẫn thường cần nguồn và người thẩm định.",
       "example": "JSON hợp lệ không chứng minh ví dụ đúng nghiệp vụ.",
       "note": "Không đồng nhất pass kỹ thuật với nghiệm thu nội dung.",
-      "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-      "source_scope": "method",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "source": "https://www.w3.org/WAI/test-evaluate/tools/",
+      "source_scope": "topic",
+      "evidence": [
+        {
+          "source": "https://www.w3.org/WAI/test-evaluate/tools/",
+          "claim_supported": "Công cụ tự động có giới hạn; một số tiêu chí cần đánh giá thủ công. Áp dụng tương tự cho việc phân biệt kiểm kỹ thuật và thẩm định.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Đánh giá khả năng sử dụng bằng ca thử có đầu vào, đầu ra kỳ vọng, ca thiếu và ca biên; nguồn chung không chứng minh hiệu quả kỹ thuật riêng.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Schema, trùng ID và link có thể kiểm tự động; tính chính xác khoa học và phù hợp hướng dẫn thường cần nguồn và người thẩm định."
       }
     },
@@ -10278,15 +10474,22 @@
       "statement_block": "Kiểm định dạng khác xác minh mã tồn tại. Mẫu regex có thể kiểm ký tự và độ dài nhưng không xác nhận thực thể.",
       "example": "Mã ABC-123 có thể đúng mẫu mà chưa có trong danh mục.",
       "note": "Không dùng regex thay kiểm khóa tham chiếu.",
-      "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-      "source_scope": "method",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions",
+      "source_scope": "topic",
+      "evidence": [
+        {
+          "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions",
+          "claim_supported": "Regex kiểm chuỗi khớp mẫu, không xác nhận thực thể hoặc nghiệp vụ.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Đánh giá khả năng sử dụng bằng ca thử có đầu vào, đầu ra kỳ vọng, ca thiếu và ca biên; nguồn chung không chứng minh hiệu quả kỹ thuật riêng.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Kiểm định dạng khác xác minh mã tồn tại. Mẫu regex có thể kiểm ký tự và độ dài nhưng không xác nhận thực thể."
       }
     },
@@ -11168,13 +11371,20 @@
       "note": "Không xóa lịch sử hoặc ghi đè thay đổi người khác.",
       "source": "https://git-scm.com/docs/git-revert",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://git-scm.com/docs/git-revert",
+          "claim_supported": "Revert tạo commit đảo thay đổi, có thể phải giải quyết xung đột.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tài liệu đúng thư viện/phiên bản, ca chạy và kết quả mong đợi; không suy ra code đã chạy từ mô tả.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Revert tạo commit đảo thay đổi và giữ lịch sử; hoàn tác có thể xung đột khi có thay đổi sau đó."
       }
     },
@@ -11531,13 +11741,20 @@
       "note": "Không suy đoán múi giờ từ tên viết tắt mơ hồ.",
       "source": "https://www.iana.org/time-zones",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://www.iana.org/time-zones",
+          "claim_supported": "Offset và daylight saving thay đổi theo địa điểm, ngày và phiên bản dữ liệu.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tái hiện nguyên nhân trên môi trường đúng và xác nhận biện pháp xử lý bằng đầu ra hoặc nguồn kỹ thuật.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Giờ địa phương phụ thuộc offset và có thể thay đổi theo ngày tại nơi có giờ mùa hè."
       }
     },
@@ -11687,15 +11904,22 @@
       "statement_block": "Font thiếu glyph khác lỗi mã hóa byte. Cần giữ văn bản Unicode đúng và dùng font có ký tự cần thiết.",
       "example": "Chữ “kháng” bị ô vuông có thể do font thiếu glyph hoặc render lỗi.",
       "note": "Không sửa bằng bỏ dấu tiếng Việt.",
-      "source": "https://www.unicode.org/",
+      "source": "https://docs.python.org/3/howto/unicode.html",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://docs.python.org/3/howto/unicode.html",
+          "claim_supported": "Unicode và encoding là biểu diễn dữ liệu văn bản; font hiển thị là lớp khác, cần đủ ký tự.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tái hiện nguyên nhân trên môi trường đúng và xác nhận biện pháp xử lý bằng đầu ra hoặc nguồn kỹ thuật.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Font thiếu glyph khác lỗi mã hóa byte. Cần giữ văn bản Unicode đúng và dùng font có ký tự cần thiết."
       }
     },
@@ -11796,13 +12020,20 @@
       "note": "Không vượt quyền hoặc giới hạn dịch vụ.",
       "source": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api",
       "source_scope": "topic",
-      "evidence": [],
-      "claim_review": "Đã đọc và phân loại phần giải thích; chưa có nguồn chuyên ngành đủ cụ thể hoặc bằng chứng thực nghiệm.",
+      "evidence": [
+        {
+          "source": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api",
+          "claim_supported": "Trang đầu không phải toàn bộ kết quả; dùng Link header hoặc cơ chế phân trang endpoint.",
+          "scope_limit": "Chỉ nhận định nêu trên được đối chiếu. Chưa thực nghiệm Prompt, chưa chứng nhận mọi mệnh đề.",
+          "method": "Đối chiếu nguồn công khai truy xuất ngày 23/12/2026."
+        }
+      ],
+      "claim_review": "Có căn cứ cho nhận định được liệt kê; chưa chứng nhận mọi nội dung và thực nghiệm.",
       "platform_trial": "Chưa thực nghiệm riêng",
       "round_2": {
-        "status": "editorial_method_review_only",
+        "status": "source_supported_specific_claim",
         "date": "2026-12-23",
-        "note": "Cần tái hiện nguyên nhân trên môi trường đúng và xác nhận biện pháp xử lý bằng đầu ra hoặc nguồn kỹ thuật.",
+        "note": "Có căn cứ cho nhận định cụ thể; cần kiểm điều kiện sử dụng thực tế.",
         "claim_reviewed_in_screen": "Phản hồi một trang thường chỉ là tập con. Tổng cần tính theo quy tắc API và tránh lặp cursor."
       }
     },
@@ -11939,16 +12170,15 @@
     "base_commit": "06cea6c0ab859a28a44fa0fe3e256907c91b71d8",
     "initial_pending": 476,
     "screened_explanation_blocks": 476,
-    "new_specific_evidence": 192,
-    "still_without_specific_evidence": 284,
+    "new_specific_evidence": 225,
+    "still_without_specific_evidence": 251,
     "examples_checked": 19,
     "edited_content": 9,
-    "changed_source_urls": 141,
+    "changed_source_urls": 168,
     "not_claiming_full_validation": true,
     "status_counts": {
-      "source_supported_specific_claim": 192,
-      "editorial_method_review_only": 270,
-      "further_specialist_source_needed": 7,
+      "source_supported_specific_claim": 225,
+      "editorial_method_review_only": 244,
       "calculation_checked_only": 7
     },
     "limitations": "Chỉ xác minh những nhận định được nêu trong evidence; 476 khối giải thích được đọc và phân loại, không phải 476 bài đã chứng nhận. Nguồn phương pháp chỉ xác nhận nguyên tắc Prompt. Không có thử nghiệm nền tảng mới hay thẩm định chuyên gia độc lập."

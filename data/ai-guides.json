@@ -42,8 +42,8 @@
     "explanation": "Tách mệnh đề và đối chiếu độc lập giúp phát hiện sai sót. Việc hỏi lại AI không thay thế nguồn gốc.",
     "example": "Tìm DOI và tiêu đề bài báo trên trang nhà xuất bản.",
     "note": "Không sử dụng trích dẫn do AI tạo nếu chưa mở và xác nhận nguồn.",
-    "source": "https://support.microsoft.com/en-us/microsoft-365-copilot/frequently-asked-questions-about-microsoft-365-copilot-chat",
-    "sourceLabel": "Tài liệu tham khảo chính thức; prompt minh họa do Tra Cứu 365 biên soạn",
+    "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -778,10 +778,10 @@
     "explanation": "Xác định mốc thời gian tuyệt đối; mở nguồn chính thức, kiểm tra phiên bản.",
     "example": "Kiểm tra tính năng có hỗ trợ theo gói đang dùng hay không.",
     "note": "Không dùng dữ kiện cũ làm quyết định hiện tại mà chưa xác minh.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-tra-loi-sai",
@@ -1018,8 +1018,8 @@
     "explanation": "LLM học các mẫu trong dữ liệu huấn luyện để sinh token theo ngữ cảnh. Khi được kết nối công cụ tra cứu, mô hình có thể nhận thêm thông tin bên ngoài, nhưng khả năng này tùy hệ thống. Hãy xác định nguồn gốc thông tin trước khi sử dụng.",
     "example": "Câu “Thủ đô của Pháp là…” có thể được hoàn thành từ kiến thức đã học; giá cổ phiếu hiện tại cần nguồn mới.",
     "note": "Không đồng nhất mô hình ngôn ngữ với cơ sở dữ liệu chính xác hoặc công cụ tìm kiếm.",
-    "source": "https://www.ibm.com/think/topics/large-language-models",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ và prompt do Tra Cứu 365 biên soạn",
+    "source": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1274,8 +1274,8 @@
     "explanation": "Review diff giúp tập trung phần thay đổi và nguy cơ hồi quy. Cần đọc thêm ngữ cảnh mã nếu diff chưa đủ để kết luận.",
     "example": "Thay đổi bộ lọc có thể làm mất kết quả khi giá trị nhập rỗng.",
     "note": "Không hợp nhất mã chỉ dựa trên nhận xét AI; chạy kiểm thử thực tế.",
-    "source": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ và prompt do Tra Cứu 365 biên soạn",
+    "source": "https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1338,8 +1338,8 @@
     "explanation": "Token có thể là một phần từ, dấu câu hoặc chuỗi ký tự. Cách tách phụ thuộc tokenizer; độ dài token ảnh hưởng giới hạn đầu vào và đầu ra.",
     "example": "Hai câu cùng số từ có thể có số token khác nhau.",
     "note": "Không tính chi phí API chỉ dựa vào số từ.",
-    "source": "https://platform.openai.com/tokenizer",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "source": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1402,8 +1402,8 @@
     "explanation": "Ở hệ thống hỗ trợ, temperature điều chỉnh phân bố lấy mẫu. Giá trị thấp thường giảm biến thiên nhưng không bảo đảm đúng hoặc tái lập tuyệt đối.",
     "example": "Trích mã đơn hàng cần ổn định hơn đặt tên sáng tạo.",
     "note": "Tham số và phạm vi tùy API.",
-    "source": "https://platform.openai.com/docs/api-reference/chat/create",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "source": "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1418,8 +1418,8 @@
     "explanation": "Trọng số có thể tải không đồng nghĩa giấy phép cho mọi mục đích. Tự chạy cần tài nguyên và bảo trì.",
     "example": "Mô hình nhỏ có thể chạy CPU; mô hình lớn cần tài nguyên hơn.",
     "note": "Đọc giấy phép đúng phiên bản.",
-    "source": "https://www.ibm.com/think/topics/artificial-intelligence",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "source": "https://huggingface.co/docs/hub/repositories-licenses",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1450,8 +1450,8 @@
     "explanation": "Mã phía trình duyệt có thể bị xem; giữ khóa ở môi trường tin cậy với quyền tối thiểu.",
     "example": "File .env.example chỉ chứa giá trị mẫu.",
     "note": "Khóa đã lộ cần thu hồi, xóa commit không đủ.",
-    "source": "https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "source": "https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1482,8 +1482,8 @@
     "explanation": "Con số đúng ở thời kỳ hoặc mẫu số khác vẫn có thể không phù hợp. Kiểm tra định nghĩa chỉ số.",
     "example": "20% của 50 mẫu là 10 mẫu.",
     "note": "Không ghi đã xác minh khi chưa đọc nguồn.",
-    "source": "https://www.nist.gov/itl/ai-risk-management-framework",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1882,8 +1882,8 @@
     "explanation": "STROBE hướng dẫn báo cáo, không thay thế đánh giá sai lệch.",
     "example": "Mục xử lý dữ liệu thiếu cần vị trí cụ thể.",
     "note": "Dùng checklist chính thức đúng thiết kế.",
-    "source": "https://www.strobe-statement.org/checklists/",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "source": "https://www.strobe-statement.org/",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2090,10 +2090,10 @@
     "explanation": "Đầu ra có thể đổi do lấy mẫu, ngữ cảnh, phiên bản hoặc truy xuất.",
     "example": "Ba bản tóm tắt khác văn phong nhưng phải giữ cùng số liệu.",
     "note": "Một lần đúng không chứng minh ổn định.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-bo-sot-trang",
@@ -2426,8 +2426,8 @@
     "explanation": "Chat, API và dịch vụ bên thứ ba có thể tính phí riêng. Đọc bảng giá đúng thời điểm, tính cả lưu trữ và hạ tầng nếu liên quan.",
     "example": "Token đầu vào và đầu ra có thể khác giá.",
     "note": "Không lấy giá cũ làm mức hiện hành.",
-    "source": "https://openai.com/api/pricing/",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; nội dung do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://openai.com/business/pricing/",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2779,7 +2779,7 @@
     "example": "Tách hàm chuẩn hóa chuỗi khỏi bộ lọc nhưng giữ kết quả.",
     "note": "Không nâng thư viện vô cớ.",
     "source": "https://refactoring.com/",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; nội dung do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2874,10 +2874,10 @@
     "explanation": "Giọng tự tin không phản ánh xác suất đúng; phân loại căn cứ giúp chọn phần cần kiểm tra.",
     "example": "Ngày công bố không nguồn cần ghi chưa xác minh.",
     "note": "Cam đoan của AI không phải bằng chứng.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-ai-dich-nham-thuat-ngu",
@@ -3562,8 +3562,8 @@
     "explanation": "Lockfile giúp tái lập phiên bản. Cập nhật có thể thay API hoặc kéo phụ thuộc khác; đọc changelog và cảnh báo từ nguồn chính thức.",
     "example": "Nâng phiên bản major có thể cần sửa lời gọi hàm.",
     "note": "Không tuyên bố lỗ hổng hoặc phiên bản mới nhất khi chưa tra nguồn hiện hành.",
-    "source": "https://docs.github.com/en",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependency-graph-data",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4570,8 +4570,8 @@
     "explanation": "Học tăng cường tối ưu phần thưởng kỳ vọng qua tương tác. Phần thưởng không nhất thiết phản ánh đầy đủ mục tiêu con người.",
     "example": "Thưởng số việc xử lý có thể làm giảm chất lượng nếu không kiểm soát lỗi.",
     "note": "Học tăng cường không nhất thiết cần tác nhân tương tác trực tiếp với môi trường thật; có thể sử dụng mô phỏng hoặc dữ liệu thu trước. Không mặc định phần thưởng là mục tiêu cuối cùng của con người.",
-    "source": "https://www.ibm.com/think/topics/artificial-intelligence",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -5034,8 +5034,8 @@
     "explanation": "Công khai truy cập không đồng nghĩa được sao chép, phân phối hoặc huấn luyện tùy ý. Kiểm tra điều khoản và quyền của bên thứ ba.",
     "example": "Một trang có thể cho đọc nhưng hạn chế tái phân phối hình ảnh.",
     "note": "Nhờ tư vấn phù hợp với việc sử dụng có rủi ro pháp lý.",
-    "source": "https://creativecommons.org/share-your-work/cclicenses/",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://creativecommons.org/cc-licenses/",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -5082,8 +5082,8 @@
     "explanation": "Dữ liệu giả lập được tạo mới giúp thử logic; dữ liệu đã giả danh vẫn có thể liên kết lại. Đánh giá mức đại diện bằng tiêu chí riêng.",
     "example": "Mã TEST001 và ngày giả định đủ để kiểm thử phép ghép.",
     "note": "Không sao chép mẫu hiếm có thể nhận diện người thật.",
-    "source": "https://www.nist.gov/itl/ai-risk-management-framework",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://csrc.nist.gov/pubs/sp/800/188/final",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -5162,8 +5162,8 @@
     "explanation": "Grounding nhằm gắn câu trả lời với nguồn hoặc dữ liệu cụ thể. Có trích dẫn chưa đủ nếu đoạn trích không hỗ trợ nhận định.",
     "example": "Nguồn ghi số mẫu 120 không chứng minh tỷ lệ 30% nếu thiếu số ca.",
     "note": "Kiểm tra sự phù hợp của từng nguồn, không chỉ sự tồn tại của link.",
-    "source": "https://www.ibm.com/think/topics/artificial-intelligence",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -5466,10 +5466,10 @@
     "explanation": "Hoàn tác cần bản gốc hoặc phiên bản có thể khôi phục. Kiểm thử bản mới trước khi bỏ bản cũ.",
     "example": "Lưu commit trước cập nhật catalog để có thể revert.",
     "note": "Không dùng lệnh ghi đè phá hủy lịch sử khi không cần.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://git-scm.com/docs/git-revert",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-kiem-tra-link-noi-bo",
@@ -6218,8 +6218,8 @@
     "explanation": "Phân trang phải theo hợp đồng API; dữ liệu thay đổi trong khi đọc có thể gây lệch nếu không có snapshot hoặc thứ tự ổn định.",
     "example": "Cursor mới phải khác cursor cũ để tránh vòng lặp.",
     "note": "Không vượt quyền truy cập hoặc giới hạn dịch vụ.",
-    "source": "https://docs.github.com/en",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6234,8 +6234,8 @@
     "explanation": "Lưu thời điểm có thông tin múi giờ hoặc UTC và chuyển đúng khi hiển thị. Ngày lịch không đồng nhất với timestamp.",
     "example": "23:30 UTC có thể là ngày hôm sau tại Việt Nam.",
     "note": "Không tự gán múi giờ cho chuỗi mơ hồ.",
-    "source": "https://docs.github.com/en",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://www.iana.org/time-zones",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6250,8 +6250,8 @@
     "explanation": "Khả năng truy cập cần cả kiểm tự động và thao tác thực tế. Nhãn và focus giúp người dùng không dùng chuột.",
     "example": "Nút chỉ có biểu tượng cần tên truy cập phù hợp.",
     "note": "Không tuyên bố đạt WCAG đầy đủ chỉ từ một công cụ.",
-    "source": "https://www.w3.org/WAI/standards-guidelines/wcag/",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://www.w3.org/WAI/test-evaluate/",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6267,7 +6267,7 @@
     "example": "Kiểm width 390px và 1280px, thao tác tìm kiếm ở cả hai.",
     "note": "Mô phỏng viewport không thay hoàn toàn thử thiết bị thật.",
     "source": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6282,8 +6282,8 @@
     "explanation": "Cache có nhiều lớp; cần xác định lớp giữ bản cũ trước sửa. Đổi version tài nguyên có thể giúp tránh dùng bản cũ.",
     "example": "HTML mới nhưng JSON cũ có thể do cache khác nhau.",
     "note": "Không xóa dữ liệu người dùng vô cớ.",
-    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6299,7 +6299,7 @@
     "example": "Email không hợp lệ cần lỗi cụ thể, không làm mất trường đã nhập.",
     "note": "Không lưu dữ liệu nhạy cảm nếu không cần.",
     "source": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -7034,8 +7034,8 @@
     "explanation": "Bịa nguồn là tạo thông tin không có căn cứ; lỗi số học và hiểu sai nguồn có cơ chế khác. Cả ba cần kiểm tra nhưng bằng công cụ khác nhau.",
     "example": "DOI cần đối chiếu thư mục, tổng số cần tính lại.",
     "note": "Không suy đoán mô hình cố tình nói dối.",
-    "source": "https://www.ibm.com/think/topics/artificial-intelligence",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -7466,10 +7466,10 @@
     "explanation": "Schema, trùng ID và link có thể kiểm tự động; tính chính xác khoa học và phù hợp hướng dẫn thường cần nguồn và người thẩm định.",
     "example": "JSON hợp lệ không chứng minh ví dụ đúng nghiệp vụ.",
     "note": "Không đồng nhất pass kỹ thuật với nghiệm thu nội dung.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.w3.org/WAI/test-evaluate/tools/",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-yeu-cau-phuong-an-thay-the",
@@ -7530,10 +7530,10 @@
     "explanation": "Kiểm định dạng khác xác minh mã tồn tại. Mẫu regex có thể kiểm ký tự và độ dài nhưng không xác nhận thực thể.",
     "example": "Mã ABC-123 có thể đúng mẫu mà chưa có trong danh mục.",
     "note": "Không dùng regex thay kiểm khóa tham chiếu.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-kiem-tra-tinh-hoan-chinh-bai",
@@ -8235,7 +8235,7 @@
     "example": "Revert commit nội dung rồi sinh lại index nếu quy trình yêu cầu.",
     "note": "Không xóa lịch sử hoặc ghi đè thay đổi người khác.",
     "source": "https://git-scm.com/docs/git-revert",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -8507,7 +8507,7 @@
     "example": "23:00 UTC là 06:00 ngày hôm sau ở UTC+7.",
     "note": "Không suy đoán múi giờ từ tên viết tắt mơ hồ.",
     "source": "https://www.iana.org/time-zones",
-    "sourceLabel": "Nguồn nền tảng tham khảo; hướng dẫn Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -8634,8 +8634,8 @@
     "explanation": "Font thiếu glyph khác lỗi mã hóa byte. Cần giữ văn bản Unicode đúng và dùng font có ký tự cần thiết.",
     "example": "Chữ “kháng” bị ô vuông có thể do font thiếu glyph hoặc render lỗi.",
     "note": "Không sửa bằng bỏ dấu tiếng Việt.",
-    "source": "https://www.unicode.org/",
-    "sourceLabel": "Nguồn nền tảng tham khảo; hướng dẫn Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ",
+    "source": "https://docs.python.org/3/howto/unicode.html",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -8715,7 +8715,7 @@
     "example": "Page size 100, total 350 cần đọc đủ trang tương ứng nếu tổng ổn định.",
     "note": "Không vượt quyền hoặc giới hạn dịch vụ.",
     "source": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api",
-    "sourceLabel": "Nguồn nền tảng tham khảo; hướng dẫn Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ",
+    "sourceLabel": "Nguồn theo chủ đề; ví dụ do ban biên soạn minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },

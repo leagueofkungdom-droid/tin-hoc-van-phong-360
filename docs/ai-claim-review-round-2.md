@@ -6,10 +6,10 @@
 |---|---:|
 | Bài chờ từ lượt trước | 476 |
 | Khối giải thích đã đọc và phân loại | 476 |
-| Bài mới có căn cứ cho nhận định cụ thể | 192 |
-| Tổng bài có ít nhất một nhận định được đối chiếu | 266 / 550 |
-| Bài vẫn chưa có căn cứ chuyên ngành cụ thể | 284 |
-| Bài cập nhật URL chính | 141 |
+| Bài mới có căn cứ cho nhận định cụ thể | 225 |
+| Tổng bài có ít nhất một nhận định được đối chiếu | 299 / 550 |
+| Bài vẫn chưa có căn cứ chuyên ngành cụ thể | 251 |
+| Bài cập nhật URL chính | 168 |
 | Bài chỉnh nội dung/ghi chú | 9 |
 | Phép tính/quy tắc ví dụ đối chứng bằng JavaScript | 19/19 |
 
@@ -25,3 +25,5 @@ Nguồn ưu tiên: CDC Field Epidemiology Manual, Cochrane Handbook, PRISMA, NIS
 ## Kết luận
 
 Chưa xác nhận nghiệm thu chuyên môn toàn diện. Không có lần chạy độc lập trên nền tảng AI mới trong lượt này. Những bài vẫn chưa có evidence được lưu theo từng ID, không tự đánh dấu đạt. Xem [hồ sơ toàn bộ 550 bài](ai-claim-review-550.json), trường `round_2` và `deterministic_checks`.
+
+Bổ sung trong cùng lượt: tài liệu token, LLM, temperature, API key, giấy phép model, STROBE, Git, múi giờ, accessibility và HTTP. Đối chiếu nhận định không thay kiểm thử vận hành.
