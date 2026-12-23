@@ -158,15 +158,18 @@ jobs:
               assert.equal(await page.locator('[data-textbook-id]').getAttribute('data-textbook-id'),'bai-05');
               for(let n=5;n<=9;n++){
                 await page.goto(base+'ai-giao-trinh/bai-'+String(n).padStart(2,'0')+'.html');
-                assert.equal(await page.locator('.textbook-practice').count(),2);
+                assert.equal(await page.locator('.textbook-practice').count(),3);
                 assert(await page.locator('.textbook-flow').isVisible());
                 assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
               }
               assert.equal(await page.locator('#comparison tbody tr').count(),5);
-              await page.locator('[data-copy="practice1"]').click();
+              await page.locator('[data-copy="practice2"]').click();
               await page.locator('.independent-practice .copy-result').getByText(/Đã sao chép/).waitFor();
-              assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),await page.locator('#practice1').textContent());
-              assert(!(await page.locator('#practice1').textContent()).includes('Tự chọn một hoặc hai công cụ'));
+              assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),await page.locator('#practice2').textContent());
+              assert(!(await page.locator('#practice2').textContent()).includes('Tự chọn một hoặc hai công cụ'));
+              await page.locator('[data-copy="filePractice0"]').click();
+              await page.locator('.file-practice .copy-result').getByText(/Đã sao chép/).waitFor();
+              assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),await page.locator('#filePractice0').textContent());
               await page.goto(base+'ai-giao-trinh/bai-08.html');
               const sample=await page.request.get(base+'ai-giao-trinh/mau/copilot-excel-mau.csv');
               assert(sample.ok()&&(await sample.text()).includes('005;B;'));

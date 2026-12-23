@@ -21,7 +21,7 @@
         "Gemini: tìm hiểu và tổng hợp thông tin",
         "Claude: đọc và biên tập tài liệu dài",
         "Copilot: hỗ trợ công việc văn phòng",
-        "NotebookLM: học và nghiên cứu từ nguồn đã chọn"
+        "NotebookLM (Gemini Notebook): học và nghiên cứu từ nguồn đã chọn"
       ],
       "status": "published"
     },
@@ -476,11 +476,11 @@
         ],
         [
           "3. Hỏi thông tin mới và kiểm nguồn",
-          "Nếu câu hỏi cần thông tin hiện hành, hãy yêu cầu tìm nguồn và ghi thời điểm. Nếu chức năng tìm kiếm có sẵn, dùng nó theo giao diện; kiểm xem câu trả lời có bằng chứng đã truy cập nguồn hay không. Không chỉ nhìn tiêu đề và đường dẫn: mở trang thật, đọc đoạn liên quan, kiểm ngày và phạm vi. Nếu công cụ không truy cập được nguồn, ghi chưa xác minh.\n\nThử hỏi nơi tìm hướng dẫn chính thức về việc tải tệp lên ChatGPT. Một câu trả lời hữu ích nên chỉ tới trang hỗ trợ liên quan; nhưng bạn vẫn phải mở trang để xem điều kiện hiện tại. Đừng suy ra giới hạn số tệp hoặc mức giá từ một bài hướng dẫn cũ."
+          "Nếu câu hỏi cần thông tin hiện hành, hãy yêu cầu tìm nguồn và ghi thời điểm. Nếu chức năng tìm kiếm có sẵn, dùng nó theo giao diện; kiểm xem câu trả lời có bằng chứng đã truy cập nguồn hay không. Không chỉ nhìn tiêu đề và đường dẫn: mở trang thật, đọc đoạn liên quan, kiểm ngày và phạm vi. Nếu công cụ không truy cập được nguồn, ghi chưa xác minh.\n\nThử hỏi nơi tìm hướng dẫn chính thức về việc tải tệp lên ChatGPT. Một câu trả lời hữu ích nên chỉ tới trang hỗ trợ liên quan; nhưng bạn vẫn phải mở trang để xem điều kiện hiện tại. Đừng suy ra giới hạn số tệp hoặc mức giá từ một bài hướng dẫn cũ.\n\nTrên giao diện hỗ trợ, tìm chức năng tìm kiếm web ở vùng nhập lời nhắn, rồi gửi câu hỏi cần nguồn. Mở nguồn bên dưới hoặc trong câu trả lời, đọc đúng đoạn. Nếu không có nguồn, ghi chưa xác minh."
         ],
         [
           "4. Đọc tài liệu, ảnh và tệp",
-          "Nếu tài khoản có chức năng đính kèm tệp, chọn một tài liệu mẫu không chứa dữ liệu cá nhân. Chờ tệp được nhận, sau đó hỏi theo từng mục: tài liệu nói gì, đoạn nào có thông tin cần tìm, phần nào chưa đọc được. Với PDF, số trang in có thể khác số trang của tệp. Với ảnh chụp, chữ nhỏ, mờ hoặc bảng phức tạp có thể bị đọc nhầm. Mở lại trang gốc và kiểm từng số quan trọng.\n\nNếu không thể đính kèm, hãy dán đoạn văn hoặc bảng mẫu vào ô chat. Đây là cách luyện kỹ năng giao việc, không phải minh chứng rằng công cụ đã mở tệp. Khi AI tạo tệp, cần nhận được tệp thật, mở và kiểm nội dung, không chỉ dựa vào lời nói đã tạo."
+          "Nếu tài khoản có chức năng đính kèm tệp, chọn một tài liệu mẫu không chứa dữ liệu cá nhân. Chờ tệp được nhận, sau đó hỏi theo từng mục: tài liệu nói gì, đoạn nào có thông tin cần tìm, phần nào chưa đọc được. Với PDF, số trang in có thể khác số trang của tệp. Với ảnh chụp, chữ nhỏ, mờ hoặc bảng phức tạp có thể bị đọc nhầm. Mở lại trang gốc và kiểm từng số quan trọng.\n\nNếu không thể đính kèm, hãy dán đoạn văn hoặc bảng mẫu vào ô chat. Đây là cách luyện kỹ năng giao việc, không phải minh chứng rằng công cụ đã mở tệp. Khi AI tạo tệp, cần nhận được tệp thật, mở và kiểm nội dung, không chỉ dựa vào lời nói đã tạo.\n\nĐể thử đọc tệp thật, tải tệp mẫu về máy và thêm vào cuộc trò chuyện mới. Chỉ gửi câu hỏi về tệp, không dán nội dung tệp vào lời nhắn trong lần thử. Nếu cần đọc ảnh hoặc bảng nhúng, kiểm khả năng hỗ trợ của chế độ và tài khoản."
         ],
         [
           "5. Phân tích bảng số liệu có kiểm soát",
@@ -502,11 +502,30 @@
         },
         {
           "title": "Thực hành 2: phân tích bảng nhỏ",
-          "input": "Mã;Số lượng\n001;10\n002;20\n003;\n004;-5\nQuy tắc: số lượng phải không âm; ô trống là thiếu, mã có 3 ký tự.",
+          "input": "Ma;SoLuong\n001;10\n002;20\n003;\n004;-5\nQuy tắc: số lượng không âm; ô trống là thiếu; mã có 3 ký tự. Dấu ; phân cách cột.",
           "prompt": "Hãy lập bảng trạng thái từng dòng, giữ mã 3 ký tự, tính tổng các số hợp lệ và báo số dòng thiếu/lỗi. Không sửa dữ liệu gốc.",
           "answer": "001=10 hợp lệ; 002=20 hợp lệ; 003 thiếu; 004 lỗi âm. Tổng hợp lệ 30, 2/4 dòng hợp lệ, 1 thiếu, 1 lỗi.",
           "check": "Tự cộng 10+20=30; đếm 4 dòng, kiểm số 0 đầu. Có thể tải tệp CSV nếu chức năng cho phép; nếu chỉ dán bảng, không coi đó là thử đọc tệp.",
-          "file": "chatgpt-bang-mau.csv"
+          "file": "chatgpt-bang-mau.csv",
+          "filePrompt": "Đọc tệp chatgpt-bang-mau.csv vừa đính kèm, tách cột bằng dấu ;. Ma là văn bản 3 ký tự; SoLuong là số không âm, ô trống là thiếu. Lập bảng trạng thái từng dòng, tính tổng hợp lệ. Nếu chưa đọc được tệp, báo rõ.",
+          "fileSteps": [
+            "Tải tệp mẫu, thêm vào cuộc trò chuyện mới nếu hỗ trợ.",
+            "Chỉ gửi yêu cầu dành cho tệp. Kiểm đủ 4 mã, không mất số 0 đầu.",
+            "Nếu chỉ dán bảng, ghi là luyện văn bản, không phải thử đọc tệp."
+          ]
+        },
+        {
+          "title": "Thực hành 3: đọc tài liệu theo mục",
+          "input": "TÀI LIỆU MẪU – KẾ HOẠCH GIỚI THIỆU SÁCH\nMục 1. Ngày 26/12, giờ chưa chốt.\nMục 2. Địa điểm chưa xác định. Mai chuẩn bị 12 sách.\nMục 3. Đã có 9 sách; poster chưa giao người thực hiện.\nMục 4. Chỉ gửi thông báo chính thức sau khi xác nhận giờ và địa điểm.",
+          "prompt": "Tìm ngày, giờ, địa điểm, người phụ trách, tiến độ và điều kiện gửi thông báo. Ghi vị trí mục, không suy thêm.",
+          "answer": "26/12, chưa chốt giờ (mục 1); chưa rõ nơi, Mai chuẩn bị 12 sách (mục 2); 9 đã có, còn 3, poster chưa giao (mục 3); chỉ gửi sau xác nhận giờ và nơi (mục 4).",
+          "check": "Kiểm đủ bốn mục, 12−9=3, điều kiện mục 4.",
+          "file": "chatgpt-ke-hoach.txt",
+          "filePrompt": "Đọc tệp chatgpt-ke-hoach.txt vừa thêm. Tìm ngày, giờ, địa điểm, người phụ trách, tiến độ và điều kiện gửi thông báo. Ghi vị trí mục; nếu không đọc được tệp, báo rõ.",
+          "fileSteps": [
+            "Tải TXT, thêm vào chat mới.",
+            "Chỉ gửi yêu cầu dành cho tệp; đối chiếu với tệp gốc."
+          ]
         }
       ],
       "review": [
@@ -573,7 +592,7 @@
         ],
         [
           "2. Tìm hiểu thông tin và đọc nguồn",
-          "Khi hỏi điều đang thay đổi, nêu rõ thời điểm, phạm vi và loại nguồn. Ví dụ, muốn biết một ứng dụng hỗ trợ tệp gì, hãy ưu tiên hướng dẫn của chính nhà cung cấp. Yêu cầu Gemini nêu đường dẫn và đoạn căn cứ. Nếu giao diện có chức năng kiểm tra lại câu trả lời, có thể dùng để tìm thêm thông tin đối chiếu, nhưng chức năng đó không phải chứng nhận chính xác.\n\nĐọc nguồn gốc rồi so từng nhận định với đoạn hỗ trợ. Một đường dẫn phù hợp chủ đề vẫn có thể không chứa con số hoặc điều kiện mà AI nêu. Nếu hai nguồn trái nhau, ghi cả hai và ngày, không chọn một nguồn chỉ vì câu trả lời nghe tự tin hơn."
+          "Khi hỏi điều đang thay đổi, nêu rõ thời điểm, phạm vi và loại nguồn. Ví dụ, muốn biết một ứng dụng hỗ trợ tệp gì, hãy ưu tiên hướng dẫn của chính nhà cung cấp. Yêu cầu Gemini nêu đường dẫn và đoạn căn cứ. Nếu có mục Sources (Nguồn) hoặc đường dẫn đi kèm, mở để đọc thêm. Không phải câu trả lời nào cũng có nguồn; liên kết liên quan chưa chắc là căn cứ đã được dùng.\n\nĐọc nguồn gốc rồi so từng nhận định với đoạn hỗ trợ. Một đường dẫn phù hợp chủ đề vẫn có thể không chứa con số hoặc điều kiện mà AI nêu. Nếu hai nguồn trái nhau, ghi cả hai và ngày, không chọn một nguồn chỉ vì câu trả lời nghe tự tin hơn."
         ],
         [
           "3. Làm việc với tài liệu",
@@ -581,7 +600,7 @@
         ],
         [
           "4. Làm việc với ứng dụng Google",
-          "Một số trải nghiệm Gemini có thể kết nối với dịch vụ như Google Drive hoặc các ứng dụng Google khác. Tính năng và quyền có thể khác nhau, nên xem hướng dẫn ứng dụng kết nối, kiểm tài khoản và yêu cầu của cơ quan. Khi chỉ cần đọc một tài liệu, ưu tiên cung cấp đúng tài liệu đó thay vì mở quyền rộng không cần thiết.\n\nNếu yêu cầu Gemini tìm hoặc tóm tắt tài liệu, trước hết xác nhận công cụ có quyền truy cập. Nếu không, dán nội dung mẫu được phép và làm thủ công phần còn thiếu. Khi AI nói đã thay đổi tệp, gửi thư hoặc tạo mục trong ứng dụng, cần kiểm thao tác thật và quyền trước khi công nhận. Không dùng bài tập để cấp quyền cho dữ liệu nhạy cảm."
+          "Một số trải nghiệm Gemini có thể kết nối với dịch vụ như Google Drive hoặc các ứng dụng Google khác. Tính năng và quyền có thể khác nhau, nên xem hướng dẫn ứng dụng kết nối, kiểm tài khoản và yêu cầu của cơ quan. Khi chỉ cần đọc một tài liệu, ưu tiên cung cấp đúng tài liệu đó thay vì mở quyền rộng không cần thiết.\n\nNếu yêu cầu Gemini tìm hoặc tóm tắt tài liệu, trước hết xác nhận công cụ có quyền truy cập. Nếu không, dán nội dung mẫu được phép và làm thủ công phần còn thiếu. Khi AI nói đã thay đổi tệp, gửi thư hoặc tạo mục trong ứng dụng, cần kiểm thao tác thật và quyền trước khi công nhận. Không dùng bài tập để cấp quyền cho dữ liệu nhạy cảm.\n\nNếu cần kết nối, tìm phần cài đặt Connected Apps (ứng dụng kết nối), xem quyền cụ thể. Tài khoản cơ quan hoặc trường học có thể do quản trị viên quyết định. Không bật quyền chỉ để làm bài học."
         ],
         [
           "5. Khi nào nên dùng Gemini?",
@@ -594,14 +613,30 @@
           "input": "S1 mục 2: nộp 1 bản A và 1 bản B. S2 mục 3: nộp 1 bản A và 2 bản B. Cả hai chưa có ngày hiệu lực. Đây là văn bản giả lập.",
           "prompt": "Lập bảng giấy tờ, số lượng theo S1, S2 và vị trí nguồn. Nêu điểm giống, khác, thông tin còn thiếu. Không kết luận bản nào hiện hành.",
           "answer": "A: 1 và 1, giống; B: 1 và 2, S2 nhiều hơn 1 bản. Nguồn S1 mục 2, S2 mục 3. Chưa đủ căn cứ xác định hiệu lực.",
-          "check": "Kiểm đúng bốn số và vị trí. Không suy S2 mới hơn chỉ vì số 2."
+          "check": "Kiểm đúng bốn số và vị trí. Không suy S2 mới hơn chỉ vì số 2.",
+          "files": [
+            "gemini-s1.txt",
+            "gemini-s2.txt"
+          ],
+          "filePrompt": "Chỉ dùng hai tệp gemini-s1.txt và gemini-s2.txt vừa thêm. Lập bảng giấy tờ, số lượng, vị trí, điểm khác và phần thiếu. Không kết luận hiệu lực; nếu thiếu tệp, báo rõ.",
+          "fileSteps": [
+            "Tải hai TXT và thêm vào một chat.",
+            "Chỉ gửi yêu cầu dành cho tệp; kiểm số bản A/B và ngày hiệu lực."
+          ]
         },
         {
           "title": "Thực hành 2: tìm nguồn chính thức",
           "input": "Cần biết cách tải tệp lên Gemini Apps. Không cung cấp số lượng hoặc dung lượng giới hạn hiện tại.",
           "prompt": "Tìm hướng dẫn chính thức của Google về tải và phân tích tệp trong Gemini Apps. Nêu tên trang, đường dẫn, đoạn liên quan và điều kiện áp dụng. Nếu không truy cập được, ghi chưa xác minh. Không tự đặt số giới hạn.",
-          "answer": "Kết quả cần có nguồn chính thức support.google.com, nội dung thực sự liên quan và phần điều kiện/gói hoặc giới hạn nếu đọc được. Không có đáp án cố định về giới hạn vì có thể thay đổi.",
+          "answer": "Nguồn để tự kiểm: https://support.google.com/gemini/answer/14903178 (trợ giúp thêm và phân tích tệp). Mở nguồn, đọc điều kiện hiện hành. Nếu chưa mở được, ghi chưa xác minh; không cần học thuộc hạn mức.",
           "check": "Mở đường dẫn, kiểm tiêu đề, nội dung và thời điểm. Nếu không mở được, không đánh dấu đạt phần kiểm nguồn."
+        },
+        {
+          "title": "Thực hành 3: bản nháp lịch, không kết nối dữ liệu thật",
+          "input": "Họp nhóm 29/12 lúc 14 giờ; chưa rõ phòng và giờ kết thúc; chuẩn bị 2 tài liệu.",
+          "prompt": "Viết bản nháp sự kiện lịch có tiêu đề, thời gian, mô tả và nơi. Không tạo lịch thật, không gửi lời mời.",
+          "answer": "Họp nhóm; 29/12 lúc 14 giờ; chuẩn bị 2 tài liệu; phòng và giờ kết thúc chưa rõ.",
+          "check": "Không cấp quyền lịch để làm bài; kiểm thông tin chưa chốt."
         }
       ],
       "review": [
@@ -643,7 +678,8 @@
         "gemFiles",
         "gemCheck",
         "gemApps",
-        "gemPrivacy"
+        "gemPrivacy",
+        "gemAccuracy"
       ],
       "title": "Gemini: tìm hiểu và tổng hợp thông tin",
       "part": "II"
@@ -663,7 +699,7 @@
       "sections": [
         [
           "1. Làm quen với cách làm việc của Claude",
-          "Mở Claude qua trang chính thức hoặc ứng dụng phù hợp. Bạn có thể nhập lời nhắn, dán văn bản hoặc tải tệp nếu tài khoản hỗ trợ. Khi tài liệu dài, trước hết xác định việc cần làm: tóm tắt, trích yêu cầu, so hai bản hay biên tập. Không phải cứ đưa nhiều trang vào là công cụ đọc đúng toàn bộ. Giới hạn tệp, lượng nội dung và tính năng có thể thay đổi.\n\nMột số trải nghiệm có vùng hiển thị nội dung riêng, gọi là Artifacts, để làm việc với văn bản, mã hoặc nội dung tương tác. Khi thấy tính năng đó, hãy sử dụng như nơi xem và chỉnh sản phẩm. Nội dung xuất hiện ở vùng riêng không tự chứng minh đã tạo tệp đúng định dạng hoặc đã chạy chương trình."
+          "Mở Claude qua trang chính thức hoặc ứng dụng phù hợp. Bạn có thể nhập lời nhắn, dán văn bản hoặc tải tệp nếu tài khoản hỗ trợ. Khi tài liệu dài, trước hết xác định việc cần làm: tóm tắt, trích yêu cầu, so hai bản hay biên tập. Không phải cứ đưa nhiều trang vào là công cụ đọc đúng toàn bộ. Giới hạn tệp, lượng nội dung và tính năng có thể thay đổi.\n\nMột số trải nghiệm có vùng hiển thị nội dung riêng, gọi là Artifacts, để làm việc với văn bản, mã hoặc nội dung tương tác. Khi thấy tính năng đó, hãy sử dụng như nơi xem và chỉnh sản phẩm. Nội dung xuất hiện ở vùng riêng không tự chứng minh đã tạo tệp đúng định dạng hoặc đã chạy chương trình.\n\nVới PDF, dùng số trang trong trình đọc khi hỏi vị trí. Tài liệu trợ giúp Claude cho biết với tệp không phải PDF, công cụ trích phần chữ; không mặc định ảnh nhúng đã được đọc. Kiểm điều kiện tạo/chỉnh tệp nếu muốn nhận tệp Office thật."
         ],
         [
           "2. Tách lời giao việc khỏi tài liệu",
@@ -697,6 +733,19 @@
           "answer": "Dự kiến kiểm 30 sản phẩm trước 28/12 nếu được phê duyệt; chưa phân công người phụ trách. Giữ 30, 28/12, dự kiến, điều kiện, chưa phân công.",
           "check": "Không đổi dự kiến thành cam kết, không bỏ điều kiện. Nếu thử trên tệp, lưu bản sao trước.",
           "followup": "So bản mới với bản gốc từng dữ kiện. Nếu có thay đổi ngoài phạm vi, sửa lại và ghi lý do."
+        },
+        {
+          "title": "Thực hành 3: đọc tài liệu nhiều mục, giữ ngoại lệ",
+          "input": "TÀI LIỆU GIẢ LẬP – KẾ HOẠCH CÂU LẠC BỘ SÁCH\n\nMục 1. Phạm vi: dự kiến giới thiệu sách ngày 26/12, chưa có số người tham dự cuối cùng.\n\nMục 2. Mai phụ trách 12 sách, đã có 9, còn 3. Nam mới đề xuất poster, chưa được giao. Không tính sách đề xuất mua vào số đã nhận.\n\nMục 3. Hạn danh sách sách là 25/12. Chỉ được gia hạn khi trưởng nhóm xác nhận bằng văn bản. Chưa có xác nhận. Không lấy ngày tổ chức thay hạn chuẩn bị.\n\nMục 4. Giờ và địa điểm chưa chốt. Chỉ gửi thông báo chính thức sau khi xác nhận cả hai. Chưa rõ chủ trì và người tham dự.\n\nMục 5. Cần 8 bản tóm tắt sách, đã hoàn thành 5. Đây không phải số sách. Chưa biết số bản in cuối cùng.\n\nMục 6. Trưởng nhóm duyệt thông báo trước khi gửi. Rà mục 2–5, ghi phần chưa rõ. Không gửi thư hoặc đổi lịch trong bài tập.",
+          "prompt": "Lập bảng 6 mục: nội dung, số liệu, điều kiện và phần thiếu. Phân biệt sách và bản tóm tắt; giữ điều kiện gia hạn và gửi thông báo.",
+          "answer": "M1: dự kiến 26/12, chưa rõ số người. M2: Mai, 12/9/3 sách, Nam chỉ đề xuất. M3: hạn 25/12, gia hạn bằng xác nhận văn bản của trưởng nhóm, chưa có. M4: giờ/nơi chưa chốt; cần xác nhận cả hai; chưa rõ chủ trì/người tham dự. M5: 8 bản tóm tắt, xong 5, còn 3, chưa rõ số bản in. M6: rà và duyệt, không gửi thật.",
+          "check": "Kiểm đủ 6 mục, không lẫn 12/9 với 8/5 hay hai ngày; giữ cả hai điều kiện.",
+          "file": "claude-ke-hoach-6-muc.txt",
+          "filePrompt": "Đọc tệp claude-ke-hoach-6-muc.txt. Lập bảng 6 mục: nội dung, số liệu, điều kiện, phần thiếu; phân biệt sách và bản tóm tắt. Giữ điều kiện gia hạn/gửi thông báo. Chỉ đọc, không thực hiện hành động.",
+          "fileSteps": [
+            "Tải TXT, thêm vào Claude nếu hỗ trợ.",
+            "Chỉ gửi yêu cầu dành cho tệp; mở gốc để kiểm từng mục."
+          ]
         }
       ],
       "review": [
@@ -737,7 +786,8 @@
       "sourceKeys": [
         "claudeFiles",
         "claudePrompt",
-        "claudeArtifacts"
+        "claudeArtifacts",
+        "claudeCreate"
       ],
       "title": "Claude: đọc và biên tập tài liệu dài",
       "part": "II"
@@ -757,15 +807,15 @@
       "sections": [
         [
           "1. Hiểu đúng các cách dùng Copilot",
-          "Microsoft có nhiều trải nghiệm mang tên Copilot. Bạn có thể dùng giao diện trò chuyện để hỏi, viết và nhận hướng dẫn. Một số tài khoản và ứng dụng Microsoft 365 còn có Copilot ngay trong Word, Excel, PowerPoint hoặc Outlook. Hai trải nghiệm này không đồng nhất về quyền truy cập tệp, thao tác và tính năng. Tên gói, điều kiện cấp phép và phiên bản có thể thay đổi.\n\nTrước khi thực hành, mở ứng dụng chính thức và kiểm tài khoản. Nếu thấy chức năng Copilot trong ứng dụng và được phép dùng, làm trên bản sao dữ liệu mẫu. Nếu chỉ có chat, dán đoạn nội dung mẫu để luyện cách yêu cầu; không coi kết quả chat là đã chỉnh tệp trong Word hoặc Excel."
+          "Microsoft có nhiều trải nghiệm mang tên Copilot. Bạn có thể dùng giao diện trò chuyện để hỏi, viết và nhận hướng dẫn. Một số tài khoản và ứng dụng Microsoft 365 còn có Copilot ngay trong Word, Excel, PowerPoint hoặc Outlook. Hai trải nghiệm này không đồng nhất về quyền truy cập tệp, thao tác và tính năng. Tên gói, điều kiện cấp phép và phiên bản có thể thay đổi.\n\nTrước khi thực hành, mở ứng dụng chính thức và kiểm tài khoản. Nếu thấy chức năng Copilot trong ứng dụng và được phép dùng, làm trên bản sao dữ liệu mẫu. Nếu chỉ có chat, dán đoạn nội dung mẫu để luyện cách yêu cầu; không coi kết quả chat là đã chỉnh tệp trong Word hoặc Excel.\n\nMột số trải nghiệm Copilot có thể tạo tệp Office ngay trong chat nếu có công cụ và quyền. Vì vậy không phân biệt chỉ theo vị trí giao diện. Trong Excel, có thể có chế độ trò chuyện, lập kế hoạch hoặc sửa trực tiếp; bắt đầu bằng chế độ không thay đổi bảng nếu có."
         ],
         [
           "2. Làm việc với Word",
-          "Mở tài liệu mẫu trong Word. Nếu có Copilot, chọn đoạn cần biên tập hoặc sử dụng chức năng hỗ trợ soạn thảo tương ứng. Nêu rõ người đọc, độ dài, giọng văn và nội dung không được đổi. Ví dụ muốn rút thông báo dài thành đoạn ngắn, hãy giữ thời gian, địa điểm, đối tượng và phần chưa xác định.\n\nĐọc đề xuất trước khi áp dụng. Nếu không có chức năng trực tiếp, dùng Copilot chat để nhận bản nháp rồi sao chép thủ công vào bản sao Word. Kiểm định dạng tiêu đề, danh sách, bảng và nội dung sau khi lưu; không ghi đã sửa tệp nếu chưa thực hiện."
+          "Mở tài liệu mẫu trong Word. Nếu có Copilot, chọn đoạn cần biên tập hoặc sử dụng chức năng hỗ trợ soạn thảo tương ứng. Nêu rõ người đọc, độ dài, giọng văn và nội dung không được đổi. Ví dụ muốn rút thông báo dài thành đoạn ngắn, hãy giữ thời gian, địa điểm, đối tượng và phần chưa xác định.\n\nĐọc đề xuất trước khi áp dụng. Nếu không có chức năng trực tiếp, dùng Copilot chat để nhận bản nháp rồi sao chép thủ công vào bản sao Word. Kiểm định dạng tiêu đề, danh sách, bảng và nội dung sau khi lưu; không ghi đã sửa tệp nếu chưa thực hiện.\n\nChọn đoạn văn, mở Copilot, yêu cầu viết lại, xem trước rồi chọn Replace (thay thế) hoặc Insert below (chèn bên dưới) nếu được cung cấp. Giữ bản gốc để đối chiếu."
         ],
         [
           "3. Làm việc với Excel",
-          "Chuẩn bị bảng có một hàng tiêu đề rõ, mỗi dòng một bản ghi, cột số lượng dạng số và mã dạng văn bản. Nếu ứng dụng yêu cầu dạng bảng Excel hoặc lưu ở vị trí hỗ trợ, làm theo hướng dẫn chính thức, không đưa tệp nội bộ lên dịch vụ chưa được phép. Chỉ bật quyền cần thiết.\n\nKhi muốn tính tổng theo nhóm, cho biết cột nhóm và cột số lượng. Nêu cách xử lý ô trống, số âm và dòng trùng. Nếu Copilot tạo công thức, xem vùng tham chiếu và thử một giá trị có đáp án. Nếu công cụ chỉ giải thích công thức, bạn cần nhập công thức trong Excel và kiểm. Bảng mẫu bên dưới có hai nhóm, giúp tự đối chiếu tổng."
+          "Chuẩn bị bảng có một hàng tiêu đề rõ, mỗi dòng một bản ghi, cột số lượng dạng số và mã dạng văn bản. Nếu ứng dụng yêu cầu dạng bảng Excel hoặc lưu ở vị trí hỗ trợ, làm theo hướng dẫn chính thức, không đưa tệp nội bộ lên dịch vụ chưa được phép. Chỉ bật quyền cần thiết.\n\nKhi muốn tính tổng theo nhóm, cho biết cột nhóm và cột số lượng. Nêu cách xử lý ô trống, số âm và dòng trùng. Nếu Copilot tạo công thức, xem vùng tham chiếu và thử một giá trị có đáp án. Nếu công cụ chỉ giải thích công thức, bạn cần nhập công thức trong Excel và kiểm. Bảng mẫu bên dưới có hai nhóm, giúp tự đối chiếu tổng.\n\nCSV là bảng văn bản, không phải bảng Excel đã định dạng. Trên Excel máy tính, nhập từ Text/CSV, chọn dấu phân cách ;, đặt cột Ma thành Text (văn bản) trước khi nạp. Lưu bản sao .xlsx nếu cần. Nếu mở CSV trực tiếp, mã 001 có thể thành 1; nhập lại từ tệp gốc nếu mất mã."
         ],
         [
           "4. Chuẩn bị nội dung PowerPoint và email",
@@ -788,9 +838,23 @@
           "title": "Thực hành 2: Excel tổng theo nhóm",
           "input": "Ma;Nhom;SoLuong\n001;A;10\n002;B;5\n003;A;20\n004;B;15\n005;B;\nÔ trống là thiếu, không coi là số 0.",
           "prompt": "Tính tổng số lượng hợp lệ theo nhóm, tổng chung và số ô thiếu. Giữ mã dạng văn bản. Nêu cách kiểm bằng công thức SUMIF hoặc bảng tổng hợp.",
-          "answer": "A=30, B=20, tổng chung=50, 1 ô thiếu (005). Có 4 số hợp lệ. SUMIF theo nhóm có thể cho tổng nhưng cần kiểm số ô trống riêng.",
+          "answer": "A=30, B=20, tổng=50, 1 ô thiếu (005), 4 số hợp lệ. Bảng A1:C6: =SUMIF(B2:B6,\"A\",C2:C6), =SUMIF(B2:B6,\"B\",C2:C6), =SUM(C2:C6), =COUNTBLANK(C2:C6). Nếu Excel dùng dấu ; giữa đối số, thay dấu phẩy bằng ;.",
           "check": "Tự cộng 10+20 và 5+15. Kiểm mã, hàng và ô trống sau nhập. Nếu thực hiện trong Excel, mở bảng kết quả; nếu chỉ chat, không tuyên bố đã sửa file.",
-          "file": "copilot-excel-mau.csv"
+          "file": "copilot-excel-mau.csv",
+          "filePrompt": "Trong bản sao .xlsx đã nhập, lập tổng nhóm A/B theo cột Nhom và SoLuong, tổng chung, số ô thiếu. Giữ Ma dạng văn bản. Chỉ đề xuất công thức trước khi sửa; nếu không đọc được bảng, báo rõ.",
+          "fileSteps": [
+            "Tải CSV, nhập dấu ;, đặt Ma thành Text, SoLuong dạng số, giữ ô trống; lưu bản sao .xlsx.",
+            "Nếu Copilot hỗ trợ, dùng chế độ chat/lập kế hoạch để đề xuất công thức trước.",
+            "Tự nhập và kiểm công thức trên vùng trống; không ghi đã sửa Excel nếu chỉ dùng chat."
+          ]
+        },
+        {
+          "title": "Thực hành 3: tự kiểm công thức",
+          "input": "Bảng A1:C6: Ma, Nhom, SoLuong. 001/A/10; 002/B/5; 003/A/20; 004/B/15; 005/B/trống.",
+          "prompt": "Tự viết yêu cầu giải thích công thức tổng nhóm A/B và số ô trống. Không sửa bảng nguồn. Nhập công thức vào vùng trống nếu có Excel.",
+          "answer": "A=30, B=20, tổng=50, 1 ô thiếu (005), 4 số hợp lệ. Bảng A1:C6: =SUMIF(B2:B6,\"A\",C2:C6), =SUMIF(B2:B6,\"B\",C2:C6), =SUM(C2:C6), =COUNTBLANK(C2:C6). Nếu Excel dùng dấu ; giữa đối số, thay dấu phẩy bằng ;.",
+          "check": "Kiểm đúng vùng B2:B6 và C2:C6; không chọn nhầm tiêu đề. Nếu chưa mở Excel, ghi chưa thử công thức.",
+          "independent": true
         }
       ],
       "review": [
@@ -829,34 +893,37 @@
         "ai-word-tieu-de"
       ],
       "sourceKeys": [
-        "copHelp",
         "copWord",
         "copExcel",
-        "copFiles"
+        "copExcelFAQ",
+        "copImport",
+        "copPower",
+        "copAgents",
+        "copPrompt"
       ],
       "title": "Copilot: hỗ trợ công việc văn phòng",
       "part": "II"
     },
     {
       "n": 9,
-      "lead": "NotebookLM giúp học và làm việc từ những nguồn đã chọn. Bạn tạo một sổ theo chủ đề, đưa tài liệu được phép vào, hỏi theo nguồn và kiểm dẫn chứng. Đây là bước từ hỏi AI nói chung sang khai thác một kho tài liệu có phạm vi rõ.",
+      "lead": "NotebookLM là công cụ học và nghiên cứu theo nguồn của Google; tài liệu trợ giúp hiện dùng tên Gemini Notebook. Bạn tạo sổ, thêm nguồn, đặt câu hỏi và mở dẫn chứng.",
       "goals": [
         "Tạo sổ và đưa nguồn mẫu vào NotebookLM.",
         "Hỏi theo nguồn, kiểm đoạn dẫn chứng và thông tin thiếu.",
         "Tự chọn công cụ phù hợp cho một nhiệm vụ tổng hợp."
       ],
       "officialLink": {
-        "url": "https://notebooklm.google.com/",
-        "label": "Mở NotebookLM"
+        "url": "https://notebook.google.com/",
+        "label": "Mở Gemini Notebook (NotebookLM)"
       },
       "sections": [
         [
           "1. NotebookLM khác cuộc trò chuyện thông thường ở đâu?",
-          "NotebookLM tổ chức công việc thành các sổ tài liệu theo chủ đề. Bạn thêm nguồn được phép, rồi hỏi về nội dung trong các nguồn đã chọn. Một cuộc trò chuyện thông thường có thể giúp viết, lập kế hoạch hoặc hỏi nhiều chủ đề; sổ tài liệu hữu ích khi muốn học từ một tập nguồn cụ thể và xem căn cứ. Không có nghĩa mọi câu trả lời trong sổ đều chính xác.\n\nMở trang chính thức, tạo sổ mới nếu tài khoản hỗ trợ và đặt tên rõ như “Kế hoạch giới thiệu sách”. Giao diện, loại nguồn, hạn mức và chức năng có thể thay đổi. Một sổ nhỏ có hai tài liệu mẫu đủ để bắt đầu; không cần đưa hàng trăm trang."
+          "NotebookLM tổ chức công việc thành các sổ tài liệu theo chủ đề. Bạn thêm nguồn được phép, rồi hỏi về nội dung trong các nguồn đã chọn. Một cuộc trò chuyện thông thường có thể giúp viết, lập kế hoạch hoặc hỏi nhiều chủ đề; sổ tài liệu hữu ích khi muốn học từ một tập nguồn cụ thể và xem căn cứ. Không có nghĩa mọi câu trả lời trong sổ đều chính xác.\n\nMở trang chính thức, tạo sổ mới nếu tài khoản hỗ trợ và đặt tên rõ như “Kế hoạch giới thiệu sách”. Giao diện, loại nguồn, hạn mức và chức năng có thể thay đổi. Một sổ nhỏ có hai tài liệu mẫu đủ để bắt đầu; không cần đưa hàng trăm trang.\n\nHướng dẫn hiện tại của Google mở sổ tại notebook.google.com. Bạn có thể gặp tên NotebookLM hoặc Gemini Notebook. Phân biệt hỏi trực tiếp trong sổ với hỏi về sổ trong ứng dụng Gemini: Gemini có thể sử dụng thêm web hoặc công cụ khác."
         ],
         [
           "2. Thêm nguồn và tổ chức sổ",
-          "Chuẩn bị hai nguồn tự tạo, đặt tên S1 và S2. Dùng chức năng thêm nguồn phù hợp, chẳng hạn văn bản hoặc tệp được hỗ trợ. Sau khi thêm, kiểm danh sách nguồn và nội dung thực sự đọc được. Với tài liệu nhiều phiên bản, ghi ngày hoặc mã phiên bản; không trộn bản cũ và mới mà không phân biệt. Nếu nguồn thay đổi, kiểm cách cập nhật hoặc nhập lại theo hướng dẫn của công cụ.\n\nChỉ chọn nguồn cần cho câu hỏi. Nếu bạn muốn hỏi quy định của S1, không cần dùng tất cả nguồn. Việc nhập tệp vào sổ không mặc nhiên cấp quyền chia sẻ sổ hoặc dữ liệu đó cho người khác."
+          "Chuẩn bị hai nguồn tự tạo, đặt tên S1 và S2. Dùng chức năng thêm nguồn phù hợp, chẳng hạn văn bản hoặc tệp được hỗ trợ. Sau khi thêm, kiểm danh sách nguồn và nội dung thực sự đọc được. Với tài liệu nhiều phiên bản, ghi ngày hoặc mã phiên bản; không trộn bản cũ và mới mà không phân biệt. Nếu nguồn thay đổi, kiểm cách cập nhật hoặc nhập lại theo hướng dẫn của công cụ.\n\nChỉ chọn nguồn cần cho câu hỏi. Nếu bạn muốn hỏi quy định của S1, không cần dùng tất cả nguồn. Việc nhập tệp vào sổ không mặc nhiên cấp quyền chia sẻ sổ hoặc dữ liệu đó cho người khác.\n\nTrên máy tính, tạo sổ mới và thêm từng TXT hoặc dán từng đoạn thành nguồn riêng. Chọn nguồn cần hỏi. Khi nguồn thay đổi hoặc bị xóa, sản phẩm Studio đã tạo trước đó không tự cập nhật; tạo lại nếu cần."
         ],
         [
           "3. Đặt câu hỏi và kiểm dẫn chứng",
@@ -875,12 +942,35 @@
         {
           "title": "Thực hành 1: tạo sổ từ hai nguồn mẫu",
           "input": "S1 – Kế hoạch: giới thiệu sách ngày 26/12, cần 12 sách, Mai phụ trách chuẩn bị. S2 – Tiến độ: đã có 9 sách; giờ và địa điểm chưa chốt.",
-          "prompt": "Tạo sổ, thêm S1 và S2 thành hai nguồn riêng. Hỏi: cần bao nhiêu sách, đã có bao nhiêu, còn bao nhiêu, ai phụ trách, giờ và nơi? Yêu cầu dẫn căn cứ theo nguồn.",
+          "prompt": "Chỉ dùng hai nguồn S1 và S2 đã chọn. Cần bao nhiêu sách, đã có bao nhiêu, còn bao nhiêu, ai phụ trách, giờ và nơi? Gắn dẫn chứng, ghi chưa có nếu thiếu.",
           "answer": "12 sách cần chuẩn bị (S1), 9 đã có (S2), còn 3 (12−9), Mai phụ trách (S1), giờ/nơi chưa chốt (S2).",
           "check": "Mở dẫn chứng từng nguồn, tự tính 3. Nếu chưa dùng được NotebookLM, dán hai đoạn vào công cụ khác để luyện đối chiếu nhưng ghi chưa thử sổ thật.",
           "files": [
             "notebooklm-s1.txt",
             "notebooklm-s2.txt"
+          ],
+          "filePrompt": "Chỉ dùng hai nguồn S1 và S2 đã chọn. Cần bao nhiêu sách, đã có bao nhiêu, còn bao nhiêu, ai phụ trách, giờ và nơi? Gắn dẫn chứng, ghi chưa có nếu thiếu.",
+          "fileSteps": [
+            "Tạo sổ, thêm hai TXT thành hai nguồn riêng, đặt tên.",
+            "Chọn cả hai nguồn, chỉ gửi câu hỏi dành cho nguồn đã nạp.",
+            "Mở dẫn chứng và kiểm từng dữ kiện. Không coi việc dán cả hai đoạn vào chat thông thường là đã thử sổ."
+          ]
+        },
+        {
+          "title": "Thực hành 2: thay đổi nguồn đang chọn",
+          "input": "S1: cần 12 sách, Mai phụ trách. S2: đã có 9, giờ và nơi chưa chốt.",
+          "prompt": "Chỉ chọn S1, hỏi số đã có và người phụ trách. Sau đó chọn lại cả hai nguồn và hỏi cùng câu.",
+          "answer": "Chỉ S1: Mai phụ trách; số đã có chưa có trong S1. Cả hai: Mai (S1), đã có 9 (S2).",
+          "check": "Kiểm nguồn đang chọn, mở dẫn chứng; dùng sổ mới nếu lịch sử hỏi trước làm lẫn. Không tuyên bố đã thử nếu mới đọc đáp án.",
+          "files": [
+            "notebooklm-s1.txt",
+            "notebooklm-s2.txt"
+          ],
+          "filePrompt": "Chỉ dùng nguồn đang chọn. Ai phụ trách sách? Đã có bao nhiêu sách? Ghi căn cứ hoặc chưa có thông tin.",
+          "fileSteps": [
+            "Dùng sổ ở thực hành 1; chỉ chọn S1.",
+            "Gửi yêu cầu, kiểm dẫn chứng.",
+            "Chọn lại S2, hỏi cùng câu và đối chiếu."
           ]
         },
         {
@@ -931,9 +1021,10 @@
         "noteStart",
         "noteSources",
         "noteChat",
-        "noteAudio"
+        "noteAudio",
+        "noteGemini"
       ],
-      "title": "NotebookLM: học và nghiên cứu từ nguồn đã chọn",
+      "title": "NotebookLM (Gemini Notebook): học và nghiên cứu từ nguồn đã chọn",
       "part": "II"
     }
   ],
@@ -984,14 +1075,14 @@
       "Che thông tin nhận dạng không bảo đảm đã loại nguy cơ nhận diện lại."
     ],
     "chatSearch": [
-      "https://help.openai.com/en/articles/9237897-chatgpt-search",
-      "OpenAI – ChatGPT search",
-      "Tìm kiếm web và các liên kết nguồn."
+      "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+      "OpenAI – Searching the web with ChatGPT",
+      "Tìm web và liên kết nguồn."
     ],
     "chatFiles": [
       "https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt",
-      "OpenAI – File uploads",
-      "Điều kiện tải tệp, định dạng và giới hạn."
+      "OpenAI – Uploading files, audio, and videos to ChatGPT",
+      "Loại tệp, cách thêm và giới hạn."
     ],
     "chatData": [
       "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
@@ -1005,8 +1096,8 @@
     ],
     "gemCheck": [
       "https://support.google.com/gemini/answer/14143489",
-      "Google – Double-check Gemini responses",
-      "Kiểm tra câu trả lời với nguồn tìm kiếm; không bảo đảm đúng."
+      "Google – View related sources from Gemini Apps",
+      "Liên kết nguồn hoặc nội dung liên quan chỉ có ở một số câu trả lời."
     ],
     "gemApps": [
       "https://support.google.com/gemini/answer/13695044",
@@ -1029,9 +1120,9 @@
       "Tách yêu cầu khỏi dữ liệu; ví dụ và tiêu chí đầu ra."
     ],
     "claudeArtifacts": [
-      "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
-      "Anthropic – What are artifacts?",
-      "Nội dung được mở ở vùng riêng khi tính năng khả dụng."
+      "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+      "Anthropic – What are artifacts and how do I use them?",
+      "Điều kiện tạo, sửa và xuất sản phẩm."
     ],
     "copHelp": [
       "https://support.microsoft.com/en-us/copilot",
@@ -1039,14 +1130,14 @@
       "Điểm bắt đầu và hướng dẫn theo sản phẩm."
     ],
     "copWord": [
-      "https://support.microsoft.com/en-gb/word/welcome-to-copilot-in-word",
-      "Microsoft – Copilot in Word",
-      "Soạn thảo và sửa văn bản trong môi trường hỗ trợ."
+      "https://support.microsoft.com/en-gb/word/copilot/edit-rewrite-content",
+      "Microsoft – Edit content and rewrite",
+      "Chọn đoạn, xem trước và áp dụng."
     ],
     "copExcel": [
-      "https://support.microsoft.com/en-us/excel/copilot/get-started-with-copilot-in-excel",
-      "Microsoft – Get started with Copilot in Excel",
-      "Điều kiện sử dụng và chuẩn bị bảng."
+      "https://support.microsoft.com/vi-vn/excel/copilot/get-started-with-copilot-in-excel",
+      "Microsoft – Bắt đầu với Copilot trong Excel",
+      "Điều kiện và thao tác Excel."
     ],
     "copFiles": [
       "https://support.microsoft.com/en-us/microsoft-365-copilot/file-formats-supported-by-microsoft-365-copilot",
@@ -1055,23 +1146,63 @@
     ],
     "noteStart": [
       "https://support.google.com/gemininotebook/answer/16206563",
-      "Google – Get started with NotebookLM",
-      "Bắt đầu sổ và làm việc với nguồn."
+      "Google – Create a notebook in Gemini Notebook",
+      "Tạo sổ, thêm nguồn, Chat và Studio."
     ],
     "noteSources": [
       "https://support.google.com/gemininotebook/answer/16215270",
-      "Google – Add or discover sources",
-      "Nguồn hỗ trợ, lựa chọn và quản lý nguồn."
+      "Google – Add or discover new sources",
+      "Chọn, cập nhật nguồn và lưu ý sản phẩm cũ."
     ],
     "noteChat": [
       "https://support.google.com/gemininotebook/answer/16179559",
-      "Google – Use chat in NotebookLM",
-      "Đặt câu hỏi và dẫn chứng trong sổ."
+      "Google – Use chat in Gemini Notebook",
+      "Hỏi nguồn và mở dẫn chứng."
     ],
     "noteAudio": [
-      "https://support.google.com/notebooklm/answer/16212820",
-      "Google – Audio Overviews in NotebookLM",
-      "Tìm hiểu bản tổng quan âm thanh nếu khả dụng."
+      "https://support.google.com/gemininotebook/answer/16212820",
+      "Google – Generate Audio Overviews",
+      "Bản tổng quan âm thanh."
+    ],
+    "gemAccuracy": [
+      "https://support.google.com/gemini/answer/16279220",
+      "Google – Learn about responses from Gemini Apps",
+      "Câu trả lời có thể sai, cần kiểm chứng."
+    ],
+    "claudeCreate": [
+      "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+      "Anthropic – Create and edit files with Claude",
+      "Tạo và chỉnh tệp Office, PDF khi tính năng khả dụng."
+    ],
+    "copExcelFAQ": [
+      "https://support.microsoft.com/en-us/excel/copilot/frequently-asked-questions-about-copilot-in-excel",
+      "Microsoft – FAQ about Copilot in Excel",
+      "Chế độ chat, lập kế hoạch, sửa và điều kiện."
+    ],
+    "copImport": [
+      "https://support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files",
+      "Microsoft – Import or export text (.txt or .csv) files",
+      "Nhập CSV và giữ số 0 đầu."
+    ],
+    "copPower": [
+      "https://support.microsoft.com/en-us/powerpoint/frequently-asked-questions-about-copilot-in-powerpoint",
+      "Microsoft – FAQ about Copilot in PowerPoint",
+      "Tạo và sửa bài trình bày."
+    ],
+    "copAgents": [
+      "https://support.microsoft.com/en-us/office/365-copilot-app/get-started-with-word-excel-and-powerpoint-agents-in-microsoft-365-copilot",
+      "Microsoft – Word, Excel and PowerPoint Agents",
+      "Tạo tệp từ Copilot có công cụ tương ứng."
+    ],
+    "copPrompt": [
+      "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot",
+      "Microsoft – Get started writing prompts",
+      "Phạm vi dữ liệu và ví dụ Office."
+    ],
+    "noteGemini": [
+      "https://support.google.com/gemininotebook/answer/17003757",
+      "Google – Notebooks in Gemini Apps",
+      "Phân biệt hỏi trong sổ và trong Gemini."
     ]
   },
   "editorialReview": {
@@ -1085,11 +1216,146 @@
   "part2Review": {
     "date": "2026-12-23",
     "scope": "Bài 5–9",
-    "status": "first editorial edition",
-    "sourceScope": "Provider documentation links, not a certification of each current feature; availability conditional.",
+    "status": "reviewed editorial edition",
+    "sourceScope": "Đối chiếu nội dung tài liệu nhà cung cấp truy xuất qua web 23/12/2026; không thử tài khoản.",
     "independentModelTrials": false,
     "externalLearnerValidation": false,
-    "part1Acceptance": 51308660572
+    "part1Acceptance": 51308660572,
+    "version": 2,
+    "priorAcceptance": 51313002985,
+    "sourceRecords": [
+      {
+        "key": "cap",
+        "url": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+        "scope": "Những nhóm công việc AI hỗ trợ và sự phụ thuộc vào gói/công cụ."
+      },
+      {
+        "key": "chatSearch",
+        "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+        "scope": "Tìm web và liên kết nguồn."
+      },
+      {
+        "key": "chatFiles",
+        "url": "https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt",
+        "scope": "Loại tệp, cách thêm và giới hạn."
+      },
+      {
+        "key": "chatData",
+        "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+        "scope": "Phân tích bảng, kiểm phép tính và dữ liệu."
+      },
+      {
+        "key": "truth",
+        "url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+        "scope": "Khả năng trả lời sai, tìm nguồn và đối chiếu thông tin quan trọng."
+      },
+      {
+        "key": "gemFiles",
+        "url": "https://support.google.com/gemini/answer/14903178",
+        "scope": "Tải và phân tích tệp khi chức năng khả dụng."
+      },
+      {
+        "key": "gemCheck",
+        "url": "https://support.google.com/gemini/answer/14143489",
+        "scope": "Liên kết nguồn hoặc nội dung liên quan chỉ có ở một số câu trả lời."
+      },
+      {
+        "key": "gemApps",
+        "url": "https://support.google.com/gemini/answer/13695044",
+        "scope": "Điều kiện kết nối ứng dụng và quyền."
+      },
+      {
+        "key": "gemPrivacy",
+        "url": "https://support.google.com/gemini/answer/13594961",
+        "scope": "Quyền riêng tư và kiểm soát thông tin."
+      },
+      {
+        "key": "gemAccuracy",
+        "url": "https://support.google.com/gemini/answer/16279220",
+        "scope": "Câu trả lời có thể sai, cần kiểm chứng."
+      },
+      {
+        "key": "claudeFiles",
+        "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
+        "scope": "Tệp được hỗ trợ và giới hạn."
+      },
+      {
+        "key": "claudePrompt",
+        "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+        "scope": "Tách yêu cầu khỏi dữ liệu; ví dụ và tiêu chí đầu ra."
+      },
+      {
+        "key": "claudeArtifacts",
+        "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+        "scope": "Điều kiện tạo, sửa và xuất sản phẩm."
+      },
+      {
+        "key": "claudeCreate",
+        "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+        "scope": "Tạo và chỉnh tệp Office, PDF khi tính năng khả dụng."
+      },
+      {
+        "key": "copWord",
+        "url": "https://support.microsoft.com/en-gb/word/copilot/edit-rewrite-content",
+        "scope": "Chọn đoạn, xem trước và áp dụng."
+      },
+      {
+        "key": "copExcel",
+        "url": "https://support.microsoft.com/vi-vn/excel/copilot/get-started-with-copilot-in-excel",
+        "scope": "Điều kiện và thao tác Excel."
+      },
+      {
+        "key": "copExcelFAQ",
+        "url": "https://support.microsoft.com/en-us/excel/copilot/frequently-asked-questions-about-copilot-in-excel",
+        "scope": "Chế độ chat, lập kế hoạch, sửa và điều kiện."
+      },
+      {
+        "key": "copImport",
+        "url": "https://support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files",
+        "scope": "Nhập CSV và giữ số 0 đầu."
+      },
+      {
+        "key": "copPower",
+        "url": "https://support.microsoft.com/en-us/powerpoint/frequently-asked-questions-about-copilot-in-powerpoint",
+        "scope": "Tạo và sửa bài trình bày."
+      },
+      {
+        "key": "copAgents",
+        "url": "https://support.microsoft.com/en-us/office/365-copilot-app/get-started-with-word-excel-and-powerpoint-agents-in-microsoft-365-copilot",
+        "scope": "Tạo tệp từ Copilot có công cụ tương ứng."
+      },
+      {
+        "key": "copPrompt",
+        "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot",
+        "scope": "Phạm vi dữ liệu và ví dụ Office."
+      },
+      {
+        "key": "noteStart",
+        "url": "https://support.google.com/gemininotebook/answer/16206563",
+        "scope": "Tạo sổ, thêm nguồn, Chat và Studio."
+      },
+      {
+        "key": "noteSources",
+        "url": "https://support.google.com/gemininotebook/answer/16215270",
+        "scope": "Chọn, cập nhật nguồn và lưu ý sản phẩm cũ."
+      },
+      {
+        "key": "noteChat",
+        "url": "https://support.google.com/gemininotebook/answer/16179559",
+        "scope": "Hỏi nguồn và mở dẫn chứng."
+      },
+      {
+        "key": "noteAudio",
+        "url": "https://support.google.com/gemininotebook/answer/16212820",
+        "scope": "Bản tổng quan âm thanh."
+      },
+      {
+        "key": "noteGemini",
+        "url": "https://support.google.com/gemininotebook/answer/17003757",
+        "scope": "Phân biệt hỏi trong sổ và trong Gemini."
+      }
+    ],
+    "practiceCount": 15
   },
   "part2Comparison": [
     [
@@ -1109,11 +1375,11 @@
     ],
     [
       "Copilot",
-      "Công việc trong Word, Excel, PowerPoint nếu có chức năng",
+      "Công việc Office khi có chức năng phù hợp, trong ứng dụng hoặc công cụ tạo tệp",
       "Kiểm giấy phép, quyền, file và công thức"
     ],
     [
-      "NotebookLM",
+      "NotebookLM / Gemini Notebook",
       "Học theo tập nguồn, hỏi dẫn chứng",
       "Kiểm nguồn chọn, phiên bản và đoạn dẫn"
     ]

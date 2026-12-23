@@ -97,7 +97,8 @@ outline=json.loads((ROOT/"data/ai-textbook-outline.json").read_text(encoding="ut
 assert len(outline["parts"])==8 and sum(len(p["titles"]) for p in outline["parts"])==36
 assert len(outline["published"])==9
 assert [c['n'] for c in outline['published']]==list(range(1,10))
-assert sum(len(c["tasks"]) for c in outline["published"])==18
+assert sum(len(c["tasks"]) for c in outline["published"])==23
+assert all(len(c["tasks"])==3 for c in outline["published"] if c["n"]>=5)
 assert sum(len(c["review"]) for c in outline["published"])==36
 for c in outline["published"]:
     p=ROOT/"ai-giao-trinh"/f'bai-{c["n"]:02d}.html'
@@ -113,6 +114,11 @@ for c in outline["published"]:
         assert esc(t["check"]) in s
         if t.get("independent"):
             assert "Sao chép thông tin mẫu" in s
+        if t.get("filePrompt"):
+            assert f'id="filePractice{i}"' in s and esc(t["filePrompt"]) in s
+            assert all(esc(step) in s for step in t["fileSteps"])
+            for name in t.get("files", [t["file"]] if t.get("file") else []):
+                assert (p.parent/"mau"/name).exists() and esc(name) in s
         if t.get("followup"):
             assert f'id="followup{i}"' in s and esc(t["followup"]) in s
     for q,ans in c["review"]:
@@ -124,4 +130,19 @@ assert 12/40==.3 and 18/20==.9 and 9/12==.75
 assert sum([5,15,7,3])==30 and sum([2,7,4,2])==15
 assert sum([10,20])==30 and sum([5,15])==20 and 30+20==50
 assert len(outline["part2Comparison"])==5
-print("Parts I–II: 9 chapters, 18 exercises, 36 review questions; data/page parity and numerical examples PASS")
+print("Parts I–II: 9 chapters, 23 exercises, 36 review questions; data/page parity and numerical examples PASS")
+
+import csv
+sample_dir=ROOT/"ai-giao-trinh"/"mau"
+with (sample_dir/"chatgpt-bang-mau.csv").open(encoding="utf-8",newline="") as f:
+    rows=list(csv.DictReader(f,delimiter=";"))
+assert [r["Ma"] for r in rows]==["001","002","003","004"]
+assert sum(int(r["SoLuong"]) for r in rows if r["SoLuong"] and int(r["SoLuong"])>=0)==30
+assert sum(not r["SoLuong"] for r in rows)==1 and sum(bool(r["SoLuong"]) and int(r["SoLuong"])<0 for r in rows)==1
+with (sample_dir/"copilot-excel-mau.csv").open(encoding="utf-8",newline="") as f:
+    rows=list(csv.DictReader(f,delimiter=";"))
+assert [r["Ma"] for r in rows]==["001","002","003","004","005"]
+assert {g:sum(int(r["SoLuong"]) for r in rows if r["Nhom"]==g and r["SoLuong"]) for g in ("A","B")}=={"A":30,"B":20}
+assert sum(not r["SoLuong"] for r in rows)==1
+assert "Mục 6." in (sample_dir/"claude-ke-hoach-6-muc.txt").read_text(encoding="utf-8")
+print("Part II sample data checks PASS")
