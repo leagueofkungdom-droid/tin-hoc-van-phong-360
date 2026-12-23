@@ -22,6 +22,21 @@
     <loc>https://tracuu365.github.io/ai.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/android-backup-check.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/android-switch-phone.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/android-usb-diagnose.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/android-usb-transfer.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/android.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/articles/kinh-dich-la-gi.html</loc>
   </url>
   <url>
@@ -41,6 +56,21 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/bao-mat.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/calendar-availability.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/calendar-create-meeting.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/calendar-recurring.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/calendar-timezone.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/calendar.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/category.html?domain=kinh-dich</loc>
@@ -74,6 +104,12 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/co-ban-redaction-check.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/co-ban-search-filetype.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/co-ban-search-site.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/co-ban-share-check.html</loc>
@@ -811,7 +847,16 @@
     <loc>https://tracuu365.github.io/gmail-archive.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/gmail-cancel-schedule.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/gmail-confidential.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/gmail-filter.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/gmail-schedule.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/gmail-search-attachment.html</loc>
@@ -827,6 +872,45 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/gmail.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/iphone-icloud-backup.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/iphone-move-files.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/iphone-passkey-login.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/iphone-scan-files.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/iphone-unzip.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/iphone-zip.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/iphone.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/libreoffice-csv-export.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/libreoffice-csv-text.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/libreoffice-pdf-hidden.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/libreoffice-pdf-hybrid.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/libreoffice-pdf-range.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/libreoffice.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/loop-onenote-component.html</loc>
@@ -968,6 +1052,24 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/power-automate.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/power-bi-clean-data.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/power-bi-column-report.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/power-bi-import-excel.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/power-bi-refresh.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/power-bi-share-licence.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/power-bi.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/powerpoint-an-do-hoa-nen-hide-background-graphics.html</loc>
@@ -1423,7 +1525,25 @@
     <loc>https://tracuu365.github.io/powerpoint.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/python-csv-count.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/python-csv-read.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/python-csv-write.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/python.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/sheets-arrayformula.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/sheets-chart.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/sheets-conditional-row.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/sheets-countifs.html</loc>
@@ -1444,10 +1564,19 @@
     <loc>https://tracuu365.github.io/sheets-filter.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/sheets-freeze.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/sheets-importrange.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/sheets-named-range.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/sheets-pivot.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/sheets-protect-range.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/sheets-query.html</loc>
@@ -1501,6 +1630,18 @@
     <loc>https://tracuu365.github.io/slides.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/sql-count-null.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/sql-group-by.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/sql-select-where.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/sql.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/teams-join.html</loc>
   </url>
   <url>
@@ -1550,6 +1691,21 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/to-do.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/web-css-style.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/web-github-pages.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/web-html-first.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/web-js-button.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/web.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/windows-bluetooth-khong-tim-thay-thiet-bi.html</loc>

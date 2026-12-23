@@ -6723,6 +6723,402 @@
     "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20tham%20chi%E1%BA%BFu%20workbook%20kh%C3%A1c%20tr%C6%B0%E1%BB%9Bc%20khi%20s%E1%BB%ADa%20l%E1%BB%97i%20li%C3%AAn%20k%E1%BA%BFt"
   },
   {
+    "id": "iphone-scan-files",
+    "domain": "tin-hoc",
+    "category": "iPhone",
+    "title": "Quét nhiều trang giấy thành một PDF bằng iPhone",
+    "keywords": "iPhone Quét nhiều trang giấy thành một PDF bằng iPhone Tài liệu  Tài liệu",
+    "summary": "Cần gửi hồ sơ giấy dưới dạng một tệp",
+    "url": "tin-hoc.html?q=Qu%C3%A9t%20nhi%E1%BB%81u%20trang%20gi%E1%BA%A5y%20th%C3%A0nh%20m%E1%BB%99t%20PDF%20b%E1%BA%B1ng%20iPhone"
+  },
+  {
+    "id": "iphone-zip",
+    "domain": "tin-hoc",
+    "category": "iPhone",
+    "title": "Nén nhiều tài liệu thành ZIP trên iPhone",
+    "keywords": "iPhone Nén nhiều tài liệu thành ZIP trên iPhone Quản lý tệp  Quản lý tệp",
+    "summary": "Muốn gửi một nhóm tệp trong cùng gói",
+    "url": "tin-hoc.html?q=N%C3%A9n%20nhi%E1%BB%81u%20t%C3%A0i%20li%E1%BB%87u%20th%C3%A0nh%20ZIP%20tr%C3%AAn%20iPhone"
+  },
+  {
+    "id": "iphone-unzip",
+    "domain": "tin-hoc",
+    "category": "iPhone",
+    "title": "Giải nén ZIP nhận qua email trên iPhone",
+    "keywords": "iPhone Giải nén ZIP nhận qua email trên iPhone Quản lý tệp  Quản lý tệp",
+    "summary": "Nhận được tài liệu nén không biết cách mở",
+    "url": "tin-hoc.html?q=Gi%E1%BA%A3i%20n%C3%A9n%20ZIP%20nh%E1%BA%ADn%20qua%20email%20tr%C3%AAn%20iPhone"
+  },
+  {
+    "id": "iphone-move-files",
+    "domain": "tin-hoc",
+    "category": "iPhone",
+    "title": "Di chuyển tài liệu giữa thư mục trong Files",
+    "keywords": "iPhone Di chuyển tài liệu giữa thư mục trong Files Quản lý tệp  Quản lý tệp",
+    "summary": "File tải về nằm rải rác nhiều nơi",
+    "url": "tin-hoc.html?q=Di%20chuy%E1%BB%83n%20t%C3%A0i%20li%E1%BB%87u%20gi%E1%BB%AFa%20th%C6%B0%20m%E1%BB%A5c%20trong%20Files"
+  },
+  {
+    "id": "iphone-icloud-backup",
+    "domain": "tin-hoc",
+    "category": "iPhone",
+    "title": "Kiểm tra và tạo bản sao lưu iPhone bằng iCloud",
+    "keywords": "iPhone Kiểm tra và tạo bản sao lưu iPhone bằng iCloud Sao lưu  Sao lưu",
+    "summary": "Chuẩn bị đổi hoặc sửa điện thoại",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20v%C3%A0%20t%E1%BA%A1o%20b%E1%BA%A3n%20sao%20l%C6%B0u%20iPhone%20b%E1%BA%B1ng%20iCloud"
+  },
+  {
+    "id": "iphone-passkey-login",
+    "domain": "tin-hoc",
+    "category": "iPhone",
+    "title": "Đăng nhập bằng passkey trên iPhone",
+    "keywords": "iPhone Đăng nhập bằng passkey trên iPhone Bảo mật  Bảo mật",
+    "summary": "Dịch vụ hỗ trợ đăng nhập không dùng mật khẩu",
+    "url": "tin-hoc.html?q=%C4%90%C4%83ng%20nh%E1%BA%ADp%20b%E1%BA%B1ng%20passkey%20tr%C3%AAn%20iPhone"
+  },
+  {
+    "id": "android-backup-check",
+    "domain": "tin-hoc",
+    "category": "Android",
+    "title": "Kiểm tra bản sao lưu Android trước khi đổi máy",
+    "keywords": "Android Kiểm tra bản sao lưu Android trước khi đổi máy Sao lưu  Sao lưu",
+    "summary": "Sắp thay điện thoại hoặc khôi phục cài đặt",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20b%E1%BA%A3n%20sao%20l%C6%B0u%20Android%20tr%C6%B0%E1%BB%9Bc%20khi%20%C4%91%E1%BB%95i%20m%C3%A1y"
+  },
+  {
+    "id": "android-usb-transfer",
+    "domain": "tin-hoc",
+    "category": "Android",
+    "title": "Chép tài liệu từ Android sang máy Windows",
+    "keywords": "Android Chép tài liệu từ Android sang máy Windows Quản lý tệp  Quản lý tệp",
+    "summary": "Muốn sao chép file qua cáp thay vì đám mây",
+    "url": "tin-hoc.html?q=Ch%C3%A9p%20t%C3%A0i%20li%E1%BB%87u%20t%E1%BB%AB%20Android%20sang%20m%C3%A1y%20Windows"
+  },
+  {
+    "id": "android-usb-diagnose",
+    "domain": "tin-hoc",
+    "category": "Android",
+    "title": "Sửa lỗi Android chỉ sạc mà không hiện tệp trên máy tính",
+    "keywords": "Android Sửa lỗi Android chỉ sạc mà không hiện tệp trên máy tính Khắc phục lỗi  Khắc phục lỗi",
+    "summary": "Cắm cáp nhưng Explorer không nhận dữ liệu",
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20l%E1%BB%97i%20Android%20ch%E1%BB%89%20s%E1%BA%A1c%20m%C3%A0%20kh%C3%B4ng%20hi%E1%BB%87n%20t%E1%BB%87p%20tr%C3%AAn%20m%C3%A1y%20t%C3%ADnh"
+  },
+  {
+    "id": "android-switch-phone",
+    "domain": "tin-hoc",
+    "category": "Android",
+    "title": "Chuyển dữ liệu sang điện thoại Android mới an toàn",
+    "keywords": "Android Chuyển dữ liệu sang điện thoại Android mới an toàn Sao lưu  Sao lưu",
+    "summary": "Muốn giữ thông tin khi đổi máy",
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20d%E1%BB%AF%20li%E1%BB%87u%20sang%20%C4%91i%E1%BB%87n%20tho%E1%BA%A1i%20Android%20m%E1%BB%9Bi%20an%20to%C3%A0n"
+  },
+  {
+    "id": "libreoffice-csv-text",
+    "domain": "tin-hoc",
+    "category": "LibreOffice",
+    "title": "Mở CSV bằng Calc mà không mất số 0 đầu mã",
+    "keywords": "LibreOffice Mở CSV bằng Calc mà không mất số 0 đầu mã Calc  Calc",
+    "summary": "Dữ liệu xuất từ hệ thống có mã 00123",
+    "url": "tin-hoc.html?q=M%E1%BB%9F%20CSV%20b%E1%BA%B1ng%20Calc%20m%C3%A0%20kh%C3%B4ng%20m%E1%BA%A5t%20s%E1%BB%91%200%20%C4%91%E1%BA%A7u%20m%C3%A3"
+  },
+  {
+    "id": "libreoffice-csv-export",
+    "domain": "tin-hoc",
+    "category": "LibreOffice",
+    "title": "Xuất một sheet Calc thành CSV UTF-8",
+    "keywords": "LibreOffice Xuất một sheet Calc thành CSV UTF-8 Calc  Calc",
+    "summary": "Cần chuyển dữ liệu sang phần mềm khác",
+    "url": "tin-hoc.html?q=Xu%E1%BA%A5t%20m%E1%BB%99t%20sheet%20Calc%20th%C3%A0nh%20CSV%20UTF-8"
+  },
+  {
+    "id": "libreoffice-pdf-range",
+    "domain": "tin-hoc",
+    "category": "LibreOffice",
+    "title": "Xuất một số trang tài liệu Writer thành PDF",
+    "keywords": "LibreOffice Xuất một số trang tài liệu Writer thành PDF Writer  Writer",
+    "summary": "Chỉ cần gửi một chương của tài liệu",
+    "url": "tin-hoc.html?q=Xu%E1%BA%A5t%20m%E1%BB%99t%20s%E1%BB%91%20trang%20t%C3%A0i%20li%E1%BB%87u%20Writer%20th%C3%A0nh%20PDF"
+  },
+  {
+    "id": "libreoffice-pdf-hidden",
+    "domain": "tin-hoc",
+    "category": "LibreOffice",
+    "title": "Tránh xuất nhầm sheet ẩn trong PDF từ Calc",
+    "keywords": "LibreOffice Tránh xuất nhầm sheet ẩn trong PDF từ Calc Calc  Calc",
+    "summary": "Workbook có bảng phụ không dùng để công bố",
+    "url": "tin-hoc.html?q=Tr%C3%A1nh%20xu%E1%BA%A5t%20nh%E1%BA%A7m%20sheet%20%E1%BA%A9n%20trong%20PDF%20t%E1%BB%AB%20Calc"
+  },
+  {
+    "id": "libreoffice-pdf-hybrid",
+    "domain": "tin-hoc",
+    "category": "LibreOffice",
+    "title": "Phân biệt PDF thường với Hybrid PDF",
+    "keywords": "LibreOffice Phân biệt PDF thường với Hybrid PDF Writer  Writer",
+    "summary": "Muốn chia sẻ tài liệu PDF mà không kèm bản nguồn chỉnh sửa",
+    "url": "tin-hoc.html?q=Ph%C3%A2n%20bi%E1%BB%87t%20PDF%20th%C6%B0%E1%BB%9Dng%20v%E1%BB%9Bi%20Hybrid%20PDF"
+  },
+  {
+    "id": "sheets-conditional-row",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Tô màu cả dòng theo trạng thái trong Google Sheets",
+    "keywords": "Sheets Tô màu cả dòng theo trạng thái trong Google Sheets Định dạng =$B2=\"Xong\" Định dạng",
+    "summary": "Muốn dễ nhận biết nhiệm vụ hoàn thành",
+    "url": "tin-hoc.html?q=T%C3%B4%20m%C3%A0u%20c%E1%BA%A3%20d%C3%B2ng%20theo%20tr%E1%BA%A1ng%20th%C3%A1i%20trong%20Google%20Sheets"
+  },
+  {
+    "id": "sheets-protect-range",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Bảo vệ cột công thức khỏi sửa nhầm",
+    "keywords": "Sheets Bảo vệ cột công thức khỏi sửa nhầm Bảo vệ dữ liệu  Bảo vệ dữ liệu",
+    "summary": "Nhiều người nhập dữ liệu nhưng không được sửa công thức",
+    "url": "tin-hoc.html?q=B%E1%BA%A3o%20v%E1%BB%87%20c%E1%BB%99t%20c%C3%B4ng%20th%E1%BB%A9c%20kh%E1%BB%8Fi%20s%E1%BB%ADa%20nh%E1%BA%A7m"
+  },
+  {
+    "id": "sheets-named-range",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Đặt tên vùng dữ liệu để công thức dễ hiểu",
+    "keywords": "Sheets Đặt tên vùng dữ liệu để công thức dễ hiểu Công thức =SUM(doanh_thu) Công thức",
+    "summary": "Công thức dùng nhiều vùng khó nhớ",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20t%C3%AAn%20v%C3%B9ng%20d%E1%BB%AF%20li%E1%BB%87u%20%C4%91%E1%BB%83%20c%C3%B4ng%20th%E1%BB%A9c%20d%E1%BB%85%20hi%E1%BB%83u"
+  },
+  {
+    "id": "sheets-freeze",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Giữ tiêu đề và cột mã khi cuộn bảng",
+    "keywords": "Sheets Giữ tiêu đề và cột mã khi cuộn bảng Hiển thị  Hiển thị",
+    "summary": "Bảng dài, cuộn xuống không thấy tên cột",
+    "url": "tin-hoc.html?q=Gi%E1%BB%AF%20ti%C3%AAu%20%C4%91%E1%BB%81%20v%C3%A0%20c%E1%BB%99t%20m%C3%A3%20khi%20cu%E1%BB%99n%20b%E1%BA%A3ng"
+  },
+  {
+    "id": "sheets-chart",
+    "domain": "tin-hoc",
+    "category": "Sheets",
+    "title": "Tạo biểu đồ cột từ bảng tổng hợp",
+    "keywords": "Sheets Tạo biểu đồ cột từ bảng tổng hợp Biểu đồ  Biểu đồ",
+    "summary": "So sánh số liệu theo nhóm",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20c%E1%BB%99t%20t%E1%BB%AB%20b%E1%BA%A3ng%20t%E1%BB%95ng%20h%E1%BB%A3p"
+  },
+  {
+    "id": "calendar-create-meeting",
+    "domain": "tin-hoc",
+    "category": "Calendar",
+    "title": "Tạo cuộc họp Google Calendar có người tham dự",
+    "keywords": "Calendar Tạo cuộc họp Google Calendar có người tham dự Lịch công việc  Lịch công việc",
+    "summary": "Cần gửi lịch và mời đồng nghiệp",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20cu%E1%BB%99c%20h%E1%BB%8Dp%20Google%20Calendar%20c%C3%B3%20ng%C6%B0%E1%BB%9Di%20tham%20d%E1%BB%B1"
+  },
+  {
+    "id": "calendar-recurring",
+    "domain": "tin-hoc",
+    "category": "Calendar",
+    "title": "Tạo lịch họp lặp lại hàng tuần",
+    "keywords": "Calendar Tạo lịch họp lặp lại hàng tuần Lịch công việc  Lịch công việc",
+    "summary": "Một cuộc họp diễn ra cùng giờ mỗi tuần",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20l%E1%BB%8Bch%20h%E1%BB%8Dp%20l%E1%BA%B7p%20l%E1%BA%A1i%20h%C3%A0ng%20tu%E1%BA%A7n"
+  },
+  {
+    "id": "calendar-timezone",
+    "domain": "tin-hoc",
+    "category": "Calendar",
+    "title": "Đặt múi giờ cho cuộc họp quốc tế",
+    "keywords": "Calendar Đặt múi giờ cho cuộc họp quốc tế Lịch công việc  Lịch công việc",
+    "summary": "Người tham dự ở nhiều nước",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20m%C3%BAi%20gi%E1%BB%9D%20cho%20cu%E1%BB%99c%20h%E1%BB%8Dp%20qu%E1%BB%91c%20t%E1%BA%BF"
+  },
+  {
+    "id": "calendar-availability",
+    "domain": "tin-hoc",
+    "category": "Calendar",
+    "title": "Tìm giờ họp phù hợp với nhiều đồng nghiệp",
+    "keywords": "Calendar Tìm giờ họp phù hợp với nhiều đồng nghiệp Lịch công việc  Lịch công việc",
+    "summary": "Cần tránh trùng lịch người tham dự",
+    "url": "tin-hoc.html?q=T%C3%ACm%20gi%E1%BB%9D%20h%E1%BB%8Dp%20ph%C3%B9%20h%E1%BB%A3p%20v%E1%BB%9Bi%20nhi%E1%BB%81u%20%C4%91%E1%BB%93ng%20nghi%E1%BB%87p"
+  },
+  {
+    "id": "gmail-schedule",
+    "domain": "tin-hoc",
+    "category": "Gmail",
+    "title": "Hẹn giờ gửi email Gmail",
+    "keywords": "Gmail Hẹn giờ gửi email Gmail Gửi thư  Gửi thư",
+    "summary": "Muốn gửi vào giờ làm việc mà không phải mở máy",
+    "url": "tin-hoc.html?q=H%E1%BA%B9n%20gi%E1%BB%9D%20g%E1%BB%ADi%20email%20Gmail"
+  },
+  {
+    "id": "gmail-cancel-schedule",
+    "domain": "tin-hoc",
+    "category": "Gmail",
+    "title": "Sửa thư Gmail đã hẹn giờ gửi",
+    "keywords": "Gmail Sửa thư Gmail đã hẹn giờ gửi Gửi thư  Gửi thư",
+    "summary": "Phát hiện sai sót trước giờ gửi",
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20th%C6%B0%20Gmail%20%C4%91%C3%A3%20h%E1%BA%B9n%20gi%E1%BB%9D%20g%E1%BB%ADi"
+  },
+  {
+    "id": "gmail-confidential",
+    "domain": "tin-hoc",
+    "category": "Gmail",
+    "title": "Hiểu giới hạn chế độ Confidential mode của Gmail",
+    "keywords": "Gmail Hiểu giới hạn chế độ Confidential mode của Gmail Bảo mật thư  Bảo mật thư",
+    "summary": "Muốn giới hạn thời gian truy cập một thư",
+    "url": "tin-hoc.html?q=Hi%E1%BB%83u%20gi%E1%BB%9Bi%20h%E1%BA%A1n%20ch%E1%BA%BF%20%C4%91%E1%BB%99%20Confidential%20mode%20c%E1%BB%A7a%20Gmail"
+  },
+  {
+    "id": "co-ban-search-site",
+    "domain": "tin-hoc",
+    "category": "Cơ bản",
+    "title": "Tìm tài liệu giới hạn trong một website bằng site:",
+    "keywords": "Cơ bản Tìm tài liệu giới hạn trong một website bằng site: Tra cứu thông tin site:who.int antimicrobial resistance Tra cứu thông tin",
+    "summary": "Chỉ muốn tìm kết quả từ nguồn chính thức",
+    "url": "tin-hoc.html?q=T%C3%ACm%20t%C3%A0i%20li%E1%BB%87u%20gi%E1%BB%9Bi%20h%E1%BA%A1n%20trong%20m%E1%BB%99t%20website%20b%E1%BA%B1ng%20site%3A"
+  },
+  {
+    "id": "co-ban-search-filetype",
+    "domain": "tin-hoc",
+    "category": "Cơ bản",
+    "title": "Tìm tài liệu PDF bằng filetype:",
+    "keywords": "Cơ bản Tìm tài liệu PDF bằng filetype: Tra cứu thông tin site:who.int filetype:pdf surveillance Tra cứu thông tin",
+    "summary": "Cần tìm văn bản hoặc hướng dẫn dạng PDF",
+    "url": "tin-hoc.html?q=T%C3%ACm%20t%C3%A0i%20li%E1%BB%87u%20PDF%20b%E1%BA%B1ng%20filetype%3A"
+  },
+  {
+    "id": "power-bi-import-excel",
+    "domain": "tin-hoc",
+    "category": "Power BI",
+    "title": "Nhập dữ liệu Excel vào Power BI Desktop",
+    "keywords": "Power BI Nhập dữ liệu Excel vào Power BI Desktop Phân tích dữ liệu  Phân tích dữ liệu",
+    "summary": "Muốn tạo báo cáo tương tác từ bảng dữ liệu",
+    "url": "tin-hoc.html?q=Nh%E1%BA%ADp%20d%E1%BB%AF%20li%E1%BB%87u%20Excel%20v%C3%A0o%20Power%20BI%20Desktop"
+  },
+  {
+    "id": "power-bi-clean-data",
+    "domain": "tin-hoc",
+    "category": "Power BI",
+    "title": "Làm sạch dữ liệu trong Power Query của Power BI",
+    "keywords": "Power BI Làm sạch dữ liệu trong Power Query của Power BI Phân tích dữ liệu  Phân tích dữ liệu",
+    "summary": "Bảng có cột dư và kiểu dữ liệu sai",
+    "url": "tin-hoc.html?q=L%C3%A0m%20s%E1%BA%A1ch%20d%E1%BB%AF%20li%E1%BB%87u%20trong%20Power%20Query%20c%E1%BB%A7a%20Power%20BI"
+  },
+  {
+    "id": "power-bi-column-report",
+    "domain": "tin-hoc",
+    "category": "Power BI",
+    "title": "Tạo biểu đồ doanh thu theo nhóm trong Power BI",
+    "keywords": "Power BI Tạo biểu đồ doanh thu theo nhóm trong Power BI Trực quan hóa  Trực quan hóa",
+    "summary": "Cần báo cáo có thể lọc",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20doanh%20thu%20theo%20nh%C3%B3m%20trong%20Power%20BI"
+  },
+  {
+    "id": "power-bi-refresh",
+    "domain": "tin-hoc",
+    "category": "Power BI",
+    "title": "Cập nhật báo cáo Power BI khi dữ liệu nguồn đổi",
+    "keywords": "Power BI Cập nhật báo cáo Power BI khi dữ liệu nguồn đổi Phân tích dữ liệu  Phân tích dữ liệu",
+    "summary": "Báo cáo tháng mới dùng cùng cấu trúc dữ liệu",
+    "url": "tin-hoc.html?q=C%E1%BA%ADp%20nh%E1%BA%ADt%20b%C3%A1o%20c%C3%A1o%20Power%20BI%20khi%20d%E1%BB%AF%20li%E1%BB%87u%20ngu%E1%BB%93n%20%C4%91%E1%BB%95i"
+  },
+  {
+    "id": "power-bi-share-licence",
+    "domain": "tin-hoc",
+    "category": "Power BI",
+    "title": "Phân biệt file PBIX với báo cáo chia sẻ trực tuyến",
+    "keywords": "Power BI Phân biệt file PBIX với báo cáo chia sẻ trực tuyến Chia sẻ  Chia sẻ",
+    "summary": "Muốn gửi dashboard cho nhiều người xem",
+    "url": "tin-hoc.html?q=Ph%C3%A2n%20bi%E1%BB%87t%20file%20PBIX%20v%E1%BB%9Bi%20b%C3%A1o%20c%C3%A1o%20chia%20s%E1%BA%BB%20tr%E1%BB%B1c%20tuy%E1%BA%BFn"
+  },
+  {
+    "id": "python-csv-read",
+    "domain": "tin-hoc",
+    "category": "Python",
+    "title": "Đọc CSV tiếng Việt bằng Python mà giữ nguyên mã",
+    "keywords": "Python Đọc CSV tiếng Việt bằng Python mà giữ nguyên mã Xử lý dữ liệu import csv\nwith open(\"mau.csv\", encoding=\"utf-8-sig\", newline=\"\") as f:\n    for row in csv.DictReader(f):\n        print(row[\"ma\"], row[\"ten\"]) Xử lý dữ liệu",
+    "summary": "Cần kiểm tra tệp xuất từ phần mềm",
+    "url": "tin-hoc.html?q=%C4%90%E1%BB%8Dc%20CSV%20ti%E1%BA%BFng%20Vi%E1%BB%87t%20b%E1%BA%B1ng%20Python%20m%C3%A0%20gi%E1%BB%AF%20nguy%C3%AAn%20m%C3%A3"
+  },
+  {
+    "id": "python-csv-count",
+    "domain": "tin-hoc",
+    "category": "Python",
+    "title": "Đếm số bản ghi CSV không tính hàng tiêu đề",
+    "keywords": "Python Đếm số bản ghi CSV không tính hàng tiêu đề Xử lý dữ liệu import csv\nwith open(\"mau.csv\", encoding=\"utf-8-sig\", newline=\"\") as f:\n    print(sum(1 for row in csv.DictReader(f))) Xử lý dữ liệu",
+    "summary": "Muốn đối chiếu số dòng xuất từ hệ thống",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%BFm%20s%E1%BB%91%20b%E1%BA%A3n%20ghi%20CSV%20kh%C3%B4ng%20t%C3%ADnh%20h%C3%A0ng%20ti%C3%AAu%20%C4%91%E1%BB%81"
+  },
+  {
+    "id": "python-csv-write",
+    "domain": "tin-hoc",
+    "category": "Python",
+    "title": "Xuất danh sách kết quả sang CSV UTF-8 bằng Python",
+    "keywords": "Python Xuất danh sách kết quả sang CSV UTF-8 bằng Python Xử lý dữ liệu import csv\nwith open(\"ketqua.csv\", \"x\", encoding=\"utf-8-sig\", newline=\"\") as f:\n    w = csv.DictWriter(f, fieldnames=[\"ma\", \"ten\"])\n    w.writeheader()\n    w.writerow({\"ma\": \"00123\", \"ten\": \"An\"}) Xử lý dữ liệu",
+    "summary": "Cần chuyển kết quả tính toán sang Excel",
+    "url": "tin-hoc.html?q=Xu%E1%BA%A5t%20danh%20s%C3%A1ch%20k%E1%BA%BFt%20qu%E1%BA%A3%20sang%20CSV%20UTF-8%20b%E1%BA%B1ng%20Python"
+  },
+  {
+    "id": "sql-select-where",
+    "domain": "tin-hoc",
+    "category": "SQL",
+    "title": "Lọc bản ghi bằng SELECT và WHERE trong SQLite",
+    "keywords": "SQL Lọc bản ghi bằng SELECT và WHERE trong SQLite Cơ sở dữ liệu SELECT ma, tien FROM giaodich WHERE tien >= 100; Cơ sở dữ liệu",
+    "summary": "Chỉ lấy các giao dịch vượt ngưỡng",
+    "url": "tin-hoc.html?q=L%E1%BB%8Dc%20b%E1%BA%A3n%20ghi%20b%E1%BA%B1ng%20SELECT%20v%C3%A0%20WHERE%20trong%20SQLite"
+  },
+  {
+    "id": "sql-group-by",
+    "domain": "tin-hoc",
+    "category": "SQL",
+    "title": "Tổng hợp theo nhóm bằng GROUP BY trong SQLite",
+    "keywords": "SQL Tổng hợp theo nhóm bằng GROUP BY trong SQLite Cơ sở dữ liệu SELECT nhom, SUM(tien) AS tong FROM giaodich GROUP BY nhom ORDER BY nhom; Cơ sở dữ liệu",
+    "summary": "Muốn tổng tiền từng nhóm",
+    "url": "tin-hoc.html?q=T%E1%BB%95ng%20h%E1%BB%A3p%20theo%20nh%C3%B3m%20b%E1%BA%B1ng%20GROUP%20BY%20trong%20SQLite"
+  },
+  {
+    "id": "sql-count-null",
+    "domain": "tin-hoc",
+    "category": "SQL",
+    "title": "Phân biệt COUNT(*) với COUNT(cột) trong SQL",
+    "keywords": "SQL Phân biệt COUNT(*) với COUNT(cột) trong SQL Cơ sở dữ liệu SELECT COUNT(*) AS so_dong, COUNT(tien) AS co_so_tien FROM giaodich; Cơ sở dữ liệu",
+    "summary": "Cần đếm bản ghi và dữ liệu không thiếu",
+    "url": "tin-hoc.html?q=Ph%C3%A2n%20bi%E1%BB%87t%20COUNT%28%2A%29%20v%E1%BB%9Bi%20COUNT%28c%E1%BB%99t%29%20trong%20SQL"
+  },
+  {
+    "id": "web-html-first",
+    "domain": "tin-hoc",
+    "category": "Web",
+    "title": "Tạo trang HTML đầu tiên có tiếng Việt",
+    "keywords": "Web Tạo trang HTML đầu tiên có tiếng Việt Lập trình web <!doctype html>\n<html lang=\"vi\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Trang mẫu</title></head><body><main><h1>Xin chào</h1></main></body></html> Lập trình web",
+    "summary": "Muốn tự tạo trang thông tin tĩnh đơn giản",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20trang%20HTML%20%C4%91%E1%BA%A7u%20ti%C3%AAn%20c%C3%B3%20ti%E1%BA%BFng%20Vi%E1%BB%87t"
+  },
+  {
+    "id": "web-css-style",
+    "domain": "tin-hoc",
+    "category": "Web",
+    "title": "Dùng CSS định dạng trang HTML dễ đọc",
+    "keywords": "Web Dùng CSS định dạng trang HTML dễ đọc Lập trình web main { max-width: 720px; margin: auto; padding: 16px; font-family: system-ui, sans-serif; } Lập trình web",
+    "summary": "Trang văn bản chưa có bố cục và màu",
+    "url": "tin-hoc.html?q=D%C3%B9ng%20CSS%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20trang%20HTML%20d%E1%BB%85%20%C4%91%E1%BB%8Dc"
+  },
+  {
+    "id": "web-js-button",
+    "domain": "tin-hoc",
+    "category": "Web",
+    "title": "Tạo nút thay đổi nội dung bằng JavaScript",
+    "keywords": "Web Tạo nút thay đổi nội dung bằng JavaScript Lập trình web <button id=\"btn\">Bấm thử</button><p id=\"msg\">Chưa bấm</p>\n<script>document.getElementById(\"btn\").addEventListener(\"click\", () => { document.getElementById(\"msg\").textContent = \"Đã bấm\"; });</script> Lập trình web",
+    "summary": "Muốn hiểu tương tác cơ bản trên trang web",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20n%C3%BAt%20thay%20%C4%91%E1%BB%95i%20n%E1%BB%99i%20dung%20b%E1%BA%B1ng%20JavaScript"
+  },
+  {
+    "id": "web-github-pages",
+    "domain": "tin-hoc",
+    "category": "Web",
+    "title": "Đưa website HTML tĩnh lên GitHub Pages",
+    "keywords": "Web Đưa website HTML tĩnh lên GitHub Pages Xuất bản web  Xuất bản web",
+    "summary": "Muốn công bố trang kiến thức miễn phí",
+    "url": "tin-hoc.html?q=%C4%90%C6%B0a%20website%20HTML%20t%C4%A9nh%20l%C3%AAn%20GitHub%20Pages"
+  },
+  {
     "id": "kinh-dich-la-gi",
     "domain": "kinh-dich",
     "category": "Kinh Dịch",
