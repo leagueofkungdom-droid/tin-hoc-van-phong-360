@@ -10753,5 +10753,275 @@
     "keywords": "Prompt mẫu AI hình ảnh và video Thêm nhạc thật nổi bật. Từ [kịch bản], lập bảng thời điểm, lời thoại, âm thanh môi trường, nhạc, hiệu ứng và khoảng lặng. Ưu tiên nghe rõ nội dung; ghi nguồn tài sản. AI prompt câu lệnh",
     "summary": "Cân bằng lời thoại, nhạc và hiệu ứng.",
     "url": "ai-bai/ai-prompt-mo-ta-am-thanh-video.html"
+  },
+  {
+    "id": "ai-ai-nham-ty-le-phan-tram",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI nhầm phần trăm với điểm phần trăm",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Từ 20% lên 30% là tăng 10% đúng không? Từ [tỷ lệ trước, sau], tính chênh lệch điểm phần trăm và phần trăm thay đổi tương đối; ghi rõ mẫu số và trường hợp tỷ lệ gốc bằng 0. AI prompt câu lệnh",
+    "summary": "Kiểm tra cách mô tả mức thay đổi tỷ lệ.",
+    "url": "ai-bai/ai-ai-nham-ty-le-phan-tram.html"
+  },
+  {
+    "id": "ai-ai-chia-cho-zero",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI tính tỷ lệ khi mẫu số bằng 0",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Mẫu số 0 thì ghi tỷ lệ 0% nhé. Kiểm tra từng n/N, nếu N=0 ghi không xác định hoặc không áp dụng theo quy ước; phân biệt với n=0,N>0. Liệt kê dòng có dữ liệu bất hợp lý. AI prompt câu lệnh",
+    "summary": "Xử lý tỷ lệ không xác định.",
+    "url": "ai-bai/ai-ai-chia-cho-zero.html"
+  },
+  {
+    "id": "ai-ai-mean-median",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI dùng trung bình cho dữ liệu có ngoại lai",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Tính trung bình để mô tả giá điển hình. Từ [dãy giá trị], tính mean, median, min, max và IQR nếu phù hợp; kiểm tra ảnh hưởng ngoại lai, giải thích thước đo phù hợp câu hỏi. AI prompt câu lệnh",
+    "summary": "Kiểm tra mục tiêu mô tả và phân bố.",
+    "url": "ai-bai/ai-ai-mean-median.html"
+  },
+  {
+    "id": "ai-ai-tinh-lai-suat",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI nhầm lãi suất năm với lãi suất kỳ",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Lãi 12% một năm là 1% mỗi tháng trong mọi trường hợp? Từ [điều khoản], xác định lãi suất danh nghĩa hay hiệu dụng, kỳ ghép lãi, số ngày và công thức. Tính trên ví dụ giả lập, ghi giả định. AI prompt câu lệnh",
+    "summary": "Xác định kỳ tính và cách ghép lãi.",
+    "url": "ai-bai/ai-ai-tinh-lai-suat.html"
+  },
+  {
+    "id": "ai-ai-nham-mau-so-nhom",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI lấy mẫu số toàn bộ cho tỷ lệ từng nhóm",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Tính tỷ lệ A và B trên tổng 200 người. Từ [bảng theo nhóm], ghi số ca và số đủ điều kiện của mỗi nhóm; tính tỷ lệ trong nhóm và tỷ trọng trên toàn bộ riêng biệt. AI prompt câu lệnh",
+    "summary": "Tìm đúng tập đối tượng đủ điều kiện.",
+    "url": "ai-bai/ai-ai-nham-mau-so-nhom.html"
+  },
+  {
+    "id": "ai-ai-ep-kieu-ma",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI làm mất số 0 đầu của mã",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Khôi phục mã sau khi chuyển thành số. Đọc lại [file gốc] với cột mã dạng văn bản, đối chiếu độ dài và quy tắc mã. Nếu chỉ còn giá trị số, ghi trường không thể phục hồi chắc chắn. AI prompt câu lệnh",
+    "summary": "Bảo toàn chuỗi định danh.",
+    "url": "ai-bai/ai-ai-ep-kieu-ma.html"
+  },
+  {
+    "id": "ai-ai-nham-dau-thap-phan",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI đọc sai dấu thập phân và phân cách nghìn",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Tự đổi mọi dấu phẩy thành dấu chấm. Từ [mẫu dữ liệu và quy ước vùng], xác định dấu thập phân, dấu nhóm nghìn và delimiter. Giữ chuỗi gốc, thử chuyển một mẫu và kiểm tra tổng. AI prompt câu lệnh",
+    "summary": "Kiểm tra thiết lập vùng trước nhập liệu.",
+    "url": "ai-bai/ai-ai-nham-dau-thap-phan.html"
+  },
+  {
+    "id": "ai-ai-nham-encoding-csv",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "CSV do AI xuất bị tách sai cột",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Mở CSV ra bị dồn hết vào một cột. Kiểm tra [mẫu CSV] theo delimiter, dấu ngoặc kép, xuống dòng trong trường và encoding. Hướng dẫn nhập bằng tùy chọn đúng, đối chiếu số cột và dòng. AI prompt câu lệnh",
+    "summary": "Kiểm tra dấu phân cách và dấu ngoặc kép.",
+    "url": "ai-bai/ai-ai-nham-encoding-csv.html"
+  },
+  {
+    "id": "ai-ai-ghi-de-cong-thuc",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI thay công thức bảng tính bằng giá trị tĩnh",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Kết quả giống nhau thì không sao đúng không? So [bản gốc] với [bản sửa], xác định ô từng chứa công thức, tham chiếu và giá trị. Khôi phục công thức từ bản chuẩn và kiểm thử thay đổi đầu vào. AI prompt câu lệnh",
+    "summary": "Khôi phục logic tính toán từ bản gốc.",
+    "url": "ai-bai/ai-ai-ghi-de-cong-thuc.html"
+  },
+  {
+    "id": "ai-ai-sai-tham-chieu-tuyet-doi",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI viết công thức sai khi kéo xuống nhiều dòng",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Công thức dòng đầu đúng nhưng dòng sau sai. Từ [công thức và bảng], giải thích tham chiếu cần cố định, tham chiếu cần thay đổi. Kiểm thử công thức ở dòng đầu, giữa và cuối. AI prompt câu lệnh",
+    "summary": "Kiểm tra tham chiếu tương đối và tuyệt đối.",
+    "url": "ai-bai/ai-ai-sai-tham-chieu-tuyet-doi.html"
+  },
+  {
+    "id": "ai-ai-nham-loc-an",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI tính tổng cả dòng đã lọc hoặc ẩn",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Tổng đang hiện trên màn hình sao khác tổng AI? Từ [bảng và bộ lọc], xác định cần tổng toàn bộ hay dòng hiển thị, kiểm tra công thức phù hợp và đối chiếu số dòng tham gia. AI prompt câu lệnh",
+    "summary": "Xác định phạm vi cần tính.",
+    "url": "ai-bai/ai-ai-nham-loc-an.html"
+  },
+  {
+    "id": "ai-ai-sai-thu-tu-ngay",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI sắp ngày theo thứ tự chữ thay vì thời gian",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Sắp tháng 1,10,2 theo thứ tự đúng. Từ [cột ngày], xác định chuỗi và ngày thực, chuyển phần chắc chắn sang kiểu ngày, sắp theo thời gian, giữ giá trị gốc và báo lỗi. AI prompt câu lệnh",
+    "summary": "Kiểm tra kiểu dữ liệu ngày.",
+    "url": "ai-bai/ai-ai-sai-thu-tu-ngay.html"
+  },
+  {
+    "id": "ai-ai-loi-trich-dan-thu-tu",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI đánh số tài liệu tham khảo không khớp nội dung",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Đánh lại số tài liệu cho đẹp. Từ [bản thảo và danh mục], lập bảng số trích dẫn, nguồn tương ứng, vị trí xuất hiện đầu tiên và mục không khớp. Áp dụng quy tắc trích dẫn đã cung cấp rồi kiểm lại toàn văn. AI prompt câu lệnh",
+    "summary": "Đối chiếu trích dẫn và danh mục nguồn.",
+    "url": "ai-bai/ai-ai-loi-trich-dan-thu-tu.html"
+  },
+  {
+    "id": "ai-ai-trich-sai-trang",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI nêu số trang không khớp PDF",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi AI dẫn trang 12 nhưng tôi mở không thấy. Kiểm tra [PDF], xác định chỉ số trang file, số trang in và tên mục. Đối chiếu đoạn dẫn; ghi cả hai số nếu khác nhau. AI prompt câu lệnh",
+    "summary": "Phân biệt số trang in và số trang trình xem.",
+    "url": "ai-bai/ai-ai-trich-sai-trang.html"
+  },
+  {
+    "id": "ai-ai-trich-nham-bang",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI lấy số liệu từ bảng khác trong tài liệu",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Trích đúng con số cho tôi. Từ [bảng cần dùng], ghi số bảng, tên, hàng, cột, giá trị và chú thích. Đối chiếu với vị trí nguồn, báo trường không đọc rõ. AI prompt câu lệnh",
+    "summary": "Xác nhận bảng, hàng, cột và đơn vị.",
+    "url": "ai-bai/ai-ai-trich-nham-bang.html"
+  },
+  {
+    "id": "ai-ai-nham-ket-cuc-phu",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI coi kết cục phụ là kết cục chính",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Bài này có kết quả quan trọng nhất là p nhỏ nhất? Từ [đề cương hoặc bài báo], xác định kết cục chính, phụ, khám phá và thời điểm đo theo nguồn. Đối chiếu kết quả từng loại, không đổi vai trò theo p-value. AI prompt câu lệnh",
+    "summary": "Kiểm tra câu hỏi nghiên cứu và kế hoạch phân tích.",
+    "url": "ai-bai/ai-ai-nham-ket-cuc-phu.html"
+  },
+  {
+    "id": "ai-ai-doc-ci-nguoc",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI đọc khoảng tin cậy của OR sai mốc",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi CI của OR không chứa 0 là có ý nghĩa? Xác định thước đo [OR, RR, hiệu số], mốc không tác động tương ứng, CI và phương pháp. Diễn giải theo mức tin cậy và giả định, không kết luận lâm sàng chỉ từ CI. AI prompt câu lệnh",
+    "summary": "Phân biệt mốc không tác động của tỷ số và hiệu số.",
+    "url": "ai-bai/ai-ai-doc-ci-nguoc.html"
+  },
+  {
+    "id": "ai-ai-nham-sd-se",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI nhầm độ lệch chuẩn và sai số chuẩn",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi SD và SE có thể thay nhau đúng không? Từ [bảng], xác định SD hay SE, cỡ mẫu và phương pháp. Giải thích SD mô tả độ phân tán, SE của mean phản ánh bất định; chỉ quy đổi khi giả định phù hợp. AI prompt câu lệnh",
+    "summary": "Phân biệt biến thiên quan sát và độ bất định ước lượng.",
+    "url": "ai-bai/ai-ai-nham-sd-se.html"
+  },
+  {
+    "id": "ai-ai-xoa-dong-hop-le",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI loại nhầm bản ghi vì cho rằng bị trùng",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Xóa mọi mã xuất hiện nhiều lần. Từ [đơn vị phân tích và quy tắc trùng], so ID, ngày, lượt và thuộc tính. Phân loại trùng kỹ thuật, phép đo lặp và chưa rõ; khôi phục dòng hợp lệ từ bản gốc. AI prompt câu lệnh",
+    "summary": "Kiểm tra khóa và cấp độ quan sát.",
+    "url": "ai-bai/ai-ai-xoa-dong-hop-le.html"
+  },
+  {
+    "id": "ai-ai-dao-thu-tu-buoc",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI đảo thứ tự các bước hướng dẫn",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Sắp xếp lại theo cách dễ đọc. Từ [quy trình gốc], xác định điều kiện tiên quyết và thứ tự bắt buộc. So với bản AI, ghi bước bị đảo hoặc thiếu, khôi phục trình tự. AI prompt câu lệnh",
+    "summary": "Khôi phục quan hệ trước–sau.",
+    "url": "ai-bai/ai-ai-dao-thu-tu-buoc.html"
+  },
+  {
+    "id": "ai-ai-bao-loi-json-escape",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "JSON lỗi do dấu ngoặc kép và ký tự xuống dòng",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Thay mọi dấu ngoặc kép thành dấu nháy đơn. Đọc [JSON lỗi], xác định vị trí parser báo, kiểm dấu ngoặc kép trong chuỗi, backslash và xuống dòng. Sửa đúng escape, giữ giá trị rồi xác thực lại. AI prompt câu lệnh",
+    "summary": "Kiểm tra escape bằng bộ phân tích JSON.",
+    "url": "ai-bai/ai-ai-bao-loi-json-escape.html"
+  },
+  {
+    "id": "ai-ai-utf8-search",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Tìm kiếm tiếng Việt có dấu và không dấu cho kết quả khác",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Tìm “kháng sinh” được nhưng “khang sinh” không được. Kiểm tra Unicode, loại bỏ dấu phục vụ khóa tìm kiếm, quy tắc đ/d, chữ hoa/thường và khoảng trắng ở cả index và truy vấn. Thử cặp câu có dấu/không dấu. AI prompt câu lệnh",
+    "summary": "Kiểm tra chuẩn hóa truy vấn và dữ liệu.",
+    "url": "ai-bai/ai-ai-utf8-search.html"
+  },
+  {
+    "id": "ai-ai-link-tuong-doi-sai",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Trang bài viết mở được nhưng CSS hoặc link quay lại bị lỗi",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Trang chủ đẹp nhưng bài chi tiết không có CSS. Từ [URL trang, HTML và cấu trúc thư mục], giải từng href/src tương đối, kiểm tra tệp đích và phản hồi mạng. Sửa đúng đường dẫn từ thư mục hiện tại. AI prompt câu lệnh",
+    "summary": "Kiểm tra đường dẫn theo vị trí trang.",
+    "url": "ai-bai/ai-ai-link-tuong-doi-sai.html"
+  },
+  {
+    "id": "ai-ai-localstorage-mat",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Mất mục yêu thích khi đổi địa chỉ website",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Chuyển tên miền thì dữ liệu lưu phải tự theo chứ? Kiểm tra origin cũ/mới, khóa localStorage và thiết bị. Nếu còn quyền đọc dữ liệu cũ, đề xuất xuất/nhập có kiểm tra schema; không tự hứa khôi phục. AI prompt câu lệnh",
+    "summary": "Hiểu phạm vi lưu trữ của trình duyệt.",
+    "url": "ai-bai/ai-ai-localstorage-mat.html"
+  },
+  {
+    "id": "ai-ai-khong-hien-loc",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Bộ lọc AI hiển thị ít bài hơn số trong danh mục",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Có 30 bài mà chỉ thấy 12, mất bài rồi? Kiểm tra số nguồn, truy vấn, chuyên mục, loại bài, yêu thích và giới hạn trang. So tổng kết quả với số card đang hiện, thử nút xem thêm. AI prompt câu lệnh",
+    "summary": "Phân biệt lọc, phân trang và lỗi dữ liệu.",
+    "url": "ai-bai/ai-ai-khong-hien-loc.html"
+  },
+  {
+    "id": "ai-ai-kiem-thu-hardcode",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Bộ kiểm thử AI thất bại khi số bài tăng",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Thêm bài làm test đỏ, xóa test đi. Đọc [log và test], xác định assertion số lượng cố định, so với dữ liệu nguồn và yêu cầu. Nếu số lượng được phép tăng, sửa test lấy kỳ vọng từ catalog và vẫn kiểm tính toàn vẹn. AI prompt câu lệnh",
+    "summary": "Phát hiện giá trị cố định không còn phù hợp.",
+    "url": "ai-bai/ai-ai-kiem-thu-hardcode.html"
+  },
+  {
+    "id": "ai-ai-build-thieu-trang",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Chỉ mục có bài mới nhưng trang chi tiết báo 404",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Tạo link khác cho bài đó. Đối chiếu ID trong catalog, URL index, file HTML đã sinh, workflow và bản public. Xác định thiếu file, sai slug hay deploy chưa đồng bộ; sửa nguồn hoặc generator tương ứng. AI prompt câu lệnh",
+    "summary": "Kiểm tra đồng bộ sinh trang và triển khai.",
+    "url": "ai-bai/ai-ai-build-thieu-trang.html"
+  },
+  {
+    "id": "ai-ai-khong-kiem-tra-nguon-that",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI liệt kê nguồn nhưng chưa thực sự mở nguồn",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Có danh sách link là đã kiểm chứng rồi? Với [danh sách nguồn], ghi trạng thái truy cập thực tế, tên trang, ngày, đoạn hỗ trợ nhận định và lỗi nếu có. Nếu không có công cụ, đánh dấu chưa xác minh. AI prompt câu lệnh",
+    "summary": "Phân biệt nguồn tham khảo và đã kiểm chứng.",
+    "url": "ai-bai/ai-ai-khong-kiem-tra-nguon-that.html"
+  },
+  {
+    "id": "ai-ai-gia-tri-phan-loai-mo-ho",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI ép nhãn cho trường hợp không đủ thông tin",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Mọi bản ghi phải thuộc A hoặc B. Từ [tiêu chí], xác định điều kiện đủ cho A và B, ca chồng lấp và thiếu thông tin. Cho phép nhãn chưa xác định, ghi lý do và dữ liệu cần bổ sung. AI prompt câu lệnh",
+    "summary": "Bổ sung trạng thái không xác định.",
+    "url": "ai-bai/ai-ai-gia-tri-phan-loai-mo-ho.html"
+  },
+  {
+    "id": "ai-ai-tong-hop-phan-hoi-trai-chieu",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI gộp ý kiến trái chiều thành đồng thuận",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Tóm tắt tất cả góp ý thành kết luận chung. Từ [phản hồi], nhóm theo vấn đề, giữ ý kiến đồng thuận, trái chiều và chưa rõ riêng; ghi số nguồn hoặc mã phản hồi, không suy đoán tỷ lệ nếu mẫu thiếu. AI prompt câu lệnh",
+    "summary": "Giữ các quan điểm và bằng chứng riêng.",
+    "url": "ai-bai/ai-ai-tong-hop-phan-hoi-trai-chieu.html"
   }
 ]
