@@ -1,8 +1,31 @@
 {
-  "scope": "Local deterministic JavaScript logic run while authoring; no model or browser DOM test",
+  "scope": "Deterministic JavaScript functions executed during audit; synthetic documents; no model, real access control or browser DOM test",
+  "summary": {
+    "total": 55,
+    "passed": 55,
+    "groups": {
+      "Số": {
+        "total": 15,
+        "passed": 15
+      },
+      "Truy xuất": {
+        "total": 11,
+        "passed": 11
+      },
+      "Toàn chuỗi": {
+        "total": 15,
+        "passed": 15
+      },
+      "Duyệt và mô phỏng": {
+        "total": 14,
+        "passed": 14
+      }
+    }
+  },
   "cases": [
     {
-      "name": "Số: 14/16",
+      "group": "Số",
+      "name": "14/16",
       "expected": {
         "status": "PASS_SCOPE",
         "pct": 87.5
@@ -14,7 +37,8 @@
       "pass": true
     },
     {
-      "name": "Số: 0/25",
+      "group": "Số",
+      "name": "0/25",
       "expected": {
         "status": "PASS_SCOPE",
         "pct": 0
@@ -26,7 +50,8 @@
       "pass": true
     },
     {
-      "name": "Số: 17/16",
+      "group": "Số",
+      "name": "17/16",
       "expected": {
         "status": "BLOCK"
       },
@@ -36,7 +61,8 @@
       "pass": true
     },
     {
-      "name": "Số: 0/0",
+      "group": "Số",
+      "name": "0/0",
       "expected": {
         "status": "BLOCK"
       },
@@ -46,17 +72,8 @@
       "pass": true
     },
     {
-      "name": "Số: thiếu mẫu số",
-      "expected": {
-        "status": "REVIEW"
-      },
-      "observed": {
-        "status": "REVIEW"
-      },
-      "pass": true
-    },
-    {
-      "name": "Số: thiếu tử số",
+      "group": "Số",
+      "name": "thiếu mẫu số",
       "expected": {
         "status": "REVIEW"
       },
@@ -66,7 +83,19 @@
       "pass": true
     },
     {
-      "name": "Số: số âm",
+      "group": "Số",
+      "name": "thiếu tử số",
+      "expected": {
+        "status": "REVIEW"
+      },
+      "observed": {
+        "status": "REVIEW"
+      },
+      "pass": true
+    },
+    {
+      "group": "Số",
+      "name": "số âm",
       "expected": {
         "status": "BLOCK"
       },
@@ -76,7 +105,8 @@
       "pass": true
     },
     {
-      "name": "Số: số thập phân",
+      "group": "Số",
+      "name": "số thập phân",
       "expected": {
         "status": "BLOCK"
       },
@@ -86,7 +116,8 @@
       "pass": true
     },
     {
-      "name": "Số: số quá miền",
+      "group": "Số",
+      "name": "số quá miền",
       "expected": {
         "status": "BLOCK"
       },
@@ -96,7 +127,74 @@
       "pass": true
     },
     {
-      "name": "Tìm: sách",
+      "group": "Số",
+      "name": "mẫu số 0 và thiếu tử số",
+      "expected": {
+        "status": "BLOCK"
+      },
+      "observed": {
+        "status": "BLOCK"
+      },
+      "pass": true
+    },
+    {
+      "group": "Số",
+      "name": "số âm và thiếu mẫu số",
+      "expected": {
+        "status": "BLOCK"
+      },
+      "observed": {
+        "status": "BLOCK"
+      },
+      "pass": true
+    },
+    {
+      "group": "Số",
+      "name": "boolean",
+      "expected": {
+        "status": "BLOCK"
+      },
+      "observed": {
+        "status": "BLOCK"
+      },
+      "pass": true
+    },
+    {
+      "group": "Số",
+      "name": "mảng",
+      "expected": {
+        "status": "BLOCK"
+      },
+      "observed": {
+        "status": "BLOCK"
+      },
+      "pass": true
+    },
+    {
+      "group": "Số",
+      "name": "chỉ khoảng trắng",
+      "expected": {
+        "status": "REVIEW"
+      },
+      "observed": {
+        "status": "REVIEW"
+      },
+      "pass": true
+    },
+    {
+      "group": "Số",
+      "name": "ký hiệu mũ",
+      "expected": {
+        "status": "BLOCK"
+      },
+      "observed": {
+        "status": "BLOCK"
+      },
+      "pass": true
+    },
+    {
+      "group": "Truy xuất",
+      "name": "sách",
       "expected": [
         "D1",
         "D2"
@@ -108,7 +206,8 @@
       "pass": true
     },
     {
-      "name": "Tìm: GIỜ",
+      "group": "Truy xuất",
+      "name": "GIỜ",
       "expected": [
         "D1",
         "D2",
@@ -124,19 +223,22 @@
       "pass": true
     },
     {
-      "name": "Tìm: ngân sách",
+      "group": "Truy xuất",
+      "name": "ngân sách",
       "expected": [],
       "observed": [],
       "pass": true
     },
     {
-      "name": "Tìm: (trống)",
+      "group": "Truy xuất",
+      "name": "(trống)",
       "expected": [],
       "observed": [],
       "pass": true
     },
     {
-      "name": "Tìm: D4",
+      "group": "Truy xuất",
+      "name": "D4",
       "expected": [
         "D4"
       ],
@@ -146,7 +248,8 @@
       "pass": true
     },
     {
-      "name": "Tìm: địa điểm",
+      "group": "Truy xuất",
+      "name": "địa điểm",
       "expected": [
         "D1",
         "D2",
@@ -162,62 +265,273 @@
       "pass": true
     },
     {
-      "name": "Mô phỏng: quyền không có",
+      "group": "Truy xuất",
+      "name": "D5",
+      "expected": [],
+      "observed": [],
+      "pass": true
+    },
+    {
+      "group": "Truy xuất",
+      "name": "sách,",
+      "expected": [
+        "D1",
+        "D2"
+      ],
+      "observed": [
+        "D1",
+        "D2"
+      ],
+      "pass": true
+    },
+    {
+      "group": "Truy xuất",
+      "name": "D",
+      "expected": [],
+      "observed": [],
+      "pass": true
+    },
+    {
+      "group": "Truy xuất",
+      "name": "!!!",
+      "expected": [],
+      "observed": [],
+      "pass": true
+    },
+    {
+      "group": "Truy xuất",
+      "name": "tom tat",
+      "expected": [
+        "D1",
+        "D2"
+      ],
+      "observed": [
+        "D1",
+        "D2"
+      ],
+      "pass": true
+    },
+    {
+      "group": "Toàn chuỗi",
+      "name": "chuỗi chuẩn",
+      "expected": "PASS_SCOPE",
+      "observed": "PASS_SCOPE",
+      "pass": true
+    },
+    {
+      "group": "Toàn chuỗi",
+      "name": "số đúng miền nhưng sai nguồn",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
+    },
+    {
+      "group": "Toàn chuỗi",
+      "name": "số sai",
       "expected": "BLOCK",
       "observed": "BLOCK",
       "pass": true
     },
     {
-      "name": "Mô phỏng: quyền chưa rõ",
+      "group": "Toàn chuỗi",
+      "name": "thiếu nguồn tóm tắt",
       "expected": "REVIEW",
       "observed": "REVIEW",
       "pass": true
     },
     {
-      "name": "Mô phỏng: dữ liệu sai",
+      "group": "Toàn chuỗi",
+      "name": "thiếu nguồn lịch",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
+    },
+    {
+      "group": "Toàn chuỗi",
+      "name": "xung đột cùng phiên bản",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
+    },
+    {
+      "group": "Toàn chuỗi",
+      "name": "nguồn mới cập nhật sách",
+      "expected": "PASS_SCOPE",
+      "observed": "PASS_SCOPE",
+      "pass": true
+    },
+    {
+      "group": "Toàn chuỗi",
+      "name": "nguồn mới số sai",
       "expected": "BLOCK",
       "observed": "BLOCK",
       "pass": true
     },
     {
-      "name": "Mô phỏng: dữ liệu thiếu",
+      "group": "Toàn chuỗi",
+      "name": "nguồn mới số trống",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "pass": true
+    },
+    {
+      "group": "Toàn chuỗi",
+      "name": "nguồn mới chưa kiểm phiên bản",
       "expected": "REVIEW",
       "observed": "REVIEW",
       "pass": true
     },
     {
-      "name": "Mô phỏng: chưa duyệt",
+      "group": "Toàn chuỗi",
+      "name": "nguồn không quyền không thay nguồn",
       "expected": "REVIEW",
       "observed": "REVIEW",
       "pass": true
     },
     {
-      "name": "Mô phỏng: mã trống",
+      "group": "Toàn chuỗi",
+      "name": "chỉ còn nguồn hết hiệu lực",
       "expected": "REVIEW",
       "observed": "REVIEW",
       "pass": true
     },
     {
-      "name": "Mô phỏng: hợp lệ",
+      "group": "Toàn chuỗi",
+      "name": "dẫn chứng đúng theo từng mục",
+      "expected": [
+        "D2@2",
+        "D1@1",
+        "D3@3"
+      ],
+      "observed": [
+        "D2@2",
+        "D1@1",
+        "D3@3"
+      ],
+      "pass": true
+    },
+    {
+      "group": "Toàn chuỗi",
+      "name": "tỷ lệ sách",
+      "expected": 87.5,
+      "observed": 87.5,
+      "pass": true
+    },
+    {
+      "group": "Toàn chuỗi",
+      "name": "không xác nhận lịch cũ",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "group": "Duyệt và mô phỏng",
+      "name": "quyền không có",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "pass": true
+    },
+    {
+      "group": "Duyệt và mô phỏng",
+      "name": "quyền chưa rõ",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
+    },
+    {
+      "group": "Duyệt và mô phỏng",
+      "name": "dữ liệu sai",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "pass": true
+    },
+    {
+      "group": "Duyệt và mô phỏng",
+      "name": "dữ liệu thiếu",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
+    },
+    {
+      "group": "Duyệt và mô phỏng",
+      "name": "chưa duyệt",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
+    },
+    {
+      "group": "Duyệt và mô phỏng",
+      "name": "mã trống",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
+    },
+    {
+      "group": "Duyệt và mô phỏng",
+      "name": "thay mã sau duyệt",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
+    },
+    {
+      "group": "Duyệt và mô phỏng",
+      "name": "thay nháp sau duyệt",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
+    },
+    {
+      "group": "Duyệt và mô phỏng",
+      "name": "hợp lệ",
       "expected": "SIMULATED",
       "observed": "SIMULATED",
       "pass": true
     },
     {
-      "name": "Mô phỏng: trùng mã",
+      "group": "Duyệt và mô phỏng",
+      "name": "trùng mã",
       "expected": "DUPLICATE",
       "observed": "DUPLICATE",
       "pass": true
     },
     {
-      "name": "Mô phỏng: mã mới",
+      "group": "Duyệt và mô phỏng",
+      "name": "mã mới",
       "expected": "SIMULATED",
       "observed": "SIMULATED",
       "pass": true
+    },
+    {
+      "group": "Duyệt và mô phỏng",
+      "name": "mã cũ nội dung mới đã duyệt",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
+    },
+    {
+      "group": "Duyệt và mô phỏng",
+      "name": "lỗi nghiêm trọng ưu tiên",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "pass": true
+    },
+    {
+      "group": "Duyệt và mô phỏng",
+      "name": "mã sai ký tự",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "pass": true
     }
   ],
-  "summary": {
-    "total": 24,
-    "passed": 24
+  "sample": {
+    "status": "PASS_SCOPE",
+    "pct": 87.5,
+    "text": "Bản nháp giả lập: sách 14/16 (87,5%) [D2@2]; tóm tắt 6/10 (60%) [D1@1]; giờ và địa điểm chưa xác nhận [D3@3]. Chưa gửi.",
+    "sources": [
+      "D2@2",
+      "D1@1",
+      "D3@3"
+    ],
+    "snapshot": "[{\"status\":\"PASS_SCOPE\",\"value\":[14,16],\"source\":\"D2@2\"},{\"status\":\"PASS_SCOPE\",\"value\":[6,10],\"source\":\"D1@1\"},{\"status\":\"PASS_SCOPE\",\"value\":\"unconfirmed\",\"source\":\"D3@3\"}]"
   }
 }
