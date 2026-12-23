@@ -17,11 +17,12 @@ $("resetBuilder").onclick=()=>{fields.forEach(f=>$(f).value="");$("preset").valu
 $("copyBuilt").onclick=()=>copy($("output").value,$("buildStatus"));
 function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}
 const kindOf=x=>x.category==="Kỹ thuật Prompt"?"Kỹ thuật Prompt":x.type;
-const displayKind=x=>x.lesson?"Bài học đầy đủ":x.type==="Hỏi đáp"?"Trả lời nhanh":x.type==="Prompt mẫu"?"Prompt mẫu":x.category==="Kỹ thuật Prompt"?"Kỹ thuật ngắn":"Kiến thức ngắn";
+const displayKind=x=>x.lesson?"Hướng dẫn thực hành":x.type==="Hỏi đáp"?"Trả lời nhanh":x.type==="Prompt mẫu"?"Prompt mẫu":x.category==="Kỹ thuật Prompt"?"Kỹ thuật ngắn":"Kiến thức ngắn";
 function renderCourse(){const items=data.filter(x=>x.lesson).sort((a,b)=>a.lesson.order-b.lesson.order),container=$("courseModules");container.replaceChildren();const done=items.filter(x=>completed.includes(x.id)).length;$("courseProgress").max=items.length||1;$("courseProgress").value=done;$("courseStatus").textContent=done+"/"+items.length+" bài đã tự học";const next=items.find(x=>!completed.includes(x.id))||items[0];if(next){$("continueCourse").href="ai-bai/"+encodeURIComponent(next.id)+".html";$("continueCourse").textContent=done===items.length?"Ôn lại khóa học":done?"Tiếp tục học":"Bắt đầu bài 1"}for(const module of new Set(items.map(x=>x.lesson.module))){const box=el("section",undefined,"course-module");box.append(el("h3",module));const list=el("ol");for(const x of items.filter(x=>x.lesson.module===module)){const li=el("li"),a=el("a",x.lesson.order+". "+x.lesson.title);a.href="ai-bai/"+encodeURIComponent(x.id)+".html";li.append(a,el("span",(completed.includes(x.id)?"Đã học · ":"")+x.lesson.minutes+" phút","small"));list.append(li)}box.append(list);container.append(box)}}
 function render(){
   const phrase=norm($("q").value),q=phrase.split(" ").filter(Boolean),group=$("group").value,kind=$("kind").value,searching=q.length>0,saved=$("favorites").checked;
   const box=$("results");box.replaceChildren();
+  if(!searching&&!group&&!kind&&!saved){$("status").textContent="Nhập từ khóa để tra cứu 550 nội dung.";box.append(el("p","Học theo giáo trình ở trên, hoặc tìm câu hỏi, chủ đề và Prompt mẫu khi cần.","lookup-empty"));$("more").hidden=true;return}
   // FAQs never appear in the unsearched library, including when a category is selected.
   if(!searching&&kind==="Hỏi đáp"){$("status").textContent="Nhập từ khóa để tìm câu trả lời nhanh.";box.append(el("p","Ví dụ: AI trả lời sai, không đọc được file, sai công thức Excel.","lookup-empty"));$("more").hidden=true;return}
   const rows=data.filter(x=>{
@@ -36,7 +37,7 @@ function render(){
   for(const x of rows.slice(0,limit)){
     const card=el("article",undefined,"card");card.dataset.id=x.id;card.dataset.kind=kindOf(x);
     const title=el("h3"),a=el("a",x.lesson?.title||x.title);a.href="ai-bai/"+encodeURIComponent(x.id)+".html";title.append(a);
-    const controls=el("div",undefined,"actions"),open=el("a",x.lesson?"Vào học":x.type==="Hỏi đáp"?"Xem cách xử lý":x.type==="Prompt mẫu"?"Xem mẫu":"Đọc hướng dẫn","card-link");open.href=a.href;
+    const controls=el("div",undefined,"actions"),open=el("a",x.lesson?"Đọc hướng dẫn":x.type==="Hỏi đáp"?"Xem cách xử lý":x.type==="Prompt mẫu"?"Xem mẫu":"Đọc hướng dẫn","card-link");open.href=a.href;
     const fav=el("button",favorites.includes(x.id)?"♥ Đã lưu":"♡ Lưu");fav.setAttribute("aria-pressed",String(favorites.includes(x.id)));fav.onclick=()=>{save(x.id);render()};controls.append(open);
     if(x.type==="Prompt mẫu"){const cp=el("button","Sao chép mẫu"),status=el("span","","small");status.setAttribute("role","status");cp.onclick=()=>copy(x.prompt,status);controls.append(cp,status);}
     controls.append(fav);card.append(el("div",displayKind(x)+" · "+x.category,"tag"),title,el("p",x.type==="Hỏi đáp"?x.explanation:x.summary),controls);box.append(card);

@@ -169,6 +169,7 @@ def build():
     ai_rows, ai_urls = sync_ai()
     rows.extend(ai_rows)
     urls.extend(ai_urls)
+    urls.extend(str(p.relative_to(ROOT)).replace("\\", "/") for p in sorted((ROOT / "ai-giao-trinh").glob("bai-*.html")))
     if len({r["id"] for r in rows}) != len(rows):
         raise ValueError("Duplicate article ID")
     if len(guides) < 791:

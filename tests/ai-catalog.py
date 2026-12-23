@@ -77,3 +77,16 @@ for a in data:
     else:
         assert ('data-format="Kiến thức ngắn"' in s or 'data-format="Kỹ thuật ngắn"' in s) and s.index('id="explanation"')<s.index('id="promptText"'),a["id"]
 print("Learning path and distinct article formats: PASS")
+
+# Textbook is an independent learning layer, not extra entries in the 550-item reference catalog.
+textbook=sorted((ROOT/"ai-giao-trinh").glob("bai-*.html"))
+assert len(textbook)==4
+for p in textbook:
+    s=p.read_text(encoding="utf-8")
+    assert "data-textbook-id=" in s and "id=\"textbookDone\"" in s and "data-copy=" in s
+    assert "Xem kết quả đối chiếu" in s and "Tự kiểm tra" in s
+    assert "https://tracuu365.github.io/"+p.relative_to(ROOT).as_posix() in sitemap
+    for href in Page(s).links:
+        if not href.startswith(("https://","#")):
+            assert (p.parent/href.split("#")[0]).exists(),(p,href)
+print("Textbook pages and links: PASS")

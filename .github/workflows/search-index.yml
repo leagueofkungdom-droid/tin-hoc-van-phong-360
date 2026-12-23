@@ -9,6 +9,7 @@ on:
       - 'data/articles/**'
       - 'data/ai-guides.json'
       - 'ai-hoc.html'
+      - 'ai-giao-trinh/**'
       - 'scripts/build-search-index.py'
       - '.github/workflows/search-index.yml'
 permissions:
