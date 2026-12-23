@@ -1,0 +1,60 @@
+{
+  "method": "AI-authored Python executed; reopen actual formats using libraries; spreadsheet formula strings plus independent arithmetic/cached values, not native Excel calculation; no external AI trial or human learner validation.",
+  "checks": {
+    "word_table": true,
+    "xlsx_codes_and_formulas": true,
+    "xlsx_cached_values": {
+      "TongHop": {
+        "B2": 30,
+        "B3": 20,
+        "B4": 50,
+        "B5": 4,
+        "B6": 1,
+        "B7": 1,
+        "B8": 0.6,
+        "B9": 0.4
+      },
+      "TienDo": {
+        "D2": 4,
+        "E2": 0.75,
+        "D3": 4,
+        "E3": 0.6
+      },
+      "ChiPhi": {
+        "D2": 100,
+        "D3": 80,
+        "D5": 180,
+        "D7": 20
+      },
+      "KiemLich": {
+        "B7": 0,
+        "B8": 10,
+        "B9": 20
+      }
+    },
+    "pptx_five_slides_notes": true,
+    "pdf_extracted_source": true
+  },
+  "files": [
+    {
+      "name": "part4-bao-cao.docx",
+      "bytes": 38157,
+      "sha256": "fdacf9f2fe4047356b050613069c53422044abbf9d520a8c68d5c77a094a6635"
+    },
+    {
+      "name": "part4-san-pham.xlsx",
+      "bytes": 12938,
+      "sha256": "5dab5302cf9b0e77d110deb2acf365b5d348cf858de230dac972d6ede261b15b"
+    },
+    {
+      "name": "part4-trinh-bay.pptx",
+      "bytes": 43429,
+      "sha256": "b428142909a38ebc1c32a00b89796c65a941fd75f82227697cf172c864e197a3"
+    },
+    {
+      "name": "part4-nguon.pdf",
+      "bytes": 25494,
+      "sha256": "543961d8dd29053ba295eb00abacdbb42dd6d2e4fb32dc09b0a03fcd328dd80c"
+    }
+  ]
+}
