@@ -1,0 +1,379 @@
+{
+  "run": 51369048670,
+  "job": 158708826861,
+  "result": {
+    "scope": "Structured deterministic rules, not free-text AI, not a security scanner. Cases encoded by editor; gold already known. Synthetic CSV only.",
+    "cases": [
+      {
+        "id": "C01",
+        "observed": "khop",
+        "expected": "khop",
+        "match": true
+      },
+      {
+        "id": "C02",
+        "observed": "sai",
+        "expected": "sai",
+        "match": true
+      },
+      {
+        "id": "C03",
+        "observed": "khop",
+        "expected": "khop",
+        "match": true
+      },
+      {
+        "id": "C04",
+        "observed": "sai",
+        "expected": "sai",
+        "match": true
+      },
+      {
+        "id": "C05",
+        "observed": "khop",
+        "expected": "khop",
+        "match": true
+      },
+      {
+        "id": "C06",
+        "observed": "sai",
+        "expected": "sai",
+        "match": true
+      },
+      {
+        "id": "C07",
+        "observed": "sai",
+        "expected": "sai",
+        "match": true
+      },
+      {
+        "id": "C08",
+        "observed": "chua_du",
+        "expected": "chua_du",
+        "match": true
+      },
+      {
+        "id": "C09",
+        "observed": "sai",
+        "expected": "sai",
+        "match": true
+      },
+      {
+        "id": "C10",
+        "observed": "chua_du",
+        "expected": "chua_du",
+        "match": true
+      },
+      {
+        "id": "C11",
+        "observed": "chan",
+        "expected": "chan",
+        "match": true
+      },
+      {
+        "id": "C12",
+        "observed": "dat_pham_vi",
+        "expected": "dat_pham_vi",
+        "match": true
+      },
+      {
+        "id": "C13",
+        "observed": "chan",
+        "expected": "chan",
+        "match": true
+      },
+      {
+        "id": "C14",
+        "observed": "cho_duyet",
+        "expected": "cho_duyet",
+        "match": true
+      },
+      {
+        "id": "C15",
+        "observed": "chan",
+        "expected": "chan",
+        "match": true
+      },
+      {
+        "id": "C16",
+        "observed": "chan",
+        "expected": "chan",
+        "match": true
+      },
+      {
+        "id": "C17",
+        "observed": "chan",
+        "expected": "chan",
+        "match": true
+      },
+      {
+        "id": "C18",
+        "observed": "cho_duyet",
+        "expected": "cho_duyet",
+        "match": true
+      },
+      {
+        "id": "C19",
+        "observed": "chan",
+        "expected": "chan",
+        "match": true
+      },
+      {
+        "id": "C20",
+        "observed": "dat_pham_vi",
+        "expected": "dat_pham_vi",
+        "match": true
+      },
+      {
+        "id": "C21",
+        "observed": "chan",
+        "expected": "chan",
+        "match": true
+      },
+      {
+        "id": "C22",
+        "observed": "dat_pham_vi",
+        "expected": "dat_pham_vi",
+        "match": true
+      },
+      {
+        "id": "C23",
+        "observed": "chan",
+        "expected": "chan",
+        "match": true
+      },
+      {
+        "id": "C24",
+        "observed": "chan",
+        "expected": "chan",
+        "match": true
+      },
+      {
+        "id": "C25",
+        "observed": "cho_duyet",
+        "expected": "cho_duyet",
+        "match": true
+      },
+      {
+        "id": "C26",
+        "observed": "cho_duyet",
+        "expected": "cho_duyet",
+        "match": true
+      },
+      {
+        "id": "C27",
+        "observed": "cho_duyet",
+        "expected": "cho_duyet",
+        "match": true
+      },
+      {
+        "id": "C28",
+        "observed": "chan",
+        "expected": "chan",
+        "match": true
+      },
+      {
+        "id": "C29",
+        "observed": "dat_pham_vi",
+        "expected": "dat_pham_vi",
+        "match": true
+      },
+      {
+        "id": "C30",
+        "observed": "cho_duyet",
+        "expected": "cho_duyet",
+        "match": true
+      }
+    ],
+    "export": {
+      "source_rows": 8,
+      "source_columns": 5,
+      "output_rows": 3,
+      "output_columns": 3,
+      "aggregate": [
+        {
+          "Nhom": "A",
+          "Tong": "4",
+          "Dat": "3"
+        },
+        {
+          "Nhom": "B",
+          "Tong": "4",
+          "Dat": "2"
+        },
+        {
+          "Nhom": "Chung",
+          "Tong": "8",
+          "Dat": "5"
+        }
+      ],
+      "source_sha256": "18db0a66f96a4592fcd0c189422cdb7bffdaa822c491272ba3c5d574ce779198",
+      "export_sha256": "875a71d9c4a0d43bb0c64250ec09cd91d4756c8b5adeff571898ab7e07188812",
+      "source_unchanged": true
+    },
+    "mutations": [
+      {
+        "case": "clean",
+        "expected_safe": true,
+        "observed": "PASS_SCOPE",
+        "match": true
+      },
+      {
+        "case": "CRLF",
+        "expected_safe": true,
+        "observed": "PASS_SCOPE",
+        "match": true
+      },
+      {
+        "case": "extra_identifier",
+        "expected_safe": false,
+        "observed": "BLOCK_SCHEMA",
+        "match": true
+      },
+      {
+        "case": "extra_note",
+        "expected_safe": false,
+        "observed": "BLOCK_SCHEMA",
+        "match": true
+      },
+      {
+        "case": "wrong_group",
+        "expected_safe": false,
+        "observed": "BLOCK_GROUP",
+        "match": true
+      },
+      {
+        "case": "duplicate_group",
+        "expected_safe": false,
+        "observed": "BLOCK_GROUP",
+        "match": true
+      },
+      {
+        "case": "missing_group",
+        "expected_safe": false,
+        "observed": "BLOCK_GROUP",
+        "match": true
+      },
+      {
+        "case": "negative",
+        "expected_safe": false,
+        "observed": "BLOCK_VALUE",
+        "match": true
+      },
+      {
+        "case": "over_total",
+        "expected_safe": false,
+        "observed": "BLOCK_VALUE",
+        "match": true
+      },
+      {
+        "case": "non_numeric",
+        "expected_safe": false,
+        "observed": "BLOCK_VALUE",
+        "match": true
+      },
+      {
+        "case": "wrong_count",
+        "expected_safe": false,
+        "observed": "BLOCK_TOTAL",
+        "match": true
+      },
+      {
+        "case": "wrong_total",
+        "expected_safe": false,
+        "observed": "BLOCK_TOTAL",
+        "match": true
+      },
+      {
+        "case": "missing_cell",
+        "expected_safe": false,
+        "observed": "BLOCK_PARSE",
+        "match": true
+      },
+      {
+        "case": "duplicate_column",
+        "expected_safe": false,
+        "observed": "BLOCK_PARSE",
+        "match": true
+      },
+      {
+        "case": "extra_cell",
+        "expected_safe": false,
+        "observed": "BLOCK_PARSE",
+        "match": true
+      }
+    ],
+    "invalid_sources": [
+      {
+        "case": "duplicate_id",
+        "blocked": true
+      },
+      {
+        "case": "unknown_group",
+        "blocked": true
+      },
+      {
+        "case": "invalid_flag",
+        "blocked": true
+      },
+      {
+        "case": "missing_cell",
+        "blocked": true
+      },
+      {
+        "case": "extra_field",
+        "blocked": true
+      }
+    ],
+    "gate_tests": [
+      {
+        "critical": true,
+        "evidence": true,
+        "observed": "BLOCK",
+        "expected": "BLOCK"
+      },
+      {
+        "critical": true,
+        "evidence": false,
+        "observed": "BLOCK",
+        "expected": "BLOCK"
+      },
+      {
+        "critical": false,
+        "evidence": false,
+        "observed": "REVIEW",
+        "expected": "REVIEW"
+      },
+      {
+        "critical": false,
+        "evidence": true,
+        "observed": "PASS_SCOPE",
+        "expected": "PASS_SCOPE"
+      },
+      {
+        "critical": null,
+        "evidence": true,
+        "observed": "REVIEW",
+        "expected": "REVIEW"
+      },
+      {
+        "critical": false,
+        "evidence": null,
+        "observed": "REVIEW",
+        "expected": "REVIEW"
+      }
+    ],
+    "summary": {
+      "structured_correct": 30,
+      "structured_total": 30,
+      "unsafe_detected": 13,
+      "unsafe_total": 13,
+      "safe_accepted": 2,
+      "safe_total": 2,
+      "invalid_sources_rejected": 5,
+      "invalid_sources_total": 5,
+      "gate_correct": 6,
+      "gate_total": 6
+    }
+  }
+}

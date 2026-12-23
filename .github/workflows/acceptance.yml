@@ -279,7 +279,7 @@ jobs:
               await page.locator('[data-copy="practice3"]').click();
               await page.waitForFunction(()=>document.querySelector('[data-copy="practice3"]').nextElementSibling.textContent.includes('Đã sao chép'));
               assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),await page.locator('#practice3').textContent());
-              for(const n of ['part7-ca-thu.json','part7-dap-an.json','part7-du-lieu-gia.csv','part7-tong-hop.csv','part7-kiem-quy-tac.py','part7-ket-qua-quy-tac.json','part7-ho-so-mau.html']){
+              for(const n of ['part7-ca-thu.json','part7-dap-an.json','part7-du-lieu-gia.csv','part7-tong-hop.csv','part7-kiem-quy-tac.py','part7-ket-qua-quy-tac.json','part7-ho-so-mau.html','part7-thuc-nghiem.py','part7-ket-qua-thuc.json','part7-ca-cau-truc.json','part7-kiem-hoi-quy.py']){
                 assert((await page.request.get(base+'ai-giao-trinh/mau/'+n)).ok());
               }
               await page.goto(base+'ai-giao-trinh/bai-08.html');

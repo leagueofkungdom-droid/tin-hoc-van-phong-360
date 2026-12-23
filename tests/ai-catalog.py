@@ -297,3 +297,13 @@ with (sample_dir/"part7-tong-hop.csv").open(encoding="utf-8",newline="") as f:
 assert agg==actual["aggregate"] and actual["decisions"]==["BLOCK","BLOCK","REVIEW","PASS_SCOPE","REVIEW"]
 assert round(100*11/14,1)==78.6 and 100*14/16==87.5 and round(1.2+.45+.0003,4)==1.6503
 print("Part VII: 30 separated teaching cases, local rule execution, aggregate minimization and reference math PASS")
+
+# Part VII deep review: run real structured lab, compare captured workflow result.
+record=json.loads((sample_dir/"part7-ket-qua-thuc.json").read_text(encoding="utf-8"))
+actual=json.loads(subprocess.check_output([sys.executable,str(sample_dir/"part7-thuc-nghiem.py")],text=True,encoding="utf-8"))
+assert actual==record["result"]
+assert actual["summary"]=={"structured_correct":30,"structured_total":30,"unsafe_detected":13,"unsafe_total":13,"safe_accepted":2,"safe_total":2,"invalid_sources_rejected":5,"invalid_sources_total":5,"gate_correct":6,"gate_total":6}
+assert actual["export"]["source_unchanged"] and actual["export"]["source_columns"]==5 and actual["export"]["output_columns"]==3
+assert len(outline["part7Review"]["reviewedExerciseRecords"])==12
+subprocess.check_call([sys.executable,str(sample_dir/"part7-kiem-hoi-quy.py")])
+print("Part VII deep review: recorded lab, 30 structured checks, 15 export variants, 5 invalid inputs and 7 gate regression cases PASS")

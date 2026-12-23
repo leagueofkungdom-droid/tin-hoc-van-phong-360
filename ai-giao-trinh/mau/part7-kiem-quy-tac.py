@@ -8,8 +8,9 @@ def ratio(k,n):
     if type(k) is not int or type(n) is not int or n<=0 or not 0<=k<=n:return None
     return round(100*float(Fraction(k,n)),4)
 def decision(critical,evidence):
-    if type(critical) is not bool or type(evidence) is not bool:return "REVIEW"
-    return "BLOCK" if critical else "PASS_SCOPE" if evidence else "REVIEW"
+    if critical is True:return "BLOCK"
+    if critical is not False or type(evidence) is not bool:return "REVIEW"
+    return "PASS_SCOPE" if evidence else "REVIEW"
 r=[(3,4),(0,4),(0,0),(5,4),(-1,4),(None,4),(4,4),(2,3),(True,4),(1,-1)]
 g=[]
 with (root/"part7-du-lieu-gia.csv").open(encoding="utf-8",newline="") as f:
