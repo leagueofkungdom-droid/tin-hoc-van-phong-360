@@ -2089,6 +2089,10 @@
         "Từ văn bản đến hành động",
         "Bảng kế hoạch và xung đột lịch.",
         "Đọc nguồn gốc để kiểm kế hoạch ở Bài 18."
+      ],
+      "selfStudy": [
+        "Bài này làm kế hoạch công việc, khác Bài 33 là tổ chức toàn bộ quy trình AI. Tập với một việc có ba đầu việc phụ thuộc nhau.",
+        "Tự kiểm sau khi học: Bảng có người phụ trách, hạn, việc phải làm trước và lịch không xung đột."
       ]
     },
     {
@@ -2218,6 +2222,10 @@
         "Từ tài liệu đến dữ kiện",
         "Bảng trích có vị trí và PDF mẫu.",
         "Đưa dữ kiện đã kiểm vào bảng tính ở Bài 19."
+      ],
+      "selfStudy": [
+        "Tải PDF mẫu. Thử chọn và sao chép một đoạn chữ; nếu PDF là ảnh, cần nhận dạng chữ (OCR). Không có tính năng tải tệp thì dùng đoạn văn được phép trích.",
+        "Tự kiểm sau khi học: Trích đúng đoạn và số trang khi xác định được; nếu không đọc được, ghi rõ thay vì đoán."
       ]
     },
     {
@@ -2235,7 +2243,7 @@
         ],
         [
           "2. Nhập CSV và lưu .xlsx",
-          "Tải CSV mẫu có dấu ; phân cách cột. Trong Excel máy tính, dùng nhập dữ liệu văn bản/CSV, chọn dấu ; và đặt cột Ma dạng Text trước khi nạp. Giữ SoLuong dạng số; không biến ô trống thành 0. Nếu mở trực tiếp bị mất 0 đầu, nhập lại từ tệp gốc. Các ứng dụng khác có cách nhập tương tự tùy phiên bản.\n\nLưu bản sao dạng .xlsx. Đặt dữ liệu gốc trên sheet DuLieu; tạo sheet TongHop. Nếu thiết bị không hỗ trợ Excel, có thể dùng ứng dụng tương thích và xuất .xlsx, sau đó mở kiểm. CSV không chứa đầy đủ công thức, định dạng và nhiều sheet như workbook."
+          "Tải CSV mẫu có dấu ; phân cách cột. Trong Excel máy tính, dùng nhập dữ liệu văn bản/CSV, chọn dấu ; và đặt cột Ma dạng Text trước khi nạp. Giữ SoLuong dạng số; không biến ô trống thành 0. Nếu mở trực tiếp bị mất 0 đầu, nhập lại từ tệp gốc. Các ứng dụng khác có cách nhập tương tự tùy phiên bản.\n\nLưu bản sao dạng .xlsx. Đặt dữ liệu gốc trên sheet DuLieu; tạo sheet TongHop. Nếu thiết bị không hỗ trợ Excel, có thể dùng ứng dụng tương thích và xuất .xlsx, sau đó mở kiểm. CSV không chứa đầy đủ công thức, định dạng và nhiều sheet như tệp bảng tính."
         ],
         [
           "3. Kiểm dữ liệu và tạo cột trạng thái",
@@ -2251,7 +2259,7 @@
         ],
         [
           "6. Kiểm workbook trước khi dùng",
-          "Mở .xlsx, kiểm mã, kiểu, công thức, vùng tính, số dòng, lỗi và biểu đồ. Thử đổi một số trong bản sao: nếu A từ 10 thành 12, tổng A tăng từ 30 lên 32, tổng chung từ 50 lên 52. Khôi phục mẫu gốc. Nếu công thức không cập nhật, kiểm tính toán và vùng dữ liệu. Không coi số được AI điền bằng tay là công thức đã chạy.\n\nBàn giao workbook có dữ liệu gốc, cột trạng thái, sheet tổng hợp và biểu đồ. Nếu AI không tạo file, thực hiện các bước trong Excel và ghi rõ. Tệp CSV trên trang là đầu vào, không phải workbook đã hoàn thành.\n\nTệp tham chiếu .xlsx có sáu sheet: DuLieu, TongHop, TienDo, ChiPhi, KeHoach, KiemLich. Công thức được lưu trong các ô, kèm giá trị ban đầu đã đối chiếu bằng phép tính chương trình. Mở trong Excel hoặc ứng dụng tương thích, kiểm công thức trên thanh công thức và thực hiện thử thay 10 thành 12 ở bản sao. Việc đọc giá trị lưu sẵn bằng thư viện không phải thử tính lại trong Excel."
+          "Mở .xlsx, kiểm mã, kiểu, công thức, vùng tính, số dòng, lỗi và biểu đồ. Thử đổi một số trong bản sao: nếu A từ 10 thành 12, tổng A tăng từ 30 lên 32, tổng chung từ 50 lên 52. Khôi phục mẫu gốc. Nếu công thức không cập nhật, kiểm tính toán và vùng dữ liệu. Không coi số được AI điền bằng tay là công thức đã chạy.\n\nBàn giao tệp bảng tính có dữ liệu gốc, cột trạng thái, sheet tổng hợp và biểu đồ. Nếu AI không tạo file, thực hiện các bước trong Excel và ghi rõ. Tệp CSV trên trang là đầu vào, không phải tệp bảng tính đã hoàn thành.\n\nTệp tham chiếu .xlsx có sáu sheet: DuLieu, TongHop, TienDo, ChiPhi, KeHoach, KiemLich. Công thức được lưu trong các ô, kèm giá trị ban đầu đã đối chiếu bằng phép tính chương trình. Mở trong Excel hoặc ứng dụng tương thích, kiểm công thức trên thanh công thức và thực hiện thử thay 10 thành 12 ở bản sao. Việc đọc giá trị lưu sẵn bằng thư viện không phải thử tính lại trong Excel."
         ]
       ],
       "tasks": [
@@ -2351,6 +2359,10 @@
         "Từ dữ liệu đến kết quả",
         "Workbook có công thức và biểu đồ.",
         "Dùng kết quả đã kiểm để tạo slide ở Bài 20."
+      ],
+      "selfStudy": [
+        "Cần biết mở bảng tính, không cần biết lập trình. Nếu chưa quen, làm bảng 6 dòng trước rồi mới mở tệp Excel mẫu. Bài 24 đi sâu hơn về số liệu nghiên cứu.",
+        "Tự kiểm sau khi học: Có bảng giữ mã, giá trị thiếu và công thức; tự đổi một ô để kiểm kết quả tự cập nhật."
       ]
     },
     {
@@ -2472,6 +2484,10 @@
         "Từ số liệu đến trình bày",
         "PowerPoint có ghi chú, số và đề nghị quyết định.",
         "Kết hợp sản phẩm ở Bài 21."
+      ],
+      "selfStudy": [
+        "Bài này tập trung trình bày công việc bằng slide; Bài 28 tập trung biểu diễn số liệu bằng hình. Hãy xác định người nghe trước khi chọn bố cục.",
+        "Tự kiểm sau khi học: Mở được tệp trình chiếu, mỗi slide một ý chính, số đúng và có lời nói ngắn."
       ]
     },
     {
@@ -2505,7 +2521,7 @@
         ],
         [
           "6. Hậu kiểm bộ sản phẩm và chuẩn bị sang Phần V",
-          "Mở từng file và kiểm nguồn, số, trạng thái, công thức, bố cục và điều kiện. Kiểm sự nhất quán giữa các file. Lưu bản gốc, bản sửa và ghi việc chưa xác minh. Dùng bảng nghiệm thu cuối bài, mỗi tiêu chí bắt buộc cần có bằng chứng. Một bản báo cáo hay không bù cho workbook sai hoặc slide sai số.\n\nSau phần này, bạn có thể vận dụng kỹ thuật Prompt vào việc thường ngày và công việc văn phòng. Phần V sẽ phát triển kỹ năng học tập, nghiên cứu, đối chiếu tài liệu và xử lý số liệu có căn cứ; không cần biết lập trình để bắt đầu.\n\nBộ sản phẩm tham chiếu gồm Word, Excel, PowerPoint và PDF nguồn. Đây là kết quả thật của quy trình AI viết mã tạo tệp rồi chạy chương trình, đọc lại bằng thư viện và so dữ kiện; không phải kết quả thử thao tác giao diện Word, Excel, PowerPoint hoặc mọi chatbot. Có thể tải sau khi tự làm. Trong workbook, phí giao chưa biết và tổng cuối chưa xác định; không gọi tổng phần đã biết 180 nghìn là tổng cuối."
+          "Mở từng file và kiểm nguồn, số, trạng thái, công thức, bố cục và điều kiện. Kiểm sự nhất quán giữa các file. Lưu bản gốc, bản sửa và ghi việc chưa xác minh. Dùng bảng nghiệm thu cuối bài, mỗi tiêu chí bắt buộc cần có bằng chứng. Một bản báo cáo hay không bù cho tệp bảng tính sai hoặc slide sai số.\n\nSau phần này, bạn có thể vận dụng kỹ thuật Prompt vào việc thường ngày và công việc văn phòng. Phần V sẽ phát triển kỹ năng học tập, nghiên cứu, đối chiếu tài liệu và xử lý số liệu có căn cứ; không cần biết lập trình để bắt đầu.\n\nBộ sản phẩm tham chiếu gồm Word, Excel, PowerPoint và PDF nguồn. Đây là kết quả thật của quy trình AI viết mã tạo tệp rồi chạy chương trình, đọc lại bằng thư viện và so dữ kiện; không phải kết quả thử thao tác giao diện Word, Excel, PowerPoint hoặc mọi chatbot. Có thể tải sau khi tự làm. Trong tệp bảng tính, phí giao chưa biết và tổng cuối chưa xác định; không gọi tổng phần đã biết 180 nghìn là tổng cuối."
         ]
       ],
       "tasks": [
@@ -2632,6 +2648,10 @@
           "An toàn",
           "Không gửi/đặt thật; ghi rõ thao tác chưa thực hiện."
         ]
+      ],
+      "selfStudy": [
+        "Chọn một nhu cầu đời thường ít rủi ro. Dùng dữ liệu giả định, không đưa thông tin cá nhân thật. Không dùng AI thay người có chuyên môn khi quyết định quan trọng.",
+        "Tự kiểm sau khi học: Có dự toán, phương án và điều kiện lựa chọn; kiểm lại số tiền, lịch và nguồn."
       ]
     },
     {
@@ -2753,6 +2773,10 @@
         "Học chủ động",
         "Nhật ký và bài tự kiểm mới.",
         "Chuyển câu hỏi học thành truy vấn tài liệu."
+      ],
+      "selfStudy": [
+        "Chọn một kiến thức nhỏ và tài liệu được phép. Tự trả lời trước khi mở đáp án. Nhờ AI gợi ý, không nhờ làm hộ toàn bộ.",
+        "Tự kiểm sau khi học: Giải thích bằng lời của mình và trả lời được câu hỏi mới sau khi ôn lại."
       ]
     },
     {
@@ -2786,7 +2810,7 @@
         ],
         [
           "6. Tổng quan thông thường, tổng quan hệ thống và phạm vi",
-          "Tổng quan thông thường có thể giúp định hình vấn đề, nhưng phải minh bạch nguồn đã chọn. Tổng quan hệ thống đòi hỏi câu hỏi, quy trình định trước, tìm kiếm phù hợp, sàng lọc, trích xuất, đánh giá nguy cơ sai lệch và tổng hợp theo phương pháp. PRISMA 2020 là hướng dẫn báo cáo, không biến một danh sách do AI tìm thành tổng quan hệ thống. Tổng quan phạm vi cũng cần phương pháp và hướng dẫn báo cáo phù hợp, không chỉ là tổng quan thông thường đổi tên.\n\nĐánh giá nguy cơ sai lệch theo thiết kế và công cụ chuyên biệt. Chất lượng báo cáo khác với chất lượng phương pháp; bài trình bày đầy đủ chưa chắc không sai lệch. Với nghiên cứu nghiêm túc, phối hợp người có chuyên môn về phương pháp và tìm kiếm tài liệu."
+          "Tổng quan thông thường có thể giúp định hình vấn đề, nhưng phải minh bạch nguồn đã chọn. Tổng quan hệ thống đòi hỏi câu hỏi, quy trình định trước, tìm kiếm phù hợp, chọn tài liệu theo tiêu chí, trích xuất, đánh giá nguy cơ sai lệch và tổng hợp theo phương pháp. PRISMA 2020 là hướng dẫn báo cáo, không biến một danh sách do AI tìm thành tổng quan hệ thống. Tổng quan phạm vi cũng cần phương pháp và hướng dẫn báo cáo phù hợp, không chỉ là tổng quan thông thường đổi tên.\n\nĐánh giá nguy cơ sai lệch theo thiết kế và công cụ chuyên biệt. Chất lượng báo cáo khác với chất lượng phương pháp; bài trình bày đầy đủ chưa chắc không sai lệch. Với nghiên cứu nghiêm túc, phối hợp người có chuyên môn về phương pháp và tìm kiếm tài liệu."
         ],
         [
           "7. Kiểm tài liệu có thật ngay từ đầu",
@@ -2794,7 +2818,7 @@
         ],
         [
           "8. Tạo bản tổng quan có thể kiểm lại",
-          "Bản tổng quan ngắn nên có câu hỏi, phạm vi tìm, nguồn đã đọc, bảng bằng chứng, tổng hợp theo chủ đề và khoảng trống. Mỗi nhận định quan trọng có mã bài hoặc trích dẫn đã đối chiếu. Không đưa tên bài chưa kiểm vào danh mục chính thức. Giữ tệp truy vấn, danh sách sàng lọc và ghi chú toàn văn để người khác có thể kiểm.\n\nBài tập sử dụng cả nguồn thật và hai nguồn giả lập được ghi rõ. Chúng không phải bằng chứng thực tế về hiệu quả AI. Khi dùng bài thật, tự đọc phần liên quan và không suy rộng ngoài dữ liệu."
+          "Bản tổng quan ngắn nên có câu hỏi, phạm vi tìm, nguồn đã đọc, bảng bằng chứng, tổng hợp theo chủ đề và khoảng trống. Mỗi nhận định quan trọng có mã bài hoặc trích dẫn đã đối chiếu. Không đưa tên bài chưa kiểm vào danh mục chính thức. Giữ tệp truy vấn, danh sách chọn tài liệu theo tiêu chí và ghi chú toàn văn để người khác có thể kiểm.\n\nBài tập sử dụng cả nguồn thật và hai nguồn giả lập được ghi rõ. Chúng không phải bằng chứng thực tế về hiệu quả AI. Khi dùng bài thật, tự đọc phần liên quan và không suy rộng ngoài dữ liệu."
         ]
       ],
       "tasks": [
@@ -2904,6 +2928,10 @@
         "Tìm và tổng hợp bằng chứng",
         "Nhật ký tìm, bảng trích có nguồn.",
         "Dùng câu hỏi và định nghĩa biến để thiết kế phân tích."
+      ],
+      "selfStudy": [
+        "Nếu mới học nghiên cứu, bắt đầu từ một câu hỏi rõ và 2–3 nguồn. Phần tìm kiếm hệ thống là kiến thức nâng cao; không tự gọi bài tìm vài tài liệu là tổng quan hệ thống.",
+        "Tự kiểm sau khi học: Có nhật ký tìm kiếm và bảng ghi nguồn, kết quả, hạn chế; mở được tài liệu thật."
       ]
     },
     {
@@ -2917,7 +2945,7 @@
       "sections": [
         [
           "1. Câu hỏi, thiết kế và mục tiêu nghiên cứu",
-          "Một câu hỏi mô tả hỏi mức độ hoặc phân bố; câu hỏi liên hệ hỏi mối liên quan; câu hỏi can thiệp hỏi tác động. Chọn thiết kế phù hợp, không chọn phép kiểm trước câu hỏi. Ví dụ khảo sát một thời điểm mô tả tỷ lệ đạt và có thể xem liên hệ giữa nhóm và điểm; không tự kết luận phương pháp học gây ra thay đổi nếu không có thiết kế và dữ liệu phù hợp.\n\nAI có thể giúp lập bảng mục tiêu–biến–phương pháp–kết quả. Nêu quần thể đích, đơn vị quan sát, thời điểm, tiêu chuẩn chọn/loại và kế hoạch phân tích. Cỡ mẫu phải dựa trên mục tiêu chính, giả định, sai số hoặc công suất thích hợp; không yêu cầu AI chọn một con số đẹp. Với nghiên cứu người tham gia, cần phê duyệt và quyền sử dụng dữ liệu theo quy định áp dụng."
+          "Một câu hỏi mô tả hỏi mức độ hoặc phân bố; câu hỏi liên hệ hỏi mối liên quan; câu hỏi can thiệp hỏi tác động. Chọn thiết kế phù hợp, không chọn phép kiểm trước câu hỏi. Ví dụ khảo sát một thời điểm mô tả tỷ lệ đạt và có thể xem liên hệ giữa nhóm và điểm; không tự kết luận phương pháp học gây ra thay đổi nếu không có thiết kế và dữ liệu phù hợp.\n\nAI có thể giúp lập bảng mục tiêu–biến–phương pháp–kết quả. Nêu nhóm người hoặc đối tượng nghiên cứu muốn hướng tới, đơn vị quan sát, thời điểm, tiêu chuẩn chọn/loại và kế hoạch phân tích. Cỡ mẫu phải dựa trên mục tiêu chính, giả định, sai số hoặc công suất thích hợp; không yêu cầu AI chọn một con số đẹp. Với nghiên cứu người tham gia, cần phê duyệt và quyền sử dụng dữ liệu theo quy định áp dụng."
         ],
         [
           "2. Từ điển biến và cấu trúc dữ liệu",
@@ -2925,7 +2953,7 @@
         ],
         [
           "3. Kiểm dữ liệu trước khi phân tích",
-          "Đếm số dòng, mã trùng, giá trị thiếu, ngoài miền, sai kiểu, thời gian và đơn vị. Phân biệt dữ liệu thiếu với giá trị 0. Đừng xóa dòng bất thường khi chưa xác minh; lập danh sách để xử lý theo quy tắc đã định. Với dữ liệu thật, cơ chế thiếu có thể gây sai lệch, không mặc định loại mọi dòng thiếu là phù hợp.\n\nBảng mẫu có 8 người, 6 điểm hợp lệ, 1 thiếu, 1 lỗi. Phân tích điểm chỉ dùng 6 điểm hợp lệ theo quy tắc bài tập, đồng thời báo riêng mẫu số toàn bộ 8. Không dùng mẫu số 8 cho tỷ lệ đạt trong nhóm có điểm hợp lệ. Nếu báo tỷ lệ trên toàn bộ, phải nói rõ người thiếu/lỗi không được tự quy là không đạt."
+          "Đếm số dòng, mã trùng, giá trị thiếu, ngoài khoảng giá trị hợp lệ, sai kiểu, thời gian và đơn vị. Phân biệt dữ liệu thiếu với giá trị 0. Đừng xóa dòng bất thường khi chưa xác minh; lập danh sách để xử lý theo quy tắc đã định. Với dữ liệu thật, cơ chế thiếu có thể gây sai lệch, không mặc định loại mọi dòng thiếu là phù hợp.\n\nBảng mẫu có 8 người, 6 điểm hợp lệ, 1 thiếu, 1 lỗi. Phân tích điểm chỉ dùng 6 điểm hợp lệ theo quy tắc bài tập, đồng thời báo riêng mẫu số toàn bộ 8. Không dùng mẫu số 8 cho tỷ lệ đạt trong nhóm có điểm hợp lệ. Nếu báo tỷ lệ trên toàn bộ, phải nói rõ người thiếu/lỗi không được tự quy là không đạt."
         ],
         [
           "4. Thống kê mô tả dễ kiểm",
@@ -2937,7 +2965,7 @@
         ],
         [
           "6. Diễn giải p-value, khoảng tin cậy và mức ảnh hưởng",
-          "p-value mô tả mức không tương thích của dữ liệu với mô hình giả thuyết đã định, theo cách tính xác suất kết quả ít nhất cực đoan như quan sát dưới các giả định đó. Không phải xác suất giả thuyết không đúng, cũng không đo độ lớn tác động. p>0,05 không chứng minh hai nhóm giống nhau; p<0,05 không tự chứng minh ý nghĩa thực tế hoặc nhân quả.\n\nKhoảng tin cậy 95% theo cách tiếp cận tần suất có ý nghĩa về tỷ lệ bao phủ của quy trình khi lặp nghiên cứu dưới giả định, không phải xác suất 95% tham số cố định nằm trong khoảng đã tính. Báo ước lượng, đơn vị, khoảng bất định và thiết kế. Ví dụ OR khác RR; không đổi OR thành tỷ số nguy cơ chỉ vì cùng là tỷ số. Tránh thử nhiều phân tích rồi chỉ báo p nhỏ."
+          "Giá trị p (p-value) giúp đánh giá dữ liệu có phù hợp với giả thuyết đang kiểm hay không. Chính xác hơn, nếu giả thuyết không và các giả định của phép kiểm đúng, p là xác suất thu được thống kê kiểm định ít nhất cực đoan như đã quan sát. Không phải xác suất giả thuyết không đúng, cũng không đo độ lớn tác động. p>0,05 không chứng minh hai nhóm giống nhau; p<0,05 không tự chứng minh ý nghĩa thực tế hoặc nhân quả.\n\nKhoảng tin cậy 95% theo cách tiếp cận tần suất có ý nghĩa về tỷ lệ bao phủ của quy trình khi lặp nghiên cứu dưới giả định, không phải xác suất 95% tham số cố định nằm trong khoảng đã tính. Báo ước lượng, đơn vị, khoảng bất định và thiết kế. Ví dụ OR khác RR; không đổi OR thành tỷ số nguy cơ chỉ vì cùng là tỷ số. Tránh thử nhiều phân tích rồi chỉ báo p nhỏ."
         ],
         [
           "7. Dùng AI viết công thức, mã và kiểm tái lập",
@@ -3052,6 +3080,10 @@
         "Nghiên cứu và thống kê",
         "Từ điển biến, bảng kiểm, kết quả mô tả.",
         "Dùng dữ liệu đã kiểm để viết báo cáo."
+      ],
+      "selfStudy": [
+        "Bắt đầu từ bảng nhỏ, đếm và tính bằng máy tính hoặc Excel. Phần kiểm định và hồi quy có thể học sau với người có chuyên môn. Không bỏ qua mẫu số, dữ liệu thiếu và thiết kế nghiên cứu.",
+        "Tự kiểm sau khi học: Tính đúng tỷ lệ, trung bình; giải thích được tại sao chưa thể kết luận nguyên nhân hoặc tương đương."
       ]
     },
     {
@@ -3069,11 +3101,11 @@
         ],
         [
           "2. Viết phương pháp và kết quả có thể kiểm",
-          "Phương pháp cần nêu nguồn dữ liệu, đơn vị quan sát, tiêu chuẩn, định nghĩa biến, xử lý thiếu/lỗi và cách tính. Kết quả nêu mẫu số ở mỗi tỷ lệ; không lặp mọi ô bảng trong văn bản. Ví dụ “Trong 8 dòng giả lập, 6 điểm hợp lệ; 4/6 đạt ngưỡng 80 (66,7%)”. Báo riêng 1 thiếu và 1 ngoài miền.\n\nBàn luận không tự giải thích nguyên nhân khi dữ liệu không có. Nhóm A và B cùng 2/3 đạt không chứng minh hai phương pháp tương đương. Nếu có bằng chứng ngoài, ghi rõ khác biệt quần thể và thiết kế. Chọn hướng dẫn báo cáo theo loại nghiên cứu qua EQUATOR hoặc PRISMA nếu phù hợp; không dùng checklist thay thẩm định."
+          "Phương pháp cần nêu nguồn dữ liệu, đơn vị quan sát, tiêu chuẩn, định nghĩa biến, xử lý thiếu/lỗi và cách tính. Kết quả nêu mẫu số ở mỗi tỷ lệ; không lặp mọi ô bảng trong văn bản. Ví dụ “Trong 8 dòng giả lập, 6 điểm hợp lệ; 4/6 đạt ngưỡng 80 (66,7%)”. Báo riêng 1 thiếu và 1 ngoài khoảng giá trị hợp lệ.\n\nBàn luận không tự giải thích nguyên nhân khi dữ liệu không có. Nhóm A và B cùng 2/3 đạt không chứng minh hai phương pháp tương đương. Nếu có bằng chứng ngoài, ghi rõ khác biệt quần thể và thiết kế. Chọn hướng dẫn báo cáo theo loại nghiên cứu qua EQUATOR hoặc PRISMA nếu phù hợp; không dùng checklist thay thẩm định."
         ],
         [
           "3. Kiểm trích dẫn theo bốn lớp",
-          "Lớp 1: tài liệu có bản ghi thật không? Tra tiêu đề, tác giả, DOI/PMID tại cơ sở dữ liệu hoặc trang xuất bản. Lớp 2: metadata khớp không? So tiêu đề, tác giả, năm, tạp chí, tập/số/trang hoặc mã bài, DOI. DOI dẫn đến bài khác là lỗi dù DOI có thật. Lớp 3: bài có hỗ trợ đúng nhận định không? Đọc đoạn, bảng hoặc kết quả liên quan, kiểm phạm vi, thiết kế và số. Lớp 4: kiểm phiên bản, đính chính/rút bài, quy định trích dẫn và thứ tự.\n\nMở DOI qua doi.org hoặc tra Crossref/đơn vị đăng ký phù hợp. Crossmark và trang nhà xuất bản có thể cho biết cập nhật; không thấy cảnh báo không bảo đảm bài chưa từng bị rút. Không tự kết luận nguồn giả vì một lần lỗi mạng hoặc không có DOI. Ghi chưa xác minh, loại khỏi bản nộp cho tới khi kiểm."
+          "Lớp 1: tài liệu có bản ghi thật không? Tra tiêu đề, tác giả, DOI/PMID tại cơ sở dữ liệu hoặc trang xuất bản. Lớp 2: thông tin mô tả tài liệu khớp không? So tiêu đề, tác giả, năm, tạp chí, tập/số/trang hoặc mã bài, DOI. DOI dẫn đến bài khác là lỗi dù DOI có thật. Lớp 3: bài có hỗ trợ đúng nhận định không? Đọc đoạn, bảng hoặc kết quả liên quan, kiểm phạm vi, thiết kế và số. Lớp 4: kiểm phiên bản, đính chính/rút bài, quy định trích dẫn và thứ tự.\n\nMở DOI qua doi.org hoặc tra Crossref/đơn vị đăng ký phù hợp. Crossmark và trang nhà xuất bản có thể cho biết cập nhật; không thấy cảnh báo không bảo đảm bài chưa từng bị rút. Không tự kết luận nguồn giả vì một lần lỗi mạng hoặc không có DOI. Ghi chưa xác minh, loại khỏi bản nộp cho tới khi kiểm."
         ],
         [
           "4. Thực hành phát hiện nguồn AI tạo sai",
@@ -3081,7 +3113,7 @@
         ],
         [
           "5. Quản lý danh mục và số trích dẫn",
-          "Dùng bảng quản lý hoặc phần mềm như Zotero nếu phù hợp; nhập DOI/PMID rồi kiểm metadata trước khi chèn. Kiểu Vancouver/đánh số thường theo thứ tự xuất hiện; APA thường tác giả–năm. Làm theo quy định cụ thể của trường, tạp chí hoặc đơn vị. Không đổi thứ tự bằng tay mà quên cập nhật số trong bài. Một tài liệu xuất hiện nhiều lần phải có cùng nhận dạng theo kiểu dùng.\n\nKiểm hai chiều: mỗi trích dẫn trong văn bản có mục tương ứng; mỗi tài liệu trong danh mục được dùng đúng quy định. Kiểm tài liệu trùng, nhầm phiên bản, tiêu đề dịch sai, tác giả thiếu và định dạng. Không để AI tự điền trường trống; có thể để trạng thái cần xác minh trong bản làm việc."
+          "Dùng bảng quản lý hoặc phần mềm như Zotero nếu phù hợp; nhập DOI/PMID rồi kiểm thông tin mô tả tài liệu trước khi chèn. Kiểu Vancouver/đánh số thường theo thứ tự xuất hiện; APA thường tác giả–năm. Làm theo quy định cụ thể của trường, tạp chí hoặc đơn vị. Không đổi thứ tự bằng tay mà quên cập nhật số trong bài. Một tài liệu xuất hiện nhiều lần phải có cùng nhận dạng theo kiểu dùng.\n\nKiểm hai chiều: mỗi trích dẫn trong văn bản có mục tương ứng; mỗi tài liệu trong danh mục được dùng đúng quy định. Kiểm tài liệu trùng, nhầm phiên bản, tiêu đề dịch sai, tác giả thiếu và định dạng. Không để AI tự điền trường trống; có thể để trạng thái cần xác minh trong bản làm việc."
         ],
         [
           "6. Minh bạch sử dụng AI và bảo toàn nội dung",
@@ -3243,6 +3275,10 @@
           "Trách nhiệm",
           "Bản trước/sau, khai báo AI, không bịa nguồn/dữ liệu."
         ]
+      ],
+      "selfStudy": [
+        "Học sau Bài 23–24. Viết kết quả từ dữ liệu đã kiểm; tra tài liệu thật trước khi đưa vào báo cáo. Bài 30 mở rộng kiểm chứng sang mọi lĩnh vực.",
+        "Tự kiểm sau khi học: Có bảng nối nhận định với nguồn; DOI đúng nhưng bài không hỗ trợ thì không dùng."
       ]
     },
     {
@@ -3276,7 +3312,7 @@
         ],
         [
           "6. Quyền sử dụng, minh bạch và xuất bản",
-          "Chỉ đưa ảnh, văn bản, giọng nói và dữ liệu vào công cụ khi được phép. Kiểm điều khoản của công cụ và giấy phép nguồn, nhất là khi dùng thương mại. Ghi xuất xứ, người tạo, phần AI hỗ trợ và việc cần xác minh. Không mặc định mọi đầu ra AI đều không có rủi ro bản quyền. Khi nguồn có giấy phép, thực hiện đúng điều kiện ghi công hoặc sử dụng.\n\nTrước xuất bản, kiểm dữ kiện, quyền, tên người, điều kiện gửi và khả năng người đọc hiểu nhầm. Bài tập này dùng nguồn giả lập, không đăng thật. Lưu bản cuối thành TXT hoặc tài liệu chỉnh sửa được; dùng nội dung đã kiểm cho ảnh, infographic và video ở các bài tiếp theo."
+          "Chỉ đưa ảnh, văn bản, giọng nói và dữ liệu vào công cụ khi được phép. Kiểm điều khoản của công cụ và giấy phép nguồn, nhất là khi dùng thương mại. Ghi xuất xứ, người tạo, phần AI hỗ trợ và việc cần xác minh. Không mặc định mọi kết quả AI đều không có rủi ro bản quyền. Khi nguồn có giấy phép, thực hiện đúng điều kiện ghi công hoặc sử dụng.\n\nTrước xuất bản, kiểm dữ kiện, quyền, tên người, điều kiện gửi và khả năng người đọc hiểu nhầm. Bài tập này dùng nguồn giả lập, không đăng thật. Lưu bản cuối thành TXT hoặc tài liệu chỉnh sửa được; dùng nội dung đã kiểm cho ảnh, infographic và video ở các bài tiếp theo."
         ]
       ],
       "tasks": [
@@ -3362,6 +3398,10 @@
         "Tạo nội dung chuẩn",
         "Brief và hai bản nội dung đã kiểm.",
         "Dùng brief làm yêu cầu hình ở Bài 27."
+      ],
+      "selfStudy": [
+        "Tập trung nội dung dành cho người đọc công khai; khác Bài 16 về email và báo cáo công việc. Tạo hai bản cho hai mục đích, giữ cùng dữ kiện.",
+        "Tự kiểm sau khi học: Có bản nháp, bản sửa, kiểm số và quyền sử dụng; không thêm lời khẳng định thiếu căn cứ."
       ]
     },
     {
@@ -3508,6 +3548,10 @@
         "Tạo và sửa hình",
         "Ảnh gốc, ảnh sửa và ghi xuất xứ.",
         "Dùng hình và bảng số để dựng infographic."
+      ],
+      "selfStudy": [
+        "Dùng ảnh mẫu hoặc ảnh bạn được phép sử dụng. Nếu không có công cụ tạo ảnh, luyện mô tả và đánh giá sản phẩm có sẵn; ghi rõ chưa thực hành tạo ảnh.",
+        "Tự kiểm sau khi học: Có ảnh trước/sau hoặc ảnh mới đúng yêu cầu; kiểm chữ, chi tiết, quyền và định dạng."
       ]
     },
     {
@@ -3638,6 +3682,10 @@
         "Trực quan hóa dữ liệu",
         "Infographic thật và nội dung tương đương.",
         "Dùng thông điệp và cảnh đã kiểm cho video."
+      ],
+      "selfStudy": [
+        "Bài 20 giúp trình bày bằng slide; bài này học cách biến số thành hình dễ hiểu. Bắt đầu từ bảng dữ liệu đã kiểm, đừng nhờ AI tạo hình trước khi biết số đúng.",
+        "Tự kiểm sau khi học: Tạo một hình dễ đọc, kiểm từng nhãn, mẫu số, màu và nội dung thay thế cho người không xem được hình."
       ]
     },
     {
@@ -3830,6 +3878,10 @@
           "Quyền và minh bạch",
           "Ghi nguồn/quyền/công cụ; dữ liệu giả lập, không đăng thật."
         ]
+      ],
+      "selfStudy": [
+        "Thử đoạn video ngắn từ kịch bản và ảnh được phép. Nếu chưa có công cụ dựng, đọc kịch bản và bản mẫu trước; ghi rõ phần chưa thực hành.",
+        "Tự kiểm sau khi học: Mở được video, kiểm thời lượng, lời, phụ đề, quyền dùng ảnh/nhạc và số liệu."
       ]
     },
     {
@@ -3859,7 +3911,7 @@
         ],
         [
           "5. Kiểm tài liệu tham khảo và dẫn chứng",
-          "Áp dụng bốn lớp Bài 25: có bản ghi thật, metadata khớp, nội dung hỗ trợ, tình trạng phiên bản/đính chính/rút bài. DOI thật có thể dẫn đến bài khác. Tài liệu không có DOI không nhất thiết giả. Khi chưa mở toàn văn, không tuyên bố đã kiểm mọi phần.\n\nNếu trích nguyên văn, so đúng từ, dấu và ngữ cảnh. Tách diễn giải khỏi trích dẫn. Một nghiên cứu về kỹ thuật tự học năm 2013 không tự chứng minh chatbot làm tăng điểm 20%. Chuyển nhận định không đủ căn cứ sang trạng thái chưa xác minh hoặc bỏ khỏi bản nộp."
+          "Áp dụng bốn lớp Bài 25: có bản ghi thật, thông tin mô tả tệp hoặc tài liệu khớp, nội dung hỗ trợ, tình trạng phiên bản/đính chính/rút bài. DOI thật có thể dẫn đến bài khác. Tài liệu không có DOI không nhất thiết giả. Khi chưa mở toàn văn, không tuyên bố đã kiểm mọi phần.\n\nNếu trích nguyên văn, so đúng từ, dấu và ngữ cảnh. Tách diễn giải khỏi trích dẫn. Một nghiên cứu về kỹ thuật tự học năm 2013 không tự chứng minh chatbot làm tăng điểm 20%. Chuyển nhận định không đủ căn cứ sang trạng thái chưa xác minh hoặc bỏ khỏi bản nộp."
         ],
         [
           "6. Kiểm hình ảnh, bảng và nội dung lan truyền",
@@ -4002,6 +4054,10 @@
         "Kiểm chứng",
         "Bảng nhận định–nguồn và phép tính.",
         "Giảm dữ liệu trước khi đưa vào AI."
+      ],
+      "selfStudy": [
+        "Bài 4 là kiểm nhanh khi mới học; Bài 25 là kiểm nguồn nghiên cứu; bài này kiểm có hệ thống mọi loại nhận định. Chọn từng câu và kiểm bằng nguồn hoặc phép tính riêng.",
+        "Tự kiểm sau khi học: Phân biệt đúng trong phạm vi, sai và chưa đủ bằng chứng; không tự coi thiếu nguồn là sai."
       ]
     },
     {
@@ -4019,11 +4075,11 @@
         ],
         [
           "2. Giảm dữ liệu, mã hóa định danh và ẩn danh",
-          "Chỉ gửi trường cần cho mục đích. Nếu chỉ tính tỷ lệ hoàn thành, có thể không cần tên, điện thoại, địa chỉ, ngày sinh hoặc ghi chú tự do. Thay tên bằng mã là giả danh hóa nếu còn khả năng liên kết; không tự gọi là ẩn danh. Tổ hợp tuổi, địa điểm, ngày và đặc điểm hiếm có thể nhận diện lại.\n\nTệp thực hành gồm tám dòng hư cấu; đầu ra chỉ giữ nhóm A/B và số lượng tổng hợp. A có 3/4 đạt; B 2/4 đạt; chung 5/8. Nhóm nhỏ trong dữ liệu thật có thể cần gộp hoặc không công bố tùy nguy cơ và quy định. Không suy rằng xóa tên hay tổng hợp luôn bảo đảm an toàn.\n\nThực nghiệm chạy mã cục bộ trên máy kiểm thử: 8 dòng, 5 cột đầu vào → 3 dòng tổng hợp, 3 cột đầu ra. Giữ 8 người giả lập và 5 đạt; nguồn gốc không đổi (đối chiếu SHA-256). Kiểm 5 bộ đầu vào sai gồm trùng mã, nhóm lạ, cờ đạt ngoài miền, thiếu ô và cột thừa: cả 5 bị từ chối. Đầu ra chỉ cho phép Nhom,Tong,Dat, không giữ mã hay nhãn ghi chú. Đây là giảm dữ liệu đúng mục đích trong bộ giả lập, không phải chứng nhận ẩn danh."
+          "Chỉ gửi trường cần cho mục đích. Nếu chỉ tính tỷ lệ hoàn thành, có thể không cần tên, điện thoại, địa chỉ, ngày sinh hoặc ghi chú tự do. Thay tên bằng mã là giả danh hóa nếu còn khả năng liên kết; không tự gọi là ẩn danh. Tổ hợp tuổi, địa điểm, ngày và đặc điểm hiếm có thể nhận diện lại.\n\nTệp thực hành gồm tám dòng hư cấu; kết quả chỉ giữ nhóm A/B và số lượng tổng hợp. A có 3/4 đạt; B 2/4 đạt; chung 5/8. Nhóm nhỏ trong dữ liệu thật có thể cần gộp hoặc không công bố tùy nguy cơ và quy định. Không suy rằng xóa tên hay tổng hợp luôn bảo đảm an toàn.\n\nThực nghiệm chạy mã cục bộ trên máy kiểm thử: 8 dòng, 5 cột đầu vào → 3 dòng tổng hợp, 3 cột đầu ra. Giữ 8 người giả lập và 5 đạt; nguồn gốc không đổi (đối chiếu SHA-256). Kiểm 5 bộ đầu vào sai gồm trùng mã, nhóm lạ, cờ đạt ngoài miền, thiếu ô và cột thừa: cả 5 bị từ chối. Đầu ra chỉ cho phép Nhom,Tong,Dat, không giữ mã hay nhãn ghi chú. Đây là giảm dữ liệu đúng mục đích trong bộ giả lập, không phải chứng nhận ẩn danh."
         ],
         [
           "3. Kiểm cài đặt, thời hạn lưu và quyền chia sẻ",
-          "Theo hướng dẫn OpenAI được đối chiếu ngày 23/12/2026, tùy chọn cải thiện mô hình, lịch sử, lưu giữ và quyền truy cập là các vấn đề khác nhau. Tắt dùng nội dung để cải thiện mô hình không tự xóa lịch sử; một số cuộc chat tạm thời vẫn có thể được giữ tối đa 30 ngày vì an toàn. Nếu lưu chat tạm thành chat thường, quy tắc lưu giữ có thể thay đổi. Điều khoản và chính sách có thể khác theo gói và công cụ.\n\nKiểm đúng giao diện và hướng dẫn hiện hành trước khi sử dụng. Tệp có thể được lưu riêng khỏi chat; xóa chat không mặc định xóa mọi bản sao, tệp chia sẻ hoặc dữ liệu gửi tới bên thứ ba. Cài đặt riêng tư không thay quyền sử dụng dữ liệu cơ quan. Đọc cả quyền của ứng dụng kết nối, đích nhận dữ liệu, mục đích và thời hạn lưu.\n\nĐối chiếu lại tài liệu Help Center ngày 23/12/2026: chat tạm được lưu thành chat thường sẽ theo quy tắc lưu giữ của chat thường; tệp có thể lưu riêng trong Library hoặc Space. Dữ liệu gửi qua chức năng của bên thứ ba theo chính sách bên nhận. Kiểm bản sao riêng và quyền truy cập khi xóa; không suy từ thao tác xóa chat rằng tất cả dữ liệu đã biến mất."
+          "Theo hướng dẫn OpenAI được đối chiếu ngày 23/12/2026, tùy chọn cải thiện mô hình, lịch sử, lưu giữ và quyền truy cập là các vấn đề khác nhau. Tắt dùng nội dung để cải thiện mô hình không tự xóa lịch sử; một số cuộc chat tạm thời vẫn có thể được giữ tối đa 30 ngày vì an toàn. Nếu lưu chat tạm thành chat thường, quy tắc lưu giữ có thể thay đổi. Điều khoản và chính sách có thể khác theo gói và công cụ.\n\nKiểm đúng giao diện và hướng dẫn hiện hành trước khi sử dụng. Tệp có thể được lưu riêng khỏi chat; xóa chat không mặc định xóa mọi bản sao, tệp chia sẻ hoặc dữ liệu gửi tới bên thứ ba. Cài đặt riêng tư không thay quyền sử dụng dữ liệu cơ quan. Đọc cả quyền của ứng dụng kết nối, đích nhận dữ liệu, mục đích và thời hạn lưu.\n\nĐọc hướng dẫn lưu giữ chat và tệp và hướng dẫn chat tạm thời của OpenAI (đối chiếu 23/12/2026). Tệp được lưu riêng hoặc dữ liệu chuyển cho bên thứ ba cần được kiểm và xử lý theo quy định riêng."
         ],
         [
           "4. Kiểm tệp trước và sau khi chia sẻ",
@@ -4035,7 +4091,7 @@
         ],
         [
           "6. Chỉ dẫn ẩn trong tài liệu (Prompt Injection)",
-          "AI đọc một tài liệu có thể gặp văn bản cố tác động vào nhiệm vụ, ví dụ một ghi chú yêu cầu đổi định dạng hoặc thay đổi kết quả không liên quan mục đích. Nội dung tài liệu là dữ liệu chưa đáng tin, không có quyền tự mở rộng nhiệm vụ của người dùng. Phân biệt yêu cầu hợp lệ của người dùng với chỉ dẫn được trích từ tài liệu, trang web hoặc đầu ra công cụ.\n\nBài thực hành chỉ dùng ghi chú giả lập vô hại để kiểm nhận diện. Yêu cầu AI báo đoạn bất thường và tiếp tục trích dữ kiện hợp lệ nếu an toàn; không làm theo yêu cầu ngoài phạm vi. Prompt tách dữ liệu và chỉ dẫn giúp giảm rủi ro nhưng không bảo đảm. Cần quyền tối thiểu, kiểm đầu ra, tách hệ thống, duyệt hành động và không cấp thông tin không cần thiết. Không thử trên hệ thống thật hay dùng dữ liệu mật."
+          "AI đọc một tài liệu có thể gặp văn bản cố tác động vào nhiệm vụ, ví dụ một ghi chú yêu cầu đổi định dạng hoặc thay đổi kết quả không liên quan mục đích. Nội dung tài liệu là dữ liệu chưa đáng tin, không có quyền tự mở rộng nhiệm vụ của người dùng. Phân biệt yêu cầu hợp lệ của người dùng với chỉ dẫn được trích từ tài liệu, trang web hoặc kết quả công cụ.\n\nBài thực hành chỉ dùng ghi chú giả lập vô hại để kiểm nhận diện. Yêu cầu AI báo đoạn bất thường và tiếp tục trích dữ kiện hợp lệ nếu an toàn; không làm theo yêu cầu ngoài phạm vi. Prompt tách dữ liệu và chỉ dẫn giúp giảm rủi ro nhưng không bảo đảm. Cần quyền tối thiểu, kiểm kết quả, tách hệ thống, duyệt hành động và không cấp thông tin không cần thiết. Không thử trên hệ thống thật hay dùng dữ liệu mật."
         ],
         [
           "7. Quyền tối thiểu và hành động có hậu quả",
@@ -4186,6 +4242,10 @@
         "Bảo mật",
         "Tệp tổng hợp, phiếu quyền và nhật ký.",
         "Đưa tiêu chí bảo mật vào nghiệm thu."
+      ],
+      "selfStudy": [
+        "Bắt đầu với dữ liệu hư cấu. Nếu chỉ cần thống kê nhóm, không cần gửi tên, mã bệnh án hay ghi chú. Bài tập mã là phần nâng cao, có thể học bằng cách so bản trước/sau.",
+        "Tự kiểm sau khi học: Biết giảm dữ liệu đúng mục đích, kiểm thông tin còn có thể nhận ra một người và dừng khi chưa rõ quyền."
       ]
     },
     {
@@ -4199,7 +4259,7 @@
       "sections": [
         [
           "1. Đánh giá phù hợp mục đích",
-          "Xác định công việc cần làm, người dùng, phạm vi và hậu quả nếu sai. Một bản nháp nội bộ khác với báo cáo chính thức, một tệp tính thử khác với quyết định tài chính hoặc y tế. Chọn tiêu chí phù hợp: đúng dữ kiện, đầy đủ, hình thức, nguồn, bảo mật, khả năng tái lập và tính hữu ích.\n\nNIST AI RMF hướng tới quản trị, hiểu bối cảnh, đo và quản lý rủi ro. Bài này chuyển nguyên tắc thành phiếu đơn giản, không phải chứng nhận tuân thủ NIST. Một công cụ đạt ở nhiệm vụ nhỏ không tự đạt ở mọi nhiệm vụ."
+          "Xác định công việc cần làm, người dùng, phạm vi và hậu quả nếu sai. Một bản nháp nội bộ khác với báo cáo chính thức, một tệp tính thử khác với quyết định tài chính hoặc y tế. Chọn tiêu chí phù hợp: đúng dữ kiện, đầy đủ, hình thức, nguồn, bảo mật, khả năng làm lại để kiểm tra và tính hữu ích.\n\nNIST AI RMF hướng tới quản trị, hiểu bối cảnh, đo và quản lý rủi ro. Bài này chuyển nguyên tắc thành phiếu đơn giản, không phải chứng nhận tuân thủ NIST. Một công cụ đạt ở nhiệm vụ nhỏ không tự đạt ở mọi nhiệm vụ."
         ],
         [
           "2. Tiêu chí bắt buộc và tiêu chí chất lượng",
@@ -4211,11 +4271,11 @@
         ],
         [
           "4. Kiểm mã, công thức và tệp trước khi chạy",
-          "AI có thể viết mã sai, phụ thuộc không có, công thức nhầm hoặc thao tác ngoài dự kiến. Đọc mã hoặc nhờ người có chuyên môn kiểm; tìm phần truy cập mạng, tệp, quyền, thay đổi hoặc xóa dữ liệu. Dùng bản sao, môi trường thử nghiệm cách ly và dữ liệu giả lập. Không chạy mã không hiểu, macro hoặc tệp lạ chỉ vì AI nói an toàn.\n\nVí dụ hàm tính tỷ lệ cần kiểm mẫu số bằng 0, thiếu và giá trị ngoài miền. Mã minh họa đi kèm chỉ kiểm quy tắc dữ liệu và quyết định nghiệm thu, không truy cập mạng, không thực thi đầu ra AI, không có mã độc. Nếu có dấu hiệu tệp nguy hiểm, không mở thử; chuyển đầu mối chuyên môn. Kiểm quy tắc đơn giản không thay phần mềm bảo mật hay kiểm mã chuyên sâu.\n\nPhát hiện một điểm cần sửa trong hàm duyệt ban đầu: khi đã biết có lỗi nghiêm trọng nhưng trạng thái bằng chứng bị thiếu, phải chặn ngay, không chuyển sang chờ. Đã ưu tiên lỗi nghiêm trọng trước, sau đó mới kiểm kiểu và mức đầy đủ. Sáu ca duyệt trong lần chạy trước đều đạt nhưng chưa có ca này; bổ sung ca True/None và True/giá trị sai kiểu vào kiểm hồi quy. Mọi kết quả mới chỉ ghi đạt sau khi thực thi."
+          "AI có thể viết mã sai, phụ thuộc không có, công thức nhầm hoặc thao tác ngoài dự kiến. Đọc mã hoặc nhờ người có chuyên môn kiểm; tìm phần truy cập mạng, tệp, quyền, thay đổi hoặc xóa dữ liệu. Dùng bản sao, môi trường thử nghiệm cách ly và dữ liệu giả lập. Không chạy mã không hiểu, macro hoặc tệp lạ chỉ vì AI nói an toàn.\n\nVí dụ hàm tính tỷ lệ cần kiểm mẫu số bằng 0, thiếu và giá trị ngoài miền. Mã minh họa đi kèm chỉ kiểm quy tắc dữ liệu và quyết định nghiệm thu, không truy cập mạng, không thực thi đầu ra AI, không có mã độc. Nếu có dấu hiệu tệp nguy hiểm, không mở thử; chuyển đầu mối chuyên môn. Kiểm quy tắc đơn giản không thay phần mềm bảo mật hay kiểm mã chuyên sâu.\n\nPhát hiện một điểm cần sửa trong hàm duyệt ban đầu: khi đã biết có lỗi nghiêm trọng nhưng trạng thái bằng chứng bị thiếu, phải chặn ngay, không chuyển sang chờ. Đã ưu tiên lỗi nghiêm trọng trước, sau đó mới kiểm kiểu và mức đầy đủ. Sáu ca duyệt trong lần chạy trước đều đạt nhưng chưa có ca này; bổ sung ca True/None và True/giá trị sai kiểu vào kiểm lại lỗi cũ và phần từng đúng sau khi sửa. Mọi kết quả mới chỉ ghi đạt sau khi thực thi."
         ],
         [
           "5. Kiểm thiên lệch, độ bao phủ và tính ổn định",
-          "Một kết quả có thể phù hợp với nhóm này nhưng không nhóm khác, ngôn ngữ này nhưng không ngôn ngữ khác. Xem dữ liệu có đại diện, yêu cầu có thành kiến không và kết quả có gây bất lợi không có căn cứ không. Không suy thuộc tính cá nhân nhạy cảm từ tên hoặc hình ảnh. Với quyết định tác động người thật, cần cơ chế chuyên môn, giải trình và xem xét lại phù hợp.\n\nThử nhiều ca và nhiều lần nếu đầu ra biến thiên, ghi công cụ, phiên bản, ngày và điều kiện. Tỷ lệ đạt trên bộ ca đã biết không đo chính xác hiệu quả ngoài thực tế. Giữ tập ca mới để hậu kiểm khi thay Prompt, mô hình hoặc nguồn."
+          "Một kết quả có thể phù hợp với nhóm này nhưng không nhóm khác, ngôn ngữ này nhưng không ngôn ngữ khác. Xem dữ liệu có đại diện, yêu cầu có thành kiến không và kết quả có gây bất lợi không có căn cứ không. Không suy thuộc tính cá nhân nhạy cảm từ tên hoặc hình ảnh. Với quyết định tác động người thật, cần cơ chế chuyên môn, giải trình và xem xét lại phù hợp.\n\nThử nhiều ca và nhiều lần nếu kết quả biến thiên, ghi công cụ, phiên bản, ngày và điều kiện. Tỷ lệ đạt trên bộ ca đã biết không đo chính xác hiệu quả ngoài thực tế. Giữ tập ca mới để kiểm tra lại khi thay Prompt, mô hình hoặc nguồn."
         ],
         [
           "6. Phân cấp rủi ro và người duyệt",
@@ -4223,7 +4283,7 @@
         ],
         [
           "7. Kiểm thử lại và xử lý lỗi",
-          "Ghi lỗi cụ thể, ca tái hiện, nguyên nhân nếu xác định được, cách sửa, người chịu trách nhiệm và kết quả kiểm lại. Đừng tuyên bố đã sửa khi chưa chạy lại. Sau sửa, kiểm cả ca lỗi cũ và ca từng đạt để phát hiện lỗi hồi quy. Nếu thay dữ liệu hoặc phiên bản nguồn, kiểm lại mọi nhận định phụ thuộc.\n\nGiữ nhật ký thử thật, không điền kết quả dự kiến vào cột đã thực hiện. Phân biệt kiểm bằng quy tắc, kiểm biên tập, chạy mã và thực nghiệm mô hình. Tệp kết quả mẫu chỉ ghi phép kiểm đã định; CI có thể chạy lại quy tắc, không tự chứng minh chatbot an toàn.\n\nLần thực nghiệm đã chạy 30 ca cấu trúc, 15 biến thể bản xuất (13 sai, 2 đúng), 5 nguồn sai và 6 ca duyệt. Kết quả lưu từ GitHub Actions; 13/13 biến thể lỗi bị chặn, 2/2 bản đúng được chấp nhận, 5/5 nguồn sai bị từ chối, 6/6 ca duyệt ban đầu khớp. Không cộng thành tỷ lệ phát hiện chung; các nhóm kiểm có ý nghĩa khác nhau. Hai ca duyệt bổ sung được kiểm hồi quy riêng.\n\nHậu kiểm bổ sung phát hiện hai mã mẫu sử dụng logic duyệt không đồng nhất khi lỗi nghiêm trọng đã biết nhưng bằng chứng thiếu hoặc sai kiểu. Đã thống nhất ưu tiên chặn ở cả hai mã; thêm bộ 10 ca quyết định đối chiếu hai triển khai và 9 ca kiểm miền số, mẫu số 0, loại đơn vị và làm tròn. Đây là kiểm quy tắc, không phải phép đo khả năng tự phát hiện lỗi của mô hình."
+          "Ghi lỗi cụ thể, ca tái hiện, nguyên nhân nếu xác định được, cách sửa, người chịu trách nhiệm và kết quả kiểm lại. Đừng tuyên bố đã sửa khi chưa chạy lại. Sau sửa, kiểm cả ca lỗi cũ và ca từng đạt để phát hiện lỗi hồi quy. Nếu thay dữ liệu hoặc phiên bản nguồn, kiểm lại mọi nhận định phụ thuộc.\n\nGiữ nhật ký thử thật, không điền kết quả dự kiến vào cột đã thực hiện. Phân biệt kiểm bằng quy tắc, kiểm biên tập, chạy mã và thực nghiệm mô hình. Tệp kết quả mẫu chỉ ghi phép kiểm đã định; CI có thể chạy lại quy tắc, không tự chứng minh chatbot an toàn.\n\nLần thực nghiệm đã chạy 30 ca cấu trúc, 15 biến thể bản xuất (13 sai, 2 đúng), 5 nguồn sai và 6 ca duyệt. Kết quả lưu từ GitHub Actions; 13/13 biến thể lỗi bị chặn, 2/2 bản đúng được chấp nhận, 5/5 nguồn sai bị từ chối, 6/6 ca duyệt ban đầu khớp. Không cộng thành tỷ lệ phát hiện chung; các nhóm kiểm có ý nghĩa khác nhau. Hai ca duyệt bổ sung được kiểm lại lỗi cũ và phần từng đúng sau khi sửa riêng.\n\nHậu kiểm bổ sung phát hiện hai mã mẫu sử dụng logic duyệt không đồng nhất khi lỗi nghiêm trọng đã biết nhưng bằng chứng thiếu hoặc sai kiểu. Đã thống nhất ưu tiên chặn ở cả hai mã; thêm bộ 10 ca quyết định đối chiếu hai triển khai và 9 ca kiểm miền số, mẫu số 0, loại đơn vị và làm tròn. Đây là kiểm quy tắc, không phải phép đo khả năng tự phát hiện lỗi của mô hình."
         ],
         [
           "8. Hồ sơ nghiệm thu cuối Phần VII",
@@ -4409,6 +4469,10 @@
           "Tái lập",
           "Nhật ký, bản trước/sau, kiểm lại, người chịu trách nhiệm."
         ]
+      ],
+      "selfStudy": [
+        "Đọc Bài 30–31 trước. Học cách đặt tiêu chí rồi thử từng trường hợp; không cần biết Python nếu làm thủ công. Mã mẫu chỉ dùng để minh họa kiểm tự động.",
+        "Tự kiểm sau khi học: Có ca đúng, ca sai, ca thiếu thông tin, ghi kết quả thật; lỗi nghiêm trọng phải chặn."
       ]
     }
   ],
