@@ -430,7 +430,7 @@
         ],
         [
           "Muốn luyện phân tích hồ sơ cá nhân, nên dùng gì?",
-          "Dữ liệu tự tạo giả lập; chỉ xử lý hồ sơ thật khi có quyền và môi trường phù hợp."
+          "Dữ liệu tự tạo giả định để luyện tập; chỉ xử lý hồ sơ thật khi có quyền và môi trường phù hợp."
         ],
         [
           "Đổi tên thật thành mã đã đủ bảo vệ danh tính chưa?",
@@ -892,7 +892,7 @@
         ],
         [
           "Tại sao giữ bản sao Excel?",
-          "Để đối chiếu và phục hồi dữ liệu gốc."
+          "Để so sánh với nguồn gốc và phục hồi dữ liệu gốc."
         ],
         [
           "Ô trống có phải số 0?",
