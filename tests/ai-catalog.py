@@ -14,12 +14,14 @@ def target_group(a):
 counts = Counter(target_group(a) for a in data)
 targets = {"knowledge":150,"technique":100,"templates":200,"faq":100}
 assert all(counts[k] >= v for k,v in targets.items()), (counts,targets)
-required = ("id","category","title","type","summary","bad","prompt","explanation","example","note","source","sourceLabel","updated")
+required = ("id","category","title","type","summary","bad","prompt","explanation","example","note","source","sourceLabel","updated","sourceScope")
 assert all(all(isinstance(a.get(k),str) and a[k].strip() for k in required) for a in data)
 assert len({a["title"] for a in data}) == len(data)
 assert len({a["category"] for a in data}) == 14
 assert len({a["id"] for a in data}) == len(data)
 assert len({a["prompt"] for a in data}) == len(data)
+assert all(a["sourceScope"] in {"method","topic"} for a in data)
+assert all("không thay nguồn chuyên ngành" in a["sourceLabel"] for a in data if a["sourceScope"]=="method")
 idx = {x["id"]:x for x in index if x["domain"]=="ai"}
 assert len(idx) == len(data)
 class Page(HTMLParser):

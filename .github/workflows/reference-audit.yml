@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/reference-audit.yml'
+      - 'data/ai-guides.json'
 jobs:
   audit:
     runs-on: ubuntu-latest
@@ -44,7 +45,7 @@ jobs:
               results=list(pool.map(check,sorted(refs.items())))
           for r in results:
               print('REFERENCE',json.dumps(r,ensure_ascii=False))
-          print('REFERENCE_SUMMARY',json.dumps({'articles':len(guides),'distinct_urls':len(results),'reachable':sum(r['result']=='reachable' for r in results),'unresolved':sum(r['result']!='reachable' for r in results)}))
+          print('REFERENCE_SUMMARY',json.dumps({'articles':len(guides),'ai_articles':len(ai),'distinct_urls':len(results),'reachable':sum(r['result']=='reachable' for r in results),'unresolved':sum(r['result']!='reachable' for r in results)}))
           base='https://tracuu365.github.io/'
           for path in ['','tin-hoc.html','ai-hoc.html','data/ai-guides.json','ai-bai/ai-cau-truc.html','data/search-index.json','sitemap.xml']:
               status,final,body,error=request(base+path,8000000)
