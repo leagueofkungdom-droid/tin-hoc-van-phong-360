@@ -1,0 +1,80 @@
+// Browser-level AI acceptance: local site, synthetic inputs only.
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const base='http://127.0.0.1:8765/';
+const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
+(async()=>{
+ const browser=await chromium.launch();
+ try{
+ for(const width of [390,1280]){
+  const context=await browser.newContext({viewport:{width,height:844},permissions:['clipboard-read','clipboard-write'],acceptDownloads:true});
+  const page=await context.newPage();
+  const errors=[],failed=[],files=new Set();let copied=0;
+  page.on('pageerror',e=>errors.push(e.message));
+  page.on('response',r=>{if(r.url().startsWith(base)&&r.status()>=400)failed.push(r.url()+' '+r.status())});
+  const overflow=async()=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Overflow '+page.url());
+  const copy=async selector=>{
+    const b=page.locator(selector).first();const id=await b.getAttribute('data-copy');
+    const expected=await page.locator('[id='+JSON.stringify(id)+']').textContent();
+    await b.click();
+    await page.waitForFunction(({id})=>[...document.querySelectorAll('[data-copy]')].find(x=>x.dataset.copy===id)?.nextElementSibling?.textContent.includes('Đã sao chép'),{id});
+    assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),expected);copied++;
+  };
+  for(let n=1;n<=36;n++){
+   const id='bai-'+String(n).padStart(2,'0');
+   const res=await page.goto(base+'ai-giao-trinh/'+id+'.html');assert(res.ok(),id);
+   assert.equal(await page.locator('[data-textbook-id]').getAttribute('data-textbook-id'),id);
+   assert(await page.locator('#tu-hoc-nhanh').isVisible(),id);
+   assert.equal(await page.locator('#practice > .textbook-practice').count(),n<=4?2:n<=29?3:4,id);
+   await overflow();
+   await copy('[data-copy="practice0"]');
+   const urls=await page.locator('a[download], a[href^="mau/"]').evaluateAll(a=>a.map(x=>x.href));
+   urls.forEach(u=>files.add(u.split('#')[0]));
+   await page.locator('#textbookDone').click();
+   assert.equal(await page.locator('#textbookDone').getAttribute('aria-pressed'),'true');
+   if(n===36){await page.reload();assert.equal(await page.locator('#textbookDone').getAttribute('aria-pressed'),'true')}
+  }
+  for(const url of files){const r=await context.request.get(url);assert(r.ok(),url);assert((await r.body()).length>0,url);await r.dispose()}
+  await page.goto(base+'ai-hoc.html');
+  await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Nhập từ khóa để tra cứu'));
+  assert.equal(await page.locator('#textbookStatus').textContent(),'36/36 bài đã tự học');
+  assert.equal(await page.locator('#textbookContinue').textContent(),'Ôn lại giáo trình');
+  await page.goto(base+'ai-giao-trinh/bai-36.html');
+  await page.locator('#textbookDone').click();await page.goto(base+'ai-hoc.html');
+  assert.equal(await page.locator('#textbookStatus').textContent(),'35/36 bài đã tự học');
+  assert((await page.locator('#textbookContinue').getAttribute('href')).endsWith('bai-36.html'));
+  await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Nhập từ khóa để tra cứu'));
+  // Catalog search: exact title and accent-free title for representative types.
+  const norm=s=>s.normalize('NFD').replace(/\p{M}/gu,'').replace(/đ/g,'d').replace(/Đ/g,'D');
+  for(const row of [catalog.find(x=>x.type==='Hỏi đáp'),catalog.find(x=>x.type==='Prompt mẫu'),catalog.find(x=>x.category==='Kỹ thuật Prompt'),catalog.find(x=>x.lesson)]){
+   for(const query of [row.title,norm(row.title)]){
+    await page.locator('#q').fill(query);
+    assert(await page.locator('[data-id='+JSON.stringify(row.id)+']').count(),'Search: '+row.id+' '+query);
+   }
+  }
+  // Saved items, builder, and no-match state.
+  await page.locator('#clear').click();await page.locator('#q').fill('zzzxxyynonexistent');
+  assert.equal(await page.locator('#results article').count(),0);
+  await page.locator('#clear').click();await page.locator('#preset').selectOption('research');await page.locator('#build').click();
+  assert((await page.locator('#output').inputValue()).includes('Nhiệm vụ:'));
+  await page.locator('#task').fill('');await page.locator('#build').click();assert.equal(await page.locator('#output').inputValue(),'');
+  await page.locator('#resetBuilder').click();await overflow();
+  // Part VIII runs against actual DOM, not mocks.
+  await page.goto(base+'ai-giao-trinh/mau/part8-phong-thuc-hanh.html');await overflow();
+  await page.locator('#query').fill('D5');await page.locator('#searchBtn').click();assert((await page.locator('#found').textContent()).includes('Không tìm thấy'));
+  await page.locator('#simBtn').click();assert((await page.locator('#simulation').textContent()).startsWith('REVIEW'));
+  await page.locator('#permission').selectOption('yes');await page.locator('#approveBtn').click();await page.locator('#simBtn').click();
+  assert((await page.locator('#simulation').textContent()).startsWith('SIMULATED'));
+  await page.locator('#simBtn').click();assert((await page.locator('#simulation').textContent()).startsWith('DUPLICATE'));
+  await page.locator('#period').fill('W02');await page.locator('#simBtn').click();assert((await page.locator('#simulation').textContent()).startsWith('REVIEW'));
+  await page.locator('#k').fill('17');await page.locator('#simBtn').click();assert((await page.locator('#simulation').textContent()).startsWith('BLOCK'));
+  await page.locator('#testBtn').click();assert.equal(await page.locator('#testBody tr').count(),55);assert((await page.locator('#testSummary').textContent()).includes('55/55'));
+  const downloadPromise=page.waitForEvent('download');await page.locator('#downloadBtn').click();const download=await downloadPromise;
+  assert.equal(download.suggestedFilename(),'part8-ket-qua-tu-hoc.json');const saved=JSON.parse(fs.readFileSync(await download.path(),'utf8'));assert.equal(saved.tests.length,55);assert(saved.tests.every(t=>t.pass));
+  await overflow();assert.equal(errors.length,0,errors.join('; '));assert.equal(failed.length,0,failed.join('; '));
+  console.log(JSON.stringify({width,lessons:36,copied,sampleFiles:files.size,part8:55,errors:errors.length,failedRequests:failed.length}));
+  await context.close();
+ }
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});
