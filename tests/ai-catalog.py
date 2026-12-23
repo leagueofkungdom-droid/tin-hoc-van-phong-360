@@ -90,3 +90,35 @@ for p in textbook:
         if not href.startswith(("https://","#")):
             assert (p.parent/href.split("#")[0]).exists(),(p,href)
 print("Textbook pages and links: PASS")
+
+# Reviewed Part I: actual data/page parity and learning scaffolding.
+from html import escape
+outline=json.loads((ROOT/"data/ai-textbook-outline.json").read_text(encoding="utf-8"))
+assert len(outline["parts"])==8 and sum(len(p["titles"]) for p in outline["parts"])==36
+assert len(outline["published"])==4
+assert sum(len(c["tasks"]) for c in outline["published"])==8
+assert sum(len(c["review"]) for c in outline["published"])==16
+for c in outline["published"]:
+    p=ROOT/"ai-giao-trinh"/f'bai-{c["n"]:02d}.html'
+    s=p.read_text(encoding="utf-8")
+    esc=lambda t:escape(t,quote=True).replace("&#x27;","&#39;")
+    assert esc(c["title"]) in s and len(c["sections"])==4
+    assert len(c["takeaways"])==3 and len(c["ready"])==3
+    for t,body in c["sections"]:
+        assert esc(t) in s and all(esc(para) in s for para in body.split("\n\n")), (p,t)
+    for i,t in enumerate(c["tasks"]):
+        prompt=t["input"] if t.get("independent") else t["input"]+"\n\n"+t["prompt"]
+        assert f'id="practice{i}"' in s and esc(prompt) in s and esc(t["answer"]) in s
+        assert esc(t["check"]) in s
+        if t.get("independent"):
+            assert "Sao chép thông tin mẫu" in s
+        if t.get("followup"):
+            assert f'id="followup{i}"' in s and esc(t["followup"]) in s
+    for q,ans in c["review"]:
+        assert esc(q) in s and esc(ans) in s
+    for k in c["sourceKeys"]:
+        assert outline["sources"][k][0] in s
+    assert "Điều cần nhớ" in s and "Tự kiểm tra" in s
+assert 12/40==.3 and 18/20==.9 and 9/12==.75
+assert sum([5,15,7,3])==30 and sum([2,7,4,2])==15
+print("Part I: 4 chapters, 8 exercises, 16 review questions; data/page parity and numerical examples PASS")

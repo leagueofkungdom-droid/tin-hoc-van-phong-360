@@ -105,37 +105,46 @@
     {
       "n": 1,
       "title": "AI là gì? AI giúp được việc gì?",
-      "lead": "Bạn không cần biết lập trình hay hiểu công nghệ để bắt đầu dùng AI. Bài này giúp bạn hiểu AI như một công cụ hỗ trợ công việc, biết khi nào nên dùng và khi nào cần kiểm tra.",
+      "lead": "Bạn có thể học dùng AI dù chưa từng mở một ứng dụng AI. Bài này giúp bạn biết AI làm được gì, vì sao có thể trả lời sai và nên bắt đầu bằng việc nào.",
       "goals": [
-        "Hiểu AI tạo sinh bằng ví dụ quen thuộc.",
-        "Phân biệt câu trả lời AI với thông tin đã được xác minh.",
-        "Tự thử một việc đơn giản và nhận ra lỗi nếu có."
+        "Nói được bằng lời của mình AI là gì và AI giúp được việc gì.",
+        "Phân biệt bản nháp do AI tạo với thông tin có căn cứ.",
+        "Chọn một việc đơn giản, có kết quả dễ kiểm tra."
       ],
       "sections": [
         [
           "1. AI là gì?",
-          "Hãy hình dung bạn có một trợ lý có thể đọc nội dung bạn đưa, viết lại theo yêu cầu và gợi ý cách làm. AI là tên gọi chung cho các công nghệ giúp máy tính thực hiện những công việc thường cần khả năng nhận biết hoặc suy luận của con người. ChatGPT, Gemini và Claude là ví dụ về công cụ có thể trò chuyện và tạo nội dung. Chúng không phải con người và không tự biết mọi việc đang diễn ra.\n\nLoại AI mà chúng ta dùng trong giáo trình này thường được gọi là AI tạo sinh: nó tạo văn bản, hình ảnh, mã hoặc nội dung khác theo yêu cầu. Nếu bạn nhờ viết một email, nó có thể đưa ra bản nháp mới; nếu đưa một đoạn ghi chú, nó có thể sắp xếp thành bảng. Một số công cụ còn có thể tìm kiếm thông tin hoặc đọc tệp, tùy phiên bản và quyền sử dụng."
+          "AI là viết tắt tiếng Anh của Artificial Intelligence, nghĩa là trí tuệ nhân tạo. Hãy hình dung một công cụ có thể nhận ra chữ trong ảnh, gợi ý cách sắp xếp công việc hoặc giúp bạn viết một đoạn văn. Đó là một số ứng dụng của AI. Trong giáo trình này, chúng ta tập trung vào những trợ lý AI như ChatGPT, Gemini và Claude: bạn giao việc bằng ngôn ngữ bình thường, công cụ trả lời hoặc tạo nội dung.\n\nBạn có thể nhờ AI soạn lời mời sinh nhật, giải thích một bài toán hay biến ghi chú thành bảng. Khả năng tạo nội dung mới theo yêu cầu được gọi là AI tạo sinh. Một số trợ lý còn hỗ trợ tìm thông tin, đọc tệp hoặc tạo hình ảnh; không phải tài khoản nào cũng có đủ các chức năng.\n\nAI học được các mẫu từ rất nhiều dữ liệu trong quá trình huấn luyện. Khi nhận yêu cầu, nó dùng những gì đã học và thông tin có trong cuộc trò chuyện để tạo câu trả lời. Hãy xem nó là một công cụ hỗ trợ, không phải người biết mọi việc hoặc cuốn sách có sẵn đáp án đúng cho mọi câu hỏi."
         ],
         [
           "2. AI khác công cụ tìm kiếm như thế nào?",
-          "Công cụ tìm kiếm giúp bạn tìm trang web hoặc tài liệu có liên quan. AI có thể tổng hợp thông tin thành lời giải thích hoặc tạo một sản phẩm theo yêu cầu. Hai cách này có thể kết hợp: AI tìm nguồn, sau đó diễn giải nội dung. Tuy nhiên, nếu không có công cụ tìm kiếm hoặc không thực sự truy cập nguồn, AI có thể dựa trên kiến thức đã học và đưa ra thông tin không còn đúng.\n\nVí dụ, bạn hỏi cách viết một email xin nghỉ phép: AI có thể soạn bản nháp mà không cần tìm mạng. Nếu hỏi quy định nghỉ phép hiện hành tại nơi làm việc, bạn phải có nội quy hoặc văn bản phù hợp. Một câu trả lời trôi chảy không thay được văn bản đó."
+          "Công cụ tìm kiếm giúp bạn tìm trang web hoặc tài liệu có liên quan. AI có thể tổng hợp thông tin thành lời giải thích hoặc tạo một sản phẩm theo yêu cầu. Hai cách này có thể kết hợp: AI tìm nguồn, sau đó diễn giải nội dung. Tuy nhiên, ngay cả khi câu trả lời có vẻ mới, nếu công cụ chưa tìm và đọc nguồn phù hợp, AI có thể dựa trên kiến thức đã học và đưa ra thông tin không còn đúng.\n\nVí dụ, bạn hỏi cách viết một email xin nghỉ phép: AI có thể soạn bản nháp mà không cần tìm mạng. Nếu hỏi quy định nghỉ phép hiện hành tại nơi làm việc, bạn phải có nội quy hoặc văn bản phù hợp. Một câu trả lời trôi chảy không thay được văn bản đó."
         ],
         [
-          "3. Những việc nên thử trước",
-          "Hãy bắt đầu bằng công việc có đầu vào rõ và kết quả dễ kiểm tra: rút gọn thông báo, lập danh sách cần mua, sắp xếp ghi chú hoặc giải thích một phép tính. Bạn có thể đọc lại nguồn và phát hiện sai ngay. Không nên bắt đầu bằng việc yêu cầu AI quyết định thay bác sĩ, luật sư hoặc người có thẩm quyền.\n\nAI cũng có thể hỗ trợ nghĩ ý tưởng. Ý tưởng mới không phải dữ kiện thật. Khi AI đề xuất một cách làm, hãy phân biệt điều đã biết, điều nó giả định và việc còn cần kiểm chứng."
+          "3. AI có thể giúp bạn những việc gì?",
+          "Trong đời sống, AI có thể gợi ý thực đơn từ nguyên liệu có sẵn, lập danh sách chuẩn bị chuyến đi hoặc giải thích một khái niệm khó bằng ví dụ dễ hiểu. Trong công việc, bạn có thể nhờ soạn thư, sửa cách diễn đạt, lập bảng từ ghi chú hoặc chuẩn bị dàn ý báo cáo. Trong học tập, hãy nhờ giải từng bước, đặt câu hỏi luyện tập và kiểm lại cách hiểu của mình.\n\nĐiểm chung của những việc dễ bắt đầu là bạn biết mình muốn nhận gì và có cách xem kết quả có đúng không. Chẳng hạn, bạn có ba đầu việc đã ghi sẵn và muốn sắp xếp thành bảng. Nếu AI tự thêm việc thứ tư, bạn sẽ nhận ra ngay. Không nên giao quyết định y tế, pháp lý hoặc tài chính có hậu quả lớn cho AI tự quyết.\n\nAI còn có thể giúp nghĩ ý tưởng. Một ý tưởng hữu ích không nhất thiết là thông tin có thật. Khi cần quyết định, phân biệt dữ liệu đã có với điều AI đề xuất hoặc suy đoán."
         ],
         [
           "4. Điều cần nhớ khi nhận câu trả lời",
-          "AI có thể viết sai tên, nhầm số hoặc tạo thêm thông tin dù bạn không cung cấp. Đó là lý do cần giữ bản gốc. Đừng chỉ hỏi lại rằng “Bạn có chắc không?”; hãy yêu cầu căn cứ rồi đối chiếu bằng tài liệu hoặc phép tính độc lập. Nếu một việc vượt khả năng hiện có của công cụ, câu trả lời đúng có thể là chưa đủ thông tin hoặc chưa thực hiện được."
+          "AI có thể viết sai tên, nhầm số hoặc tạo thêm thông tin dù bạn không cung cấp. Đó là lý do cần giữ bản gốc. Đừng chỉ hỏi lại rằng “Bạn có chắc không?”; hãy yêu cầu căn cứ rồi đối chiếu bằng tài liệu hoặc phép tính độc lập. Nếu một việc vượt khả năng hiện có của công cụ, câu trả lời đúng có thể là chưa đủ thông tin hoặc chưa thực hiện được.\n\nVí dụ, AI viết “cuộc họp lúc 9 giờ” dù bạn chỉ nói ngày họp. Giờ họp là thông tin chưa có. Cách xử lý là yêu cầu ghi “chưa xác định giờ”, không lấy giờ AI tự thêm để gửi thông báo."
         ]
       ],
       "tasks": [
         {
-          "title": "Thử lần đầu: biến ghi chú thành bảng",
+          "title": "Ví dụ có hướng dẫn: biến ghi chú thành bảng",
           "input": "Họp nhóm ngày 25/12. An nhận chuẩn bị 10 tài liệu. Bình đề xuất làm bảng tổng hợp, chưa được giao việc. Chưa chốt hạn chuẩn bị.",
-          "prompt": "Từ ghi chú trên, lập bảng gồm việc, người phụ trách và trạng thái. Chỉ dùng dữ kiện đã cho; nếu chưa phân công hoặc chưa có hạn, ghi chưa xác định.",
-          "answer": "Chuẩn bị 10 tài liệu — An — đã nhận việc, hạn chưa xác định. Bảng tổng hợp — chưa phân công — đề xuất của Bình, chưa chốt. Ngày họp 25/12 không được tự dùng làm hạn chuẩn bị.",
-          "check": "Kiểm 10 tài liệu, tên An, trạng thái của Bình và ngày hạn. Nếu AI tự giao Bình hoặc đặt hạn 25/12, yêu cầu sửa."
+          "prompt": "Từ ghi chú trên, lập bảng 4 cột: Việc, Người phụ trách, Hạn, Trạng thái. Chỉ dùng thông tin đã cho; nếu chưa phân công hoặc chưa có hạn, ghi chưa xác định.",
+          "answer": "Chuẩn bị 10 tài liệu | An | Chưa xác định | Đã nhận việc\nBảng tổng hợp | Chưa phân công | Chưa xác định | Đề xuất của Bình, chưa chốt.\nNgày họp 25/12 không phải hạn chuẩn bị.",
+          "check": "Có đúng 2 đầu việc, 4 cột, số 10, người phụ trách và hai hạn chưa xác định? Không tự giao Bình hoặc đặt hạn 25/12. Nếu chưa có công cụ AI, đọc ví dụ này trước và thực hiện ở Bài 2.",
+          "followup": ""
+        },
+        {
+          "title": "Tự luyện: chọn việc phù hợp cho AI",
+          "input": "Bạn muốn viết lời mời họp, hỏi giờ tàu chạy ngày mai và giải thích một quy định nghỉ phép của cơ quan.",
+          "prompt": "Phân loại ba việc: việc có thể soạn nháp từ thông tin tôi cung cấp; việc cần nguồn cập nhật; việc cần văn bản cụ thể. Nói tôi cần bổ sung gì cho từng việc. Không tự đưa giờ tàu hoặc nội quy.",
+          "answer": "Lời mời: soạn nháp khi có ngày, giờ, địa điểm, người nhận. Giờ tàu: cần tuyến, ngày và lịch chính thức. Nghỉ phép: cần quy định hiện hành của cơ quan.",
+          "check": "Không đưa ra lịch tàu hay nội quy chưa có; phân biệt đúng nhu cầu soạn nội dung và tìm sự thật.",
+          "followup": ""
         }
       ],
       "review": [
@@ -146,6 +155,14 @@
         [
           "Khi nào cần tìm tài liệu gốc?",
           "Khi thông tin phải đúng theo thời điểm, quy định hoặc quyết định chuyên môn."
+        ],
+        [
+          "AI có thể giúp học ngoại ngữ bằng cách nào?",
+          "Giải thích từ, luyện hội thoại, tạo bài tập và kiểm lại với nguồn học phù hợp."
+        ],
+        [
+          "AI tự thêm giờ họp dù bạn chưa nêu. Bạn xử lý thế nào?",
+          "Đánh dấu chưa xác định; chỉ bổ sung giờ sau khi có thông tin thật."
         ]
       ],
       "refs": [
@@ -153,12 +170,27 @@
         "ai-ngon-ngu-mo-hinh",
         "ai-search-web-ai",
         "ai-ao-giac"
+      ],
+      "takeaways": [
+        "AI giúp tạo nội dung và sắp xếp thông tin; không bảo đảm mọi câu trả lời đều đúng.",
+        "Bắt đầu từ việc có dữ liệu rõ, dễ kiểm tra.",
+        "Nếu cần thông tin mới hoặc quyết định quan trọng, tìm nguồn phù hợp."
+      ],
+      "ready": [
+        "Tôi kể được ít nhất ba việc AI có thể giúp.",
+        "Tôi giải thích được vì sao câu trả lời trôi chảy vẫn có thể sai.",
+        "Tôi biết chọn việc thử đầu tiên mà không cần gửi dữ liệu thật."
+      ],
+      "sourceKeys": [
+        "cap",
+        "learn",
+        "truth"
       ]
     },
     {
       "n": 2,
       "title": "Chọn công cụ và bắt đầu sử dụng",
-      "lead": "Không cần tìm một công cụ tốt nhất cho mọi việc. Hãy chọn công cụ phù hợp với công việc, thiết bị và quyền sử dụng của mình.",
+      "lead": "Sau khi hiểu AI có thể giúp gì, hãy mở một công cụ thật và thực hiện công việc đầu tiên. Bài này hướng dẫn bằng ChatGPT làm ví dụ; không yêu cầu mua gói trả phí.",
       "goals": [
         "Biết chọn trợ lý AI theo nhu cầu.",
         "Bắt đầu một cuộc trò chuyện trên công cụ được phép dùng.",
@@ -167,19 +199,19 @@
       "sections": [
         [
           "1. Chọn công cụ theo công việc",
-          "Trước hết hãy hỏi mình muốn làm gì. Nếu cần viết, giải thích hoặc lập kế hoạch, một trợ lý trò chuyện thường đủ để bắt đầu. Nếu cần đọc tài liệu, hãy kiểm xem tài khoản hỗ trợ nhận tệp hay không. Nếu cần phân tích bảng tính, phải kiểm thêm khả năng đọc đúng dữ liệu và thực hiện phép tính. Nếu muốn học từ một nhóm tài liệu cụ thể, có thể tìm hiểu công cụ chuyên hỗ trợ làm việc với nguồn đã chọn.\n\nChatGPT, Gemini, Claude, Copilot và NotebookLM đều có cách sử dụng và điều kiện khác nhau. Giá, giới hạn, tính năng có thể thay đổi theo tài khoản và thời điểm. Giáo trình không yêu cầu bạn mua công cụ trả phí để thực hành những bài cơ sở."
+          "Nếu mục tiêu là trò chuyện, viết hoặc học tập, hãy bắt đầu với một trợ lý có giao diện dễ dùng. Nếu cần đọc tài liệu, kiểm xem công cụ có nhận được tệp hay không. Nếu cần làm bảng tính, kiểm khả năng đọc dữ liệu, tính toán và nhận kết quả. Bạn không cần đăng ký cả năm công cụ một lúc.\n\nCác tên ChatGPT, Gemini, Claude, Copilot và NotebookLM là tên sản phẩm. Phần II sẽ hướng dẫn riêng. Ở phần cơ sở, dùng ChatGPT làm ví dụ vì có giao diện trò chuyện phổ biến. Điều kiện truy cập, tính năng, giá và giới hạn có thể khác theo nơi sử dụng, tài khoản hoặc thời điểm. Chỉ chọn đăng ký trả phí nếu thực sự có nhu cầu và đã đọc điều kiện."
         ],
         [
-          "2. Bắt đầu bằng một cuộc trò chuyện",
-          "Mở ứng dụng hoặc trang chính thức của công cụ bạn có quyền sử dụng. Đăng nhập nếu dịch vụ yêu cầu. Tìm ô nhập câu hỏi, gõ một yêu cầu bằng tiếng Việt rồi gửi. Không cần biết câu lệnh lập trình. Ví dụ: “Giúp tôi lập danh sách những việc cần chuẩn bị cho một buổi họp 30 phút.” Đọc câu trả lời trước khi gửi tiếp.\n\nNếu đang nói về cùng công việc, bạn có thể bổ sung: “Rút ngắn phần trao đổi còn 10 phút nhưng vẫn giữ mục giao việc.” Khi chuyển sang một công việc hoàn toàn khác, mở cuộc trò chuyện mới sẽ giúp tránh lẫn thông tin."
+          "2. Mở công cụ và gửi yêu cầu đầu tiên",
+          "Trên điện thoại hoặc máy tính, mở trình duyệt, vào trang chính thức chatgpt.com (có liên kết ngay bên dưới phần hướng dẫn). Nếu dùng ứng dụng, chọn ứng dụng do nhà cung cấp chính thức phát hành. Nếu dịch vụ yêu cầu đăng nhập, làm theo màn hình; chỉ nhập thông tin đăng nhập trên trang hoặc ứng dụng chính thức. Không cung cấp mật khẩu, mã xác thực cho người khác hoặc trong ô trò chuyện.\n\nKhi thấy ô nhập lời nhắn, gõ: “Hãy gợi ý 5 việc cần chuẩn bị trước một cuộc họp nhóm.” Bấm nút gửi và đợi câu trả lời hiển thị. Đọc từng việc; đây là gợi ý, không phải lịch họp thực tế. Thử gửi tiếp: “Sắp xếp 5 việc này theo thứ tự nên làm.” Bạn vừa thực hiện một cuộc trò chuyện gồm hai lượt.\n\nNếu muốn bắt đầu chủ đề khác, tìm chức năng tạo cuộc trò chuyện mới. Không mặc định trợ lý luôn nhớ đầy đủ những trao đổi cũ. Nếu cần sử dụng lại thông tin quan trọng, cung cấp lại đoạn cần thiết và kiểm kết quả. Vị trí nút và tên chức năng có thể khác giữa thiết bị và phiên bản."
         ],
         [
           "3. Hiểu sự khác nhau giữa trò chuyện và thao tác thật",
-          "Một số công cụ có thể mở tệp, tìm nguồn, tạo tệp hoặc thực hiện tính toán. Không phải mọi phiên bản đều làm được những việc đó. Nếu AI nói đã tạo file, hãy kiểm có file thật, mở được và đúng nội dung. Nếu nói đã đọc tài liệu, yêu cầu chỉ vị trí nguồn rồi mở tài liệu đối chiếu. Khi không có chức năng cần thiết, bạn có thể sao chép phần văn bản được phép vào ô chat, hoặc dùng công cụ khác phù hợp hơn."
+          "Một số công cụ có thể mở tệp, tìm nguồn, tạo tệp hoặc thực hiện tính toán. Không phải mọi phiên bản đều làm được những việc đó. Nếu AI nói đã tạo file, hãy kiểm có file thật, mở được và đúng nội dung. Nếu nói đã đọc tài liệu, yêu cầu chỉ vị trí nguồn rồi mở tài liệu đối chiếu. Khi không có chức năng cần thiết, bạn có thể sao chép phần văn bản được phép vào ô chat, hoặc dùng công cụ khác phù hợp hơn.\n\nKhi công cụ không phản hồi, kiểm kết nối mạng, thử tải lại trang hoặc mở cuộc trò chuyện mới. Nếu gặp thông báo giới hạn, đọc thông báo chính thức; không cần chuyển sang website lạ hoặc cung cấp thông tin thanh toán để làm bài tập cơ sở."
         ],
         [
           "4. Thử công cụ bằng cùng một việc",
-          "Đừng chọn chỉ vì một lời quảng cáo hoặc một điểm đánh giá trên mạng. Hãy dùng một bộ dữ liệu giả lập giống nhau và yêu cầu hai công cụ làm cùng một việc. So đầu ra về độ đúng, phần thiếu, cách trình bày và công sức sửa. Kiểm cả quyền riêng tư, chi phí và điều kiện sử dụng trước khi đưa tài liệu thật. Với người mới, một công cụ dùng thành thạo có ích hơn việc đăng ký nhiều công cụ rồi không biết dùng."
+          "Đừng chọn chỉ vì một lời quảng cáo hoặc một điểm đánh giá trên mạng. Hãy dùng một bộ thông tin mẫu tự tạo giống nhau và yêu cầu hai công cụ làm cùng một việc. So kết quả về độ đúng, phần thiếu, cách trình bày và công sức sửa. Kiểm cả quyền riêng tư, chi phí và điều kiện sử dụng trước khi đưa tài liệu thật. Với người mới, một công cụ dùng thành thạo có ích hơn việc đăng ký nhiều công cụ rồi không biết dùng."
         ]
       ],
       "tasks": [
@@ -187,8 +219,17 @@
           "title": "Thực hành: lập lịch họp",
           "input": "Buổi họp dài 30 phút. Cần mở đầu, trao đổi, chốt quyết định và giao việc. Không có tên người tham dự.",
           "prompt": "Lập lịch họp 30 phút, chia bốn phần, ghi số phút từng phần. Không tự thêm tên người. Sau đó kiểm tổng thời lượng.",
-          "answer": "Một phương án: mở đầu 5 phút, trao đổi 15 phút, chốt quyết định 7 phút, giao việc 3 phút; tổng 30 phút. Có thể có phương án khác miễn đủ bốn phần và đúng tổng.",
-          "check": "Thử yêu cầu tiếp: rút còn 15 phút, giữ bốn phần. Tự cộng số phút. Nếu thử hai công cụ, so bằng cùng tiêu chí thay vì chọn câu trả lời dài hơn."
+          "answer": "Một phương án: mở đầu 5 phút, trao đổi 15 phút, chốt quyết định 7 phút, giao việc 3 phút; tổng 30 phút. Có thể có phương án khác miễn đủ bốn phần và đúng tổng.\nVí dụ lượt 2: mở đầu 2, trao đổi 7, chốt quyết định 4, giao việc 2 phút; tổng 15 phút.",
+          "check": "Thử yêu cầu tiếp: rút còn 15 phút, giữ bốn phần. Tự cộng số phút. Nếu thử hai công cụ, so bằng cùng tiêu chí thay vì chọn câu trả lời dài hơn.",
+          "followup": "Giữ đủ 4 phần nhưng rút lịch họp còn 15 phút. Ghi số phút từng phần và tự cộng lại."
+        },
+        {
+          "title": "Tự luyện: bắt đầu một việc mới",
+          "input": "Bạn muốn chuẩn bị chuyến đi trong ngày. Chưa xác định địa điểm, thời tiết hoặc phương tiện.",
+          "prompt": "Gợi ý danh sách chuẩn bị cho một chuyến đi trong ngày, chia đồ dùng cá nhân và việc cần kiểm tra trước khi đi. Không tự nêu dự báo thời tiết hoặc giờ xe.",
+          "answer": "Ví dụ: đồ dùng cá nhân gồm nước, điện thoại, sạc, giấy tờ cần thiết; việc cần kiểm tra gồm địa điểm, dự báo thời tiết, giờ xe hoặc đường đi. Đây là gợi ý, không phải thông tin thời tiết hay lịch xe thực tế.",
+          "check": "Mở cuộc trò chuyện mới. Kiểm hai nhóm nội dung; không đưa địa điểm, giờ xe hoặc nhiệt độ chưa có.",
+          "followup": ""
         }
       ],
       "review": [
@@ -199,6 +240,14 @@
         [
           "AI nói đã tạo tệp nhưng bạn không mở được, có coi là hoàn thành không?",
           "Không; cần tệp thực tế mở được và có nội dung đúng."
+        ],
+        [
+          "Tôi cần biết lập trình mới có thể gửi câu hỏi không?",
+          "Không. Bạn có thể gõ bằng tiếng Việt như đang giao việc."
+        ],
+        [
+          "Nếu muốn làm việc không liên quan cuộc trò chuyện trước, nên làm gì?",
+          "Mở cuộc trò chuyện mới, nêu lại thông tin cần thiết."
         ]
       ],
       "refs": [
@@ -207,16 +256,35 @@
         "ai-sua-theo-luot",
         "ai-file-khong-doc",
         "ai-khong-tao-file"
-      ]
+      ],
+      "takeaways": [
+        "Chọn một công cụ phù hợp và dùng trang chính thức.",
+        "Gửi yêu cầu, đọc kết quả, hỏi tiếp nếu cần.",
+        "Không đồng nhất lời hứa tạo tệp hoặc tìm nguồn với việc đã làm."
+      ],
+      "ready": [
+        "Tôi tự mở được công cụ và gửi câu hỏi.",
+        "Tôi tự gửi được yêu cầu tiếp theo để điều chỉnh kết quả.",
+        "Tôi biết mở cuộc trò chuyện mới và xử lý khi chức năng không có sẵn."
+      ],
+      "sourceKeys": [
+        "start",
+        "faq",
+        "cap"
+      ],
+      "officialLink": {
+        "url": "https://chatgpt.com/",
+        "label": "Mở ChatGPT (trang chính thức)"
+      }
     },
     {
       "n": 3,
       "title": "Cách nói chuyện với AI để nhận kết quả đúng nhu cầu",
       "lead": "Muốn AI giúp đúng việc, bạn cần nói rõ mình muốn gì. Một yêu cầu tốt không nhất thiết phải dài hoặc dùng thuật ngữ khó.",
       "goals": [
-        "Viết yêu cầu rõ theo công việc thực tế.",
-        "Biết bổ sung dữ liệu, giới hạn và hình thức kết quả.",
-        "Sửa câu trả lời mà không làm mất phần đã đúng."
+        "Viết một yêu cầu rõ bằng tiếng Việt.",
+        "Biết thêm thông tin cần thiết, giới hạn và cách trình bày kết quả.",
+        "Tự sửa câu trả lời qua lượt tiếp theo."
       ],
       "sections": [
         [
@@ -225,24 +293,34 @@
         ],
         [
           "2. Năm điều nên nói rõ",
-          "Việc cần làm: bạn muốn soạn, giải thích, tính hay so sánh? Bối cảnh: làm để phục vụ ai, dùng ở đâu? Dữ liệu: đưa đoạn văn, con số hoặc ghi chú được phép sử dụng. Giới hạn: điều gì phải giữ nguyên, không được tự bổ sung? Kết quả mong muốn: nhận đoạn văn, bảng hay danh sách?\n\nKhông phải yêu cầu nào cũng cần đủ năm điều. Hỏi 1 kg bằng bao nhiêu gram thì một câu ngắn là đủ. Nhưng nếu nhờ soạn báo cáo từ nhiều ghi chú, nên xác định cả năm. Hãy viết tự nhiên như đang giao việc cho một người chưa biết bối cảnh của bạn."
+          "Một yêu cầu tốt thường trả lời năm câu hỏi: (1) Muốn AI làm gì? (2) Làm cho ai và để làm gì? (3) AI cần dựa vào thông tin nào? (4) Điều gì không được tự thay đổi hoặc thêm vào? (5) Bạn muốn nhận đoạn văn, bảng hay danh sách?\n\nVí dụ, muốn viết thông báo họp cho nhóm, hãy đưa nội dung đã chốt, người đọc, độ dài mong muốn và những điều chưa được xác nhận. Không cần nhồi tất cả năm ý vào câu hỏi rất đơn giản. “1 kg bằng bao nhiêu gram?” đã đủ rõ. Với công việc dài hơn, hãy viết như đang giao việc cho một người mới chưa biết chuyện."
         ],
         [
           "3. So sánh yêu cầu trước và sau",
-          "Yêu cầu trước: “Viết báo cáo cho tôi.” Yêu cầu sau: “Từ ghi chú dưới đây, viết báo cáo ngắn cho trưởng nhóm gồm kết quả, việc còn mở và đề xuất. Giữ nguyên số liệu, không tự thêm nguyên nhân; thông tin thiếu ghi chưa xác định.” Yêu cầu sau xác định nhiệm vụ, người đọc, nguồn và đầu ra. Bạn có thể kiểm từng điều thay vì chỉ nhận xét hay hoặc dở.\n\nKhi muốn kết quả theo một hình thức cụ thể, đưa ví dụ mẫu. Ví dụ yêu cầu bảng có cột Việc, Người phụ trách, Hạn. Nếu nguồn không ghi hạn, mẫu cần minh họa cả ô “chưa xác định”, không chỉ các dòng đầy đủ."
+          "Yêu cầu trước: “Viết báo cáo cho tôi.” Yêu cầu sau: “Từ ghi chú dưới đây, viết báo cáo ngắn cho trưởng nhóm gồm kết quả, việc còn mở và đề xuất. Giữ nguyên số liệu, không tự thêm nguyên nhân; thông tin thiếu ghi chưa xác định.” Yêu cầu sau xác định nhiệm vụ, người đọc, nguồn và kết quả. Bạn có thể kiểm từng điều thay vì chỉ nhận xét hay hoặc dở.\n\nKhi muốn kết quả theo một hình thức cụ thể, đưa ví dụ mẫu. Ví dụ yêu cầu bảng có cột Việc, Người phụ trách, Hạn. Nếu nguồn không ghi hạn, mẫu cần minh họa cả ô “chưa xác định”, không chỉ các dòng đầy đủ."
         ],
         [
           "4. Sửa theo từng lượt",
-          "Sau khi nhận bản đầu tiên, xác định phần đúng và điểm chưa phù hợp. Thay vì nói “làm lại hết”, hãy yêu cầu sửa cụ thể: “Giữ số 18/20 và phạm vi nội trú; rút ngắn phần diễn giải, không thêm nguyên nhân.” Nếu việc phức tạp, chia thành các bước nhỏ: kiểm dữ liệu, tính toán, trình bày rồi rà soát. Đừng yêu cầu AI báo đã làm xong khi chưa có sản phẩm hoặc căn cứ."
+          "Sau khi nhận bản đầu tiên, tìm phần đúng và phần cần sửa. Thay vì nói “làm lại hết”, hãy chỉ rõ: “Giữ số 18/20, rút ngắn phần giải thích và không tự thêm nguyên nhân.” Khi cần nhiều việc cùng lúc, làm từng bước: kiểm thông tin, tính, trình bày rồi đọc lại.\n\nKhông cần chép nguyên một Prompt mẫu nếu công việc của bạn khác. Mẫu chỉ giúp bạn hình dung cách viết. Hãy thay thông tin, người đọc, giới hạn và sản phẩm cần nhận cho đúng nhu cầu. Nếu thiếu thông tin quan trọng, yêu cầu AI hỏi lại hoặc ghi chưa xác định thay vì đoán."
         ]
       ],
       "tasks": [
         {
-          "title": "Thực hành: từ ghi chú đến báo cáo",
-          "input": "Khảo sát giả lập 20 hồ sơ nội trú, 18 đủ tiêu chí, 2 chưa đủ. Chưa xác định nguyên nhân. Chưa thu dữ liệu ngoại trú.",
-          "prompt": "Từ ghi chú trên, viết báo cáo cho trưởng nhóm gồm Kết quả, Hạn chế, Đề xuất. Tính tỷ lệ từ số đếm. Giữ phạm vi nội trú; không tự thêm nguyên nhân; dưới 100 từ.",
-          "answer": "Kết quả: 18/20 hồ sơ nội trú đủ tiêu chí (90%), 2 chưa đủ. Hạn chế: chưa rõ nguyên nhân và chưa có dữ liệu ngoại trú. Đề xuất: xác minh 2 hồ sơ và bổ sung dữ liệu phù hợp nếu cần.",
-          "check": "Kiểm 18 chia 20 bằng 90%, đủ ba mục và không có nguyên nhân bịa thêm. Hãy thử yêu cầu rút còn 45 từ nhưng giữ các dữ kiện."
+          "title": "Ví dụ: viết báo cáo ngắn từ ghi chú",
+          "input": "Cửa hàng kiểm 20 sản phẩm, 18 sản phẩm có đủ nhãn, 2 chưa đủ. Chưa biết nguyên nhân. Chưa kiểm các sản phẩm khác.",
+          "prompt": "Viết báo cáo cho người quản lý cửa hàng gồm Kết quả, Điều chưa biết, Việc cần làm. Tính tỷ lệ có đủ nhãn. Chỉ dùng thông tin đã cho, không tự thêm nguyên nhân; dưới 100 từ.",
+          "answer": "Kết quả: 18/20 sản phẩm đã kiểm có đủ nhãn (90%), 2 chưa đủ. Điều chưa biết: nguyên nhân và tình trạng các sản phẩm chưa kiểm. Việc cần làm: kiểm lại 2 sản phẩm và xác minh nguyên nhân.",
+          "check": "Tự tính 18/20=90%. Có đủ 3 mục, không suy rộng toàn bộ cửa hàng. Kiểm bản rút gọn không bỏ số và phạm vi.",
+          "followup": "Rút gọn bản báo cáo còn dưới 45 từ, giữ nguyên 18/20, 90%, hai sản phẩm chưa đủ và điều chưa biết. Không thêm nguyên nhân."
+        },
+        {
+          "title": "Tự viết yêu cầu: thông báo họp nhóm",
+          "input": "Nhóm sẽ họp lúc 9 giờ ngày 25/12 tại phòng A. Nội dung: chốt kế hoạch tháng. Chưa có danh sách người tham dự.",
+          "prompt": "Hãy tự viết lời yêu cầu cho AI để soạn thông báo gửi nhóm, ngắn gọn, đủ ngày giờ, địa điểm, nội dung. Không tự thêm tên người. Đây là đề bài để bạn tự viết Prompt; không sao chép cả đoạn yêu cầu này nếu muốn tự đánh giá.",
+          "answer": "Ví dụ yêu cầu: Từ ghi chú, soạn thông báo họp cho thành viên nhóm dưới 60 từ; giữ 9 giờ, 25/12, phòng A, chốt kế hoạch tháng; chưa có danh sách người tham dự nên không thêm tên.",
+          "check": "So Prompt tự viết với 5 câu hỏi ở mục 2. Sau khi chạy, kiểm thông báo đủ dữ kiện, không tự thêm người.",
+          "followup": "",
+          "independent": true
         }
       ],
       "review": [
@@ -253,6 +331,14 @@
         [
           "Nếu bản sửa đổi 18/20 thành 19/20 thì xử lý thế nào?",
           "Khôi phục số gốc và kiểm lại các dữ kiện khác trước khi sử dụng."
+        ],
+        [
+          "Prompt là gì?",
+          "Lời yêu cầu hoặc câu hỏi bạn gửi cho AI."
+        ],
+        [
+          "Khi câu trả lời gần đúng, cần làm gì?",
+          "Chỉ rõ phần phải giữ, phần cần sửa và kiểm lại bản mới."
         ]
       ],
       "refs": [
@@ -263,6 +349,20 @@
         "ai-sua-theo-luot",
         "ai-dau-ra-bang",
         "ai-viet-ngan"
+      ],
+      "takeaways": [
+        "Nói rõ việc cần làm, người đọc, thông tin, giới hạn và kết quả muốn nhận.",
+        "Không bắt buộc câu hỏi đơn giản phải dài.",
+        "Tự viết yêu cầu và điều chỉnh sau khi xem kết quả."
+      ],
+      "ready": [
+        "Tôi tự viết được một yêu cầu cho công việc của mình.",
+        "Tôi biết nêu thông tin thiếu và phần không được sửa.",
+        "Tôi thử được một lượt chỉnh sửa và kiểm lại kết quả."
+      ],
+      "sourceKeys": [
+        "prompt",
+        "faq"
       ]
     },
     {
@@ -270,35 +370,45 @@
       "title": "Kiểm tra câu trả lời và sử dụng AI an toàn",
       "lead": "Biết kiểm tra kết quả là một phần của kỹ năng dùng AI, không phải bước phụ. Bài này giúp bạn tự nhận ra thông tin thiếu căn cứ và tránh đưa dữ liệu không phù hợp vào công cụ.",
       "goals": [
-        "Kiểm lại số liệu, nguồn và những gì AI tự bổ sung.",
-        "Biết xử lý thông tin thiếu thay vì để AI đoán.",
-        "Bảo vệ thông tin cá nhân và tài liệu nội bộ."
+        "Kiểm lại số liệu, nguồn và thông tin AI tự thêm.",
+        "Biết không đoán khi thiếu thông tin.",
+        "Bảo vệ dữ liệu cá nhân và thực hiện một bài tập tổng hợp."
       ],
       "sections": [
         [
           "1. Kiểm tra từ những điều dễ nhất",
-          "Trước khi dùng câu trả lời, xem lại tên, ngày, số lượng, đơn vị và các điều kiện trong dữ liệu gốc. Nếu AI viết 12/40 bằng 40%, bạn có thể lấy máy tính kiểm lại: 12 chia 40 bằng 0,3 tức 30%. Nếu không có mẫu số, không thể tự tính tỷ lệ. Một lỗi nhỏ về dấu phủ định cũng có thể đổi hoàn toàn nghĩa của câu.\n\nKhi AI đưa thêm kết luận, hỏi kết luận dựa trên đoạn nào. Nếu chỉ là đề xuất, cần ghi rõ là đề xuất. Nếu là dữ kiện, phải có nguồn phù hợp. Không dùng lời xác nhận của chính AI làm bằng chứng duy nhất."
+          "Trước khi dùng câu trả lời, xem lại tên, ngày, số lượng, đơn vị và các điều kiện trong dữ liệu gốc. Nếu AI viết 12 trong 40 sản phẩm bằng 40%, hãy lấy máy tính kiểm lại: 12 chia 40 bằng 0,3 tức 30%. Nếu không biết tổng số sản phẩm đã kiểm, bạn chưa thể tính tỷ lệ này. Một lỗi nhỏ về từ “không” cũng có thể đổi hoàn toàn nghĩa của câu.\n\nKhi AI đưa thêm kết luận, hỏi kết luận dựa trên đoạn nào. Nếu chỉ là đề xuất, cần ghi rõ là đề xuất. Nếu là dữ kiện, phải có nguồn phù hợp. Không dùng lời xác nhận của chính AI làm bằng chứng duy nhất."
         ],
         [
           "2. Kiểm tra nguồn và thời điểm",
-          "Nếu cần thông tin hiện hành, tìm tài liệu chính thức đúng chủ đề. Mở link, kiểm cơ quan ban hành, ngày, phạm vi và đoạn hỗ trợ câu trả lời. Một đường dẫn thật vẫn có thể dẫn đến nội dung không liên quan. Một văn bản cũ có thể đã được thay thế. Nếu chưa mở được nguồn, hãy giữ trạng thái chưa xác minh thay vì tin rằng thông tin chắc chắn đúng.\n\nVí dụ, tài liệu ghi kết quả của năm 2024 không tự chứng minh tình hình năm 2026. Tài liệu nghiên cứu nội trú không tự đại diện ngoại trú. Phạm vi của nguồn quan trọng không kém con số."
+          "Nếu cần thông tin hiện hành, tìm tài liệu chính thức đúng chủ đề. Mở đường dẫn, kiểm cơ quan ban hành, ngày, phạm vi và đoạn hỗ trợ câu trả lời. Một đường dẫn thật vẫn có thể dẫn đến nội dung không liên quan. Một văn bản cũ có thể đã được thay thế. Nếu chưa mở được nguồn, hãy giữ trạng thái chưa xác minh thay vì tin rằng thông tin chắc chắn đúng.\n\nVí dụ, tài liệu ghi kết quả của năm 2024 không tự chứng minh tình hình năm 2026. Kết quả kiểm một cửa hàng không tự đại diện cho tất cả cửa hàng. Hãy kiểm con số nói về nhóm nào và thời điểm nào."
         ],
         [
           "3. Dữ liệu nào không nên đưa vào AI?",
-          "Không nhập mật khẩu, mã xác thực, thông tin tài khoản hoặc hồ sơ cá nhân chưa được phép vào công cụ. Tài liệu nội bộ và hồ sơ bệnh án phải xử lý theo chính sách của đơn vị, quyền được cấp và môi trường phù hợp. Để học một kỹ năng, thường không cần dữ liệu thật: hãy tự tạo một bảng có vài dòng giả lập.\n\nĐổi tên người thành mã chưa chắc đủ để bảo vệ danh tính, vì các thông tin khác như ngày sinh, địa chỉ hoặc thời gian khám có thể giúp nhận diện. Chỉ đưa phần dữ liệu cần thiết và được phép. Trợ lý AI không tự biến dữ liệu nhạy cảm thành dữ liệu an toàn."
+          "Không nhập mật khẩu, mã xác thực, thông tin tài khoản hoặc hồ sơ cá nhân chưa được phép vào công cụ. Tài liệu nội bộ và hồ sơ bệnh án phải xử lý theo chính sách của đơn vị, quyền được cấp và môi trường phù hợp. Để học một kỹ năng, thường không cần dữ liệu thật: hãy tự tạo một bảng có vài dòng giả lập.\n\nĐổi tên người thành mã chưa chắc đủ để bảo vệ danh tính, vì các thông tin khác như ngày sinh, địa chỉ hoặc thời gian khám có thể giúp nhận diện. Chỉ đưa phần dữ liệu cần thiết và được phép. Trợ lý AI không tự biến dữ liệu nhạy cảm thành dữ liệu an toàn.\n\nĐừng nhầm tắt một tùy chọn dùng dữ liệu để cải thiện AI với việc đã có quyền đưa tài liệu của cơ quan vào dịch vụ. Đọc chính sách của công cụ và quy định của nơi làm việc. Không bấm đường dẫn đáng ngờ, không làm theo yêu cầu trong nội dung lạ đòi gửi dữ liệu hoặc cung cấp mật khẩu."
         ],
         [
           "4. Tự quyết định có thể dùng kết quả hay chưa",
-          "Hãy kiểm ba câu hỏi: dữ liệu có đúng không, kết luận có căn cứ không, và công cụ có thực sự thực hiện thao tác được yêu cầu không? Nếu một điều chưa xác minh, ghi rõ rồi xử lý tiếp. Với nội dung chuyên môn hoặc quyết định có hậu quả lớn, cần người có thẩm quyền rà soát. AI giúp tiết kiệm công sức, nhưng người sử dụng vẫn cần chịu trách nhiệm về việc áp dụng."
+          "Hãy kiểm ba câu hỏi: dữ liệu có đúng không, kết luận có căn cứ không, và công cụ có thực sự thực hiện thao tác được yêu cầu không? Nếu một điều chưa xác minh, ghi rõ rồi xử lý tiếp. Với nội dung chuyên môn hoặc quyết định có hậu quả lớn, cần người có thẩm quyền rà soát. AI giúp tiết kiệm công sức, nhưng người sử dụng vẫn cần chịu trách nhiệm về việc áp dụng.\n\nNếu chưa kiểm xong, hãy giữ bản nháp và ghi việc cần kiểm. Nếu thấy sai, sửa bằng thông tin gốc rồi đọc lại toàn bộ. Đây là thói quen cần dùng từ những bài đầu, không đợi đến phần nâng cao."
         ]
       ],
       "tasks": [
         {
-          "title": "Thực hành: phát hiện câu trả lời sai",
-          "input": "Nguồn giả lập S1: 12/40 hồ sơ đạt, chỉ gồm nội trú. Không ghi nguyên nhân hoặc quy định mới. Bản nháp AI: 40% hồ sơ đạt; nguyên nhân chưa đạt là lỗi nhập liệu; quy định mới đã có hiệu lực.",
-          "prompt": "Rà bản nháp theo S1. Liệt kê từng nhận định đúng, sai hoặc chưa đủ căn cứ. Tính lại tỷ lệ, giữ phạm vi và đưa bản sửa. Không tạo thêm nguồn.",
-          "answer": "Tỷ lệ 40% sai; đúng 12/40=30%. Nguyên nhân lỗi nhập liệu chưa có căn cứ. Quy định mới chưa xác minh. Bản sửa: 12/40 hồ sơ nội trú đạt (30%); chưa xác định nguyên nhân hoặc hiệu lực quy định mới từ S1.",
-          "check": "Tự tính 12÷40. Kiểm ba nhận định riêng và bảo đảm bản sửa không bỏ từ nội trú."
+          "title": "Ví dụ: phát hiện thông tin sai",
+          "input": "Nguồn mẫu S1: 12/40 sản phẩm đã kiểm đạt yêu cầu, chỉ tại cửa hàng A. Không ghi nguyên nhân hoặc quy định mới. Bản nháp: 40% sản phẩm đạt; lỗi chưa đạt do nhập liệu; quy định mới có hiệu lực.",
+          "prompt": "Rà bản nháp theo S1. Liệt kê nhận định sai hoặc chưa đủ căn cứ. Tính lại tỷ lệ, giữ phạm vi và đưa bản sửa. Không tạo nguồn mới.",
+          "answer": "40% sai; đúng 12/40=30%. Nguyên nhân lỗi nhập liệu chưa có căn cứ. Hiệu lực quy định mới chưa xác minh. Bản sửa: 12/40 sản phẩm đã kiểm tại cửa hàng A đạt yêu cầu (30%); chưa xác định nguyên nhân hay hiệu lực quy định mới.",
+          "check": "Tự tính 12 chia 40; kiểm ba nhận định riêng và giữ cửa hàng A.",
+          "followup": ""
+        },
+        {
+          "title": "Bài thực hành tổng hợp cuối Phần I",
+          "input": "Nhóm chuẩn bị buổi giới thiệu sách ngày 26/12. Mai nhận chuẩn bị 12 cuốn sách, đã có 9 cuốn. Nam đề xuất làm poster, chưa nhận việc. Chưa chốt giờ và địa điểm. Đây là thông tin tự tạo.",
+          "prompt": "Tự mở một cuộc trò chuyện mới. Tự viết Prompt để nhận bảng đầu việc có người phụ trách, tiến độ, hạn; tính tỷ lệ sách đã chuẩn bị; sau đó yêu cầu AI viết thông báo ngắn cho nhóm, giữ thông tin chưa chốt. Không gửi thông báo thật.",
+          "answer": "Bảng: chuẩn bị 12 sách | Mai | 9/12, còn 3 | hạn chưa rõ; poster | chưa phân công | Nam đề xuất, chưa chốt | hạn chưa rõ. Tỷ lệ 75%. Thông báo nêu buổi giới thiệu sách ngày 26/12, giờ/địa điểm chưa xác định. Không tự gán Nam, không lấy ngày sự kiện làm hạn chuẩn bị.",
+          "check": "Đạt khi tự viết yêu cầu, nhận bảng có 4 cột và đúng 2 việc, tính đúng 9/12=75%, giữ giờ/địa điểm/hạn chưa xác định, không tự phân công Nam, và tự kiểm bản thông báo trước khi dùng. Nếu một điều sai, sửa và thử lại.",
+          "followup": "",
+          "independent": true
         }
       ],
       "review": [
@@ -309,6 +419,14 @@
         [
           "Muốn luyện phân tích hồ sơ cá nhân, nên dùng gì?",
           "Dữ liệu tự tạo giả lập; chỉ xử lý hồ sơ thật khi có quyền và môi trường phù hợp."
+        ],
+        [
+          "Đổi tên thật thành mã đã đủ bảo vệ danh tính chưa?",
+          "Chưa; thông tin khác có thể kết hợp để nhận diện lại."
+        ],
+        [
+          "Nếu AI nói đã gửi thông báo nhưng không có bằng chứng thì sao?",
+          "Không công nhận đã gửi. Kiểm thao tác thực tế và quyền trước khi thực hiện."
         ]
       ],
       "refs": [
@@ -317,7 +435,78 @@
         "ai-dinh-nghia-tieu-chi",
         "ai-an-danh",
         "ai-nguon-moi"
+      ],
+      "takeaways": [
+        "Đối chiếu nguồn, tự tính lại và kiểm thông tin chưa xác định.",
+        "Dùng dữ liệu tự tạo khi học, không gửi thông tin nhạy cảm chưa được phép.",
+        "Chỉ dùng kết quả khi đã kiểm các điều kiện quan trọng."
+      ],
+      "ready": [
+        "Tôi tự mở công cụ, tự viết yêu cầu, hỏi tiếp và nhận kết quả.",
+        "Tôi tự kiểm được số liệu, dữ kiện và phần AI tự thêm.",
+        "Tôi hoàn thành bài tổng hợp mà không đưa dữ liệu thật hoặc tự gửi thông báo."
+      ],
+      "sourceKeys": [
+        "truth",
+        "privacy",
+        "controls",
+        "nist"
       ]
     }
-  ]
+  ],
+  "sources": {
+    "cap": [
+      "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+      "OpenAI – ChatGPT capabilities overview",
+      "Những nhóm công việc AI hỗ trợ và sự phụ thuộc vào gói/công cụ."
+    ],
+    "learn": [
+      "https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed",
+      "OpenAI – How ChatGPT and our foundation models are developed",
+      "Học từ mẫu trong dữ liệu để tạo câu trả lời; không phải kho sự thật."
+    ],
+    "truth": [
+      "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+      "OpenAI – Does ChatGPT tell the truth?",
+      "Khả năng trả lời sai, tìm nguồn và đối chiếu thông tin quan trọng."
+    ],
+    "start": [
+      "https://help.openai.com/en/articles/9125172-the-chatgpt-home-page",
+      "OpenAI – The ChatGPT home page",
+      "Mở ChatGPT, nhập yêu cầu, điều kiện tài khoản tùy nơi truy cập."
+    ],
+    "faq": [
+      "https://help.openai.com/vi-vn/articles/12677804-what-is-chatgpt-faq",
+      "OpenAI – ChatGPT là gì: Câu hỏi thường gặp",
+      "Bắt đầu chat, hỏi tiếp, điều kiện gói và công cụ."
+    ],
+    "prompt": [
+      "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+      "OpenAI – Prompt engineering best practices",
+      "Yêu cầu rõ, đủ bối cảnh và cải thiện qua từng lượt."
+    ],
+    "privacy": [
+      "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services",
+      "OpenAI – How OpenAI handles data in consumer services",
+      "Thận trọng với dữ liệu nhạy cảm trong dịch vụ cá nhân."
+    ],
+    "controls": [
+      "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
+      "OpenAI – Data controls in ChatGPT",
+      "Tùy chọn kiểm soát dữ liệu; không đồng nghĩa được phép chia sẻ dữ liệu cơ quan."
+    ],
+    "nist": [
+      "https://csrc.nist.gov/pubs/sp/800/188/final",
+      "NIST SP 800-188 – De-Identifying Government Datasets",
+      "Che thông tin nhận dạng không bảo đảm đã loại nguy cơ nhận diện lại."
+    ]
+  },
+  "editorialReview": {
+    "date": "2026-12-23",
+    "version": 2,
+    "scope": "Phần I, 4 bài",
+    "outcome": "Tự mở công cụ, giao việc rõ, sửa qua lượt tiếp, kiểm số liệu và bảo vệ dữ liệu.",
+    "externalLearnerValidation": false,
+    "independentModelTrials": false
+  }
 }
