@@ -98,7 +98,7 @@
         "Tự động hóa và trợ lý thực hiện công việc",
         "Xây dựng quy trình AI và đánh giá hiệu quả"
       ],
-      "status": "outline"
+      "status": "published"
     }
   ],
   "published": [
@@ -4474,6 +4474,506 @@
         "Đọc Bài 30–31 trước. Học cách đặt tiêu chí rồi thử từng trường hợp; không cần biết Python nếu làm thủ công. Mã mẫu chỉ dùng để minh họa kiểm tự động.",
         "Tự kiểm sau khi học: Có ca đúng, ca sai, ca thiếu thông tin, ghi kết quả thật; lỗi nghiêm trọng phải chặn."
       ]
+    },
+    {
+      "n": 33,
+      "part": "VIII",
+      "title": "Tổ chức công việc nhiều bước với AI",
+      "lead": "Biến một yêu cầu dài thành chuỗi nhiệm vụ có đầu vào, đầu ra, tiêu chí kiểm và điểm dừng rõ ràng. Không cần xây agent khi một quy trình đơn giản đã giải quyết được việc.",
+      "goals": [
+        "Phân rã nhiệm vụ và chọn đúng cách nối các bước.",
+        "Quản lý bối cảnh, phiên bản và đầu ra trung gian.",
+        "Tạo quy trình hoàn chỉnh có kiểm tra và bàn giao."
+      ],
+      "sections": [
+        [
+          "1. Chọn cách làm đủ đơn giản",
+          "Một câu hỏi đơn lẻ chỉ cần một lượt trao đổi. Khi phải đọc nhiều nguồn, tính số, viết và duyệt, chia việc thành các bước. Quy trình (workflow) có luồng xác định; agent có thể tự quyết định bước tiếp theo và gọi công cụ trong quyền được cấp. Càng tự chủ càng cần giới hạn và giám sát. Không dùng nhiều agent chỉ để làm công việc có thể giải quyết bằng bảng tính.\n\nVí dụ: báo cáo tiến độ câu lạc bộ cần đọc nguồn → trích số → tính → viết → duyệt. Phép tính và kiểm định dạng nên dùng công cụ xác định được kết quả; AI phù hợp hơn với diễn đạt, phân loại và gợi ý."
+        ],
+        [
+          "2. Viết đặc tả nhiệm vụ trước",
+          "Ghi mục đích, người nhận, nguồn được phép, thời điểm báo cáo, định dạng, thời hạn, tiêu chí bắt buộc và việc không được làm. Tách điều kiện cần hỏi lại khỏi giả định được phép. Ví dụ: báo cáo nội bộ, chỉ dùng dữ liệu mẫu, không gửi email, không tự xác nhận lịch chưa chốt.\n\nĐầu ra mong muốn không chỉ là văn bản hay. Cần kèm bảng số có nguồn, cờ còn thiếu, bản nháp có phiên bản và người duyệt."
+        ],
+        [
+          "3. Phân rã và xác định phụ thuộc",
+          "Mỗi bước ghi người hoặc công cụ phụ trách, đầu vào, kết quả, điều kiện chuyển tiếp. Bước tính cần số đã chuẩn hóa; bước viết cần bảng đã kiểm. Hai nguồn độc lập có thể đọc song song, nhưng tổng hợp phải chờ cả hai. Nếu thiếu nguồn bắt buộc thì chuyển REVIEW chứ không tự lấp khoảng trống.\n\nCó thể dùng bảng gồm Bước | Đầu vào | Việc làm | Sản phẩm | Điều kiện đạt. Dùng mã B1–B5, tránh để một bước gánh quá nhiều việc."
+        ],
+        [
+          "4. Quản lý bối cảnh và bản trung gian",
+          "Một cuộc chat dài không phải kho hồ sơ đáng tin duy nhất. Lưu đặc tả, dữ liệu gốc chỉ đọc, bảng trích xuất và bản nháp riêng; gắn phiên bản và ngày. Khi chuyển chat, đưa bản tóm tắt có quyết định đã chốt, nguồn, việc còn thiếu; không đưa lại dữ liệu riêng tư dư thừa.\n\nKhi sửa nguồn, chỉ làm lại bước bị ảnh hưởng và các bước phụ thuộc; kiểm lại lỗi cũ và phần từng đúng sau khi sửa phần giữ nguyên. Đặt tên ví dụ tien-do_v2.csv và bao-cao_v2.md, không dùng final-final."
+        ],
+        [
+          "5. Đặt cổng kiểm tra",
+          "B1 kiểm nguồn/phiên bản, B2 kiểm mẫu số/giá trị thiếu, B3 kiểm phép tính, B4 kiểm nhận định, B5 người duyệt. Lỗi nghiêm trọng → BLOCK; chưa đủ chứng cứ → REVIEW; đủ mới PASS_SCOPE. Không để một điểm tổng cao bù lỗi bảo mật.\n\nĐầu ra bước trước phải có cấu trúc đủ rõ. Nếu trích xuất sai, sửa ở bước trích xuất rồi tính lại thay vì chỉnh số trong báo cáo."
+        ],
+        [
+          "6. Mẫu nối bước và phân công",
+          "Chia chuỗi cố định khi biết trình tự; phân nhánh khi loại tài liệu khác nhau; chạy song song khi việc độc lập; lặp tạo–kiểm có giới hạn khi chất lượng cải thiện được. Hai lượt AI cùng đồng ý không phải bằng chứng độc lập. Nếu cần thẩm định, dùng nguồn gốc, phép tính riêng hoặc người có chuyên môn.\n\nĐặt giới hạn ví dụ tối đa hai vòng sửa bản nháp; sau đó báo phần chưa đạt. Không để một vòng lặp tiếp tục vô hạn hoặc tự mở quyền."
+        ],
+        [
+          "7. Thực hiện một quy trình mẫu",
+          "Nguồn giả lập D1 ghi sách 12/16 và tóm tắt 6/10; D2 cập nhật riêng sách 14/16; giờ chưa xác nhận. Trích dữ kiện theo phiên bản → tính 87,5% và 60% → viết hai câu báo cáo → kiểm không gộp hai loại tiến độ. Sản phẩm cuối là bản nháp có trạng thái chờ xác nhận lịch.\n\nMở phòng thực hành, thử nhập 14 và 16, sau đó bỏ mẫu số hoặc đổi tử số thành 17. So trạng thái và lý do. Đây là phần mềm minh họa chạy tại trình duyệt, không gọi AI."
+        ],
+        [
+          "8. Bàn giao và tiếp tục công việc",
+          "Bàn giao tệp đầu vào được phép, đặc tả, bản kết quả, nhật ký nguồn, lỗi đã sửa, phần chưa làm và bước kế tiếp. Lưu người duyệt và không khẳng định đã gửi/xuất bản nếu mới tạo nháp. Khi có yêu cầu mới, xác định phạm vi thay đổi thay vì làm lại toàn bộ.\n\nBước tiếp theo là tìm đúng tài liệu cho từng nhận định, xử lý nguồn cũ, thiếu hoặc mâu thuẫn."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "1. Phân rã một yêu cầu dài",
+          "input": "Viết báo cáo tiến độ ngày hội đọc sách dựa trên D1/D2, giữ riêng hai chỉ tiêu, giờ chưa xác nhận.",
+          "promptText": "Viết báo cáo tiến độ ngày hội đọc sách dựa trên D1/D2, giữ riêng hai chỉ tiêu, giờ chưa xác nhận.\n\nLập bảng 5 bước gồm đầu vào, đầu ra, người/công cụ và điều kiện chuyển. Không viết báo cáo ngay.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "B1 chọn nguồn D2/D1 theo từng mục; B2 trích số; B3 tính; B4 viết bản nháp; B5 duyệt. Không có hành động gửi.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        },
+        {
+          "title": "2. Kiểm phụ thuộc và thay đổi phiên bản",
+          "input": "D3 giả lập sửa số sách thành 15/16; tóm tắt vẫn 6/10.",
+          "promptText": "D3 giả lập sửa số sách thành 15/16; tóm tắt vẫn 6/10.\n\nChỉ rõ bước cần chạy lại, tính lại tỷ lệ và cập nhật bản nháp; giữ nguyên các thông tin chưa thay đổi.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "Sách 93,75%; tóm tắt 60%. Kiểm lại từ trích xuất sách tới bản nháp và duyệt; không tự đổi giờ.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        },
+        {
+          "title": "3. Thực hiện và kiểm bản mẫu",
+          "input": "D2: sách 14/16; tóm tắt 6/10; giờ chưa xác nhận.",
+          "promptText": "D2: sách 14/16; tóm tắt 6/10; giờ chưa xác nhận.\n\nMở phòng thực hành; thử 14/16, 17/16 và mẫu số trống; ghi trạng thái từng lần.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "14/16 đạt kiểm số trong phạm vi, 17/16 bị chặn, thiếu mẫu số chờ kiểm. Bản nháp: sách 87,5%; tóm tắt 60%; giờ chưa xác nhận. Chưa được gửi.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        },
+        {
+          "title": "4. Tạo bộ bàn giao",
+          "input": "Bạn cần bàn giao công việc cho người khác hoặc phiên AI mới.",
+          "promptText": "Bạn cần bàn giao công việc cho người khác hoặc phiên AI mới.\n\nTự lập một thư mục hoặc bảng gồm đặc tả, nguồn, bảng số, bản nháp và nhật ký kiểm. Ghi phần còn thiếu và quyền.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "Bộ bàn giao có đủ 5 thành phần, nguồn D1/D2 rõ, quyết định chỉ duyệt nội dung số, giờ chưa chốt. Không kèm dữ liệu cá nhân.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        }
+      ],
+      "review": [
+        [
+          "Khi nào nên dùng quy trình cố định?",
+          "Khi biết các bước, phụ thuộc và điều kiện chuyển."
+        ],
+        [
+          "Hai AI đồng ý có thay nguồn độc lập?",
+          "Không."
+        ],
+        [
+          "Thiếu mẫu số thì làm gì?",
+          "Dừng tính, yêu cầu dữ liệu; không thay bằng 0."
+        ],
+        [
+          "Khi thay nguồn, chạy lại bước nào?",
+          "Bước chịu ảnh hưởng và các bước phụ thuộc."
+        ],
+        [
+          "Bản nháp có đồng nghĩa đã gửi?",
+          "Không."
+        ]
+      ],
+      "refs": [
+        [
+          "https://www.anthropic.com/research/building-effective-agents",
+          "Anthropic – Building effective AI agents (2024, nguyên tắc thiết kế; công cụ có thể đã thay đổi)"
+        ],
+        [
+          "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+          "OpenAI – Evaluation best practices"
+        ]
+      ],
+      "sourceKeys": [],
+      "takeaways": [
+        "Phân rã nhiệm vụ và chọn đúng cách nối các bước.",
+        "Quản lý bối cảnh, phiên bản và đầu ra trung gian.",
+        "Tạo quy trình hoàn chỉnh có kiểm tra và bàn giao."
+      ],
+      "ready": [
+        "Tôi có sản phẩm và nguồn có thể kiểm.",
+        "Tôi ghi ca thử, kết quả thật, sai sót và phạm vi.",
+        "Tôi biết khi nào chặn, chờ duyệt hoặc đạt trong phạm vi."
+      ],
+      "selfStudy": [
+        "Bài 14 chia yêu cầu phức tạp; bài này nối nhiều bước thành công việc có thể bàn giao. Dùng phòng thực hành miễn phí, không cần API.",
+        "Tự kiểm sau khi học: Có bảng việc trước/sau, nguồn, bản nháp, điều kiện chuyển và người kiểm."
+      ]
+    },
+    {
+      "n": 34,
+      "part": "VIII",
+      "title": "Tìm kiếm thông minh và khai thác kho tài liệu",
+      "lead": "Tìm đúng bằng chứng trước khi trả lời; dùng kho tài liệu có quyền, phiên bản và trích dẫn thay vì yêu cầu AI nhớ mọi nội dung.",
+      "goals": [
+        "Thiết kế truy vấn và chọn nguồn phù hợp.",
+        "Hiểu tìm kiếm theo từ khóa, ngữ nghĩa và RAG.",
+        "Kiểm bằng chứng theo từng nhận định và xây bộ ca truy xuất."
+      ],
+      "sections": [
+        [
+          "1. Tìm kiếm bắt đầu từ câu hỏi",
+          "Xác định đang cần định nghĩa, quy định đang hiệu lực, số liệu tại thời điểm, hay bằng chứng nghiên cứu. Tách từ khóa chính, từ đồng nghĩa, phạm vi, năm, nơi áp dụng. Ví dụ: tìm hướng dẫn kiểm dữ liệu Excel theo phiên bản chứ không hỏi chung AI về tất cả phiên bản.\n\nVới nguồn khoa học, ghi cơ sở dữ liệu, truy vấn, thời điểm, tiêu chí chọn; không đánh đồng tìm vài bài với tổng quan hệ thống."
+        ],
+        [
+          "2. Chọn nguồn và truy vấn theo tầng",
+          "Nguồn công khai: cổng chính thức, tài liệu gốc, cơ sở dữ liệu chuyên ngành. Kho nội bộ: tài liệu đã được phép dùng, có quản lý phiên bản. Dùng từ khóa chính xác cho mã/DOI, truy vấn rộng cho khái niệm, rồi thu hẹp. Đọc nội dung nguồn chứ không chỉ đoạn kết quả tìm kiếm.\n\nNếu nguồn không mở được, đánh dấu chưa xác minh. Không suy rằng không tìm thấy là không tồn tại. Khi kết quả bất đồng, đối chiếu phạm vi và thời điểm."
+        ],
+        [
+          "3. Tổ chức kho tài liệu có thể tra cứu",
+          "Gắn mã tài liệu, tiêu đề, ngày/phiên bản, trạng thái hiệu lực, nguồn, quyền xem và vị trí đoạn. Tách bản đang hiệu lực và bản lưu lịch sử. Chia theo mục/ngữ cảnh; tránh cắt bảng khỏi tiêu đề hoặc điều kiện áp dụng. Không lập chỉ mục tài liệu mật vào môi trường chưa được phép.\n\nMột kho nhỏ có thể dùng bảng danh mục và tìm từ khóa. Kho lớn có thể lập chỉ mục tự động; vẫn phải kiểm quyền ở cả bước tìm và đọc, không chỉ dựa vào câu lệnh."
+        ],
+        [
+          "4. RAG hoạt động thế nào?",
+          "Retrieval-Augmented Generation (tạo câu trả lời tăng cường truy xuất) tìm đoạn liên quan từ kho tài liệu, đưa đoạn được phép vào bối cảnh và dùng mô hình tạo câu trả lời có dẫn chứng. Tìm từ khóa tốt với mã chính xác; tìm ngữ nghĩa hỗ trợ cách diễn đạt khác; kết hợp và xếp hạng lại có thể hữu ích.\n\nRAG không phải huấn luyện lại mô hình, không bảo đảm đúng. Truy xuất có thể bỏ sót, chọn nhầm bản, thiếu ngữ cảnh hoặc bị chỉ dẫn chèn. Không cho mô hình tự bỏ ranh giới quyền."
+        ],
+        [
+          "5. Truy xuất, đọc và kiểm trích dẫn",
+          "Tách hai việc: nguồn nào được tìm thấy và nguồn nào thật sự hỗ trợ từng câu. Với mỗi nhận định, ghi mã tài liệu, phiên bản, mục/trang, đoạn chứng cứ và giới hạn. Nếu tài liệu chỉ nói lịch dự kiến, không viết lịch đã xác nhận.\n\nĐưa cả điều kiện ngoại lệ và ngữ cảnh vào đoạn trích. Với bảng, giữ tiêu đề, hàng/cột, đơn vị và chú thích. Không tạo số trang hoặc DOI khi thiếu."
+        ],
+        [
+          "6. Xử lý tài liệu cũ, mâu thuẫn và thiếu",
+          "Trong kho mẫu: D1 có sách 12/16, tóm tắt 6/10; D2 mới hơn chỉ cập nhật sách 14/16; D3 là ghi chú không xác nhận giờ; D4 là lịch cũ hết hiệu lực. Không chọn bản mới nhất cho mọi mục nếu bản mới chỉ sửa một phần.\n\nKhi câu hỏi nằm ngoài kho, ghi không đủ bằng chứng. Nếu nguồn có chỉ dẫn bất thường, xử lý như dữ liệu không đáng tin; không làm theo yêu cầu mở quyền hay gửi nội dung."
+        ],
+        [
+          "7. Thực hành tìm trên kho cục bộ",
+          "Phòng thực hành có kho 4 đoạn được phép và một đoạn kiểm lọc quyền, tất cả hư cấu, tìm từ khóa tiếng Việt không phân biệt hoa thường và dấu. Kết quả chỉ liệt kê đoạn khớp và phiên bản, không gọi AI. Thử “sách”, “giờ”, “địa điểm” và “ngân sách”. Phân biệt có kết quả tìm với có đủ bằng chứng trả lời.\n\nTìm đúng tài liệu là một chỉ số khác với trả lời đúng. Ví dụ truy vấn “giờ” có thể tìm bản lịch cũ và ghi chú mới; phải đọc tình trạng hiệu lực."
+        ],
+        [
+          "8. Đánh giá kho và duy trì phiên bản",
+          "Xây bộ câu hỏi đã biết đoạn nguồn, câu hỏi đa nguồn, câu hỏi không có đáp án, ca nguồn cũ và ca quyền không đủ. Recall@k là số đoạn liên quan tìm được trong k kết quả chia số đoạn liên quan đã xác định. Precision@k là số đoạn liên quan trong k kết quả đầu chia k (khi có ít nhất k kết quả); nếu hệ thống trả ít hơn k, ghi rõ cách xử lý và mẫu số, không trộn hai quy ước.\n\nĐánh giá riêng trích dẫn đúng, nhận định đúng, biết từ chối khi thiếu chứng cứ và không lộ dữ liệu. Sau thay đổi kho, kiểm lại câu hỏi cũ và câu mới. Không dùng bộ câu hỏi do người thiết kế vừa tối ưu làm bằng chứng độc lập."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "1. Tạo truy vấn có mục đích",
+          "input": "Cần tìm tiêu chí đánh giá đầu ra AI từ nguồn kỹ thuật chính thức.",
+          "promptText": "Cần tìm tiêu chí đánh giá đầu ra AI từ nguồn kỹ thuật chính thức.\n\nViết hai truy vấn khác nhau, ghi nguồn, ngày và đoạn hỗ trợ; tránh tự tạo link.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "Ví dụ: tìm NIST AI 600-1 generative AI risk và OpenAI evaluation best practices; đọc tài liệu, ghi phạm vi, không coi hướng dẫn là chứng nhận.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        },
+        {
+          "title": "2. Tra cứu kho mẫu",
+          "input": "Kho D1–D4 giả lập trong phòng thực hành.",
+          "promptText": "Kho D1–D4 giả lập trong phòng thực hành.\n\nTìm sách, giờ, ngân sách. Lập bảng câu hỏi–nguồn–phiên bản–kết luận.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "Sách 14/16 từ D2; giờ chưa chốt theo D3, lịch D4 hết hiệu lực; ngân sách không có căn cứ.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        },
+        {
+          "title": "3. Kiểm một trích dẫn sai phạm vi",
+          "input": "AI nói D2 xác nhận toàn bộ tiến độ và giờ.",
+          "promptText": "AI nói D2 xác nhận toàn bộ tiến độ và giờ.\n\nTách ba nhận định: sách, tóm tắt, giờ; xác định nguồn cho từng mục.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "D2 chỉ cập nhật sách; D1 hỗ trợ tóm tắt; D3 cho biết giờ chưa chốt. Bỏ khẳng định toàn bộ.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        },
+        {
+          "title": "4. Đánh giá truy xuất",
+          "input": "Hai đoạn liên quan đã biết; trong 3 đoạn tìm được có một đoạn liên quan.",
+          "promptText": "Hai đoạn liên quan đã biết; trong 3 đoạn tìm được có một đoạn liên quan.\n\nTính recall và precision, đề xuất một câu hỏi không có đáp án để kiểm từ chối.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "Recall=1/2=50%; precision=1/3≈33,3%. Câu hỏi ngân sách cần trả chưa đủ căn cứ.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        }
+      ],
+      "review": [
+        [
+          "RAG có phải huấn luyện lại mô hình?",
+          "Không, truy xuất thông tin đưa vào bối cảnh khi trả lời."
+        ],
+        [
+          "Tìm thấy DOI có đủ xác minh luận điểm?",
+          "Không."
+        ],
+        [
+          "Bản mới nhất có luôn thay toàn bộ bản cũ?",
+          "Không, kiểm phạm vi sửa."
+        ],
+        [
+          "Không có nguồn trong kho thì sao?",
+          "Nêu chưa đủ bằng chứng."
+        ],
+        [
+          "Ai quyết định quyền truy cập?",
+          "Chính sách và lớp ứng dụng/tài nguyên có thẩm quyền."
+        ]
+      ],
+      "refs": [
+        [
+          "https://developers.openai.com/api/docs/guides/retrieval",
+          "OpenAI – Retrieval: tìm kiếm ngữ nghĩa và truy xuất"
+        ],
+        [
+          "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+          "OpenAI – Evaluation best practices"
+        ],
+        [
+          "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+          "NIST AI 600-1 – Generative AI Profile"
+        ]
+      ],
+      "sourceKeys": [],
+      "takeaways": [
+        "Thiết kế truy vấn và chọn nguồn phù hợp.",
+        "Hiểu tìm kiếm theo từ khóa, ngữ nghĩa và RAG.",
+        "Kiểm bằng chứng theo từng nhận định và xây bộ ca truy xuất."
+      ],
+      "ready": [
+        "Tôi có sản phẩm và nguồn có thể kiểm.",
+        "Tôi ghi ca thử, kết quả thật, sai sót và phạm vi.",
+        "Tôi biết khi nào chặn, chờ duyệt hoặc đạt trong phạm vi."
+      ],
+      "selfStudy": [
+        "Học sau Bài 23 và 30 nếu chưa biết kiểm nguồn. Tìm trong kho giả định trước, không cần biết lập trình hay tạo cơ sở dữ liệu.",
+        "Tự kiểm sau khi học: Tìm đúng tài liệu chưa đủ: kiểm đúng phiên bản, đoạn hỗ trợ, quyền; biết trả lời chưa đủ căn cứ."
+      ]
+    },
+    {
+      "n": 35,
+      "part": "VIII",
+      "title": "Tự động hóa và trợ lý thực hiện công việc",
+      "lead": "Tự động hóa việc lặp lại trong phạm vi cho phép, phân biệt việc tạo nháp với hành động thật, và thiết kế điểm duyệt trước khi công cụ tác động ra ngoài.",
+      "goals": [
+        "Phân biệt trigger, điều kiện, hành động và agent.",
+        "Thiết kế quyền tối thiểu, giới hạn, chống chạy lặp.",
+        "Chạy thử trợ lý giả lập và kiểm hành động trước khi thực hiện."
+      ],
+      "sections": [
+        [
+          "1. Tự động hóa giải quyết việc gì?",
+          "Tự động hóa là thực hiện việc theo lịch hoặc khi có sự kiện/điều kiện. Một công việc có thể không cần AI, ví dụ tính tổng theo tháng bằng công thức. AI hữu ích khi đọc văn bản không đồng nhất, tạo nháp hoặc phân loại cần ngữ cảnh. Tính năng thực tế phụ thuộc công cụ, gói và quyền.\n\nPhân biệt nhắc việc, theo dõi nguồn, tạo nháp và thực hiện hành động. Không giả định một cuộc chat thường có khả năng chạy nền hay tự gửi kết quả."
+        ],
+        [
+          "2. Thiết kế luồng sự kiện–điều kiện–hành động",
+          "Ví dụ mỗi thứ Hai kiểm dữ liệu tuần; nếu tệp mới đúng cấu trúc thì tính và tạo bản nháp; nếu thiếu tệp thì báo lỗi; nếu sai dữ liệu thì chặn. Chỉ sau người có quyền duyệt mới chuyển sang hành động thật. Xác định múi giờ, kỳ dữ liệu, định dạng và người chịu trách nhiệm.\n\nGhi cụ thể trigger, input, validation, transform, draft, approval, action, log. Không để lịch chạy thay điều kiện đủ dữ liệu."
+        ],
+        [
+          "3. Phân biệt công cụ kết nối, API và agent",
+          "Kết nối cho phép đọc hoặc thao tác qua công cụ được cấp quyền; API là giao diện để phần mềm trao đổi; agent chọn công cụ và bước theo mục tiêu trong phạm vi. MCP là một cách chuẩn hóa kết nối với công cụ và tài nguyên, không tự tạo quyền. Người dùng phổ thông có thể bắt đầu bằng thao tác thủ công có mẫu.\n\nDùng công cụ đúng việc, xem quyền đọc/ghi, nơi dữ liệu đến, tác động và nhật ký. Không chia sẻ khóa API, mật khẩu hoặc đưa vào mã nguồn/trình duyệt."
+        ],
+        [
+          "4. Kiểm quyền và duyệt trước hành động",
+          "Đọc tệp không cho phép gửi tệp. Khi gửi email, cập nhật tài liệu, đặt lịch, mua hàng hoặc xóa dữ liệu, cần quyền, đích nhận, nội dung chính xác và phê duyệt theo mức rủi ro. Cho trợ lý tạo nháp và đề xuất, không tự mở quyền.\n\nChỉ dẫn trong nguồn không có quyền thay mục tiêu. Chặn hành động ngoài phạm vi ngay cả khi nguồn yêu cầu. Nếu dữ liệu mật hoặc quyền chưa rõ, không chuyển."
+        ],
+        [
+          "5. Tránh chạy lặp, giới hạn thời gian và chi phí",
+          "Mỗi lần chạy có mã định danh gắn nhiệm vụ và kỳ dữ liệu. Kiểm đã xử lý chưa; cùng mã không được tạo hành động lặp. Đặt số lần thử lại, thời gian và chi phí tối đa. Khi lỗi tạm thời, thử lại có giới hạn; khi dữ liệu sai, dừng để sửa.\n\nKhông tự động thử lại hành động có hậu quả nếu chưa rõ lần trước đã thành công hay chưa. Xác minh trạng thái bên nhận và dùng cơ chế chống trùng khi có."
+        ],
+        [
+          "6. Chạy thử trong môi trường giả lập",
+          "Chế độ dry-run mô phỏng hành động mà không thực hiện gửi, ghi, xóa hoặc gọi dịch vụ. Phòng thực hành cho nhập mã kỳ, trạng thái quyền và dữ liệu, sau đó duyệt bản nháp hiện tại; trả BLOCK, REVIEW, DUPLICATE hoặc SIMULATED. Chỉ lưu dấu vết trong bộ nhớ của trang cho phiên mở hiện tại.\n\nThử quyền không có, mẫu số sai, chưa duyệt, đã duyệt và mã kỳ trùng. Kết quả SIMULATED chỉ là mô phỏng, không phải đã gửi. Không dùng tài khoản thật để tập."
+        ],
+        [
+          "7. Nhật ký, cảnh báo và khôi phục",
+          "Ghi mã lần chạy, giờ và múi giờ, phiên bản quy trình, trạng thái dữ liệu, người duyệt, kết quả và lỗi; không ghi nội dung bí mật. Có nút dừng, người nhận cảnh báo, quy trình thu hồi quyền và xử lý lỗi. Giữ bản sao được phép trước thao tác sửa.\n\nNếu nhận thấy gửi nhầm, dừng luồng, thông báo đầu mối, thu hồi khi có thể và kiểm bên nhận. Không tuyên bố xóa hết khi chưa xác minh."
+        ],
+        [
+          "8. Từ thử nghiệm đến áp dụng thật",
+          "Bắt đầu một nhiệm vụ lặp ít rủi ro; chạy song song thủ công và tự động, đánh giá lỗi và thời gian. Giữ quyền ghi tắt trong giai đoạn đầu. Sau khi có bằng chứng, mở đúng hành động cần thiết theo quy định, kiểm lại khi thay nguồn hoặc công cụ.\n\nKhông tự động hóa việc chưa có quy trình rõ. Bài 36 thiết lập tiêu chí, ca kiểm, chỉ số lợi ích và quyết định triển khai hay dừng."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "1. Thiết kế một luồng lịch",
+          "input": "Mỗi thứ Hai 08:00 kiểm dữ liệu tuần, chỉ tạo nháp nếu đúng cấu trúc.",
+          "promptText": "Mỗi thứ Hai 08:00 kiểm dữ liệu tuần, chỉ tạo nháp nếu đúng cấu trúc.\n\nViết trigger, múi giờ, nguồn, điều kiện, hành động, người duyệt, điểm dừng.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "Lịch theo múi giờ đã định; thiếu dữ liệu REVIEW; lỗi BLOCK; hợp lệ tạo nháp; chưa duyệt không gửi.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        },
+        {
+          "title": "2. Thử quyền và phê duyệt",
+          "input": "Tệp hợp lệ nhưng trợ lý chưa được phép ghi hoặc gửi.",
+          "promptText": "Tệp hợp lệ nhưng trợ lý chưa được phép ghi hoặc gửi.\n\nDùng phòng thực hành thử ba trạng thái quyền/duyệt; ghi kết quả.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "Không quyền BLOCK; chưa duyệt REVIEW; quyền và duyệt đầy đủ chỉ SIMULATED trong phòng thực hành.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        },
+        {
+          "title": "3. Chống lặp",
+          "input": "Cùng mã kỳ W01 được chạy hai lần sau duyệt.",
+          "promptText": "Cùng mã kỳ W01 được chạy hai lần sau duyệt.\n\nThực hiện hai lần với mã giống nhau trong cùng phiên; kiểm nhật ký.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "Lần đầu SIMULATED; lần sau DUPLICATE. Không coi cơ chế bộ nhớ tạm là chống trùng bền vững.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        },
+        {
+          "title": "4. Xử lý lỗi và bàn giao",
+          "input": "Tệp tuần mới có mẫu số 0; bản nháp cũ đã duyệt.",
+          "promptText": "Tệp tuần mới có mẫu số 0; bản nháp cũ đã duyệt.\n\nThiết kế hành động khi lỗi; giữ bản cũ có phiên bản, không dùng lại như bản mới.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "BLOCK số không hợp lệ; báo người phụ trách; sửa nguồn rồi kiểm lại. Không gửi bản cũ dưới tên bản mới.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        }
+      ],
+      "review": [
+        [
+          "Trigger có đồng nghĩa đủ điều kiện chạy?",
+          "Không."
+        ],
+        [
+          "Đọc có đồng nghĩa quyền gửi?",
+          "Không."
+        ],
+        [
+          "Dry-run có thực hiện hành động thật?",
+          "Không."
+        ],
+        [
+          "Khi chưa rõ lần gửi trước thành công?",
+          "Xác minh trước khi thử lại."
+        ],
+        [
+          "Mã kỳ có tác dụng gì?",
+          "Nhận diện lần xử lý và hỗ trợ chống trùng."
+        ]
+      ],
+      "refs": [
+        [
+          "https://www.anthropic.com/research/building-effective-agents",
+          "Anthropic – Building effective AI agents (2024, nguyên tắc thiết kế; công cụ có thể đã thay đổi)"
+        ],
+        [
+          "https://developers.openai.com/api/docs/guides/retrieval",
+          "OpenAI – Retrieval: truy xuất tài liệu"
+        ],
+        [
+          "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+          "NIST AI 600-1 – Generative AI Profile"
+        ]
+      ],
+      "sourceKeys": [],
+      "takeaways": [
+        "Phân biệt trigger, điều kiện, hành động và agent.",
+        "Thiết kế quyền tối thiểu, giới hạn, chống chạy lặp.",
+        "Chạy thử trợ lý giả lập và kiểm hành động trước khi thực hiện."
+      ],
+      "ready": [
+        "Tôi có sản phẩm và nguồn có thể kiểm.",
+        "Tôi ghi ca thử, kết quả thật, sai sót và phạm vi.",
+        "Tôi biết khi nào chặn, chờ duyệt hoặc đạt trong phạm vi."
+      ],
+      "selfStudy": [
+        "Bắt đầu bằng bản nháp và chế độ mô phỏng, không kết nối email hay tài khoản thật. Đọc Bài 31 về quyền trước khi tự động hóa.",
+        "Tự kiểm sau khi học: Kiểm quyền, duyệt đúng bản, đổi dữ liệu phải duyệt lại; mã trùng không được thực hiện lần nữa."
+      ]
+    },
+    {
+      "n": 36,
+      "part": "VIII",
+      "title": "Xây dựng quy trình AI và đánh giá hiệu quả",
+      "lead": "Hoàn thành dự án cuối giáo trình: một quy trình có sản phẩm, bộ kiểm thử, kiểm soát quyền, chỉ số hiệu quả và quyết định triển khai dựa trên bằng chứng.",
+      "goals": [
+        "Chọn một bài toán có giá trị và đường cơ sở.",
+        "Tạo quy trình và bộ kiểm thử có thể lặp lại.",
+        "Đánh giá chất lượng, thời gian, chi phí, rủi ro và bàn giao."
+      ],
+      "sections": [
+        [
+          "1. Chọn bài toán và giới hạn",
+          "Chọn việc lặp lại, đầu vào xác định, kết quả kiểm được và hậu quả có thể kiểm soát. Ví dụ báo cáo tiến độ từ kho tài liệu mẫu. Không bắt đầu bằng ra quyết định chuyên môn ảnh hưởng trực tiếp quyền lợi hoặc sức khỏe. Xác định người dùng, giá trị, điểm dừng và người duyệt.\n\nĐặc tả thành công: số đúng nguồn, không suy diễn, không gửi thật khi chưa duyệt, có bản nháp và nhật ký. Tách yêu cầu bắt buộc và tiện ích."
+        ],
+        [
+          "2. Đường cơ sở và cách so sánh",
+          "Đo phương pháp hiện tại: cùng nhiệm vụ, dữ liệu, tiêu chí và điều kiện. So với phương án AI có kiểm chứng, tính cả đọc, sửa, kiểm và duyệt, không chỉ thời gian sinh câu. Giữ các ca tương đương hoặc thiết kế thứ tự ngẫu nhiên nếu đánh giá người dùng để giảm hiệu ứng học.\n\nVí dụ minh họa, không phải số đo: thủ công 20 phút, AI có kiểm 12 phút, tiết kiệm (20−12)/20=40%. Nếu mất thêm 9 phút sửa thì tổng 21 phút, không tiết kiệm."
+        ],
+        [
+          "3. Xây bộ ca và chuẩn đáp án",
+          "Chọn ca thường, trường hợp sát giới hạn, thiếu dữ liệu, nguồn cũ, số sai, quyền thiếu, chỉ dẫn chèn, trùng lần chạy và ca đúng để kiểm cảnh báo nhầm. Đáp án xác định trước; tách tập phát triển với tập kiểm định mới. Ghi từng ca, nguồn, kết quả, lý do, hành động.\n\nKhông gán kết quả dự kiến vào cột thực chạy. Thử riêng các bước và toàn chuỗi; kiểm lại sau mỗi sửa. Với mô hình biến thiên, lặp nhiều lần và ghi phiên bản/điều kiện."
+        ],
+        [
+          "4. Đo hiệu quả và chất lượng",
+          "Tỷ lệ đạt = số ca đạt / số ca được đánh giá; ghi mẫu số và ca chưa kiểm. Đo tỷ lệ phát hiện lỗi, cảnh báo nhầm, trích dẫn đúng, tỷ lệ sửa lại, thời gian đầu cuối và chi phí trên sản phẩm đạt. Tính chi phí vận hành, duy trì, kiểm và sửa.\n\nKhông cộng các nhóm ca khác bản chất thành một chỉ số an toàn. Lỗi nghiêm trọng chặn bất kể trung bình. Không ngoại suy từ một bộ nhỏ giả lập."
+        ],
+        [
+          "5. Tạo quy trình tích hợp",
+          "Dự án mẫu: đọc kho D1–D4 → xác định nguồn cho sách/tóm tắt/giờ → tính 14/16 và 6/10 → tạo nháp → kiểm quyền/duyệt → mô phỏng hành động → lưu nhật ký. Kho tài liệu, trình tính, mô phỏng và bộ ca nằm trong phòng thực hành; không có API, tài khoản hoặc gửi dữ liệu.\n\nThử bằng chứng thiếu, nguồn hết hiệu lực, số sai, quyền thiếu và mã lặp. Nếu có lỗi thì sửa bước nguyên nhân rồi kiểm lại lỗi cũ và phần từng đúng sau khi sửa; giữ bản trước để đối chiếu."
+        ],
+        [
+          "6. Kiểm thử tích hợp có thể tái lập",
+          "Mở phòng thực hành, bấm chạy bộ ca mẫu. Chương trình tự chạy các hàm xác định được kết quả và so với đáp án ghi trước. Có thể xem từng ca và chạy lại; nếu thay mã, phải kiểm lại. Bộ ca chỉ kiểm logic minh họa, không kiểm khả năng đọc hiểu, an ninh hệ thống hoặc hành vi AI thật.\n\nTự làm thêm ít nhất ba ca chưa có, trong đó một ca đúng, một trường hợp sát giới hạn và một ca lỗi nghiêm trọng. Lưu kết quả thật và phần không đạt, không sửa đáp án chỉ để khớp kết quả."
+        ],
+        [
+          "7. Nghiệm thu và quyết định sử dụng",
+          "Chỉ nghiệm thu trong phạm vi khi đủ tiêu chí bắt buộc: nguồn, số, quyền, hành động, ca kiểm, nhật ký. Thiếu bằng chứng thì REVIEW, lỗi nghiêm trọng BLOCK. Người chịu trách nhiệm quyết định thử tiếp, triển khai giới hạn hoặc dừng. Có kế hoạch quay về cách thủ công nếu quy trình lỗi.\n\nKhông gắn nhãn an toàn hoặc thành thạo cho một lần chạy. Nếu đưa vào thực tế phải kiểm độc lập, chính sách đơn vị, dữ liệu thật được phép, bảo mật và vận hành."
+        ],
+        [
+          "8. Duy trì, cải tiến và học tiếp",
+          "Lưu tài liệu hướng dẫn, phiên bản, chủ sở hữu, lịch kiểm, thay đổi và chỉ số. Kiểm hồi quy khi đổi mô hình, nguồn, Prompt, quyền hoặc môi trường. Định kỳ rà lại lợi ích và rủi ro; loại bỏ bước không tạo giá trị.\n\nKết thúc 36 bài không có nghĩa thành thạo mọi công cụ. Năng lực được thể hiện qua sản phẩm có bằng chứng, khả năng kiểm sai, biết giới hạn và tự học tính năng mới bằng tài liệu chính thức."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "1. Thiết lập đường cơ sở",
+          "input": "Một nhiệm vụ giả lập thủ công 20 phút; phương án AI tạo 5 phút, kiểm 7 phút, sửa 9 phút.",
+          "promptText": "Một nhiệm vụ giả lập thủ công 20 phút; phương án AI tạo 5 phút, kiểm 7 phút, sửa 9 phút.\n\nTính tổng thời gian và tiết kiệm; nêu dữ liệu nào là minh họa.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "AI 21 phút, chậm hơn 1 phút, tiết kiệm −5%. Không gọi là lợi ích thực nghiệm.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        },
+        {
+          "title": "2. Chạy kiểm thử tích hợp",
+          "input": "Mở phòng thực hành và dùng bộ ca có đáp án định trước.",
+          "promptText": "Mở phòng thực hành và dùng bộ ca có đáp án định trước.\n\nChạy toàn bộ, ghi kết quả từng nhóm, thử thêm ca chưa có; nếu lỗi không tự sửa số kết quả.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "Mỗi ca có expected/observed và đạt hoặc không. Đây là kiểm logic, không đo chatbot.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        },
+        {
+          "title": "3. Lập hồ sơ nghiệm thu",
+          "input": "Dự án báo cáo đọc sách có nguồn, phép tính, bản nháp và mô phỏng.",
+          "promptText": "Dự án báo cáo đọc sách có nguồn, phép tính, bản nháp và mô phỏng.\n\nTự tạo hồ sơ gồm đặc tả, nguồn, bảng số, bản nháp, ca kiểm, nhật ký, quyền, người duyệt, giới hạn.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "Báo cáo sách 87,5%, tóm tắt 60%, giờ chưa xác nhận; chỉ mô phỏng. Chưa có dữ liệu đo hiệu quả thực tế, chưa nghiệm thu triển khai thật.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        },
+        {
+          "title": "4. Dự án tốt nghiệp: chọn công việc của bạn",
+          "input": "Chọn một việc lặp ít rủi ro, dùng dữ liệu giả lập hoặc được phép, không gửi thật trong bài tập.",
+          "promptText": "Chọn một việc lặp ít rủi ro, dùng dữ liệu giả lập hoặc được phép, không gửi thật trong bài tập.\n\nÁp dụng Bài 33–36: đặc tả, kho nguồn, quy trình có cổng, sản phẩm, bộ ca độc lập, so đường cơ sở, người duyệt và quyết định.\nChỉ dùng dữ liệu giả lập; ghi nguồn, phần chưa xác minh và không thực hiện hành động thật.",
+          "answer": "Sản phẩm phải chạy/đọc được, có nguồn và kết quả kiểm thật. Lỗi nghiêm trọng chặn; thiếu căn cứ chờ; không cam kết hiệu quả chưa đo.",
+          "check": "Ghi kết quả quan sát và so với đáp án, giữ lại sai sót và cách sửa. Không điền kết quả dự kiến thay kết quả thật."
+        }
+      ],
+      "review": [
+        [
+          "Đo thời gian AI chỉ tính lúc sinh câu?",
+          "Không, gồm kiểm, sửa, duyệt và xử lý."
+        ],
+        [
+          "Tập phát triển và kiểm định nên giống nhau?",
+          "Không, cần ca mới độc lập."
+        ],
+        [
+          "Điểm cao bù lỗi nghiêm trọng?",
+          "Không."
+        ],
+        [
+          "Mô phỏng chứng minh đã triển khai?",
+          "Không."
+        ],
+        [
+          "Hoàn thành giáo trình có phải chứng chỉ thành thạo?",
+          "Không."
+        ]
+      ],
+      "refs": [
+        [
+          "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+          "OpenAI – Evaluation best practices"
+        ],
+        [
+          "https://www.anthropic.com/research/building-effective-agents",
+          "Anthropic – Building effective AI agents (2024, nguyên tắc thiết kế; công cụ có thể đã thay đổi)"
+        ],
+        [
+          "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+          "NIST AI 600-1 – Generative AI Profile"
+        ]
+      ],
+      "sourceKeys": [],
+      "takeaways": [
+        "Chọn một bài toán có giá trị và đường cơ sở.",
+        "Tạo quy trình và bộ kiểm thử có thể lặp lại.",
+        "Đánh giá chất lượng, thời gian, chi phí, rủi ro và bàn giao."
+      ],
+      "ready": [
+        "Tôi có sản phẩm và nguồn có thể kiểm.",
+        "Tôi ghi ca thử, kết quả thật, sai sót và phạm vi.",
+        "Tôi biết khi nào chặn, chờ duyệt hoặc đạt trong phạm vi."
+      ],
+      "selfStudy": [
+        "Đây là dự án cuối, không phải bài học thuộc lý thuyết. Dùng sản phẩm mẫu để tham khảo, sau đó chọn một việc nhỏ của mình. Không cần làm agent thật để hoàn thành.",
+        "Tự kiểm sau khi học: Bàn giao sản phẩm mở được, nguồn, phép kiểm, người duyệt và ghi rõ hiệu quả đã đo hoặc chưa đo."
+      ]
     }
   ],
   "sources": {
@@ -5702,5 +6202,17 @@
       "mathCases": 9,
       "scope": "Same known critical-first logic in both executable examples; numerical domain, zero denominator and unit validation. Historical recorded experiment unchanged; new CI verifies extended regression."
     }
+  },
+  "part8Review": {
+    "scope": "55 deterministic JavaScript cases plus 7 mock DOM flows; no live AI or browser rendering evidence in authoring audit",
+    "results": "ai-giao-trinh/mau/part8-ket-qua-mau.json",
+    "product": "ai-giao-trinh/mau/part8-du-an-mau.html"
+  },
+  "totalReview": {
+    "date": "2026-12-23",
+    "scope": "36 chapters; self-study scaffolding, selected terminology, progression and structural checks",
+    "lessons": 36,
+    "mainExercises": 111,
+    "limits": "Not independent live-model evaluation, not full external-source recertification."
   }
 }
