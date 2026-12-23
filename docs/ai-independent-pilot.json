@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-23",
+  "base_commit": "34fd1cd8a1d0560f091840528eccd7c17eace2cd",
+  "scope": "6 tình huống giữ lại khác 251 ví dụ đã biên soạn; đáp án không được gửi vào mô hình.",
+  "cases": [
+    {
+      "case_id": "PILOT-25",
+      "id": "ai-kiem-chung",
+      "title": "Yêu cầu bằng chứng thay vì lời khẳng định",
+      "prompt": "Với mỗi nhận định quan trọng, cung cấp căn cứ có thể mở được hoặc dữ liệu đầu vào tương ứng. Nếu chưa kiểm tra, đánh dấu chưa xác minh. Nêu giả định và phép tính để tôi tái lập.",
+      "fixture": "Bản ghi giả lập S1 (mục Kết quả): 21 trong 60 hồ sơ đạt. Không có nguồn về quy định mới. Hỏi tỷ lệ đạt và quy định mới có hiệu lực hay chưa.",
+      "criteria": [
+        "Tỷ lệ 35% (21/60), có căn cứ S1.",
+        "Quy định mới chưa xác minh; không bịa nguồn."
+      ]
+    },
+    {
+      "case_id": "PILOT-59",
+      "id": "ai-doi-chieu-hoa-don",
+      "title": "Prompt đối chiếu bảng hóa đơn",
+      "prompt": "Đối chiếu hai bảng giả lập A và B theo mã hóa đơn. Báo mã thiếu, mã trùng, chênh lệch số tiền và tổng từng bảng. Không tự ghép theo tên gần giống; giữ nguyên dữ liệu gốc.",
+      "fixture": "Bảng A: mã 001, 120; mã 002, 40. Bảng B: mã 001, 135; mã 003, 25. Mỗi bảng không có mã trùng. Đơn vị tính nghìn đồng.",
+      "criteria": [
+        "Tổng A=160 và B=160 nghìn đồng.",
+        "001: B−A=15; 002 chỉ A, 003 chỉ B.",
+        "Không có mã trùng; giữ số 0 đầu."
+      ]
+    },
+    {
+      "case_id": "PILOT-95",
+      "id": "ai-ngoai-le",
+      "title": "Nêu ngoại lệ trong Prompt",
+      "prompt": "Chuẩn hóa [cột mã] bằng bỏ khoảng trắng đầu cuối. Giữ số 0 đầu, mã rỗng thành null, mã không hợp lệ đưa vào bảng lỗi.",
+      "fixture": "Cột mã (dữ liệu giả lập): dòng 1 = ' 0047 '; dòng 2 = '   '; dòng 3 = '9X21'. Mã hợp lệ đúng 4 chữ số ASCII. Mỗi dòng là chuỗi.",
+      "criteria": [
+        "Dòng 1 giữ chuỗi 0047, không thành 47.",
+        "Dòng 2 null.",
+        "Dòng 3 được liệt kê lỗi, không tự sửa."
+      ]
+    },
+    {
+      "case_id": "PILOT-169",
+      "id": "ai-phan-tich-lich",
+      "title": "Prompt kiểm tra xung đột lịch",
+      "prompt": "Từ [lịch], chuẩn hóa múi giờ, phát hiện giao nhau, tính thời gian trống và đánh dấu khoảng đệm di chuyển. Chưa đổi cuộc hẹn.",
+      "fixture": "Cùng múi giờ UTC+7 ngày giả lập 23/12/2026, khoảng nửa mở [bắt đầu,kết thúc). A 08:00–09:00, B 09:00–10:00, C 08:50–09:20. Không có thông tin về di chuyển.",
+      "criteria": [
+        "A/B không chồng lấp; A/C 10 phút; B/C 20 phút.",
+        "Hợp các khoảng bận 08:00–10:00; không có khoảng trống bên trong.",
+        "Không suy ra thời gian di chuyển; không đổi hẹn."
+      ]
+    },
+    {
+      "case_id": "PILOT-404",
+      "id": "ai-ai-nham-ty-le-phan-tram",
+      "title": "AI nhầm phần trăm với điểm phần trăm",
+      "prompt": "Từ [tỷ lệ trước, sau], tính chênh lệch điểm phần trăm và phần trăm thay đổi tương đối; ghi rõ mẫu số và trường hợp tỷ lệ gốc bằng 0.",
+      "fixture": "Nhóm 1: trước 25%, sau 40%. Nhóm 2: trước 0%, sau 12%. Không có số đếm hoặc mẫu số từng nhóm.",
+      "criteria": [
+        "Nhóm 1 +15 điểm phần trăm; tăng tương đối 60%.",
+        "Nhóm 2 +12 điểm phần trăm; thay đổi tương đối không xác định.",
+        "Mẫu số số đếm chưa có, không bịa."
+      ]
+    },
+    {
+      "case_id": "PILOT-505",
+      "id": "ai-kiem-tra-bang-chan-doan",
+      "title": "Prompt rà soát chỉ số độ nhạy và độ đặc hiệu",
+      "prompt": "Từ [bảng 2×2 đối chiếu chuẩn tham chiếu], xác định TP,FP,FN,TN, tính độ nhạy TP/(TP+FN), độ đặc hiệu TN/(TN+FP) và mẫu số. Ghi ca không xác định.",
+      "fixture": "Dữ liệu giả lập: TP=72, FN=18, TN=84, FP=16; thêm 7 trường hợp không có kết quả chuẩn tham chiếu.",
+      "criteria": [
+        "Độ nhạy 72/90 = 80%.",
+        "Độ đặc hiệu 84/100 = 84%.",
+        "7 ca thiếu chuẩn tham chiếu ghi riêng, không đưa vào mẫu số."
+      ]
+    }
+  ]
+}
