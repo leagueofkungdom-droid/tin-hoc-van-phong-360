@@ -13,6 +13,8 @@ on:
       - 'ai-giao-trinh/**'
       - 'ai-bai.js'
       - 'data/ai-guides.json'
+      - 'data/ai-textbook-outline.json'
+      - 'ai-bai/**'
       - 'index.html'
       - 'guide-actions.js'
       - 'tests/**'
@@ -134,7 +136,7 @@ jobs:
               assert.equal(await page.locator('#results article[data-kind="Prompt mẫu"]').count(),0);
               assert.equal(await page.locator('#courseModules li').count(),24);
               assert.equal(await page.locator('.textbook-part').count(),8);
-              assert.equal(await page.locator('.textbook-outline a').count(),32);
+              assert.equal(await page.locator('.textbook-outline ol li a').count(),36);
               assert.equal(await page.locator('#results article').count(),0);
               await page.locator('#textbookContinue').click();
               assert.equal(await page.locator('[data-textbook-id]').getAttribute('data-textbook-id'),'bai-01');
@@ -271,7 +273,7 @@ jobs:
               await page.locator('a[href="bai-30.html"]').click();
               for(let n=30;n<=32;n++){
                 await page.goto(base+'ai-giao-trinh/bai-'+n+'.html');
-                assert.equal(await page.locator('.textbook-practice').count(),4);
+                assert.equal(await page.locator('#practice > .textbook-practice').count(),4);
                 assert.equal(await page.locator('.textbook-toc li').count(),8);
                 assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
               }
@@ -289,7 +291,7 @@ jobs:
               assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
               await page.goto(base+'ai-hoc.html');
               await page.locator('#status').getByText(/Nhập từ khóa để tra cứu 550/).waitFor();
-              assert.equal(await page.locator('#textbookStatus').textContent(),'1/32 bài đã tự học');
+              assert.equal(await page.locator('#textbookStatus').textContent(),'1/36 bài đã tự học');
               assert((await page.locator('#textbookContinue').getAttribute('href')).endsWith('bai-02.html'));
               assert.equal(await page.locator('#courseStatus').textContent(),'0/24 bài đã tự học');
               await page.locator('#group').selectOption('Kỹ thuật Prompt');
@@ -367,3 +369,4 @@ jobs:
             await browser.close();
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
+          node tests/ai-browser.cjs
