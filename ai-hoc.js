@@ -3,6 +3,10 @@ const $=id=>document.getElementById(id);
 const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/[^a-z0-9]+/g," ").trim();
 const storage="tracuu365-ai-favorites-v1";
 let data=[],limit=12,favorites=[];
+const initialHash=location.hash;let initialAnchorPending=Boolean(initialHash);for(const type of ["pointerdown","touchstart","wheel","keydown"])window.addEventListener(type,()=>{initialAnchorPending=false},{once:true,passive:true});
+function revealAnchor(){if(location.hash==="#practice-library")$("practice-library").open=true;}
+function settleInitialAnchor(){if(!initialAnchorPending||location.hash!==initialHash)return;initialAnchorPending=false;const target=$(initialHash.slice(1));if(target)requestAnimationFrame(()=>requestAnimationFrame(()=>{if(location.hash===initialHash)target.scrollIntoView({block:"start",behavior:"instant"})}));}
+revealAnchor();window.addEventListener("hashchange",()=>{initialAnchorPending=false;revealAnchor();if(location.hash==="#practice-library")requestAnimationFrame(()=>$("practice-library").scrollIntoView({block:"start"}))});
 const progressKey="tracuu365-ai-course-v1";
 let completed=[];
 try{const x=JSON.parse(localStorage.getItem(progressKey)||"[]");if(Array.isArray(x))completed=[...new Set(x.filter(v=>typeof v==="string"))]}catch{}
@@ -22,6 +26,7 @@ const displayKind=x=>x.lesson?"Hướng dẫn thực hành":x.type==="Hỏi đá
 function renderCourse(){const items=data.filter(x=>x.lesson).sort((a,b)=>a.lesson.order-b.lesson.order),container=$("courseModules");container.replaceChildren();const done=items.filter(x=>completed.includes(x.id)).length;$("courseProgress").max=items.length||1;$("courseProgress").value=done;$("courseStatus").textContent=done+"/"+items.length+" bài đã tự học";const next=items.find(x=>!completed.includes(x.id))||items[0];if(next){$("continueCourse").href="ai-bai/"+encodeURIComponent(next.id)+".html";$("continueCourse").textContent=done===items.length?"Ôn lại khóa học":done?"Tiếp tục học":"Bắt đầu bài 1"}for(const module of new Set(items.map(x=>x.lesson.module))){const box=el("section",undefined,"course-module");box.append(el("h3",module));const list=el("ol");for(const x of items.filter(x=>x.lesson.module===module)){const li=el("li"),a=el("a",x.lesson.order+". "+x.lesson.title);a.href="ai-bai/"+encodeURIComponent(x.id)+".html";li.append(a,el("span",(completed.includes(x.id)?"Đã học · ":"")+x.lesson.minutes+" phút","small"));list.append(li)}box.append(list);container.append(box)}}
 function render(){
   const phrase=norm($("q").value),q=phrase.split(" ").filter(Boolean),group=$("group").value,kind=$("kind").value,searching=q.length>0,saved=$("favorites").checked;
+  document.querySelectorAll(".library-mode").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.kind===kind)));$("faqSuggestions").hidden=Boolean(kind&&kind!=="Hỏi đáp");
   const box=$("results");box.replaceChildren();
   if(!searching&&!group&&!kind&&!saved){$("status").textContent="Nhập từ khóa để tra cứu 550 nội dung.";box.append(el("p","Học theo giáo trình ở trên, hoặc tìm câu hỏi, chủ đề và Prompt mẫu khi cần.","lookup-empty"));$("more").hidden=true;return}
   // FAQs are hidden without search except for explicitly saved items.
@@ -34,7 +39,7 @@ function render(){
   });
   if(searching){const rank=x=>{const t=norm(x.title+" "+(x.lesson?.title||""));return (norm(x.title)===phrase?100:0)+(t.includes(phrase)?40:0)+q.filter(w=>t.includes(w)).length*3;};rows.sort((a,b)=>rank(b)-rank(a));}
   else if(!saved&&kind!=="Prompt mẫu"){rows.sort((a,b)=>(a.lesson?.order??10000)-(b.lesson?.order??10000));}
-  $("status").textContent=rows.length+" bài · Hiển thị "+Math.min(limit,rows.length);
+  $("status").textContent=rows.length+" bài phù hợp"+(group||kind||saved?" với bộ lọc":"")+" · Hiển thị "+Math.min(limit,rows.length)+"/"+rows.length;
   for(const x of rows.slice(0,limit)){
     const card=el("article",undefined,"card");card.dataset.id=x.id;card.dataset.kind=kindOf(x);
     const title=el("h3"),a=el("a",x.lesson?.title||x.title);a.href="ai-bai/"+encodeURIComponent(x.id)+".html";title.append(a);
@@ -49,6 +54,7 @@ function render(){
 function resetList(){limit=12;render()}
 for(const id of ["group","kind","favorites"])$(id).addEventListener("change",()=>{resetList();if(id==="kind"&&$("kind").value==="Hỏi đáp"&&!norm($("q").value))$("q").focus()});$("q").addEventListener("input",resetList);$("clear").onclick=()=>{$("group").value=$("kind").value=$("q").value="";$("favorites").checked=false;resetList()};$("more").onclick=()=>{limit+=12;render()};
 document.querySelectorAll("[data-group]").forEach(a=>a.onclick=()=>{$("group").value=a.dataset.group; $("kind").value=$("q").value="";$("favorites").checked=false;resetList()});
-document.querySelectorAll("[data-kind]").forEach(a=>a.onclick=()=>{$("kind").value=a.dataset.kind;$("group").value=$("q").value="";$("favorites").checked=false;resetList();if(a.dataset.kind==="Hỏi đáp")requestAnimationFrame(()=>$("q").focus())});
+document.querySelectorAll("[data-kind]").forEach(a=>a.onclick=()=>{$("kind").value=a.dataset.kind;$("group").value=$("q").value="";$("favorites").checked=false;resetList();if(a.dataset.kind==="Hỏi đáp")requestAnimationFrame(()=>$("q").focus({preventScroll:true}))});
+document.querySelectorAll("[data-faq-query]").forEach(b=>b.onclick=()=>{$("kind").value="Hỏi đáp";$("group").value="";$("favorites").checked=false;$("q").value=b.dataset.faqQuery;resetList()});
 window.addEventListener("storage",e=>{if(e.key===storage||e.key===null){refreshSaved();if(data.length)render()}if(e.key===progressKey||e.key===null){refreshCourse();if(data.length)renderCourse()}});window.addEventListener("pageshow",()=>{refreshSaved();refreshCourse();if(data.length){renderCourse();render()}});
-fetch("data/ai-guides.json").then(r=>{if(!r.ok)throw Error("data");return r.json()}).then(rows=>{if(!Array.isArray(rows))throw Error("data");data=rows;for(const group of new Set(data.map(x=>x.category))){const opt=el("option",group);opt.value=group;$("group").append(opt)}renderCourse();render()}).catch(()=>{$("status").textContent="Không tải được thư viện. Hãy tải lại trang."});
+fetch("data/ai-guides.json").then(r=>{if(!r.ok)throw Error("data");return r.json()}).then(rows=>{if(!Array.isArray(rows))throw Error("data");data=rows;for(const group of new Set(data.map(x=>x.category))){const opt=el("option",group);opt.value=group;$("group").append(opt)}renderCourse();render();settleInitialAnchor()}).catch(()=>{$("status").textContent="Không tải được thư viện. Hãy tải lại trang.";settleInitialAnchor()});

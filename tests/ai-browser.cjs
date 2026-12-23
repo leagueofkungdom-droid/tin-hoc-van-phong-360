@@ -30,7 +30,7 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
    assert(await page.locator('#tu-hoc-nhanh').isVisible(),id);
    assert.equal(await page.locator('#practice > .textbook-practice').count(),n<=4?2:n<=29?3:4,id);
    await overflow();
-   try{await copy('[data-copy="practice0"]')}catch(e){throw new Error(id+' copy: '+e.message)}
+   try{await copy('[data-copy]')}catch(e){throw new Error(id+' copy: '+e.message)}
    const urls=await page.locator('a[download], a[href^="mau/"]').evaluateAll(a=>a.map(x=>x.href));
    urls.forEach(u=>files.add(u.split('#')[0]));
    await page.locator('#textbookDone').click();
@@ -52,6 +52,19 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   await other.locator('#textbookDone').click();
   await page.waitForFunction(()=>document.getElementById('textbookStatus').textContent==='36/36 bài đã tự học');
   await other.close();
+  // Direct anchors and mode controls.
+  await page.goto(base+'ai-hoc.html#library');await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Nhập từ khóa để tra cứu'));
+  await page.waitForFunction(()=>Math.abs(document.getElementById('library').getBoundingClientRect().top-16)<50);
+  assert.equal(await page.locator('.textbook-part[open]').count(),1);
+  assert.equal(await page.locator('.quick-nav a').count(),4);
+  await page.locator('#library .library-mode[data-kind="Prompt mẫu"]').click();
+  assert.equal(await page.locator('#library .library-mode[data-kind="Prompt mẫu"]').getAttribute('aria-pressed'),'true');
+  await page.locator('#library .library-mode[data-kind="Hỏi đáp"]').click();
+  for(const chip of await page.locator('[data-faq-query]').all()){const id=await chip.getAttribute('data-faq-id');await chip.click();assert(await page.locator('[data-id='+JSON.stringify(id)+']').count(),id)}
+  await page.locator('#clear').click();
+  await page.locator('.quick-nav a[href="#practice-library"]').click();assert(await page.locator('#practice-library').evaluate(e=>e.open));
+  await page.goto(base+'ai-hoc.html#builder');await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Nhập từ khóa để tra cứu'));assert.equal(await page.locator('#role').evaluate(e=>e.tagName),'TEXTAREA');
+  await page.locator('#clear').click();
   // Catalog search: exact title and accent-free title for representative types.
   const norm=s=>s.normalize('NFD').replace(/\p{M}/gu,'').replace(/đ/g,'d').replace(/Đ/g,'D');
   for(const row of [catalog.find(x=>x.type==='Hỏi đáp'),catalog.find(x=>x.type==='Prompt mẫu'),catalog.find(x=>x.category==='Kỹ thuật Prompt'),catalog.find(x=>x.lesson)]){
