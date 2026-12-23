@@ -6399,6 +6399,285 @@
     "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20b%E1%BA%A3n%20t%C3%A0i%20li%E1%BB%87u%20%C4%91%C3%A3%20%E1%BA%A9n%20d%E1%BB%AF%20li%E1%BB%87u%20tr%C6%B0%E1%BB%9Bc%20khi%20c%C3%B4ng%20b%E1%BB%91"
   },
   {
+    "id": "outlook-rule-sender",
+    "domain": "tin-hoc",
+    "category": "Outlook",
+    "title": "Tự chuyển thư từ người gửi vào thư mục bằng Rules",
+    "keywords": "Outlook Tự chuyển thư từ người gửi vào thư mục bằng Rules Quản lý thư  Quản lý thư",
+    "summary": "Nhận nhiều thư định kỳ từ một địa chỉ",
+    "url": "tin-hoc.html?q=T%E1%BB%B1%20chuy%E1%BB%83n%20th%C6%B0%20t%E1%BB%AB%20ng%C6%B0%E1%BB%9Di%20g%E1%BB%ADi%20v%C3%A0o%20th%C6%B0%20m%E1%BB%A5c%20b%E1%BA%B1ng%20Rules"
+  },
+  {
+    "id": "outlook-rule-review",
+    "domain": "tin-hoc",
+    "category": "Outlook",
+    "title": "Kiểm tra quy tắc khiến thư đến bị chuyển nhầm",
+    "keywords": "Outlook Kiểm tra quy tắc khiến thư đến bị chuyển nhầm Khắc phục lỗi  Khắc phục lỗi",
+    "summary": "Không thấy thư mới trong Inbox dù người gửi đã gửi",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20quy%20t%E1%BA%AFc%20khi%E1%BA%BFn%20th%C6%B0%20%C4%91%E1%BA%BFn%20b%E1%BB%8B%20chuy%E1%BB%83n%20nh%E1%BA%A7m"
+  },
+  {
+    "id": "outlook-quick-step",
+    "domain": "tin-hoc",
+    "category": "Outlook",
+    "title": "Xử lý thư đã đọc bằng Quick Steps",
+    "keywords": "Outlook Xử lý thư đã đọc bằng Quick Steps Quản lý thư  Quản lý thư",
+    "summary": "Thường xuyên lặp nhiều thao tác với một email",
+    "url": "tin-hoc.html?q=X%E1%BB%AD%20l%C3%BD%20th%C6%B0%20%C4%91%C3%A3%20%C4%91%E1%BB%8Dc%20b%E1%BA%B1ng%20Quick%20Steps"
+  },
+  {
+    "id": "outlook-schedule-new",
+    "domain": "tin-hoc",
+    "category": "Outlook",
+    "title": "Hẹn giờ gửi thư trong new Outlook hoặc web",
+    "keywords": "Outlook Hẹn giờ gửi thư trong new Outlook hoặc web Gửi thư  Gửi thư",
+    "summary": "Soạn thư trước nhưng cần gửi vào giờ làm việc",
+    "url": "tin-hoc.html?q=H%E1%BA%B9n%20gi%E1%BB%9D%20g%E1%BB%ADi%20th%C6%B0%20trong%20new%20Outlook%20ho%E1%BA%B7c%20web"
+  },
+  {
+    "id": "outlook-delay-classic",
+    "domain": "tin-hoc",
+    "category": "Outlook",
+    "title": "Trì hoãn gửi một thư trong Outlook classic",
+    "keywords": "Outlook Trì hoãn gửi một thư trong Outlook classic Gửi thư  Gửi thư",
+    "summary": "Muốn đặt thời điểm gửi trên Outlook cổ điển",
+    "url": "tin-hoc.html?q=Tr%C3%AC%20ho%C3%A3n%20g%E1%BB%ADi%20m%E1%BB%99t%20th%C6%B0%20trong%20Outlook%20classic"
+  },
+  {
+    "id": "outlook-signature-classic",
+    "domain": "tin-hoc",
+    "category": "Outlook",
+    "title": "Tạo chữ ký email chuẩn trên Outlook classic",
+    "keywords": "Outlook Tạo chữ ký email chuẩn trên Outlook classic Gửi thư  Gửi thư",
+    "summary": "Muốn thông tin liên hệ thống nhất ở cuối thư",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20ch%E1%BB%AF%20k%C3%BD%20email%20chu%E1%BA%A9n%20tr%C3%AAn%20Outlook%20classic"
+  },
+  {
+    "id": "onenote-meeting",
+    "domain": "tin-hoc",
+    "category": "OneNote",
+    "title": "Tổ chức ghi chú cuộc họp theo trang và mục",
+    "keywords": "OneNote Tổ chức ghi chú cuộc họp theo trang và mục Ghi chú  Ghi chú",
+    "summary": "Cần lưu biên bản, quyết định và đầu việc cùng nhau",
+    "url": "tin-hoc.html?q=T%E1%BB%95%20ch%E1%BB%A9c%20ghi%20ch%C3%BA%20cu%E1%BB%99c%20h%E1%BB%8Dp%20theo%20trang%20v%C3%A0%20m%E1%BB%A5c"
+  },
+  {
+    "id": "onenote-checklist",
+    "domain": "tin-hoc",
+    "category": "OneNote",
+    "title": "Tạo danh sách việc cần làm trong OneNote",
+    "keywords": "OneNote Tạo danh sách việc cần làm trong OneNote Quản lý ghi chú  Quản lý ghi chú",
+    "summary": "Cần đánh dấu nhiệm vụ đã hoàn thành",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20danh%20s%C3%A1ch%20vi%E1%BB%87c%20c%E1%BA%A7n%20l%C3%A0m%20trong%20OneNote"
+  },
+  {
+    "id": "onenote-tags",
+    "domain": "tin-hoc",
+    "category": "OneNote",
+    "title": "Gắn thẻ và tìm lại nội dung quan trọng",
+    "keywords": "OneNote Gắn thẻ và tìm lại nội dung quan trọng Quản lý ghi chú  Quản lý ghi chú",
+    "summary": "Cần tìm quyết định hoặc câu hỏi giữa nhiều trang",
+    "url": "tin-hoc.html?q=G%E1%BA%AFn%20th%E1%BA%BB%20v%C3%A0%20t%C3%ACm%20l%E1%BA%A1i%20n%E1%BB%99i%20dung%20quan%20tr%E1%BB%8Dng"
+  },
+  {
+    "id": "loop-onenote-component",
+    "domain": "tin-hoc",
+    "category": "Loop",
+    "title": "Tạo bảng đầu việc cộng tác bằng Loop trong OneNote",
+    "keywords": "Loop Tạo bảng đầu việc cộng tác bằng Loop trong OneNote Cộng tác  Cộng tác",
+    "summary": "Nhiều người cần cập nhật cùng một bảng",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20b%E1%BA%A3ng%20%C4%91%E1%BA%A7u%20vi%E1%BB%87c%20c%E1%BB%99ng%20t%C3%A1c%20b%E1%BA%B1ng%20Loop%20trong%20OneNote"
+  },
+  {
+    "id": "to-do-due-reminder",
+    "domain": "tin-hoc",
+    "category": "To Do",
+    "title": "Đặt hạn và nhắc việc bằng Microsoft To Do",
+    "keywords": "To Do Đặt hạn và nhắc việc bằng Microsoft To Do Quản lý công việc  Quản lý công việc",
+    "summary": "Cần hoàn thành báo cáo trước một ngày nhất định",
+    "url": "tin-hoc.html?q=%C4%90%E1%BA%B7t%20h%E1%BA%A1n%20v%C3%A0%20nh%E1%BA%AFc%20vi%E1%BB%87c%20b%E1%BA%B1ng%20Microsoft%20To%20Do"
+  },
+  {
+    "id": "to-do-repeat",
+    "domain": "tin-hoc",
+    "category": "To Do",
+    "title": "Tạo nhiệm vụ lặp lại định kỳ",
+    "keywords": "To Do Tạo nhiệm vụ lặp lại định kỳ Quản lý công việc  Quản lý công việc",
+    "summary": "Có việc phải thực hiện mỗi tuần",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20nhi%E1%BB%87m%20v%E1%BB%A5%20l%E1%BA%B7p%20l%E1%BA%A1i%20%C4%91%E1%BB%8Bnh%20k%E1%BB%B3"
+  },
+  {
+    "id": "to-do-steps",
+    "domain": "tin-hoc",
+    "category": "To Do",
+    "title": "Chia nhiệm vụ lớn thành các bước nhỏ",
+    "keywords": "To Do Chia nhiệm vụ lớn thành các bước nhỏ Quản lý công việc  Quản lý công việc",
+    "summary": "Cần theo dõi tiến độ một đầu việc nhiều phần",
+    "url": "tin-hoc.html?q=Chia%20nhi%E1%BB%87m%20v%E1%BB%A5%20l%E1%BB%9Bn%20th%C3%A0nh%20c%C3%A1c%20b%C6%B0%E1%BB%9Bc%20nh%E1%BB%8F"
+  },
+  {
+    "id": "windows-disk-inspect",
+    "domain": "tin-hoc",
+    "category": "Windows",
+    "title": "Kiểm tra phân vùng và dung lượng ổ đĩa",
+    "keywords": "Windows Kiểm tra phân vùng và dung lượng ổ đĩa Lưu trữ  Lưu trữ",
+    "summary": "Muốn biết ổ C và D thuộc ổ vật lý nào",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20ph%C3%A2n%20v%C3%B9ng%20v%C3%A0%20dung%20l%C6%B0%E1%BB%A3ng%20%E1%BB%95%20%C4%91%C4%A9a"
+  },
+  {
+    "id": "windows-disk-shrink",
+    "domain": "tin-hoc",
+    "category": "Windows",
+    "title": "Thu nhỏ phân vùng dữ liệu để tạo vùng trống",
+    "keywords": "Windows Thu nhỏ phân vùng dữ liệu để tạo vùng trống Lưu trữ  Lưu trữ",
+    "summary": "Cần tạo dung lượng unallocated trên ổ dữ liệu",
+    "url": "tin-hoc.html?q=Thu%20nh%E1%BB%8F%20ph%C3%A2n%20v%C3%B9ng%20d%E1%BB%AF%20li%E1%BB%87u%20%C4%91%E1%BB%83%20t%E1%BA%A1o%20v%C3%B9ng%20tr%E1%BB%91ng"
+  },
+  {
+    "id": "windows-device-status",
+    "domain": "tin-hoc",
+    "category": "Windows",
+    "title": "Xem mã lỗi thiết bị trong Device Manager",
+    "keywords": "Windows Xem mã lỗi thiết bị trong Device Manager Khắc phục lỗi  Khắc phục lỗi",
+    "summary": "Thiết bị không hoạt động hoặc có dấu chấm than",
+    "url": "tin-hoc.html?q=Xem%20m%C3%A3%20l%E1%BB%97i%20thi%E1%BA%BFt%20b%E1%BB%8B%20trong%20Device%20Manager"
+  },
+  {
+    "id": "windows-driver-rollback",
+    "domain": "tin-hoc",
+    "category": "Windows",
+    "title": "Quay lại driver trước nếu lỗi xảy ra sau cập nhật",
+    "keywords": "Windows Quay lại driver trước nếu lỗi xảy ra sau cập nhật Khắc phục lỗi  Khắc phục lỗi",
+    "summary": "Âm thanh hoặc thiết bị ngừng hoạt động ngay sau cập nhật driver",
+    "url": "tin-hoc.html?q=Quay%20l%E1%BA%A1i%20driver%20tr%C6%B0%E1%BB%9Bc%20n%E1%BA%BFu%20l%E1%BB%97i%20x%E1%BA%A3y%20ra%20sau%20c%E1%BA%ADp%20nh%E1%BA%ADt"
+  },
+  {
+    "id": "macos-time-machine",
+    "domain": "tin-hoc",
+    "category": "macOS",
+    "title": "Thiết lập sao lưu tự động bằng Time Machine",
+    "keywords": "macOS Thiết lập sao lưu tự động bằng Time Machine Sao lưu  Sao lưu",
+    "summary": "Muốn phục hồi file hoặc hệ thống khi ổ đĩa hỏng",
+    "url": "tin-hoc.html?q=Thi%E1%BA%BFt%20l%E1%BA%ADp%20sao%20l%C6%B0u%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20b%E1%BA%B1ng%20Time%20Machine"
+  },
+  {
+    "id": "macos-first-aid",
+    "domain": "tin-hoc",
+    "category": "macOS",
+    "title": "Kiểm tra lỗi ổ đĩa bằng Disk Utility First Aid",
+    "keywords": "macOS Kiểm tra lỗi ổ đĩa bằng Disk Utility First Aid Khắc phục lỗi  Khắc phục lỗi",
+    "summary": "Ổ ngoài có lỗi hoặc tệp khó mở",
+    "url": "tin-hoc.html?q=Ki%E1%BB%83m%20tra%20l%E1%BB%97i%20%E1%BB%95%20%C4%91%C4%A9a%20b%E1%BA%B1ng%20Disk%20Utility%20First%20Aid"
+  },
+  {
+    "id": "power-automate-desktop-flow",
+    "domain": "tin-hoc",
+    "category": "Power Automate",
+    "title": "Tạo luồng tự động hóa desktop đầu tiên",
+    "keywords": "Power Automate Tạo luồng tự động hóa desktop đầu tiên Tự động hóa  Tự động hóa",
+    "summary": "Có thao tác lặp lại muốn tự động hóa không cần VBA",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20lu%E1%BB%93ng%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20h%C3%B3a%20desktop%20%C4%91%E1%BA%A7u%20ti%C3%AAn"
+  },
+  {
+    "id": "power-automate-copy-files",
+    "domain": "tin-hoc",
+    "category": "Power Automate",
+    "title": "Tự sao chép các tệp báo cáo vào thư mục lưu trữ",
+    "keywords": "Power Automate Tự sao chép các tệp báo cáo vào thư mục lưu trữ Tự động hóa tệp  Tự động hóa tệp",
+    "summary": "Cần tạo bản sao định kỳ mà không ghi đè nguồn",
+    "url": "tin-hoc.html?q=T%E1%BB%B1%20sao%20ch%C3%A9p%20c%C3%A1c%20t%E1%BB%87p%20b%C3%A1o%20c%C3%A1o%20v%C3%A0o%20th%C6%B0%20m%E1%BB%A5c%20l%C6%B0u%20tr%E1%BB%AF"
+  },
+  {
+    "id": "power-automate-rename-files",
+    "domain": "tin-hoc",
+    "category": "Power Automate",
+    "title": "Thêm ngày vào tên tệp hàng loạt không cần code",
+    "keywords": "Power Automate Thêm ngày vào tên tệp hàng loạt không cần code Tự động hóa tệp  Tự động hóa tệp",
+    "summary": "Nhiều tệp cần đặt tên nhất quán",
+    "url": "tin-hoc.html?q=Th%C3%AAm%20ng%C3%A0y%20v%C3%A0o%20t%C3%AAn%20t%E1%BB%87p%20h%C3%A0ng%20lo%E1%BA%A1t%20kh%C3%B4ng%20c%E1%BA%A7n%20code"
+  },
+  {
+    "id": "excel-pq-unpivot",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Chuyển cột tháng thành từng dòng bằng Unpivot",
+    "keywords": "Excel Chuyển cột tháng thành từng dòng bằng Unpivot Power Query  Power Query",
+    "summary": "Bảng có 12 cột tháng, khó tổng hợp theo thời gian",
+    "url": "tin-hoc.html?q=Chuy%E1%BB%83n%20c%E1%BB%99t%20th%C3%A1ng%20th%C3%A0nh%20t%E1%BB%ABng%20d%C3%B2ng%20b%E1%BA%B1ng%20Unpivot"
+  },
+  {
+    "id": "excel-pivot-slicer",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Tạo nút lọc trực quan cho PivotTable",
+    "keywords": "Excel Tạo nút lọc trực quan cho PivotTable PivotTable  PivotTable",
+    "summary": "Muốn lọc báo cáo bằng nút bấm thay vì menu",
+    "url": "tin-hoc.html?q=T%E1%BA%A1o%20n%C3%BAt%20l%E1%BB%8Dc%20tr%E1%BB%B1c%20quan%20cho%20PivotTable"
+  },
+  {
+    "id": "excel-protect-workbook",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Khóa cấu trúc workbook tránh xóa hoặc đổi tên sheet",
+    "keywords": "Excel Khóa cấu trúc workbook tránh xóa hoặc đổi tên sheet Bảo vệ dữ liệu  Bảo vệ dữ liệu",
+    "summary": "Muốn hạn chế sửa cấu trúc file Excel",
+    "url": "tin-hoc.html?q=Kh%C3%B3a%20c%E1%BA%A5u%20tr%C3%BAc%20workbook%20tr%C3%A1nh%20x%C3%B3a%20ho%E1%BA%B7c%20%C4%91%E1%BB%95i%20t%C3%AAn%20sheet"
+  },
+  {
+    "id": "excel-data-model",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Đưa dữ liệu Power Query vào Data Model",
+    "keywords": "Excel Đưa dữ liệu Power Query vào Data Model Power Query  Power Query",
+    "summary": "Cần phân tích nhiều bảng có quan hệ thay vì ghép thành một bảng rộng",
+    "url": "tin-hoc.html?q=%C4%90%C6%B0a%20d%E1%BB%AF%20li%E1%BB%87u%20Power%20Query%20v%C3%A0o%20Data%20Model"
+  },
+  {
+    "id": "excel-record-format-macro",
+    "domain": "tin-hoc",
+    "category": "Excel",
+    "title": "Ghi macro định dạng bảng lặp lại",
+    "keywords": "Excel Ghi macro định dạng bảng lặp lại Tự động hóa  Tự động hóa",
+    "summary": "Thường xuyên áp dụng cùng định dạng cho báo cáo",
+    "url": "tin-hoc.html?q=Ghi%20macro%20%C4%91%E1%BB%8Bnh%20d%E1%BA%A1ng%20b%E1%BA%A3ng%20l%E1%BA%B7p%20l%E1%BA%A1i"
+  },
+  {
+    "id": "zotero-collect-source",
+    "domain": "tin-hoc",
+    "category": "Zotero",
+    "title": "Lưu tài liệu tham khảo bằng Zotero Connector",
+    "keywords": "Zotero Lưu tài liệu tham khảo bằng Zotero Connector Quản lý nguồn  Quản lý nguồn",
+    "summary": "Cần thu thập bài báo hoặc sách có metadata",
+    "url": "tin-hoc.html?q=L%C6%B0u%20t%C3%A0i%20li%E1%BB%87u%20tham%20kh%E1%BA%A3o%20b%E1%BA%B1ng%20Zotero%20Connector"
+  },
+  {
+    "id": "zotero-word-citation",
+    "domain": "tin-hoc",
+    "category": "Zotero",
+    "title": "Chèn trích dẫn Zotero vào tài liệu Word",
+    "keywords": "Zotero Chèn trích dẫn Zotero vào tài liệu Word Trích dẫn  Trích dẫn",
+    "summary": "Cần đánh số và tạo trích dẫn nhất quán",
+    "url": "tin-hoc.html?q=Ch%C3%A8n%20tr%C3%ADch%20d%E1%BA%ABn%20Zotero%20v%C3%A0o%20t%C3%A0i%20li%E1%BB%87u%20Word"
+  },
+  {
+    "id": "zotero-metadata-refresh",
+    "domain": "tin-hoc",
+    "category": "Zotero",
+    "title": "Sửa metadata sai và cập nhật danh mục tài liệu",
+    "keywords": "Zotero Sửa metadata sai và cập nhật danh mục tài liệu Trích dẫn  Trích dẫn",
+    "summary": "Tên tác giả hoặc năm xuất bản sai trong Word",
+    "url": "tin-hoc.html?q=S%E1%BB%ADa%20metadata%20sai%20v%C3%A0%20c%E1%BA%ADp%20nh%E1%BA%ADt%20danh%20m%E1%BB%A5c%20t%C3%A0i%20li%E1%BB%87u"
+  },
+  {
+    "id": "zotero-plugin-missing",
+    "domain": "tin-hoc",
+    "category": "Zotero",
+    "title": "Khôi phục thanh Zotero bị mất trong Word",
+    "keywords": "Zotero Khôi phục thanh Zotero bị mất trong Word Khắc phục lỗi  Khắc phục lỗi",
+    "summary": "Word không có thẻ Zotero dù đã cài ứng dụng",
+    "url": "tin-hoc.html?q=Kh%C3%B4i%20ph%E1%BB%A5c%20thanh%20Zotero%20b%E1%BB%8B%20m%E1%BA%A5t%20trong%20Word"
+  },
+  {
     "id": "kinh-dich-la-gi",
     "domain": "kinh-dich",
     "category": "Kinh Dịch",
