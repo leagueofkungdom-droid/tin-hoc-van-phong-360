@@ -1,0 +1,3849 @@
+{
+  "stats": {
+    "date": "2026-12-23",
+    "base_commit": "d946ea161fd7f55124322babc791e6b5505ff5c0",
+    "total_articles": 550,
+    "reference_cases": 251,
+    "executed_rule_checks": 90,
+    "executed_rule_checks_passed": 90,
+    "reference_only": 161,
+    "independent_model_runs": 0,
+    "external_platform_runs": 0,
+    "full_claim_certification": false
+  },
+  "scope": "Tình huống giả lập và đáp án trọng điểm, chưa chạy độc lập trên nền tảng AI; phép kiểm chỉ xác nhận quy tắc được mã hóa.",
+  "rows": [
+    {
+      "n": 2,
+      "fixture": "Hai công cụ giả định A đọc PDF, B xuất bảng; giá chưa biết.",
+      "reference_output": "Thử cùng 10 dòng, so độ đúng, quyền riêng tư, đầu ra; chưa kết luận giá hay chọn công cụ.",
+      "id": "ai-chon-cong-cu",
+      "title": "Chọn công cụ AI theo công việc",
+      "category": "AI cơ bản",
+      "prompt": "So sánh các công cụ AI cho ba tác vụ: đọc PDF, soạn văn bản và tổng hợp bảng. Dùng tiêu chí khả năng truy cập nguồn, định dạng đầu ra, quyền riêng tư và chi phí. Đánh dấu thông tin cần kiểm tra tại trang chính thức.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 25,
+      "fixture": "S1 ghi 12/40 đạt, không có quy định mới.",
+      "reference_output": "30% theo S1; quy định mới chưa xác minh.",
+      "id": "ai-kiem-chung",
+      "title": "Yêu cầu bằng chứng thay vì lời khẳng định",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Với mỗi nhận định quan trọng, cung cấp căn cứ có thể mở được hoặc dữ liệu đầu vào tương ứng. Nếu chưa kiểm tra, đánh dấu chưa xác minh. Nêu giả định và phép tính để tôi tái lập.",
+      "rule_check": {
+        "n": 25,
+        "actual": 0.3,
+        "expected": 0.3,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 27,
+      "fixture": "CNTT, xin bảng giả lập 10 dòng trước 25/12 để kiểm thử.",
+      "reference_output": "Tiêu đề: Đề nghị cung cấp dữ liệu thử. Kính gửi Phòng CNTT, đề nghị hỗ trợ bảng giả lập 10 dòng trước 25/12 để kiểm thử. Xin cảm ơn.",
+      "id": "ai-email",
+      "title": "Prompt soạn email công việc",
+      "category": "Thư viện Prompt",
+      "prompt": "Soạn email gửi [người nhận] để đề nghị cung cấp [tài liệu] trước [thời hạn]. Bối cảnh: [lý do]. Giọng lịch sự, rõ đầu việc, khoảng 120 từ. Không tự thêm địa chỉ email hoặc ngày chưa cung cấp. Đề xuất tiêu đề thư.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 28,
+      "fixture": "Họp 9h, An nhận kiểm 10 hồ sơ trước 25/12, dashboard chỉ đề xuất.",
+      "reference_output": "An: kiểm 10 hồ sơ, hạn 25/12; dashboard chưa chốt; địa điểm chưa rõ.",
+      "id": "ai-bien-ban",
+      "title": "Prompt tổng hợp biên bản họp",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ ghi chú [dán nội dung], lập biên bản gồm thời gian, thành phần, nội dung thảo luận, quyết định và bảng đầu việc (việc, người phụ trách, hạn). Không suy diễn quyết định chưa thống nhất. Ghi chưa xác định nếu thiếu.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 29,
+      "fixture": "Mẫu A01 có 12 mg/L; chưa đủ bằng chứng xác nhận.",
+      "reference_output": "Sample A01 contains 12 mg/L; there is insufficient evidence to confirm. Giữ mã, đơn vị, phủ định.",
+      "id": "ai-dich-thuat",
+      "title": "Prompt dịch văn bản giữ thuật ngữ và số liệu",
+      "category": "Thư viện Prompt",
+      "prompt": "Dịch [văn bản] sang tiếng Anh chuyên ngành [lĩnh vực]. Giữ nguyên tên riêng, đơn vị, số liệu, mã và cấu trúc. Lập bảng thuật ngữ khó nếu có; đánh dấu câu mơ hồ thay vì tự sửa nghĩa.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 30,
+      "fixture": "20 mẫu, 12 đạt, 8 chưa đạt, nội trú, thiếu dữ liệu ngoại trú.",
+      "reference_output": "5 ý: 20 mẫu; 12 đạt (60%); 8 chưa đạt (40%); nội trú; chưa có dữ liệu ngoại trú.",
+      "id": "ai-tom-tat",
+      "title": "Prompt tóm tắt tài liệu không mất ý",
+      "category": "Thư viện Prompt",
+      "prompt": "Tóm tắt [tài liệu] thành 5–7 ý. Giữ số liệu, kết luận, điều kiện áp dụng và hạn chế quan trọng. Phân biệt nội dung nguồn với nhận xét của bạn. Dẫn mục hoặc trang khi có thể.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 31,
+      "fixture": "A giá 2 triệu, 2 giờ; B 3 triệu, 1 giờ; độ an toàn chưa biết.",
+      "reference_output": "A rẻ 1 triệu, B nhanh 1 giờ; an toàn chưa xác minh.",
+      "id": "ai-so-sanh",
+      "title": "Prompt so sánh hai phương án",
+      "category": "Thư viện Prompt",
+      "prompt": "So sánh phương án A [mô tả] và B [mô tả] theo chi phí, lợi ích, công sức, rủi ro, điều kiện triển khai. Tách dữ kiện khỏi giả định. Nêu phương án phù hợp theo từng tình huống, không tự tạo giá hoặc xác suất.",
+      "rule_check": {
+        "n": 31,
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 33,
+      "fixture": "20 hồ sơ, 18 hoàn thành, 2 tồn; 8 slide, 10 phút.",
+      "reference_output": "Mục tiêu, phạm vi, khối lượng, hoàn thành, tồn, giới hạn, hành động, kết luận; 1+1+1+2+1+1+2+1=10 phút; note bám dữ liệu.",
+      "id": "ai-slide",
+      "title": "Nhờ AI xây dựng bài thuyết trình",
+      "category": "AI trong công việc",
+      "prompt": "Tạo nội dung 8 slide cho [chủ đề], thời lượng 10 phút, đối tượng [người nghe]. Mỗi slide gồm tiêu đề, tối đa 4 ý chính, đề xuất hình minh họa và lời thuyết trình. Chỉ dùng dữ liệu đã cung cấp, ghi rõ phần cần bổ sung.",
+      "rule_check": {
+        "n": 33,
+        "actual": 10,
+        "expected": 10,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 34,
+      "fixture": "Quy trình nhận văn bản, ghi mã, kiểm đủ, chuyển xử lý; thiếu trả bổ sung.",
+      "reference_output": "Nhận→ghi mã→kiểm→đủ: chuyển; thiếu: bổ sung; lưu nhật ký; không tự thêm quy định.",
+      "id": "ai-quy-trinh",
+      "title": "Nhờ AI viết quy trình thao tác chuẩn",
+      "category": "AI trong công việc",
+      "prompt": "Dựa trên các bước thực tế [mô tả], soạn quy trình gồm mục đích, phạm vi, người thực hiện, đầu vào, các bước, điểm kiểm soát, đầu ra và xử lý sai lệch. Không tự viện dẫn quy định chưa cung cấp.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 35,
+      "fixture": "A01,10; A01,20; A02,trống; A03,-5; lượng không âm.",
+      "reference_output": "4 dòng; A01 lặp 2 dòng; 1 thiếu, 1 âm; giữ dữ liệu.",
+      "id": "ai-du-lieu-thieu",
+      "title": "Nhờ AI rà soát chất lượng dữ liệu",
+      "category": "AI trong công việc",
+      "prompt": "Đọc bảng giả lập [đính kèm]. Báo số dòng, cột thiếu, khóa trùng, kiểu dữ liệu không hợp lệ, giá trị bất thường. Không xóa hoặc thay thế dữ liệu. Đề xuất quy tắc xử lý riêng cho từng vấn đề và số dòng ảnh hưởng.",
+      "rule_check": {
+        "n": 35,
+        "actual": [
+          4,
+          2,
+          1,
+          1
+        ],
+        "expected": [
+          4,
+          2,
+          1,
+          1
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 43,
+      "fixture": "Video 45 giây, 5 cảnh về viết prompt.",
+      "reference_output": "0–5s vấn đề, 5–13s mục tiêu, 13–22s bối cảnh, 22–34s ví dụ, 34–45s hậu kiểm; chưa dựng video.",
+      "id": "ai-kich-ban-video",
+      "title": "Viết prompt lập storyboard video",
+      "category": "AI hình ảnh và video",
+      "prompt": "Lập storyboard video 45 giây về cách viết prompt. Chia thành 5 cảnh, mỗi cảnh ghi thời lượng, nội dung hình, lời thoại, chữ trên màn hình và chuyển cảnh. Giữ lời thoại tiếng Việt dễ hiểu, không đưa số liệu chưa có nguồn.",
+      "rule_check": {
+        "n": 43,
+        "actual": 45,
+        "expected": 45,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 44,
+      "fixture": "5 mục Excel, Word, Định dạng, PDF, Lập trình; tìm dinh dang, Excel, abc, rỗng, LAP TRINH.",
+      "reference_output": "Số khớp lần lượt 1,1,0,5,1; chưa test giao diện.",
+      "id": "ai-viet-ma",
+      "title": "Nhờ AI viết mã kèm tiêu chí nghiệm thu",
+      "category": "AI lập trình",
+      "prompt": "Tạo một trang HTML/CSS/JS tĩnh có ô tìm kiếm danh sách 5 mục, tìm không phân biệt dấu tiếng Việt, responsive và không gửi dữ liệu ra mạng. Cung cấp mã đầy đủ, cách chạy và 5 ca kiểm thử có kết quả kỳ vọng.",
+      "rule_check": {
+        "n": 44,
+        "actual": [
+          1,
+          1,
+          0,
+          5,
+          1
+        ],
+        "expected": [
+          1,
+          1,
+          0,
+          5,
+          1
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 45,
+      "fixture": "const total=2; console.log(totl); ReferenceError.",
+      "reference_output": "Sửa totl thành total; kỳ vọng in 2, giữ logic.",
+      "id": "ai-debug",
+      "title": "Nhờ AI tìm và sửa lỗi lập trình",
+      "category": "AI lập trình",
+      "prompt": "Môi trường: [phiên bản]. Mã: [đoạn mã]. Lỗi: [thông báo đầy đủ]. Kết quả kỳ vọng: [mô tả]. Xác định nguyên nhân dựa trên bằng chứng, đề xuất bản vá nhỏ, giải thích và nêu cách kiểm thử. Không tự nói đã chạy nếu chưa có công cụ.",
+      "rule_check": {
+        "n": 45,
+        "actual": 2,
+        "expected": 2,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 54,
+      "fixture": "1 kg + 500 g + 3 không đơn vị.",
+      "reference_output": "Tổng hai giá trị hợp lệ 1,5 kg; không cộng 3.",
+      "id": "ai-kiem-tra-don-vi",
+      "title": "Kiểm soát đơn vị trong câu lệnh phân tích",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Từ bảng [dữ liệu], lập danh sách đơn vị từng cột. Chỉ cộng các đại lượng cùng đơn vị; trình bày hệ số quy đổi và tổng trước, sau quy đổi. Nếu thiếu đơn vị, dừng phép tính tương ứng.",
+      "rule_check": {
+        "n": 54,
+        "actual": 1.5,
+        "expected": 1.5,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 55,
+      "fixture": "S1 mục2: Chỉ dùng bản sao đã phê duyệt.",
+      "reference_output": "Trích nguyên văn câu trên (S1 mục2); diễn giải riêng: không thao tác bản chưa duyệt.",
+      "id": "ai-phan-biet-trich-dan",
+      "title": "Tách trích dẫn nguyên văn khỏi diễn giải",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Từ đoạn [nguồn], chọn tối đa ba trích dẫn ngắn, giữ nguyên chữ và ghi vị trí. Sau mỗi trích dẫn, viết diễn giải riêng, không đặt diễn giải trong ngoặc kép.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 59,
+      "fixture": "A:001=100,002=50; B:001=110,003=40.",
+      "reference_output": "Tổng mỗi bên150; 001 chênh10; 002 chỉ A; 003 chỉ B.",
+      "id": "ai-doi-chieu-hoa-don",
+      "title": "Prompt đối chiếu bảng hóa đơn",
+      "category": "AI trong công việc",
+      "prompt": "Đối chiếu hai bảng giả lập A và B theo mã hóa đơn. Báo mã thiếu, mã trùng, chênh lệch số tiền và tổng từng bảng. Không tự ghép theo tên gần giống; giữ nguyên dữ liệu gốc.",
+      "rule_check": {
+        "n": 59,
+        "actual": [
+          150,
+          150,
+          10
+        ],
+        "expected": [
+          150,
+          150,
+          10
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 61,
+      "fixture": "B1 chủ đề công việc, affect/effect/deadline/review/approve/draft/submit/revise.",
+      "reference_output": "Mẫu: The delay may ___ the deadline → affect; The ___ was a delay → effect; bộ đủ 8 từ, nghĩa, ví dụ, bài và đáp án.",
+      "id": "ai-hoc-tu-vung",
+      "title": "Prompt luyện từ vựng theo ngữ cảnh",
+      "category": "Thư viện Prompt",
+      "prompt": "Tạo bài luyện 8 từ về [chủ đề] ở trình độ [mức]. Mỗi từ có nghĩa, ví dụ và một câu điền khuyết. Đặt đáp án cuối bài, giải thích các từ dễ nhầm.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 63,
+      "fixture": "Excel web thiếu menu X, desktop có, chưa có tài liệu.",
+      "reference_output": "Kiểm quyền, gói, nền tảng và tài liệu phiên bản; nguyên nhân chưa xác minh.",
+      "id": "ai-sai-phien-ban",
+      "title": "AI hướng dẫn menu không có trên máy thì làm gì?",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Tôi dùng [ứng dụng, phiên bản, hệ điều hành]. Menu [tên] không xuất hiện. Hãy phân biệt tính năng chưa hỗ trợ, khác giao diện và thiếu quyền. Dẫn tài liệu chính thức đúng phiên bản hoặc ghi chưa xác minh.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 68,
+      "fixture": "Thông báo công khai, lịch nội bộ, hợp đồng hạn chế, bệnh án nhạy cảm.",
+      "reference_output": "Phân mức theo chính sách giả định; không đưa hồ sơ thật lên AI công cộng, dùng dữ liệu giả lập.",
+      "id": "ai-phan-loai-du-lieu",
+      "title": "Phân loại dữ liệu trước khi gửi cho AI",
+      "category": "Bảo mật và kiểm chứng",
+      "prompt": "Tạo checklist phân loại dữ liệu cho [loại công việc] theo bốn mức: công khai, nội bộ, hạn chế, nhạy cảm. Nêu ví dụ giả lập và biện pháp giảm dữ liệu cho từng mức. Không yêu cầu tôi cung cấp hồ sơ thật.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 69,
+      "fixture": "S1 18/20 đạt; 3 mục Kết quả, Hạn chế, Đề xuất.",
+      "reference_output": "90% (S1); chưa rõ nguyên nhân 2 hồ sơ; đề xuất xác minh; đủ 3 mục, không bịa.",
+      "id": "ai-dinh-nghia-tieu-chi",
+      "title": "Định nghĩa tiêu chí đánh giá trước khi yêu cầu AI làm",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Soạn báo cáo từ [dữ liệu] theo năm tiêu chí: đúng số liệu, đủ ba mục bắt buộc, mỗi kết luận có căn cứ, không thêm dữ kiện mới, dưới 400 từ. Kèm bảng tự đối chiếu từng tiêu chí với vị trí trong báo cáo.",
+      "rule_check": {
+        "n": 69,
+        "actual": 0.9,
+        "expected": 0.9,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 71,
+      "fixture": "Dự kiến 100 người, mới xác nhận nguồn 60.",
+      "reference_output": "Rủi ro thiếu 40; kiểm nguồn bổ sung và thời hạn, chưa kết luận thất bại.",
+      "id": "ai-phan-bien-phuong-an",
+      "title": "Yêu cầu phản biện theo giả định và bằng chứng",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Đọc [phương án]. Với mỗi điểm yếu, ghi nhận định đang xét, giả định liên quan, bằng chứng còn thiếu, hậu quả nếu giả định sai và đề xuất kiểm tra. Phân biệt lỗi thực sự với rủi ro chưa xác nhận.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 72,
+      "fixture": "S1 ngày tạo 01/12, không ngày ký; S2 ghi12, S3 ghi15.",
+      "reference_output": "Ngày ký chưa có dữ liệu; số hồ sơ cần xác minh S2/S3.",
+      "id": "ai-yeu-cau-khong-biet",
+      "title": "Cho phép AI trả lời chưa đủ thông tin",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Điền bảng [các trường] chỉ bằng thông tin có trong [tài liệu]. Trường thiếu ghi “chưa có dữ liệu”, trường mâu thuẫn ghi “cần xác minh” và chỉ rõ hai vị trí mâu thuẫn. Không tự suy ra giá trị.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 73,
+      "fixture": "Mục1 mục tiêu20 hồ sơ; mục2 tên A; mục4 hạn25/12. Đổi tên Mã và hạn26/12.",
+      "reference_output": "Chỉ đổi mục2,4; giữ mục1,3; nhật ký hai thay đổi.",
+      "id": "ai-kiem-tra-thay-doi",
+      "title": "Sửa tài liệu bằng danh sách thay đổi",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Chỉ sửa mục 2 và 4 của [văn bản] theo [yêu cầu]. Giữ nguyên các mục khác, số liệu và thuật ngữ đã chốt. Xuất bản đầy đủ sau sửa và bảng gồm vị trí, nội dung trước, nội dung sau, lý do.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 74,
+      "fixture": "14 ngày, 20 phút/ngày, yếu IF, vững SUM.",
+      "reference_output": "10 phút IF, 5 SUM, 5 kiểm mỗi ngày; ngày 7/14 kiểm tổng hợp; tổng280 phút.",
+      "id": "ai-lich-on-tap",
+      "title": "Prompt lập lịch ôn tập theo mức độ thành thạo",
+      "category": "Thư viện Prompt",
+      "prompt": "Lập kế hoạch 14 ngày cho [chủ đề], mỗi ngày [số phút]. Chia nội dung thành kiến thức mới, ôn lại và câu hỏi tự kiểm tra. Dành thời gian nhiều hơn cho mục tôi làm sai trong [kết quả tự đánh giá].",
+      "rule_check": {
+        "n": 74,
+        "actual": 280,
+        "expected": 280,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 75,
+      "fixture": "Nhân viên đăng ký tập huấn qua X trước25/12; thiếu đầu mối.",
+      "reference_output": "Thông báo đúng đối tượng, kênh, hạn; đầu mối [chưa rõ].",
+      "id": "ai-thong-bao-noi-bo",
+      "title": "Prompt soạn thông báo nội bộ rõ hành động",
+      "category": "Thư viện Prompt",
+      "prompt": "Soạn thông báo từ [nội dung đã duyệt]. Ghi đối tượng nhận, việc cần làm, thời hạn, địa điểm hoặc kênh thực hiện và đầu mối liên hệ. Thông tin chưa có đặt trong ngoặc vuông, không tự đặt ngày hoặc người phụ trách.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 76,
+      "fixture": "T01 bản mẫu chưa xong; T02 test phụ thuộc T01, hạn26/12, chưa phân công.",
+      "reference_output": "T01 đang làm; T02 chờ T01, chưa phân công; cần log, không báo hoàn tất.",
+      "id": "ai-bang-tien-do",
+      "title": "Prompt tạo bảng theo dõi tiến độ dự án",
+      "category": "AI trong công việc",
+      "prompt": "Từ [phạm vi và mốc thời gian], lập bảng mã công việc, đầu ra, người phụ trách nếu đã biết, hạn, phụ thuộc, tiêu chí hoàn thành và trạng thái. Đánh dấu người phụ trách chưa phân công; không tự xác nhận việc đã hoàn tất.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 77,
+      "fixture": "R1 chờ lâu nhưng thái độ tốt; R2 chờ lâu.",
+      "reference_output": "2 phản hồi, 3 lượt nhãn; chờ lâu2, thái độ tốt1.",
+      "id": "ai-phan-loai-phan-hoi",
+      "title": "Prompt mã hóa phản hồi khách hàng",
+      "category": "AI trong công việc",
+      "prompt": "Từ [phản hồi đã loại dữ liệu nhận dạng], lập bảng mã phản hồi, trích đoạn làm căn cứ, chủ đề, mức độ rõ ràng và hành động đề xuất. Một phản hồi có thể có nhiều chủ đề; ghi tổng số phản hồi riêng với tổng lượt gán nhãn.",
+      "rule_check": {
+        "n": 77,
+        "actual": [
+          2,
+          3,
+          2
+        ],
+        "expected": [
+          2,
+          3,
+          2
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 90,
+      "fixture": "A toán90%, B85%; chưa có tập tiếng Việt.",
+      "reference_output": "Chỉ so nếu cùng điều kiện; cần ca tiếng Việt đại diện, chưa kết luận tổng quát.",
+      "id": "ai-benchmark",
+      "title": "Đọc điểm benchmark mô hình AI",
+      "category": "AI cơ bản",
+      "prompt": "Từ [bảng benchmark], ghi tập kiểm thử, phiên bản, phương pháp chấm và điều kiện chạy. Đề xuất ca thử đại diện công việc thực tế.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 94,
+      "fixture": "Chi phí40%, tính năng60%; A(5,2), B(3,4).",
+      "reference_output": "A3,2 B3,6; đổi chi phí70%: A4,1 B3,3.",
+      "id": "ai-bang-quyet-dinh",
+      "title": "Yêu cầu ma trận quyết định có trọng số",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "So sánh A và B theo [tiêu chí, trọng số], thang 0–5 có định nghĩa. Hiển thị điểm gốc, điểm nhân trọng số, tổng và độ nhạy khi đổi trọng số.",
+      "rule_check": {
+        "n": 94,
+        "actual": [
+          3.2,
+          3.6,
+          4.1,
+          3.3
+        ],
+        "expected": [
+          3.2,
+          3.6,
+          4.1,
+          3.3
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 95,
+      "fixture": "Mã 4 số: “ 0012 ”, “ ”, “12A4”.",
+      "reference_output": "0012 chuỗi; null; 12A4 lỗi.",
+      "id": "ai-ngoai-le",
+      "title": "Nêu ngoại lệ trong Prompt",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Chuẩn hóa [cột mã] bằng bỏ khoảng trắng đầu cuối. Giữ số 0 đầu, mã rỗng thành null, mã không hợp lệ đưa vào bảng lỗi.",
+      "rule_check": {
+        "n": 95,
+        "actual": [
+          "0012",
+          null,
+          "invalid"
+        ],
+        "expected": [
+          "0012",
+          null,
+          "invalid"
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 96,
+      "fixture": "S1 hiện mắc, S2 mới mắc, S3 tỷ lệ mắc chưa định nghĩa.",
+      "reference_output": "Không gộp; S3 cần tử/mẫu số, thời kỳ.",
+      "id": "ai-kiem-tra-tinh-nhat-quan",
+      "title": "Kiểm tra nhất quán thuật ngữ",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Lập bảng thuật ngữ từ [văn bản], các biến thể, vị trí và cách gọi đề xuất; đánh dấu thuật ngữ gần nghĩa nhưng không đồng nhất.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 97,
+      "fixture": "100 đăng ký; giả định 80% đến.",
+      "reference_output": "Dự kiến80, chưa phải số thực đến.",
+      "id": "ai-phan-tach-gia-dinh",
+      "title": "Tách dữ kiện, giả định và suy luận",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Trình bày dữ kiện có nguồn, giả định chưa xác minh và suy luận có điều kiện. Mỗi suy luận phải ghi căn cứ tương ứng.",
+      "rule_check": {
+        "n": 97,
+        "actual": 80,
+        "expected": 80,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 98,
+      "fixture": "Giá10; số đơn thấp80, cơ sở100, cao120.",
+      "reference_output": "800,1000,1200; ±200, ±20%.",
+      "id": "ai-phan-tich-do-nhay",
+      "title": "Yêu cầu phân tích độ nhạy",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Tính [chỉ số] theo [công thức] với ba mức giả định thấp, cơ sở, cao do tôi cung cấp. Giữ biến còn lại cố định, ghi thay đổi tuyệt đối và tương đối.",
+      "rule_check": {
+        "n": 98,
+        "actual": [
+          800,
+          1000,
+          1200
+        ],
+        "expected": [
+          800,
+          1000,
+          1200
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 99,
+      "fixture": "XLOOKUP, lookup_value, #N/A.",
+      "reference_output": "Giữ cú pháp; giải nghĩa tiếng Việt, không đổi tên hàm.",
+      "id": "ai-yeu-cau-ngon-ngu",
+      "title": "Điều khiển ngôn ngữ và thuật ngữ song ngữ",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Giải thích [chủ đề] bằng tiếng Việt; lần đầu dùng thuật ngữ ghi tiếng Anh trong ngoặc. Giữ nguyên tên hàm, mã lỗi, tên trường và lập bảng thuật ngữ.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 101,
+      "fixture": "Hai dòng lượng2,3, thiếu đơn giá.",
+      "reference_output": "Đếm2, tổng lượng5; dừng tính tiền.",
+      "id": "ai-tieu-chi-dung",
+      "title": "Đặt điều kiện dừng cho nhiệm vụ nhiều bước",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Thực hiện kiểm tra, tính và đối chiếu. Nếu thiếu cột bắt buộc hoặc kiểm tra không khớp, dừng bước phụ thuộc và báo phần thiếu; hoàn thành phần độc lập.",
+      "rule_check": {
+        "n": 101,
+        "actual": 5,
+        "expected": 5,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 103,
+      "fixture": "A: Có thể gửi20 hồ sơ. B: Phải gửi20 hồ sơ.",
+      "reference_output": "Đổi mức bắt buộc; số20 giữ; không kết luận pháp lý.",
+      "id": "ai-so-sanh-phien-ban",
+      "title": "So sánh văn bản theo thay đổi ý nghĩa",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "So sánh A và B theo từng mục: thêm, bỏ, sửa; phân biệt hình thức và ý nghĩa, nêu ảnh hưởng với nghĩa vụ và số liệu. Không kết luận pháp lý.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 104,
+      "fixture": "Họp 9h25/12, An/Bình, chuẩn bị bảng việc, chưa có phòng.",
+      "reference_output": "Thư mời đủ giờ, thành phần, tài liệu, mục tiêu; phòng [chưa rõ].",
+      "id": "ai-thu-moi-hop",
+      "title": "Prompt soạn thư mời họp",
+      "category": "Thư viện Prompt",
+      "prompt": "Soạn thư từ [thông tin] gồm mục tiêu, thành phần, thời gian, địa điểm, tài liệu chuẩn bị và kết quả cần đạt. Đặt trường thiếu trong ngoặc vuông.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 105,
+      "fixture": "Nguồn SUMIF cộng giá trị thỏa điều kiện; A,B có giá10,20.",
+      "reference_output": "SUMIF theo A=10; bộ đầy đủ 10 câu bám nguồn, kèm giải thích đáp án.",
+      "id": "ai-bai-kiem-tra",
+      "title": "Prompt tạo đề tự kiểm tra",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [tài liệu học], tạo 10 câu nhận biết, giải thích và vận dụng. Ghi đáp án, căn cứ nguồn và lý do phương án sai; không hỏi ngoài tài liệu.",
+      "rule_check": {
+        "n": 105,
+        "actual": 10,
+        "expected": 10,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 106,
+      "fixture": "Khách báo giao trễ; chỉ xác nhận tiếp nhận, chưa duyệt bồi thường.",
+      "reference_output": "Ghi nhận, chuyển kiểm tra theo quy trình; không hứa bồi thường.",
+      "id": "ai-phan-hoi-lich-su",
+      "title": "Prompt trả lời phản hồi tiêu cực",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [phản hồi ẩn danh], viết lời ghi nhận vấn đề, thông tin đã xác minh, bước xử lý được phép cam kết và kênh liên hệ. Không hứa bồi thường chưa duyệt.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 107,
+      "fixture": "Trẻ10 tuổi, vòng tuần hoàn nước.",
+      "reference_output": "Bốc hơi, ngưng tụ, mưa; ví nắp nồi có giới hạn; hỏi giọt nước từ đâu, mưa đi đâu.",
+      "id": "ai-giai-thich-cho-tre",
+      "title": "Prompt giải thích theo độ tuổi",
+      "category": "Thư viện Prompt",
+      "prompt": "Giải thích [khái niệm] cho người học [độ tuổi], dùng ví dụ đời thường, nêu giới hạn phép ví von và hai câu hỏi kiểm tra.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 108,
+      "fixture": "S1 p2 kế hoạch20, hoàn thành12, chưa nêu nguyên nhân tồn.",
+      "reference_output": "12/20 (S1 p2); hỏi nguyên nhân 8 tồn, không suy chương khác.",
+      "id": "ai-ghi-chu-doc-sach",
+      "title": "Prompt lập phiếu đọc sách",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [đoạn được phép sử dụng], lập phiếu luận điểm, dẫn chứng ngắn, thuật ngữ, câu hỏi mở và nhận xét. Ghi phạm vi trang đã cung cấp.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 109,
+      "fixture": "Gửi nháp23/12 chưa duyệt; kiểm10/10 có log L1.",
+      "reference_output": "Hoàn thành kiểm10/10 (L1); nháp chờ duyệt, không ghi nghiệm thu.",
+      "id": "ai-bao-cao-tuan",
+      "title": "Prompt báo cáo tuần theo bằng chứng",
+      "category": "AI trong công việc",
+      "prompt": "Từ [nhật ký], lập báo cáo đầu ra hoàn thành kèm bằng chứng, việc đang làm, vướng mắc và kế hoạch tuần tới. Không biến dự kiến thành kết quả.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 110,
+      "fixture": "Thuê500, in20×5, thuế và nước chưa báo.",
+      "reference_output": "Tạm tính600, chưa phải tổng cuối.",
+      "id": "ai-phan-tich-chi-phi",
+      "title": "Prompt lập bảng cơ cấu chi phí",
+      "category": "AI trong công việc",
+      "prompt": "Từ [danh mục], lập bảng loại chi phí, số lượng, đơn giá, thành tiền, thuế nếu có căn cứ và tổng; đánh dấu khoản thiếu báo giá.",
+      "rule_check": {
+        "n": 110,
+        "actual": 600,
+        "expected": 600,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 111,
+      "fixture": "P. Kế toán U01, Phòng Kế toán U02 chưa xác minh.",
+      "reference_output": "Giữ hai mã, kiểm danh mục chuẩn trước hợp nhất.",
+      "id": "ai-chuan-hoa-ten",
+      "title": "Prompt chuẩn hóa tên đơn vị",
+      "category": "AI trong công việc",
+      "prompt": "Từ [danh sách], đề xuất tên gốc, tên chuẩn, căn cứ ghép và trạng thái cần xác nhận. Không tự hợp nhất tên gần giống.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 112,
+      "fixture": "Sổ20 hộp A, thực18; B khác đơn vị.",
+      "reference_output": "A −2 hộp; B chưa so, không suy thất thoát.",
+      "id": "ai-kiem-ke",
+      "title": "Prompt đối chiếu tồn kho",
+      "category": "AI trong công việc",
+      "prompt": "Đối chiếu [tồn sổ] với [kiểm kê] theo mã và đơn vị. Tính thực tế trừ sổ, ghi mã chưa ghép, trùng và khác đơn vị.",
+      "rule_check": {
+        "n": 112,
+        "actual": -2,
+        "expected": -2,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 113,
+      "fixture": "Hướng dẫn v2, /demo, E1/E2 mở, hạn25/12, chưa có người xác nhận.",
+      "reference_output": "Checklist file, hai lỗi, hạn, người xác nhận chưa rõ; không mật khẩu.",
+      "id": "ai-quy-trinh-ban-giao",
+      "title": "Prompt checklist bàn giao",
+      "category": "AI trong công việc",
+      "prompt": "Lập checklist tài liệu, vị trí lưu, phiên bản, việc mở, đầu mối, hạn và người xác nhận từ [công việc]. Không ghi mật khẩu.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 115,
+      "fixture": "1=A,2=B,99=thiếu; dữ liệu1,2,99,3.",
+      "reference_output": "A,B,thiếu,lỗi mã3; không coi B>A.",
+      "id": "ai-ma-hoa-muc",
+      "title": "Prompt kiểm tra mã hóa biến phân loại",
+      "category": "AI trong nghiên cứu",
+      "prompt": "Từ [từ điển biến], lập bảng mã gốc, nhãn, mã chuẩn, giá trị thiếu và xử lý mã sai. Không tạo nhóm mới ngoài đề cương.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 116,
+      "fixture": "1/3,0/10,0/0; 1 chữ số thập phân.",
+      "reference_output": "33,3%;0,0%;không xác định; giữ n/N.",
+      "id": "ai-kiem-tra-ty-le",
+      "title": "Prompt kiểm tra tỷ lệ và làm tròn",
+      "category": "AI trong nghiên cứu",
+      "prompt": "Tính lại tỷ lệ từ n và N, đối chiếu theo quy tắc làm tròn [số chữ số]. Ghi chênh lệch, trường hợp N=0; không tự sửa số đếm.",
+      "rule_check": {
+        "n": 116,
+        "actual": [
+          33.3,
+          0,
+          true
+        ],
+        "expected": [
+          33.3,
+          0,
+          true
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 121,
+      "fixture": "main.py, lệnh python main.py đã kiểm; pip install chưa thử.",
+      "reference_output": "README ghi lệnh chạy, môi trường/phụ thuộc chưa xác minh.",
+      "id": "ai-viet-readme",
+      "title": "Prompt viết README có thể làm theo",
+      "category": "AI lập trình",
+      "prompt": "Từ [cấu trúc và lệnh đã kiểm tra], soạn mục tiêu, môi trường, cài đặt, cấu hình mẫu, chạy, test và lỗi thường gặp. Đánh dấu lệnh chưa xác minh.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 124,
+      "fixture": "Banner1600×900, chủ thể phải x1100–1450.",
+      "reference_output": "16:9, vùng chữ trái, không sinh chữ; crop mobile cần kiểm chủ thể, chưa tạo ảnh.",
+      "id": "ai-ti-le-khung",
+      "title": "Prompt tạo hình theo tỷ lệ khung",
+      "category": "AI hình ảnh và video",
+      "prompt": "Mô tả ảnh [chủ đề] làm banner 16:9, chủ thể lệch phải, trái ít chi tiết để đặt chữ, không tạo chữ trong ảnh; nêu yếu tố giữ khi cắt mobile.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 125,
+      "fixture": "S1 A30/100,B60/100, nhóm có thể giao.",
+      "reference_output": "30%,60%, ghi mẫu số và S1; không dùng biểu đồ tròn nhóm chồng lấp.",
+      "id": "ai-bo-cuc-infographic",
+      "title": "Prompt lên nội dung infographic",
+      "category": "AI hình ảnh và video",
+      "prompt": "Từ [số liệu đã kiểm chứng], đề xuất tiêu đề, tối đa bốn chỉ số, đơn vị, mẫu số, nguồn, chú thích; xuất chữ riêng để kiểm tra.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 128,
+      "fixture": "Mô phỏng chữ mờ A0[?]8, không có ảnh thật.",
+      "reference_output": "A0[không rõ]8; đề nghị chụp lại; chưa kiểm OCR.",
+      "id": "ai-anh-doc-sai",
+      "title": "AI đọc sai chữ hoặc số trong ảnh",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Trích chữ [ảnh] theo dòng; ký tự mờ ghi [không rõ], không tự hoàn thành mã hoặc số. Nêu vùng cần chụp lại.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 130,
+      "fixture": "A20/100 nội trú, B30/100 ngoại trú cùng năm.",
+      "reference_output": "20%,30%, khác quần thể, chưa gọi mâu thuẫn.",
+      "id": "ai-mau-thuan-nguon",
+      "title": "Hai nguồn đưa thông tin khác nhau",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Lập bảng A và B theo tổ chức, ngày, phạm vi, định nghĩa, phương pháp, nội dung mâu thuẫn. Nêu phần giải thích được và cần xác minh.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 149,
+      "fixture": "OCR đọc đúng 12 nhưng gán cột đơn giá thay số lượng.",
+      "reference_output": "Lỗi gán cấu trúc, cần đối chiếu hàng/cột trước tính.",
+      "id": "ai-ocr",
+      "title": "OCR và AI đọc tài liệu khác nhau thế nào?",
+      "category": "AI cơ bản",
+      "prompt": "Giải thích chuỗi ảnh quét, OCR, kiểm tra văn bản, trích trường và phân tích. Dùng ví dụ hóa đơn chữ mờ, ô gộp.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 150,
+      "fixture": "Local lưu log; cloud gửi dịch vụ; giá chưa biết.",
+      "reference_output": "Local vẫn có nguy cơ log; cloud kiểm chính sách; chưa chọn.",
+      "id": "ai-local-cloud",
+      "title": "AI chạy cục bộ và trên đám mây",
+      "category": "AI cơ bản",
+      "prompt": "So sánh local và cloud theo luồng dữ liệu, phần cứng, tốc độ, cập nhật, log, quyền và chi phí tổng.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 151,
+      "fixture": "20 yêu cầu kết thúc/60s,2 lỗi, chưa đo phản hồi đầu.",
+      "reference_output": "20 yêu cầu/phút,18 thành công/phút,10% lỗi; latency chưa đo.",
+      "id": "ai-latency-throughput",
+      "title": "Độ trễ và thông lượng dịch vụ AI",
+      "category": "AI cơ bản",
+      "prompt": "Thiết kế phép đo 20 yêu cầu: thời gian tới phản hồi đầu, hoàn thành, số yêu cầu mỗi phút, tỷ lệ lỗi và độ dài đầu ra.",
+      "rule_check": {
+        "n": 151,
+        "actual": [
+          20,
+          18,
+          0.1
+        ],
+        "expected": [
+          20,
+          18,
+          0.1
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 153,
+      "fixture": "Ảnh gốc có logo bên thứ ba, giấy phép chưa biết.",
+      "reference_output": "Kiểm quyền nguồn, nhãn hiệu, điều khoản; chưa đủ căn cứ xuất bản.",
+      "id": "ai-ban-quyen-ai",
+      "title": "Kiểm tra bản quyền nội dung AI hỗ trợ tạo",
+      "category": "Bảo mật và kiểm chứng",
+      "prompt": "Lập checklist quyền nguồn, ảnh, nhãn hiệu, trích dẫn, giấy phép, điều khoản công cụ trước xuất bản [nội dung]. Đánh dấu vấn đề cần tư vấn pháp lý.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 156,
+      "fixture": "Trích ngày: 01/02 mơ hồ,2026-02-30 sai,2026-12-23 đúng.",
+      "reference_output": "Cần xác minh, lỗi, giữ; bộ đầy đủ 12 ca, chưa so model.",
+      "id": "ai-danh-gia-theo-mau",
+      "title": "Thiết kế tập câu hỏi đánh giá Prompt",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Tạo 12 ca thử cho [nhiệm vụ], gồm ca dễ, khó, ngoại lệ và thiếu dữ liệu. Ghi đáp án, tiêu chí pass/fail; so hai prompt nếu có công cụ chạy.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 157,
+      "fixture": "S1 năm2024 có40 ca, S2 không nói2025; hỏi2025.",
+      "reference_output": "Không tìm thấy trong nguồn, không suy từ2024.",
+      "id": "ai-gioi-han-nguon",
+      "title": "Chỉ cho phép AI dùng nguồn đã cung cấp",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Chỉ dùng [A,B] trả lời [câu hỏi], mỗi nhận định có vị trí nguồn. Thiếu căn cứ ghi không tìm thấy; kiến thức ngoài nguồn chỉ thêm khi được yêu cầu.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 158,
+      "fixture": "Ngày1:10,20; ngày2:5.",
+      "reference_output": "Tổng dòng35; theo ngày30+5=35, chênh0.",
+      "id": "ai-tinh-toan-doc-lap",
+      "title": "Kiểm tra phép tính bằng hai phương pháp",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Tính [chỉ số] theo công thức, ghi bảng trung gian. Kiểm tra bằng [phương pháp độc lập]; nêu chênh lệch, không ép khớp.",
+      "rule_check": {
+        "n": 158,
+        "actual": [
+          35,
+          35
+        ],
+        "expected": [
+          35,
+          35
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 159,
+      "fixture": "S1 thử10 ca giảm chờ; S2 8 ca không đổi, khác thiết kế.",
+      "reference_output": "Giữ bằng chứng hai chiều; chưa đủ căn cứ khẳng định hiệu quả.",
+      "id": "ai-bang-chung-phan-bac",
+      "title": "Yêu cầu bằng chứng trái chiều",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Đánh giá [giả thuyết] bằng chứng hỗ trợ và phản bác, ghi nguồn, phạm vi, độ trực tiếp, giới hạn và phần chưa biết.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 160,
+      "fixture": "R01 A10,R02 B5,R03 A20.",
+      "reference_output": "A30 (R01,R03), B5 (R02); 3 dòng, tổng35.",
+      "id": "ai-luu-dau-vet",
+      "title": "Yêu cầu dấu vết dữ liệu trong kết quả",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Từ [bảng có mã dòng], tổng hợp [nhóm]. Kèm bảng ánh xạ nhóm–mã, quy tắc loại và số dòng; giữ ID nguồn.",
+      "rule_check": {
+        "n": 160,
+        "actual": [
+          30,
+          5
+        ],
+        "expected": [
+          30,
+          5
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 161,
+      "fixture": "Chốt30/6, công bố29/6=10, sửa2/7=12.",
+      "reference_output": "Bản chốt10, cập nhật12 ghi riêng.",
+      "id": "ai-phan-tich-theo-thoi-diem",
+      "title": "Chốt mốc thời gian khi hỏi AI",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Tổng hợp [chủ đề] tính đến [ngày, múi giờ]. Ghi ngày sự kiện và ngày công bố riêng; phân biệt số liệu sơ bộ và cập nhật.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 163,
+      "fixture": "R1=10,R2=-2,R3=trống; chỉ giữ không âm.",
+      "reference_output": "Giữ R1, loại R2, R3 chờ; tổng3.",
+      "id": "ai-kiem-tra-tieu-chi-loai",
+      "title": "Yêu cầu ghi rõ lý do loại từng mục",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Lọc [bảng] theo [tiêu chí]. Xuất riêng bảng giữ và bảng loại có mã, lý do, tiêu chí vi phạm. Đối chiếu tổng số dòng; chưa rõ ghi cần xác nhận.",
+      "rule_check": {
+        "n": 163,
+        "actual": [
+          1,
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1,
+          1
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 164,
+      "fixture": "Q1 đổi mật khẩu đã biết, Q2 quên, Q3 đổi pass; nguồn chỉ Q1.",
+      "reference_output": "Gộp Q1/Q3, Q2 riêng thiếu nguồn.",
+      "id": "ai-lap-danh-muc-cau-hoi",
+      "title": "Prompt lập ngân hàng FAQ",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [câu hỏi ẩn danh], gom nhóm ý định, chọn câu đại diện, soạn đáp án từ [nguồn], ghi câu chưa đủ căn cứ. Giữ riêng trường hợp khác điều kiện.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 165,
+      "fixture": "2 người,2 ngày, ngân sách giả lập100, sẵn gạo; trứng/rau/đậu mỗi20.",
+      "reference_output": "Chi60, dự phòng40; xác nhận giá/dị ứng, không bảo đảm dinh dưỡng cá thể.",
+      "id": "ai-thuc-don-gia-dinh",
+      "title": "Prompt lập thực đơn theo ngân sách",
+      "category": "Thư viện Prompt",
+      "prompt": "Lập thực đơn [số ngày, số người, ngân sách], thực phẩm sẵn và dị ứng nếu có. Ghi nguyên liệu, tận dụng phần còn lại, giá chưa xác minh.",
+      "rule_check": {
+        "n": 165,
+        "actual": 40,
+        "expected": 40,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 166,
+      "fixture": "Ứng viên giảm lỗi nhập liệu3→1, kỳ chưa rõ.",
+      "reference_output": "Hỏi STAR về việc đã làm; không thêm chức danh hay thành tích.",
+      "id": "ai-chuan-bi-phong-van",
+      "title": "Prompt luyện phỏng vấn tuyển dụng",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [vị trí] và [kinh nghiệm thật], tạo 8 câu hỏi và cấu trúc tình huống–nhiệm vụ–hành động–kết quả. Chỉ dùng thành tích đã cung cấp.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 167,
+      "fixture": "Model giả lập X: kiểm nguồn, bật, tắt trước vệ sinh.",
+      "reference_output": "Checklist đúng thứ tự và nguồn từng mục; không dùng cho model khác.",
+      "id": "ai-doc-huong-dan-thiet-bi",
+      "title": "Prompt chuyển hướng dẫn thiết bị thành checklist",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [hướng dẫn chính thức đúng model], lập checklist chuẩn bị, thao tác, kiểm tra sau dùng và cảnh báo, ghi trang hoặc mục nguồn.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 168,
+      "fixture": "A9–10h, đi B40 phút, phải tới trước11h.",
+      "reference_output": "Đến10h40, đệm20 phút; giờ mở cần xác minh.",
+      "id": "ai-lap-chuyen-di",
+      "title": "Prompt lập lịch trình chuyến đi có điều kiện",
+      "category": "Thư viện Prompt",
+      "prompt": "Lập lịch [địa điểm, ngày, ngân sách, phương tiện]; ghi thời gian di chuyển ước tính, khoảng đệm, giờ mở cửa cần xác minh, phương án thay thế.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 169,
+      "fixture": "A09–10h, B10–11h, C09:59–10:15.",
+      "reference_output": "A/B không giao; A/C1 phút; B/C15 phút.",
+      "id": "ai-phan-tich-lich",
+      "title": "Prompt kiểm tra xung đột lịch",
+      "category": "AI trong công việc",
+      "prompt": "Từ [lịch], chuẩn hóa múi giờ, phát hiện giao nhau, tính thời gian trống và đánh dấu khoảng đệm di chuyển. Chưa đổi cuộc hẹn.",
+      "rule_check": {
+        "n": 169,
+        "actual": [
+          0,
+          1,
+          15
+        ],
+        "expected": [
+          0,
+          1,
+          15
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 170,
+      "fixture": "Hợp đồng giả lập trả10 ngày sau nghiệm thu; bàn giao20/12; chưa nghiệm thu.",
+      "reference_output": "Trích điều khoản, chưa tính hạn thanh toán, không tư vấn pháp lý.",
+      "id": "ai-doi-chieu-hop-dong",
+      "title": "Prompt trích điều khoản hợp đồng",
+      "category": "AI trong công việc",
+      "prompt": "Từ [hợp đồng], trích thanh toán, bàn giao, thời hạn, chấm dứt và trách nhiệm; ghi vị trí, bên có nghĩa vụ, điều kiện, câu hỏi chuyên gia.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 171,
+      "fixture": "18 hoàn thành đúng hạn/20 đủ điều kiện tháng12.",
+      "reference_output": "Tử18 mẫu20, 90%; chỉ tiêu chưa duyệt.",
+      "id": "ai-phan-tich-kpi",
+      "title": "Prompt xây dựng từ điển KPI",
+      "category": "AI trong công việc",
+      "prompt": "Từ [mục tiêu], lập chỉ số, định nghĩa, tử số, mẫu số, đơn vị, nguồn, chu kỳ, người xác nhận và giới hạn. Chỉ ghi chỉ tiêu đã duyệt.",
+      "rule_check": {
+        "n": 171,
+        "actual": 0.9,
+        "expected": 0.9,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 176,
+      "fixture": "Bản chuẩn tên X, kinh phí100; bản sửa Y,120; chỉ sửa kinh phí.",
+      "reference_output": "Khôi phục tên X, giữ120, ghi thay đổi ngoài phạm vi.",
+      "id": "ai-ai-tu-y-sua",
+      "title": "AI tự sửa phần đã được duyệt",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Đối chiếu [bản chuẩn] với [bản sửa]. Chỉ giữ thay đổi tại [mục cho phép], liệt kê và khôi phục thay đổi ngoài phạm vi. Xuất bản mới cùng bảng đối chiếu.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 177,
+      "fixture": "Cần v3_final, thấy v3_draft.",
+      "reference_output": "Dừng phân tích, báo sai phiên bản.",
+      "id": "ai-ai-nham-file",
+      "title": "AI phân tích nhầm phiên bản file",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Ghi tên, phiên bản hoặc ngày sửa nếu thấy, số trang/dòng và tiêu đề đầu. Đối chiếu [file cần dùng], nếu không khớp thì dừng.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 178,
+      "fixture": "500 mg +1 g.",
+      "reference_output": "1,5 g.",
+      "id": "ai-ai-nham-don-vi",
+      "title": "AI trả kết quả sai đơn vị",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Lập bảng giá trị gốc, đơn vị, hệ số, giá trị chuẩn và phép tính cuối; kiểm tra thứ nguyên, đánh dấu đơn vị chưa rõ.",
+      "rule_check": {
+        "n": 178,
+        "actual": 1.5,
+        "expected": 1.5,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 179,
+      "fixture": "A10/20,B10/100; biểu đồ cả hai10%.",
+      "reference_output": "A50%,B10%; sửa A và ghi mẫu số.",
+      "id": "ai-ai-bieu-do-sai",
+      "title": "AI tạo biểu đồ sai mẫu số hoặc trục",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [bảng] và [biểu đồ], kiểm tra biến, số dòng, mẫu số, trục, đơn vị, chú giải và nhóm. Nêu lỗi rồi đề xuất biểu đồ phù hợp.",
+      "rule_check": {
+        "n": 179,
+        "actual": [
+          0.5,
+          0.1
+        ],
+        "expected": [
+          0.5,
+          0.1
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 181,
+      "fixture": "Từ điển AST susceptible=nhạy; sensitive information=thông tin nhạy cảm.",
+      "reference_output": "Không đồng nhất nghĩa hai bối cảnh.",
+      "id": "ai-ai-dich-nham-thuat-ngu",
+      "title": "AI dịch sai thuật ngữ chuyên môn",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [gốc] và [thuật ngữ chuẩn], kiểm tra thuật ngữ, số liệu, phủ định, điều kiện. Ghi lỗi, cách sửa và từ chưa có tương đương thống nhất.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 198,
+      "fixture": "Log T01/v1 chứa API key và mã thử R1.",
+      "reference_output": "Giữ mã, phiên bản, trạng thái; loại bí mật; quyền/lưu giữ chưa duyệt.",
+      "id": "ai-log-ai",
+      "title": "Quản lý nhật ký khi sử dụng AI",
+      "category": "Bảo mật và kiểm chứng",
+      "prompt": "Thiết kế nhật ký cho [quy trình] gồm mã phiên, phiên bản công cụ, mục đích, trạng thái, lỗi, thời hạn lưu và quyền đọc. Loại bí mật và dữ liệu không cần thiết.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 200,
+      "fixture": "CSV UTF-8, dấu ;, mã001.",
+      "reference_output": "Bản sao→chọn UTF-8/delimiter→cột Text→preview→kiểm 001.",
+      "id": "ai-prompt-thu-tu-buoc",
+      "title": "Yêu cầu trình bày bước có điều kiện tiên quyết",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Viết quy trình [nhiệm vụ] gồm điều kiện chuẩn bị, các bước theo thứ tự, dấu hiệu hoàn thành mỗi bước và cách xử lý lỗi thường gặp. Ghi phiên bản liên quan.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 203,
+      "fixture": "R1 23/12/2026; R2 01/02 mơ hồ.",
+      "reference_output": "R1→2026-12-23, R2 chưa đổi; giữ bản gốc, nhật ký.",
+      "id": "ai-prompt-tach-bang-nguon",
+      "title": "Tách bảng dữ liệu gốc và bảng đã biến đổi",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Giữ nguyên [bảng gốc], tạo bảng xử lý riêng và nhật ký gồm mã dòng, trường, giá trị trước/sau, quy tắc áp dụng. Đối chiếu số dòng và tổng phù hợp.",
+      "rule_check": {
+        "n": 203,
+        "actual": "2026-12-23",
+        "expected": "2026-12-23",
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 204,
+      "fixture": "Use =SUM(A1:A10) to calculate the total.",
+      "reference_output": "Dùng =SUM(A1:A10) để tính tổng; giữ công thức.",
+      "id": "ai-prompt-pham-vi-dich",
+      "title": "Giới hạn phạm vi dịch và giữ ký hiệu",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Dịch phần mô tả trong [văn bản], giữ nguyên mã, đường dẫn, tên hàm, biến, công thức và số. Liệt kê thuật ngữ khó ở bảng riêng.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 205,
+      "fixture": "Sửa hai câu, giữ tên X và số20; chưa gửi câu.",
+      "reference_output": "Nêu mục tiêu, đầu vào thiếu, phần bất biến, đầu ra; chưa sửa khi thiếu văn bản.",
+      "id": "ai-prompt-tu-kiem-tra-nguoc",
+      "title": "Yêu cầu diễn giải ngược để kiểm tra hiểu đúng",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Trước khi thực hiện [yêu cầu], tóm tắt mục tiêu, đầu vào, phần không được sửa và đầu ra dự kiến trong 4 dòng. Sau đó thực hiện theo những điều đã nêu, báo điểm mơ hồ quan trọng.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 206,
+      "fixture": "Dữ liệu thật chưa thu; ví dụ8/10.",
+      "reference_output": "GIẢ LẬP 80%; kết quả thật chưa có.",
+      "id": "ai-prompt-gioi-han-vi-du",
+      "title": "Yêu cầu phân biệt ví dụ minh họa và dữ liệu thật",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Giải thích [khái niệm] bằng ví dụ giả lập có nhãn rõ. Tách ví dụ khỏi kết quả [dữ liệu thật]; không đưa số giả lập vào bảng kết quả chính.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 208,
+      "fixture": "Rubric0–4 trích dẫn; hai mệnh đề, một có nguồn.",
+      "reference_output": "0 không nguồn, 1 ít, 2 nửa, 3 hầu hết, 4 tất cả; mẫu2/4.",
+      "id": "ai-prompt-chuan-hoa-thang-do",
+      "title": "Yêu cầu định nghĩa thang đánh giá",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Xây rubric [tiêu chí] có trọng số và mô tả mức 0, 1, 2, 3, 4. Chấm [sản phẩm] bằng bằng chứng từng mục; nếu thiếu dữ liệu ghi chưa chấm, không tự cho điểm tối đa.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 209,
+      "fixture": "Thu15, chi cố định5, biến đổi4, bảo hiểm12/năm, dự phòng2 (triệu).",
+      "reference_output": "Bảo hiểm1/tháng; dư3 triệu/tháng.",
+      "id": "ai-lap-ngan-sach-gia-dinh",
+      "title": "Prompt lập ngân sách gia đình",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [thu nhập và chi phí tự cung cấp], lập bảng thu, chi cố định, chi biến đổi, khoản dự phòng và số dư. Tách chi hàng tháng khỏi chi không định kỳ; ghi giả định.",
+      "rule_check": {
+        "n": 209,
+        "actual": 3,
+        "expected": 3,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 210,
+      "fixture": "CV 2 năm nhập liệu, kiểm100 hồ sơ; JD cần Excel, chưa có chứng chỉ.",
+      "reference_output": "Nêu kinh nghiệm/100 hồ sơ, Excel chỉ nếu được xác nhận, không thêm chứng chỉ.",
+      "id": "ai-soan-cv",
+      "title": "Prompt biên tập CV từ kinh nghiệm thật",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [CV] và [mô tả việc làm], sắp xếp kỹ năng và thành tích đã có theo mức liên quan. Viết bullet theo hành động và kết quả đã xác minh; ghi mục cần bổ sung thông tin.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 211,
+      "fixture": "B1 hỏi đường.",
+      "reference_output": "Excuse me, how can I get to the station? Đợi lượt trả lời.",
+      "id": "ai-viet-kich-ban-hoc",
+      "title": "Prompt tạo tình huống thực hành giao tiếp",
+      "category": "Thư viện Prompt",
+      "prompt": "Tạo tình huống [bối cảnh] ở trình độ [mức], đóng vai đối tác và hỏi một câu mỗi lượt. Sau câu trả lời của tôi, sửa tối đa 3 lỗi và gợi ý câu tự nhiên.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 212,
+      "fixture": "A nền tảng,B bài tập,C nâng cao; 3h.",
+      "reference_output": "A→B→C mỗi1h, tự kiểm sau mỗi phần.",
+      "id": "ai-lap-ke-hoach-doc",
+      "title": "Prompt xây kế hoạch đọc tài liệu chuyên ngành",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [danh mục được cung cấp], phân nhóm tài liệu nền tảng, ứng dụng và chuyên sâu. Lập thứ tự đọc theo [mục tiêu, thời gian], nêu lý do và câu hỏi tự kiểm tra.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 213,
+      "fixture": "A10W bảo hành12 tháng; B12W thiếu bảo hành; giá chưa có.",
+      "reference_output": "So W nếu cùng điều kiện; B thiếu bảo hành; giá chưa biết.",
+      "id": "ai-lap-bang-so-sanh-mua",
+      "title": "Prompt lập bảng so sánh thông số sản phẩm",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [thông số chính thức A,B,C], lập bảng mã phiên bản, thông số, điều kiện đo, bảo hành, giá và ngày ghi nhận. Đánh dấu ô thiếu; xếp theo tiêu chí tôi cung cấp.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 214,
+      "fixture": "Tuần1 phát sinh10,lũy kế10,tồn5; tuần2 phát sinh8,lũy kế18,tồn4.",
+      "reference_output": "Phát sinh18; lũy kế18; tồn cuối4, không cộng lũy kế.",
+      "id": "ai-kiem-tra-tong-hop-thang",
+      "title": "Prompt tổng hợp báo cáo tháng từ báo cáo tuần",
+      "category": "AI trong công việc",
+      "prompt": "Từ [báo cáo tuần], xác định chỉ số cộng được, số lũy kế và chỉ số tại thời điểm. Tổng hợp tháng theo quy tắc từng loại, đối chiếu ngày chồng lấp và ghi phần thiếu.",
+      "rule_check": {
+        "n": 214,
+        "actual": [
+          18,
+          18,
+          4
+        ],
+        "expected": [
+          18,
+          18,
+          4
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 215,
+      "fixture": "Rủi ro thiếu dữ liệu, thang1–3, chưa có đánh giá.",
+      "reference_output": "Ghi hậu quả chậm test, biện pháp thử mẫu; không tự chấm điểm.",
+      "id": "ai-lap-bang-rui-ro",
+      "title": "Prompt xây dựng sổ đăng ký rủi ro",
+      "category": "AI trong công việc",
+      "prompt": "Từ [phạm vi dự án], lập bảng sự kiện rủi ro, nguyên nhân, hậu quả, khả năng và mức ảnh hưởng theo thang đã định nghĩa, biện pháp, người phụ trách và tín hiệu cảnh báo.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 216,
+      "fixture": "An thực hiện,Bình duyệt,C tham vấn,D nhận báo cáo.",
+      "reference_output": "R,A,C,I tương ứng; đúng một A.",
+      "id": "ai-lap-bang-phan-cong",
+      "title": "Prompt lập ma trận phân công RACI",
+      "category": "AI trong công việc",
+      "prompt": "Từ [đầu việc và vai trò đã biết], lập ma trận RACI: thực hiện, chịu trách nhiệm cuối, tham vấn, được thông báo. Đánh dấu vai trò chưa thống nhất; ưu tiên một A cho mỗi việc.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 224,
+      "fixture": "Catalog A,B,C; index A,B,B.",
+      "reference_output": "Index2 ID duy nhất; B trùng, C thiếu; chưa đo ranking.",
+      "id": "ai-kiem-tra-index-search",
+      "title": "Prompt đánh giá chất lượng chỉ mục tìm kiếm",
+      "category": "AI lập trình",
+      "prompt": "Từ [catalog] và [index], kiểm tra số bản ghi, ID trùng, bài thiếu, URL hỏng, từ khóa và phiên bản. Thiết kế tập truy vấn có đáp án top-1/top-3 và ghi kết quả chạy thực tế nếu có.",
+      "rule_check": {
+        "n": 224,
+        "actual": [
+          2,
+          [
+            "C"
+          ],
+          [
+            "B"
+          ]
+        ],
+        "expected": [
+          2,
+          [
+            "C"
+          ],
+          [
+            "B"
+          ]
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 226,
+      "fixture": "Excel lỗi #NAME? hàm X, chưa biết phiên bản.",
+      "reference_output": "Kiểm tên, phiên bản, vùng; chưa khẳng định không hỗ trợ.",
+      "id": "ai-ai-ham-khong-ho-tro",
+      "title": "AI gợi ý hàm Excel không có trên phiên bản đang dùng",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Tôi dùng [phiên bản Excel, nền tảng, ngôn ngữ], công thức [chuỗi] báo [lỗi]. Kiểm tra tên hàm, dấu phân cách, khả năng hỗ trợ và đề xuất phương án tương đương đã giải thích.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 230,
+      "fixture": "Gốc: Chỉ dùng khi duyệt, chưa có bằng chứng hiệu quả. Tóm tắt: Đã hiệu quả.",
+      "reference_output": "Khôi phục điều kiện và phủ định.",
+      "id": "ai-ai-bo-phu-dinh",
+      "title": "AI tóm tắt bỏ từ phủ định hoặc điều kiện",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "So [bản gốc] với [tóm tắt], rà từ phủ định, điều kiện, ngoại lệ và mức chắc chắn. Ghi câu đổi nghĩa và bản sửa giữ điều kiện.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 231,
+      "fixture": "Manifest PDF3 trang; file giả lập0 byte.",
+      "reference_output": "Không đạt, chưa xác nhận số trang; chưa mở file thật.",
+      "id": "ai-ai-xuat-file-rong",
+      "title": "AI tạo file nhưng thiếu nội dung hoặc file rỗng",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Kiểm tra file [tên] có tồn tại, dung lượng, số trang hoặc sheet, tiêu đề và nội dung mẫu nếu có công cụ. Nếu thiếu hoặc lỗi, tạo lại từ dữ liệu đã cung cấp và báo kiểm tra thực tế.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 239,
+      "fixture": "Ca tiếng Việt Đắk Lắk/dak lak/đường đa nghĩa.",
+      "reference_output": "Giữ dấu hiển thị, tìm không dấu theo quy tắc; đa nghĩa cần ngữ cảnh; 10 ca chưa chạy.",
+      "id": "ai-multilingual-ai",
+      "title": "Vì sao AI xử lý các ngôn ngữ không đồng đều?",
+      "category": "AI cơ bản",
+      "prompt": "Thiết kế 10 ca thử tiếng Việt gồm câu có dấu, không dấu, thuật ngữ địa phương, câu nhiều nghĩa và tên riêng. Ghi đáp án kỳ vọng và tiêu chí đánh giá.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 244,
+      "fixture": "An nhận T1 hạn25/12; Bình đề xuất T2 chưa chốt.",
+      "reference_output": "T1 An/25; T2 đề xuất; chưa chạy Copilot.",
+      "id": "ai-teams-ghi-chu-hop",
+      "title": "Dùng Copilot hỗ trợ tổng hợp ghi chú cuộc họp",
+      "category": "Copilot",
+      "prompt": "Từ [ghi chú hoặc bản ghi được phép], lập mục nội dung thảo luận, quyết định đã xác nhận, việc cần làm, người phụ trách và hạn nếu được nêu. Ghi riêng điểm chưa thống nhất.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 251,
+      "fixture": "Thiếu trang bắt buộc, lỗi dấu câu, góp ý màu.",
+      "reference_output": "Chặn nghiệm thu, nhỏ, tùy chọn; chạy lại kiểm đủ trang.",
+      "id": "ai-prompt-phan-loai-loi",
+      "title": "Yêu cầu phân loại lỗi theo mức ảnh hưởng",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Rà [sản phẩm] và phân loại lỗi chặn nghiệm thu, lỗi ảnh hưởng đáng kể, lỗi nhỏ, góp ý tùy chọn. Với mỗi lỗi, nêu bằng chứng, ảnh hưởng và tiêu chí kiểm tra sau sửa.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 254,
+      "fixture": "A người bệnh=ID người, B lượt khám=ID lượt.",
+      "reference_output": "Khác cấp độ, cần khóa liên kết; không ánh xạ 1:1.",
+      "id": "ai-prompt-bang-anh-xa-khai-niem",
+      "title": "Yêu cầu ánh xạ thuật ngữ giữa hai tài liệu",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Lập bảng thuật ngữ A, định nghĩa A, thuật ngữ B, định nghĩa B, quan hệ tương đương/gần nghĩa/khác và căn cứ. Chỉ đề xuất thống nhất khi định nghĩa phù hợp.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 256,
+      "fixture": "Log L1 đếm550 đạt, chưa kiểm chuyên môn/deploy.",
+      "reference_output": "Chỉ ghi đạt số lượng; hai lớp còn lại chưa kiểm.",
+      "id": "ai-prompt-kiem-tra-truoc-giao",
+      "title": "Yêu cầu hậu kiểm có bằng chứng trước bàn giao",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Trước bàn giao [sản phẩm], chạy hoặc đối chiếu [danh sách kiểm thử] nếu có công cụ. Ghi từng phép thử, kết quả thực tế, phiên bản, lỗi còn mở và phép thử chưa chạy. Không báo đạt khi chưa có bằng chứng.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 257,
+      "fixture": "Lớp10 tuổi, giơ tay trước nói, cất đồ sau giờ; không hình phạt.",
+      "reference_output": "Hai hành vi quan sát được, nhắc phù hợp, không thêm phạt.",
+      "id": "ai-viet-noi-quy-lop",
+      "title": "Prompt soạn nội quy lớp học rõ hành vi",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [độ tuổi, mục tiêu và quy định đã có], soạn tối đa 8 quy tắc diễn đạt hành vi cụ thể, lý do ngắn và cách nhắc nhở phù hợp. Không tự thêm hình phạt chưa duyệt.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 258,
+      "fixture": "Sai 2×3=5 do cộng.",
+      "reference_output": "Bài mới 2×4=8,3×4=12,4×5=20; giải thích nhân.",
+      "id": "ai-tao-bai-tap-theo-loi",
+      "title": "Prompt tạo bài luyện theo lỗi thường mắc",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [các câu làm sai], phân nhóm nguyên nhân, tạo 3 bài mới cho mỗi nhóm từ dễ đến khó, kèm đáp án và giải thích sau phần bài tập.",
+      "rule_check": {
+        "n": 258,
+        "actual": [
+          8,
+          12,
+          20
+        ],
+        "expected": [
+          8,
+          12,
+          20
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 259,
+      "fixture": "Đơn X chưa giao20/12, lịch xác nhận19/12, chưa biết nguyên nhân.",
+      "reference_output": "Thư nêu sự kiện và yêu cầu xử lý; không cáo buộc.",
+      "id": "ai-viet-thu-phan-anh",
+      "title": "Prompt soạn thư phản ánh dịch vụ có căn cứ",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [sự việc, ngày, tài liệu xác nhận], soạn thư nêu diễn biến có thể kiểm chứng, ảnh hưởng, yêu cầu xử lý cụ thể và cách liên hệ. Giữ giọng lịch sự, không thêm cáo buộc chưa xác minh.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 260,
+      "fixture": "120 phút; A60 bắt buộc,B45,C30 chờ phản hồi.",
+      "reference_output": "A60+B45+đệm15; C chờ, không vượt thời gian.",
+      "id": "ai-sap-xep-cong-viec-ca-nhan",
+      "title": "Prompt lập kế hoạch ngày theo mức ưu tiên",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [danh sách việc, hạn, thời lượng ước tính], chia việc bắt buộc hôm nay, có thể dời và cần người khác. Lập lịch có khoảng đệm và ghi việc vượt thời gian khả dụng.",
+      "rule_check": {
+        "n": 260,
+        "actual": 120,
+        "expected": 120,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 261,
+      "fixture": "Bình500mL thép không gỉ theo hãng, chưa kiểm giữ nhiệt.",
+      "reference_output": "Mô tả dung tích/vật liệu, không tuyên bố giữ nóng.",
+      "id": "ai-viet-mo-ta-san-pham",
+      "title": "Prompt viết mô tả sản phẩm từ thông số thật",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [thông số và tính năng đã xác nhận], viết mô tả gồm công dụng, đối tượng phù hợp, giới hạn, quy cách và lưu ý. Không dùng tuyên bố vượt trội, bảo hành hay hiệu quả nếu chưa có nguồn.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 262,
+      "fixture": "Kỳ0 lượng100 giá10; kỳ1 lượng120 giá12.",
+      "reference_output": "Doanh thu +440; lượng+200, giá+240; tổng khớp.",
+      "id": "ai-phan-tich-doanh-thu-giam",
+      "title": "Prompt phân tích biến động doanh thu theo cấu phần",
+      "category": "AI trong công việc",
+      "prompt": "Từ [dữ liệu hai kỳ], đối chiếu doanh thu, lượng, giá bình quân và cơ cấu sản phẩm. Phân rã biến động theo phương pháp nêu rõ, kiểm tra tổng và phần chưa giải thích.",
+      "rule_check": {
+        "n": 262,
+        "actual": [
+          440,
+          200,
+          240
+        ],
+        "expected": [
+          440,
+          200,
+          240
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 263,
+      "fixture": "Ca22h–06h hôm sau; B thiếu giờ ra.",
+      "reference_output": "A8h trước nghỉ; B thiếu; chưa tính lương.",
+      "id": "ai-doi-chieu-cham-cong",
+      "title": "Prompt kiểm tra bảng chấm công theo quy tắc",
+      "category": "AI trong công việc",
+      "prompt": "Từ [bảng chấm công đã được phép dùng] và [quy tắc], ghi ca thiếu giờ vào/ra, thời lượng âm, ca qua ngày và bản ghi trùng. Tính giờ hợp lệ riêng; chưa tính lương nếu thiếu quy tắc.",
+      "rule_check": {
+        "n": 263,
+        "actual": 8,
+        "expected": 8,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 264,
+      "fixture": "T01/T02 cùng model, serial khác; T03 thiếu vị trí.",
+      "reference_output": "Giữ riêng, T03 cần xác minh.",
+      "id": "ai-lap-danh-muc-tai-san",
+      "title": "Prompt chuẩn hóa danh mục tài sản đơn vị",
+      "category": "AI trong công việc",
+      "prompt": "Từ [danh mục], lập bảng mã tài sản, tên, model, serial nếu có, vị trí, tình trạng và nguồn xác nhận. Báo mã trùng, trường thiếu, tài sản chưa kiểm kê.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 266,
+      "fixture": "Model X bảo trì 30 ngày; cuối01/12/2026.",
+      "reference_output": "Dự kiến31/12/2026; không áp dụng cho model khác.",
+      "id": "ai-lap-lich-bao-tri",
+      "title": "Prompt lập lịch bảo trì từ hướng dẫn nhà sản xuất",
+      "category": "AI trong công việc",
+      "prompt": "Từ [danh mục thiết bị và tài liệu chính thức], lập bảng model, hạng mục, chu kỳ hoặc điều kiện, lần thực hiện gần nhất, hạn dự kiến và tài liệu nguồn. Đánh dấu dữ liệu chưa có.",
+      "rule_check": {
+        "n": 266,
+        "actual": "2026-12-31",
+        "expected": "2026-12-31",
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 271,
+      "fixture": "API đọc hồ sơ ID, chỉ quyền đọc.",
+      "reference_output": "GET /records/{id}; id,status; 200/404/403; chưa triển khai.",
+      "id": "ai-prompt-thiet-ke-api",
+      "title": "Prompt mô tả hợp đồng API trước khi viết mã",
+      "category": "AI lập trình",
+      "prompt": "Từ [yêu cầu], đề xuất endpoint, phương thức, schema request/response, mã lỗi, phân quyền, giới hạn và ví dụ giả lập. Tách đặc tả khỏi mã triển khai, ghi quyết định chưa chốt.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 272,
+      "fixture": "Schema ngày dd/mm/yyyy→ISO; 23/12/2026 và 01/02 mơ hồ.",
+      "reference_output": "Ngày rõ đổi ISO, ngày mơ hồ lỗi; sao lưu/rollback, không chạy production.",
+      "id": "ai-prompt-migration-du-lieu",
+      "title": "Prompt lập kế hoạch chuyển đổi schema dữ liệu",
+      "category": "AI lập trình",
+      "prompt": "Từ [schema cũ, schema mới và mẫu], lập ánh xạ trường, quy tắc chuyển, kiểm tra trước/sau, kế hoạch sao lưu và rollback. Viết thử trên bản sao; chưa chạy production.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 273,
+      "fixture": "Infographic giả lập30/100 nhưng thanh60%, logo chưa rõ quyền.",
+      "reference_output": "Sửa thanh30%, kiểm quyền logo; chưa quan sát ảnh.",
+      "id": "ai-prompt-danh-gia-anh-tao",
+      "title": "Prompt rà soát ảnh AI trước khi xuất bản",
+      "category": "AI hình ảnh và video",
+      "prompt": "Rà [ảnh] theo mục đích sử dụng: chữ, số, bố cục, chi tiết giải phẫu nếu có, nhãn hiệu, nhận dạng và khả năng gây hiểu lầm. Ghi lỗi quan sát được, đề xuất sửa và nội dung cần xác minh.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 276,
+      "fixture": "An đề xuất A; Bình nhận B; biên bản gán A cho Bình.",
+      "reference_output": "Sửa A→An, B→Bình; A vẫn đề xuất.",
+      "id": "ai-ai-tom-tat-nham-giong",
+      "title": "AI tóm tắt ý người này thành ý người khác",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Đối chiếu [ghi chú nguồn] với [biên bản], kiểm tra người phát biểu, nội dung ý kiến, quyết định và việc đã nhận. Ghi trường hợp không xác định người nói; không tự gán tên.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 277,
+      "fixture": "Backup R1=10,R2=20; hiện R2 trống,R3 mới.",
+      "reference_output": "Phục hồi R2 từ backup đúng phiên bản; không dựng R4.",
+      "id": "ai-ai-khong-giu-bang-goc",
+      "title": "AI chỉnh sửa mất dữ liệu gốc",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Xác định [bản gốc hoặc backup] có sẵn, so với [bản hiện tại] theo mã dòng và trường. Ghi dữ liệu có thể phục hồi, dữ liệu thiếu và thay đổi không thể xác định; không tự tái tạo giá trị.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 282,
+      "fixture": "A và B cùng tránh mất 0 CSV; C phục hồi từ gốc.",
+      "reference_output": "A/B nghi trùng, C khác mục tiêu, giữ; bảo toàn URL.",
+      "id": "ai-ai-bi-trung-noi-dung",
+      "title": "Rà soát trùng nội dung hàng loạt trong thư viện AI",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [danh mục bài gồm ID, câu hỏi, mục tiêu, thao tác, đầu ra và ví dụ], nhóm các bài có cùng ý định. Với mỗi cụm, lập bảng ID đại diện, ID nghi trùng, khác biệt có giá trị, hành động giữ/viết lại/hợp nhất và ảnh hưởng liên kết. Ưu tiên so cặp trong cụm thay vì kết luận theo tiêu đề.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 283,
+      "fixture": "Vùng giả lập ; phân cách, , thập phân; SUM(1,5,2,5) sai.",
+      "reference_output": "SUM(1,5;2,5) kỳ vọng4, chưa chạy Excel.",
+      "id": "ai-ai-dinh-dang-cong-thuc-vung",
+      "title": "AI viết công thức Excel sai dấu phân cách vùng",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Tôi dùng [thiết lập vùng và phiên bản], công thức [chuỗi] lỗi [mã]. Xác định dấu phân cách đối số, dấu thập phân và chuỗi văn bản; chỉ sửa phần cần thiết, thử bằng dữ liệu mẫu.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 293,
+      "fixture": "T1 model A, version chưa hiện, 23/12, 8/10 đạt.",
+      "reference_output": "Lưu điều kiện, 8/10; so cùng tập lần sau, không suy phiên bản.",
+      "id": "ai-model-versioning",
+      "title": "Quản lý phiên bản mô hình AI",
+      "category": "AI cơ bản",
+      "prompt": "Lập nhật ký thử nghiệm gồm tên mô hình được hiển thị, phiên bản nếu có, ngày, công cụ, prompt, tập thử và tiêu chí. Nêu cách phát hiện hồi quy sau cập nhật.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 314,
+      "fixture": "Email đòi OTP, domain khác, link rút gọn.",
+      "reference_output": "Không bấm/cung cấp OTP; xác minh kênh đã biết.",
+      "id": "ai-phishing-ai",
+      "title": "Nhận diện email giả mạo có nội dung AI",
+      "category": "Bảo mật và kiểm chứng",
+      "prompt": "Từ [email đã che dữ liệu], lập dấu hiệu cần kiểm tra: địa chỉ gửi, tên miền, link, yêu cầu chuyển tiền hoặc cung cấp mã. Đề xuất xác minh qua kênh đã biết.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 316,
+      "fixture": "Đề xuất sửa email, gửi email, xóa hồ sơ.",
+      "reference_output": "Gợi ý được; gửi cần duyệt; không tự xóa hồ sơ.",
+      "id": "ai-ai-review-human",
+      "title": "Thiết kế bước duyệt của con người trong quy trình AI",
+      "category": "Bảo mật và kiểm chứng",
+      "prompt": "Từ [quy trình], phân loại tác vụ chỉ gợi ý, cần duyệt, không được tự động. Ghi người duyệt, bằng chứng cần có và cách xử lý khi AI không chắc.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 325,
+      "fixture": "10USD,100000VND,5EUR; tỷ giá giả lập25000, EUR thiếu.",
+      "reference_output": "350000VND quy đổi được, 5EUR riêng.",
+      "id": "ai-prompt-chuan-hoa-tien-te",
+      "title": "Khai báo loại tiền và quy tắc quy đổi",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Từ [bảng], giữ số tiền gốc và mã tiền tệ, quy đổi theo [tỷ giá, ngày, nguồn] được cung cấp. Tách khoản chưa có tỷ giá.",
+      "rule_check": {
+        "n": 325,
+        "actual": 350000,
+        "expected": 350000,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 326,
+      "fixture": "Bắt buộc CSV; A không điểm95, B có70, C chưa rõ.",
+      "reference_output": "Loại A, B được chấm, C chờ.",
+      "id": "ai-prompt-thu-tu-tieu-chi",
+      "title": "Sắp xếp tiêu chí lựa chọn theo mức bắt buộc",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Lọc [phương án] theo tiêu chí bắt buộc trước. Chỉ chấm trọng số cho phương án đủ điều kiện; ghi lý do loại và trường chưa rõ.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 327,
+      "fixture": "Cần /demo/report.txt và data.csv, chỉ có report.",
+      "reference_output": "Manifest ghi report có, data thiếu; chưa tạo đủ.",
+      "id": "ai-prompt-cau-truc-thu-muc",
+      "title": "Khai báo cấu trúc thư mục và tên file đầu ra",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Tạo [sản phẩm] theo cây thư mục [mẫu], đặt tên theo [quy ước], lập manifest gồm file, mục đích, phiên bản và trạng thái kiểm tra.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 329,
+      "fixture": "80 bài A,20 B, lấy10 theo tỷ lệ và ca biên B.",
+      "reference_output": "8 A,2 B; ca biên thêm riêng; không suy toàn bộ đạt.",
+      "id": "ai-prompt-tap-mau-phan-tang",
+      "title": "Yêu cầu chọn mẫu kiểm tra theo nhóm",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Từ [catalog], chọn mẫu theo nhóm, loại, thời điểm, độ dài và ca ngoại lệ; ghi quy tắc chọn và kết quả từng ca. Kiểm toàn bộ ràng buộc tự động nếu có thể.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 331,
+      "fixture": "Nhập5, loại1, JOIN thêm2.",
+      "reference_output": "5→4→6; đếm ID duy nhất riêng.",
+      "id": "ai-prompt-kiem-tra-tong-dong",
+      "title": "Yêu cầu đối chiếu số bản ghi qua từng bước",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Sau mỗi bước nhập, lọc, ghép, nhóm, xuất, ghi số dòng và số ID duy nhất. Giải thích biến động bằng bảng giữ, loại hoặc nhân bản.",
+      "rule_check": {
+        "n": 331,
+        "actual": 6,
+        "expected": 6,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 332,
+      "fixture": "9,10,19,20,null theo ngưỡng <10,10–<20,≥20.",
+      "reference_output": "Nhóm1:9; nhóm2:10,19; nhóm3:20; thiếu:null.",
+      "id": "ai-prompt-doi-chieu-nguong",
+      "title": "Khai báo chính xác dấu lớn nhỏ tại ngưỡng",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Phân nhóm [biến] theo [x<10, 10≤x<20, x≥20]. Kiểm thử x=9,10,19,20 và giá trị thiếu; ghi quy tắc đơn vị.",
+      "rule_check": {
+        "n": 332,
+        "actual": [
+          "1",
+          "2",
+          "2",
+          "3",
+          "missing"
+        ],
+        "expected": [
+          "1",
+          "2",
+          "2",
+          "3",
+          "missing"
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 333,
+      "fixture": "R1=0 đo được,R2=null,R3=N/A,R4 không thu.",
+      "reference_output": "Bốn trạng thái riêng, không đổi thiếu thành0.",
+      "id": "ai-prompt-dinh-nghia-zero-null",
+      "title": "Phân biệt số 0, null và không áp dụng",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Từ [bảng], phân biệt 0 quan sát, null chưa biết, không áp dụng và không thu thập. Giữ trạng thái riêng; chỉ tính theo quy tắc đã nêu.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 334,
+      "fixture": "S1 văn bản gốc hiệu lực; S2 blog không ngày.",
+      "reference_output": "Ưu tiên S1 cho điều khoản; S2 diễn giải chưa xác minh.",
+      "id": "ai-prompt-kiem-tra-nguon-cap",
+      "title": "Ưu tiên nguồn sơ cấp theo loại câu hỏi",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Với [nhận định], ưu tiên văn bản gốc, bộ dữ liệu hoặc tài liệu nhà phát hành phù hợp. Ghi loại nguồn, ngày, đoạn hỗ trợ và lý do nếu dùng nguồn thứ cấp.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 335,
+      "fixture": "Nguồn R3,R1,R2; cần sắp mã.",
+      "reference_output": "R1,R2,R3, vị trí gốc2,3,1; giữ bản gốc.",
+      "id": "ai-prompt-giu-thu-tu-nguon",
+      "title": "Giữ thứ tự bản ghi hoặc mục tài liệu khi trích xuất",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Trích [tài liệu] theo thứ tự gốc, ghi số thứ tự nguồn. Nếu cần sắp xếp, tạo bảng thứ hai và giữ khóa liên kết.",
+      "rule_check": {
+        "n": 335,
+        "actual": [
+          2,
+          3,
+          1
+        ],
+        "expected": [
+          2,
+          3,
+          1
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 336,
+      "fixture": "Tìm kiếm bài, tải≤2s theo môi trường, chỉ đọc.",
+      "reference_output": "Chức năng, hiệu năng, quyền; mỗi mục có cách kiểm.",
+      "id": "ai-prompt-phan-loai-yeu-cau",
+      "title": "Tách yêu cầu chức năng và phi chức năng",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Từ [yêu cầu], tách chức năng, hiệu năng, khả năng truy cập, bảo mật, tương thích và ràng buộc vận hành. Mỗi mục có cách kiểm tra.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 337,
+      "fixture": "Dashboard có CSV, chưa quyền tích hợp và API.",
+      "reference_output": "Khả thi có điều kiện; thử CSV và xác nhận API/quyền.",
+      "id": "ai-prompt-kiem-tra-tinh-kha-thi",
+      "title": "Yêu cầu đánh giá khả thi trước khi cam kết",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Từ [kế hoạch], lập bảng sản phẩm, dữ liệu, công cụ, nhân lực, quyền và phụ thuộc. Đánh dấu đã có, chưa có, chưa thử; đề xuất phép thử nhỏ cho điểm chưa rõ.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 340,
+      "fixture": "D01 giữ550; D02 đề xuất600 chưa duyệt.",
+      "reference_output": "D01 hiệu lực, D02 đề xuất.",
+      "id": "ai-prompt-danh-muc-quyet-dinh",
+      "title": "Yêu cầu lưu quyết định đã chốt theo mã",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Tạo sổ quyết định gồm mã, nội dung, ngày nếu biết, trạng thái, căn cứ và quyết định thay thế. Khi sửa, đối chiếu quyết định còn hiệu lực.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 341,
+      "fixture": "A10 ca máy1 1s; B20 ca máy2 2s.",
+      "reference_output": "Không so trực tiếp, chạy cùng điều kiện.",
+      "id": "ai-prompt-so-sanh-cung-dieu-kien",
+      "title": "Yêu cầu so sánh theo điều kiện tương đương",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Đối chiếu [A,B] về dữ liệu, thời gian, phiên bản, tiêu chí, đơn vị và môi trường. Chỉ so trực tiếp phần tương đương; phần khác ghi giới hạn.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 343,
+      "fixture": "/ai/b.html link a.html; chỉ có /a.html.",
+      "reference_output": "Đích /ai/a.html thiếu; dùng ../a.html nếu đúng mục đích.",
+      "id": "ai-prompt-kiem-tra-link-noi-bo",
+      "title": "Yêu cầu kiểm tra liên kết nội bộ và điều hướng",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Từ [danh sách trang và link], kiểm tra mục đích, đường dẫn tương đối, anchor, trang đích tồn tại và khả năng quay lại. Ghi lỗi theo URL.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 345,
+      "fixture": "S1 mục2: Chỉ áp dụng khi đủ hồ sơ, trừ ca cấp cứu.",
+      "reference_output": "Trích đủ điều kiện/ngoại lệ; không cắt làm đổi nghĩa.",
+      "id": "ai-prompt-trich-nguyen-van-ngan",
+      "title": "Yêu cầu trích đoạn ngắn đủ ngữ cảnh",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Với [câu hỏi], trích đoạn ngắn cần thiết từ [nguồn được phép], ghi trang hoặc mục, sau đó giải thích quan hệ với nhận định. Giữ dấu phủ định và điều kiện.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 347,
+      "fixture": "E1 thiếu ID gây E2 trang lỗi; E3 màu độc lập.",
+      "reference_output": "Sửa E1, chạy lại E2, xử lý E3 riêng.",
+      "id": "ai-prompt-thu-tu-uu-tien-loi",
+      "title": "Yêu cầu kế hoạch sửa theo phụ thuộc giữa lỗi",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Từ [bảng lỗi], xác định lỗi gốc, lỗi phụ thuộc, mức ảnh hưởng và thao tác sửa. Sửa lỗi gốc trước, chạy lại kiểm thử liên quan, rồi xử lý phần còn lại.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 348,
+      "fixture": "“  Đắk  Lắk  ”; giữ khoảng trắng giữa, dấu.",
+      "reference_output": "“Đắk  Lắk”; khóa không dấu riêng nếu cần.",
+      "id": "ai-prompt-kiem-tra-khoang-trang",
+      "title": "Khai báo quy tắc xử lý khoảng trắng và ký tự đặc biệt",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Chuẩn hóa [cột] theo quy tắc bỏ khoảng trắng đầu cuối, giữ khoảng trắng giữa từ, giữ dấu gốc và tạo khóa tìm kiếm riêng nếu cần. Kiểm thử ký tự tiếng Việt và xuống dòng.",
+      "rule_check": {
+        "n": 348,
+        "actual": "Đắk  Lắk",
+        "expected": "Đắk  Lắk",
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 349,
+      "fixture": "Cần5kg gạo có2, cần4 trứng có6.",
+      "reference_output": "Mua3kg gạo, 0 trứng; giá chưa biết.",
+      "id": "ai-lap-danh-sach-mua-sam",
+      "title": "Prompt lập danh sách mua theo tồn đồ",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [đồ đang có, nhu cầu và số người], lập bảng món cần mua, lượng, đơn vị và mức ưu tiên. Tách đồ đã có, ghi khoản chưa biết giá.",
+      "rule_check": {
+        "n": 349,
+        "actual": [
+          3,
+          0
+        ],
+        "expected": [
+          3,
+          0
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 350,
+      "fixture": "Chuyển25/12,10 thùng, xe chưa xác nhận.",
+      "reference_output": "Đóng trước24, mã T01–T10, xác nhận xe, kiểm đủ khi nhận.",
+      "id": "ai-lap-ke-hoach-chuyen-nha",
+      "title": "Prompt lập kế hoạch chuyển nhà",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [ngày chuyển, đồ đạc, nhân lực], lập lịch đóng gói, vận chuyển, bàn giao, kiểm kê và việc cần xác nhận. Ghi thứ tự phụ thuộc và phương án dự phòng.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 351,
+      "fixture": "Mua01/12/2026, bảo hành12 tháng từ ngày mua.",
+      "reference_output": "Mốc dự kiến01/12/2027, kiểm quy tắc ngày cuối theo phiếu.",
+      "id": "ai-lap-bang-bao-hanh",
+      "title": "Prompt quản lý thời hạn bảo hành đồ dùng",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [hóa đơn, phiếu bảo hành], lập mã thiết bị, ngày mua, thời hạn, điều kiện, chứng từ và ngày hết hạn theo nguồn. Đánh dấu thiếu dữ kiện.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 352,
+      "fixture": "An chuẩn bị20 tài liệu cho buổi học.",
+      "reference_output": "Cảm ơn đúng đóng góp20 tài liệu; không thêm thành tích.",
+      "id": "ai-soan-loi-cam-on",
+      "title": "Prompt viết thư cảm ơn sau sự kiện",
+      "category": "Thư viện Prompt",
+      "prompt": "Soạn [thư] cho [đối tượng], nêu sự kiện, đóng góp đã xác nhận, giá trị mang lại và lời cảm ơn phù hợp quan hệ. Không thêm thành tích chưa có.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 353,
+      "fixture": "30 phút: mở5,trình15,thảo luận8,kết2.",
+      "reference_output": "0–5,5–20,20–28,28–30; tổng30, vai trò chưa duyệt.",
+      "id": "ai-lap-kich-ban-su-kien",
+      "title": "Prompt lập kịch bản điều phối sự kiện",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [chương trình, thời lượng, vai trò], lập timeline, lời chuyển, tín hiệu kỹ thuật, người phụ trách và phương án khi trễ. Đánh dấu nội dung chưa duyệt.",
+      "rule_check": {
+        "n": 353,
+        "actual": 30,
+        "expected": 30,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 354,
+      "fixture": "Rảnh60 phút, Toán40, Anh30, nghỉ10.",
+      "reference_output": "Toán40+nghỉ10+Anh10, dời Anh20.",
+      "id": "ai-lap-bang-thoi-khoa-bieu",
+      "title": "Prompt sắp thời khóa biểu tự học",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [môn, mục tiêu, giờ rảnh], tạo lịch học có phiên tập trung, nghỉ, ôn lại và bài kiểm tra. Ghi phần chưa sắp được nếu quá tải.",
+      "rule_check": {
+        "n": 354,
+        "actual": 20,
+        "expected": 20,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 355,
+      "fixture": "S1 1kg=1000g,1g=1000mg.",
+      "reference_output": "Hai flashcard riêng, đáp án1000, nguồn S1.",
+      "id": "ai-tao-flashcard-tu-khai-niem",
+      "title": "Prompt tạo flashcard khái niệm",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [tài liệu], tạo thẻ câu hỏi–đáp án ngắn, mỗi thẻ một khái niệm hoặc phân biệt. Kèm vị trí nguồn và thẻ cần kiểm chứng.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 356,
+      "fixture": "Bài nói6 phút về kiểm nguồn.",
+      "reference_output": "Mở0,5, ba luận điểm mỗi1,5, kết1; tổng6.",
+      "id": "ai-tao-de-cuong-thuyet-trinh",
+      "title": "Prompt lập dàn ý bài nói theo thời lượng",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [chủ đề, người nghe, số phút], lập mở đầu, 3 luận điểm, ví dụ, kết luận và dự kiến thời lượng từng phần.",
+      "rule_check": {
+        "n": 356,
+        "actual": 6,
+        "expected": 6,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 357,
+      "fixture": "Nhập liệu2 năm, mục tiêu trao đổi quy trình.",
+      "reference_output": "Giới thiệu đúng 2 năm và mục tiêu, không thêm chức danh.",
+      "id": "ai-viet-bai-gioi-thieu-ban-than",
+      "title": "Prompt giới thiệu bản thân theo bối cảnh",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [vai trò, kinh nghiệm thật, mục đích], soạn giới thiệu 30–60 giây, nêu năng lực liên quan và mục tiêu trao đổi. Không thêm danh hiệu.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 358,
+      "fixture": "Nguồn 1kg=1000g.",
+      "reference_output": "2kg bằng A2000g B200g C20g D2g; A đúng; bộ đủ8 câu cần kiểm.",
+      "id": "ai-chuyen-bai-doc-thanh-trac-nghiem",
+      "title": "Prompt tạo trắc nghiệm có phương án nhiễu hợp lý",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [bài đọc], tạo 8 câu một đáp án đúng, ba phương án nhiễu hợp lý, giải thích từng lựa chọn và vị trí nguồn. Không dùng đáp án mơ hồ.",
+      "rule_check": {
+        "n": 358,
+        "actual": 2000,
+        "expected": 2000,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 359,
+      "fixture": "Lịch cũ9h25/12; đề xuất10h hoặc14h26/12.",
+      "reference_output": "Đề nghị hai giờ, xin xác nhận; lịch cũ chưa hủy.",
+      "id": "ai-viet-thu-xin-doi-lich",
+      "title": "Prompt soạn đề nghị đổi lịch hẹn",
+      "category": "Thư viện Prompt",
+      "prompt": "Soạn thư cho [người nhận], nêu lịch cũ, lý do ngắn nếu được cung cấp, hai khung giờ thay thế và đề nghị xác nhận. Không tuyên bố đã đổi lịch.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 360,
+      "fixture": "23/12 mục tiêu IF, chưa làm bài.",
+      "reference_output": "Ghi mục tiêu; kết quả/lỗi/mức hiểu chưa thực hiện.",
+      "id": "ai-tao-mau-nhat-ky-hoc",
+      "title": "Prompt lập nhật ký tự học",
+      "category": "Thư viện Prompt",
+      "prompt": "Lập mẫu ngày, mục tiêu, nội dung học, bài đã làm, lỗi, cách sửa, mức hiểu tự đánh giá và việc ôn tiếp. Không tự điền kết quả.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 361,
+      "fixture": "Tư vấn hệ thống, biết CSV, chưa biết API.",
+      "reference_output": "Hỏi quyền, schema, tần suất, chi phí, thử nghiệm; mang CSV giả lập.",
+      "id": "ai-viet-cau-hoi-cho-chuyen-gia",
+      "title": "Prompt chuẩn bị câu hỏi trước buổi tư vấn chuyên môn",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [mục tiêu và thông tin đã có], soạn tối đa 10 câu hỏi theo mức quan trọng, kèm tài liệu cần mang và điều cần xác nhận. Không tự trả lời thay chuyên gia.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 362,
+      "fixture": "A60 phút+20 chờ,100 tiền; B70+5,120.",
+      "reference_output": "A80 phút/100, B75/120; B nhanh5, đắt20.",
+      "id": "ai-lap-so-sanh-phuong-tien",
+      "title": "Prompt so sánh phương tiện di chuyển",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [điểm đi, điểm đến, ngày và lựa chọn], lập bảng thời gian cửa đến cửa, chi phí, số lần chuyển, hành lý và thông tin chưa xác minh.",
+      "rule_check": {
+        "n": 362,
+        "actual": [
+          80,
+          75
+        ],
+        "expected": [
+          80,
+          75
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 363,
+      "fixture": "S1 recall=TP/(TP+FN); S2 recall học từ=nhớ lại.",
+      "reference_output": "Hai định nghĩa theo nguồn/ngữ cảnh; không đồng nhất.",
+      "id": "ai-tao-bang-thuat-ngu-chuyen-nganh",
+      "title": "Prompt lập bảng thuật ngữ từ tài liệu học",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [tài liệu], trích thuật ngữ, định nghĩa theo nguồn, thuật ngữ tiếng Anh nếu có, ví dụ và vị trí. Ghi các nghĩa khác nhau theo ngữ cảnh.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 364,
+      "fixture": "A100 trả60; B80 trả80; C10 chưa hóa đơn.",
+      "reference_output": "A còn40; B0; C chưa ghép10.",
+      "id": "ai-phan-tich-cong-no",
+      "title": "Prompt đối chiếu công nợ phải thu",
+      "category": "AI trong công việc",
+      "prompt": "Từ [hóa đơn và thanh toán], đối chiếu theo mã, tiền tệ và ngày chốt. Ghi khoản đã ghép, thanh toán một phần, khoản dư và chưa ghép.",
+      "rule_check": {
+        "n": 364,
+        "actual": [
+          40,
+          0
+        ],
+        "expected": [
+          40,
+          0
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 365,
+      "fixture": "Khả dụng100 lượt, thực80, đã trừ ngừng có kế hoạch.",
+      "reference_output": "80%, ghi mẫu số khả dụng.",
+      "id": "ai-phan-tich-cong-suat",
+      "title": "Prompt tính mức sử dụng công suất",
+      "category": "AI trong công việc",
+      "prompt": "Từ [sản lượng, thời gian khả dụng, công suất định nghĩa], tính mức sử dụng và phần thiếu dữ liệu. Tách thời gian ngừng có kế hoạch.",
+      "rule_check": {
+        "n": 365,
+        "actual": 0.8,
+        "expected": 0.8,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 366,
+      "fixture": "Chi100+200, sản lượng30; kỳ khác 0.",
+      "reference_output": "300/30=10; kỳ0 không xác định.",
+      "id": "ai-lap-bang-chi-phi-don-vi",
+      "title": "Prompt tính chi phí bình quân một đơn vị sản phẩm",
+      "category": "AI trong công việc",
+      "prompt": "Từ [chi phí đủ điều kiện và sản lượng], lập bảng phân bổ, tổng chi, số đơn vị và chi phí bình quân; ghi quy tắc phân bổ và trường hợp sản lượng 0.",
+      "rule_check": {
+        "n": 366,
+        "actual": 10,
+        "expected": 10,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 367,
+      "fixture": "A cần3 file, có3; B test chưa log.",
+      "reference_output": "A đạt đếm file; B chưa kiểm; không nghiệm thu toàn bộ.",
+      "id": "ai-lap-danh-sach-nghiem-thu",
+      "title": "Prompt lập checklist nghiệm thu dịch vụ",
+      "category": "AI trong công việc",
+      "prompt": "Từ [hợp đồng và sản phẩm], lập mã yêu cầu, tiêu chí, phương pháp kiểm, bằng chứng, trạng thái và lỗi mở. Chỉ đánh dấu đạt khi có căn cứ.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 368,
+      "fixture": "A cam kết20/12, dự kiến22/12, chưa giao.",
+      "reference_output": "Dự kiến trễ2 ngày, chưa phải trễ thực tế.",
+      "id": "ai-lap-bang-lich-giao-hang",
+      "title": "Prompt tổng hợp lịch giao hàng theo đơn",
+      "category": "AI trong công việc",
+      "prompt": "Từ [đơn và lịch giao], lập mã, ngày cam kết, ngày dự kiến, trạng thái, số ngày lệch và phụ thuộc. Ghi mốc chốt dữ liệu.",
+      "rule_check": {
+        "n": 368,
+        "actual": 2,
+        "expected": 2,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 369,
+      "fixture": "A1 chê/2; B2 chê/10.",
+      "reference_output": "A50%,B20%; B tuyệt đối nhiều hơn.",
+      "id": "ai-phan-tich-phan-khuc-phan-hoi",
+      "title": "Prompt phân tích phản hồi theo nhóm khách hàng",
+      "category": "AI trong công việc",
+      "prompt": "Từ [phản hồi ẩn danh và quy tắc nhãn], đếm số phản hồi và số có chủ đề theo nhóm; tính tỷ lệ, ghi dữ liệu thiếu và nhãn đa chủ đề.",
+      "rule_check": {
+        "n": 369,
+        "actual": [
+          0.5,
+          0.2
+        ],
+        "expected": [
+          0.5,
+          0.2
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 370,
+      "fixture": "Đủ A+B chuyển X; thiếu B bổ sung.",
+      "reference_output": "Nhận→kiểm→đủ chuyển X, thiếu bổ sung; hạn chưa rõ.",
+      "id": "ai-lap-quy-trinh-tiep-nhan",
+      "title": "Prompt xây lưu đồ tiếp nhận hồ sơ",
+      "category": "AI trong công việc",
+      "prompt": "Từ [quy định nội bộ đã duyệt], mô tả đầu vào, kiểm tra, nhánh đủ/thiếu, nơi chuyển, trạng thái và thời hạn. Đánh dấu điểm chưa quy định.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 371,
+      "fixture": "An3 việc×10 phút, Bình2×30.",
+      "reference_output": "An30 phút, Bình60; số việc không phản ánh đủ khối lượng.",
+      "id": "ai-phan-tich-phan-bo-khoi-luong",
+      "title": "Prompt phân tích phân bố khối lượng công việc",
+      "category": "AI trong công việc",
+      "prompt": "Từ [nhật ký việc], thống nhất đơn vị, phân loại loại việc, đếm theo kỳ, tính thời lượng nếu có. Ghi việc chưa ghi nhận và độ phức tạp chưa đo.",
+      "rule_check": {
+        "n": 371,
+        "actual": [
+          30,
+          60
+        ],
+        "expected": [
+          30,
+          60
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 372,
+      "fixture": "K1 nhận20/12,hạn25/12, đã phản hồi chưa xác nhận đóng.",
+      "reference_output": "Đã phản hồi, chờ đóng; không ghi hoàn tất.",
+      "id": "ai-lap-bang-theo-doi-khieu-nai",
+      "title": "Prompt lập bảng theo dõi phản ánh và khiếu nại",
+      "category": "AI trong công việc",
+      "prompt": "Từ [hồ sơ đã ẩn danh], lập mã, nội dung, ngày nhận, hạn theo quy định được cung cấp, trạng thái, bằng chứng hoàn tất và việc mở.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 373,
+      "fixture": "Xuất thiếu R3, log lọc bỏ R3, chưa rõ nguyên nhân.",
+      "reference_output": "Giả thuyết quy tắc lọc; kiểm nguồn/cấu hình, không quy lỗi người.",
+      "id": "ai-phan-tich-nguyen-nhan-loi",
+      "title": "Prompt phân tích nguyên nhân lỗi quy trình",
+      "category": "AI trong công việc",
+      "prompt": "Từ [mô tả sự cố và dữ kiện], lập dòng thời gian, yếu tố hệ thống, giả thuyết nguyên nhân, bằng chứng hỗ trợ/trái chiều và biện pháp kiểm tra.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 374,
+      "fixture": "Yêu cầu≥10W; A9,B12,C thiếu.",
+      "reference_output": "A không đạt, B đạt tiêu chí W, C chưa xác minh.",
+      "id": "ai-lap-bang-doi-chieu-tieu-chuan",
+      "title": "Prompt đối chiếu thông số kỹ thuật với yêu cầu mua sắm",
+      "category": "AI trong công việc",
+      "prompt": "Từ [yêu cầu và tài liệu sản phẩm], lập thông số bắt buộc, giá trị chào, vị trí nguồn, đơn vị, trạng thái và điểm cần làm rõ.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 375,
+      "fixture": "Trần1000, A2×200,B3×100,C chưa báo.",
+      "reference_output": "Tổng có căn cứ700; dư300 nhưng C chưa chốt.",
+      "id": "ai-lap-bang-phan-bo-ngan-sach",
+      "title": "Prompt lập bảng phân bổ ngân sách dự án",
+      "category": "AI trong công việc",
+      "prompt": "Từ [trần ngân sách, hạng mục và căn cứ chi], lập số lượng, đơn giá, thành tiền, giai đoạn và đầu ra. Ghi khoản chưa có căn cứ.",
+      "rule_check": {
+        "n": 375,
+        "actual": [
+          700,
+          300
+        ],
+        "expected": [
+          700,
+          300
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 376,
+      "fixture": "Dự toán10×5; thực12×6.",
+      "reference_output": "Chênh22; lượng10; giá12.",
+      "id": "ai-lap-bao-cao-sai-lech",
+      "title": "Prompt phân tích chênh lệch dự toán và thực tế",
+      "category": "AI trong công việc",
+      "prompt": "Từ [dự toán và thực tế], đối chiếu từng mã hạng mục, số lượng, đơn giá và kỳ. Tính chênh lệch tổng, tách ảnh hưởng khối lượng và giá theo công thức nêu rõ.",
+      "rule_check": {
+        "n": 376,
+        "actual": [
+          22,
+          10,
+          12
+        ],
+        "expected": [
+          22,
+          10,
+          12
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 377,
+      "fixture": "Tiêu chí≥2 buổi, điểm≥8; A2/9,B2/thiếu,C1/9.",
+      "reference_output": "A đạt, B chưa xác minh, C không đạt.",
+      "id": "ai-lap-bang-theo-doi-dao-tao",
+      "title": "Prompt theo dõi hoàn thành đào tạo",
+      "category": "AI trong công việc",
+      "prompt": "Từ [danh sách được phép dùng], lập mã học viên, buổi tham gia, bài kiểm tra, tiêu chí hoàn thành đã duyệt và trạng thái. Ghi dữ liệu thiếu.",
+      "rule_check": {
+        "n": 377,
+        "actual": [
+          "pass",
+          "unknown",
+          "fail"
+        ],
+        "expected": [
+          "pass",
+          "unknown",
+          "fail"
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 378,
+      "fixture": "Phạm vi550, đề xuất thêm50 chưa duyệt.",
+      "reference_output": "CR01, đánh giá chi phí/lịch; giữ550.",
+      "id": "ai-lap-bang-kiem-soat-thay-doi",
+      "title": "Prompt lập hồ sơ yêu cầu thay đổi dự án",
+      "category": "AI trong công việc",
+      "prompt": "Từ [yêu cầu mới và phạm vi chốt], lập mã thay đổi, lý do, ảnh hưởng sản phẩm, chi phí, tiến độ, rủi ro và trạng thái phê duyệt.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 383,
+      "fixture": "Miền0–100; R1=90,R2=150,R3=99 hiếm.",
+      "reference_output": "R2 ngoài miền cần kiểm; R3 hiếm nhưng hợp lệ, không tự loại.",
+      "id": "ai-lap-bang-kiem-tra-ngoai-lai",
+      "title": "Prompt rà soát giá trị ngoại lai nghiên cứu",
+      "category": "AI trong nghiên cứu",
+      "prompt": "Từ [bảng và giới hạn hợp lý có căn cứ], lập mã bản ghi, biến, giá trị, đơn vị, lý do nghi lỗi và trạng thái kiểm chứng. Chưa loại hoặc sửa nếu chưa đối chiếu nguồn.",
+      "rule_check": {
+        "n": 383,
+        "actual": [
+          150
+        ],
+        "expected": [
+          150
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 387,
+      "fixture": "Script v1, demo4 dòng lọc âm; chưa chạy dữ liệu nghiên cứu.",
+      "reference_output": "Lưu version, đầu vào, quy tắc, kỳ vọng; ghi chưa chạy dữ liệu thật.",
+      "id": "ai-kiem-tra-tinh-tai-lap",
+      "title": "Prompt lập hồ sơ tái lập phân tích nghiên cứu",
+      "category": "AI trong nghiên cứu",
+      "prompt": "Từ [script và kế hoạch], lập nguồn dữ liệu, phiên bản, quy tắc lọc, tạo biến, tham số, phần mềm, bảng đầu ra và kiểm tra đối chiếu. Ghi việc chưa chạy.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 395,
+      "fixture": "Catalog A,B; output A,C; index A,B.",
+      "reference_output": "B thiếu, C thừa, A cần parity, index B lỗi.",
+      "id": "ai-kiem-tra-build-output",
+      "title": "Prompt đối chiếu tệp sinh tự động với dữ liệu nguồn",
+      "category": "AI lập trình",
+      "prompt": "Từ [catalog và output], so số tệp, ID, tiêu đề, nội dung, canonical, link và index. Kiểm tra tệp thừa do bài đã xóa; ghi lỗi theo mã.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 397,
+      "fixture": "Palette navy #17324D, trắng #FFFFFF, cam #E29A32.",
+      "reference_output": "Giữ palette; kiểm tương phản thực; chưa sinh ảnh.",
+      "id": "ai-prompt-mau-sac-nhat-quan",
+      "title": "Prompt xây bảng màu nhất quán cho bộ ảnh",
+      "category": "AI hình ảnh và video",
+      "prompt": "Từ [chủ đề và bảng màu], mô tả màu chính, phụ, nền, độ tương phản và yếu tố giữ nguyên. Tạo từng cảnh theo quy ước chung.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 398,
+      "fixture": "Quy trình nhận→kiểm→lưu.",
+      "reference_output": "3 nút,2 mũi tên, đúng thứ tự; chữ riêng.",
+      "id": "ai-prompt-hinh-minh-hoa-quy-trinh",
+      "title": "Prompt thiết kế hình minh họa quy trình",
+      "category": "AI hình ảnh và video",
+      "prompt": "Từ [quy trình đã kiểm chứng], mô tả từng bước, đối tượng, hướng mũi tên và vùng chữ. Giữ số bước; xuất danh sách chữ riêng để kiểm tra.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 399,
+      "fixture": "Nền16:9, chữ đen trái, điểm nhấn phải.",
+      "reference_output": "Nền sáng đồng nhất vùng chữ, không logo; chưa tạo ảnh.",
+      "id": "ai-prompt-tao-anh-nen-slide",
+      "title": "Prompt tạo nền slide dễ đọc",
+      "category": "AI hình ảnh và video",
+      "prompt": "Mô tả nền [chủ đề] tỷ lệ 16:9, độ tương phản thấp ở vùng chữ, không chữ hoặc logo, điểm nhấn ở góc. Giữ bố cục đơn giản.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 400,
+      "fixture": "Storyboard 3 cảnh5,10,5s; cảnh2 cần tài liệu.",
+      "reference_output": "Shot list C1,C2,C3; tổng20s; cảnh2 phụ thuộc tài liệu.",
+      "id": "ai-prompt-chuyen-storyboard-shotlist",
+      "title": "Prompt chuyển storyboard thành danh sách cảnh quay",
+      "category": "AI hình ảnh và video",
+      "prompt": "Từ [storyboard], lập shot list gồm số cảnh, hành động, khung hình, thời lượng dự kiến, âm thanh, chữ và tài sản cần có. Ghi cảnh phụ thuộc.",
+      "rule_check": {
+        "n": 400,
+        "actual": 20,
+        "expected": 20,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 402,
+      "fixture": "Ảnh1600×900, chủ thể x650–950.",
+      "reference_output": "1:1 crop900×900; 4:5 crop720×900, giữa; kiểm chữ.",
+      "id": "ai-prompt-cat-anh-nhieu-nen-tang",
+      "title": "Prompt lập phương án cắt ảnh cho nhiều tỷ lệ",
+      "category": "AI hình ảnh và video",
+      "prompt": "Từ [ảnh và tỷ lệ cần dùng], xác định vùng an toàn, chủ thể, chữ và phần có thể cắt. Lập phương án 1:1, 4:5, 16:9 theo mục đích.",
+      "rule_check": {
+        "n": 402,
+        "actual": [
+          900,
+          720
+        ],
+        "expected": [
+          900,
+          720
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 403,
+      "fixture": "20s, lời 0–15s; nhạc chưa quyền.",
+      "reference_output": "Ưu tiên lời, nhạc chỉ khi có quyền; chưa trộn âm.",
+      "id": "ai-prompt-mo-ta-am-thanh-video",
+      "title": "Prompt lập kế hoạch âm thanh cho video hướng dẫn",
+      "category": "AI hình ảnh và video",
+      "prompt": "Từ [kịch bản], lập bảng thời điểm, lời thoại, âm thanh môi trường, nhạc, hiệu ứng và khoảng lặng. Ưu tiên nghe rõ nội dung; ghi nguồn tài sản.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 404,
+      "fixture": "20%→30%; 0%→10%.",
+      "reference_output": "+10 điểm%,+50% tương đối; gốc0 không xác định tương đối.",
+      "id": "ai-ai-nham-ty-le-phan-tram",
+      "title": "AI nhầm phần trăm với điểm phần trăm",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [tỷ lệ trước, sau], tính chênh lệch điểm phần trăm và phần trăm thay đổi tương đối; ghi rõ mẫu số và trường hợp tỷ lệ gốc bằng 0.",
+      "rule_check": {
+        "n": 404,
+        "actual": [
+          0.09999999999999998,
+          0.4999999999999999
+        ],
+        "expected": [
+          0.1,
+          0.5
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 405,
+      "fixture": "0/10,0/0,3/0.",
+      "reference_output": "0%; không xác định; trường hợp 3/0 bất hợp lý.",
+      "id": "ai-ai-chia-cho-zero",
+      "title": "AI tính tỷ lệ khi mẫu số bằng 0",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Kiểm tra từng n/N, nếu N=0 ghi không xác định hoặc không áp dụng theo quy ước; phân biệt với n=0,N>0. Liệt kê dòng có dữ liệu bất hợp lý.",
+      "rule_check": {
+        "n": 405,
+        "actual": [
+          0,
+          true,
+          true
+        ],
+        "expected": [
+          0,
+          true,
+          true
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 407,
+      "fixture": "1%/tháng ghép12; 12% hiệu dụng năm đổi tháng.",
+      "reference_output": "12,6825% năm; 0,9489% tháng; chưa phí.",
+      "id": "ai-ai-tinh-lai-suat",
+      "title": "AI nhầm lãi suất năm với lãi suất kỳ",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [điều khoản], xác định lãi suất danh nghĩa hay hiệu dụng, kỳ ghép lãi, số ngày và công thức. Tính trên ví dụ giả lập, ghi giả định.",
+      "rule_check": {
+        "n": 407,
+        "actual": [
+          0.12682503013196977,
+          0.009488792934583046
+        ],
+        "expected": [
+          0.12682503013196977,
+          0.009488792934583046
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 415,
+      "fixture": "2/12/2026,10/1/2026,31/2/2026 (d/m/y).",
+      "reference_output": "2026-01-10,2026-12-02; 31/2 lỗi.",
+      "id": "ai-ai-sai-thu-tu-ngay",
+      "title": "AI sắp ngày theo thứ tự chữ thay vì thời gian",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [cột ngày], xác định chuỗi và ngày thực, chuyển phần chắc chắn sang kiểu ngày, sắp theo thời gian, giữ giá trị gốc và báo lỗi.",
+      "rule_check": {
+        "n": 415,
+        "actual": [
+          "2026-01-10",
+          "2026-12-02"
+        ],
+        "expected": [
+          "2026-01-10",
+          "2026-12-02"
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 416,
+      "fixture": "A xuất hiện trước B; bản thảo A[2],B[1]; quy tắc thứ tự.",
+      "reference_output": "A[1],B[2], sửa mọi vị trí và danh mục.",
+      "id": "ai-ai-loi-trich-dan-thu-tu",
+      "title": "AI đánh số tài liệu tham khảo không khớp nội dung",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [bản thảo và danh mục], lập bảng số trích dẫn, nguồn tương ứng, vị trí xuất hiện đầu tiên và mục không khớp. Áp dụng quy tắc trích dẫn đã cung cấp rồi kiểm lại toàn văn.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 417,
+      "fixture": "PDF giả lập trang file5, số in3.",
+      "reference_output": "Ghi cả hai số, chưa mở file thật.",
+      "id": "ai-ai-trich-sai-trang",
+      "title": "AI nêu số trang không khớp PDF",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Kiểm tra [PDF], xác định chỉ số trang file, số trang in và tên mục. Đối chiếu đoạn dẫn; ghi cả hai số nếu khác nhau.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 423,
+      "fixture": "Gốc sao lưu→sửa→kiểm; AI sửa→sao lưu→kiểm.",
+      "reference_output": "Khôi phục sao lưu trước sửa.",
+      "id": "ai-ai-dao-thu-tu-buoc",
+      "title": "AI đảo thứ tự các bước hướng dẫn",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [quy trình gốc], xác định điều kiện tiên quyết và thứ tự bắt buộc. So với bản AI, ghi bước bị đảo hoặc thiếu, khôi phục trình tự.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 428,
+      "fixture": "30 kết quả, mỗi trang12, đang hiện12.",
+      "reference_output": "Phân trang; xem thêm24 rồi30.",
+      "id": "ai-ai-khong-hien-loc",
+      "title": "Bộ lọc AI hiển thị ít bài hơn số trong danh mục",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Kiểm tra số nguồn, truy vấn, chuyên mục, loại bài, yêu thích và giới hạn trang. So tổng kết quả với số card đang hiện, thử nút xem thêm.",
+      "rule_check": {
+        "n": 428,
+        "actual": [
+          12,
+          24,
+          30
+        ],
+        "expected": [
+          12,
+          24,
+          30
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 429,
+      "fixture": "Catalog tăng550→600; test ==550; mục tiêu tối thiểu550.",
+      "reference_output": "Test ≥550, file/index bằng catalog, giữ test ID.",
+      "id": "ai-ai-kiem-thu-hardcode",
+      "title": "Bộ kiểm thử AI thất bại khi số bài tăng",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Đọc [log và test], xác định assertion số lượng cố định, so với dữ liệu nguồn và yêu cầu. Nếu số lượng được phép tăng, sửa test lấy kỳ vọng từ catalog và vẫn kiểm tính toàn vẹn.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 433,
+      "fixture": "R1 đồng ý,R2 phản đối,R3 chưa rõ.",
+      "reference_output": "Giữ ba nhóm và mã, không ghi đồng thuận.",
+      "id": "ai-ai-tong-hop-phan-hoi-trai-chieu",
+      "title": "AI gộp ý kiến trái chiều thành đồng thuận",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [phản hồi], nhóm theo vấn đề, giữ ý kiến đồng thuận, trái chiều và chưa rõ riêng; ghi số nguồn hoặc mã phản hồi, không suy đoán tỷ lệ nếu mẫu thiếu.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 441,
+      "fixture": "Mô tả ảnh giả lập người cạnh xe, không danh tính.",
+      "reference_output": "Chỉ ghi điều quan sát; danh tính/địa điểm chưa rõ.",
+      "id": "ai-multimodal-limit",
+      "title": "Giới hạn suy luận từ ảnh và âm thanh của AI",
+      "category": "AI cơ bản",
+      "prompt": "Từ [ảnh được phép dùng], liệt kê đặc điểm trực tiếp nhìn thấy, thông tin không xác định được và điều cần nguồn bổ sung. Không suy đoán danh tính hay thuộc tính nhạy cảm.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 454,
+      "fixture": "S1 cơ quan ban hành nhưng nội trú; S2 blog không ngày; hỏi ngoại trú.",
+      "reference_output": "S1 không trực tiếp trả lời, S2 chưa xác minh; cần nguồn đúng phạm vi.",
+      "id": "ai-ai-phan-biet-source-trust",
+      "title": "Đánh giá độ tin cậy của nguồn cho AI",
+      "category": "Bảo mật và kiểm chứng",
+      "prompt": "Với [nhận định và nguồn], kiểm tra tác giả, tổ chức, ngày, phương pháp, phạm vi, nguồn gốc dữ liệu và mức trực tiếp. Ghi phần chưa xác minh.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 456,
+      "fixture": "A hạn hôm nay tác động cao; B tuần sau thấp; C chờ quyền.",
+      "reference_output": "A ưu tiên, B dời, C xin quyền.",
+      "id": "ai-prompt-dinh-nghia-muc-do-uu-tien",
+      "title": "Định nghĩa mức ưu tiên theo tác động và thời hạn",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Từ [đầu việc], xếp theo mức tác động, thời hạn, phụ thuộc và tiêu chí khẩn cấp đã nêu. Ghi lý do từng mức, điểm chưa đủ thông tin và việc có thể trì hoãn.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 461,
+      "fixture": "Ba nhóm mỗi nhóm1/3, hiển thị1 chữ số.",
+      "reference_output": "33,3% mỗi nhóm, tổng99,9%, gốc100%.",
+      "id": "ai-prompt-dinh-nghia-quy-tac-lam-tron",
+      "title": "Chốt quy tắc làm tròn và độ chính xác",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Tính từ số gốc chưa làm tròn; chỉ làm tròn khi hiển thị theo [quy tắc số chữ số]. Ghi quy tắc với giá trị sát ngưỡng và tổng phần trăm.",
+      "rule_check": {
+        "n": 461,
+        "actual": 99.89999999999999,
+        "expected": 99.9,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 462,
+      "fixture": "T01 đủ550, T02 index khớp; chưa chạy.",
+      "reference_output": "Ma trận phương pháp, bằng chứng cần lưu, cả hai chưa kiểm.",
+      "id": "ai-prompt-phan-tach-tieu-chi-dat-va-minh-chung",
+      "title": "Lập ma trận tiêu chí và bằng chứng nghiệm thu trước khi kiểm thử",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Trước khi kiểm thử [sản phẩm], lập ma trận ID tiêu chí, yêu cầu quan sát được, ngưỡng đạt, phương pháp, dữ liệu thử, bằng chứng cần lưu và người kiểm. Để trạng thái 'chưa kiểm' đến khi có kết quả thật; không tự báo đạt.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 465,
+      "fixture": "S1 mục1 20 hồ sơ; S2 mục2 18 đạt; S3 ghi17 chưa rõ kỳ.",
+      "reference_output": "Gắn S1/S2, S3 cần xác minh; không tự gộp.",
+      "id": "ai-prompt-trich-thong-tin-voi-id-nguon",
+      "title": "Yêu cầu gắn mã nguồn cho mỗi đoạn tổng hợp",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Từ [tài liệu có mã], tổng hợp luận điểm, mỗi ý kèm mã nguồn và vị trí. Nếu nhiều nguồn hỗ trợ, liệt kê từng mã; giữ riêng ý mâu thuẫn.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 466,
+      "fixture": "Chỉ được thử /demo, không production; chưa có lệnh.",
+      "reference_output": "Không thao tác ngoài phạm vi; báo chưa chạy.",
+      "id": "ai-prompt-gioi-han-thao-tac-theo-moi-truong",
+      "title": "Nêu rõ môi trường thực thi và phạm vi thử nghiệm",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Chỉ thực hiện [tác vụ] trong [môi trường thử, phiên bản, quyền] được phép. Ghi lệnh, kết quả và tác động. Không chạy trên môi trường thật nếu chưa được yêu cầu.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 468,
+      "fixture": "Không có công cụ PDF, có nội dung báo cáo.",
+      "reference_output": "Trả nội dung sẵn sao chép, không link giả.",
+      "id": "ai-prompt-yeu-cau-phuong-an-thay-the",
+      "title": "Yêu cầu phương án thay thế khi công cụ không hỗ trợ",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Nếu [tác vụ] không thực hiện được, ghi giới hạn thực tế, phần hoàn thành được và phương án thay thế có đầu ra tương đương nếu khả thi. Không giả lập trạng thái thành công.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 469,
+      "fixture": "Giữ nguyên550 và thêm50 cùng catalog không xóa.",
+      "reference_output": "Xung đột; giữ550, chuẩn bị 50 riêng nếu cần, chưa tăng.",
+      "id": "ai-prompt-xu-ly-yeu-cau-xung-dot",
+      "title": "Phát hiện yêu cầu mâu thuẫn trước khi làm",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Từ [yêu cầu], chỉ ra điều kiện xung đột, điều kiện ưu tiên đã xác nhận và phương án có thể đáp ứng. Thực hiện phần không xung đột, ghi phần cần quyết định.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 472,
+      "fixture": "Bài có mục tiêu, prompt, giải thích, nguồn, thiếu ví dụ/lưu ý.",
+      "reference_output": "Hai thành phần thiếu; bổ sung, không báo đủ.",
+      "id": "ai-prompt-kiem-tra-tinh-hoan-chinh-bai",
+      "title": "Yêu cầu kiểm tra đủ thành phần của bài hướng dẫn",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Với [bài hướng dẫn], đối chiếu mục tiêu, tình huống, thao tác hoặc prompt, giải thích, ví dụ, lưu ý và nguồn. Ghi thành phần thiếu, trùng ý hoặc không phục vụ mục tiêu.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 473,
+      "fixture": "12 ca/80 người.",
+      "reference_output": "12÷80×100=15%.",
+      "id": "ai-prompt-yeu-cau-gia-tri-trung-gian",
+      "title": "Yêu cầu hiển thị phép tính trung gian quan trọng",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Tính [chỉ số] từ [dữ liệu] và trình bày công thức, biến đầu vào, bước tính trung gian cần thiết, kết quả và đơn vị. Kiểm bằng phép tính độc lập nếu có.",
+      "rule_check": {
+        "n": 473,
+        "actual": 0.15,
+        "expected": 0.15,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 474,
+      "fixture": "Điều kiện x≥100; 99,100,101,null,abc.",
+      "reference_output": "Không đạt, đạt, đạt, thiếu, sai kiểu.",
+      "id": "ai-prompt-kiem-tra-vi-du-bien",
+      "title": "Yêu cầu ví dụ đúng tại ranh giới quy tắc",
+      "category": "Kỹ thuật Prompt",
+      "prompt": "Từ [quy tắc], tạo ca ngay dưới, bằng và ngay trên ngưỡng; thêm ca thiếu và không hợp lệ. Ghi đầu ra kỳ vọng dựa trên quy tắc, không thay quy tắc theo ví dụ.",
+      "rule_check": {
+        "n": 474,
+        "actual": [
+          "fail",
+          "pass",
+          "pass",
+          "missing",
+          "invalid"
+        ],
+        "expected": [
+          "fail",
+          "pass",
+          "pass",
+          "missing",
+          "invalid"
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 476,
+      "fixture": "A10h thực hành5h chưa giá; B8h lý thuyết giá100; mục tiêu thực hành.",
+      "reference_output": "A phù hợp hơn về dữ kiện đã biết; giá/chứng nhận thiếu.",
+      "id": "ai-lap-bang-so-sanh-khoa-hoc",
+      "title": "Prompt so sánh khóa học theo mục tiêu",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [đề cương các khóa], so mục tiêu, kiến thức đầu vào, thời lượng, hình thức thực hành, học phí có ngày ghi nhận và chứng nhận. Đánh dấu thông tin thiếu.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 477,
+      "fixture": "Xin tài liệu X của tác giả A để học cá nhân.",
+      "reference_output": "Xin quyền hoặc link hợp lệ; không đòi bản sao trái phép.",
+      "id": "ai-viet-thu-xin-tai-lieu",
+      "title": "Prompt viết thư xin tài liệu học tập",
+      "category": "Thư viện Prompt",
+      "prompt": "Soạn thư cho [người nhận], nêu tên tài liệu cụ thể, mục đích, phạm vi sử dụng dự kiến và lời đề nghị cấp quyền hoặc hướng dẫn truy cập hợp lệ.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 478,
+      "fixture": "Kỹ năng lọc Excel chưa làm; dữ liệu A,B,A.",
+      "reference_output": "Bài thử lọc A kỳ vọng2 dòng; mức chưa thử.",
+      "id": "ai-lap-phieu-tu-danh-gia-ky-nang",
+      "title": "Prompt lập phiếu tự đánh giá kỹ năng số",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [danh sách kỹ năng], tạo phiếu gồm thao tác, điều kiện, mức tự làm được, cần hỗ trợ, chưa biết và bài thử nhỏ. Ghi phần chưa thực hiện.",
+      "rule_check": {
+        "n": 478,
+        "actual": 2,
+        "expected": 2,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 479,
+      "fixture": "Địa danh giả lập X thuộc Y năm2025 theo S1; S2 truyền thuyết Z.",
+      "reference_output": "Tách vị trí có nguồn và truyền thuyết; không tự giờ tham quan.",
+      "id": "ai-soan-bai-gioi-thieu-dia-danh",
+      "title": "Prompt viết giới thiệu địa danh từ nguồn xác thực",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [nguồn địa phương và tài liệu lịch sử], viết giới thiệu vị trí, đặc điểm, mốc lịch sử có căn cứ và thông tin tham quan cần xác minh. Ghi truyền thuyết riêng.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 480,
+      "fixture": "2 người,2 ngày, đi chung200, ở300, ăn50/người/ngày, dự phòng100.",
+      "reference_output": "Tổng800,400/người; giá giả lập.",
+      "id": "ai-lap-bang-chi-phi-chuyen-di",
+      "title": "Prompt lập dự toán chi phí chuyến đi",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [số người, số ngày, báo giá], lập chi phí đi lại, lưu trú, ăn uống, vé, dự phòng; phân biệt khoản chung và theo người, tính tổng và bình quân.",
+      "rule_check": {
+        "n": 480,
+        "actual": [
+          800,
+          400
+        ],
+        "expected": [
+          800,
+          400
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 481,
+      "fixture": "Model X giả lập: rút điện trước vệ sinh, không ngâm nước.",
+      "reference_output": "Giữ hai cảnh báo, dẫn nguồn; không thêm thao tác.",
+      "id": "ai-viet-huong-dan-su-dung-do-dung",
+      "title": "Prompt viết hướng dẫn sử dụng đồ dùng gia đình",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [hướng dẫn đúng model], viết phần chuẩn bị, thao tác thường dùng, vệ sinh, cảnh báo và dấu hiệu cần hỗ trợ kỹ thuật. Dẫn mục nguồn.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 482,
+      "fixture": "A2025 100km²/2000 dân; B2024 150km²/3000 dân.",
+      "reference_output": "Mật độ mỗi vùng20; mốc khác, không so như cùng kỳ.",
+      "id": "ai-tao-bang-on-tap-dia-ly",
+      "title": "Prompt tạo bảng ôn tập địa lý theo tiêu chí",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [tài liệu], lập vùng, vị trí, địa hình, khí hậu, dân cư và kinh tế theo mốc dữ liệu. Ghi nguồn và thuật ngữ địa giới.",
+      "rule_check": {
+        "n": 482,
+        "actual": [
+          20,
+          20
+        ],
+        "expected": [
+          20,
+          20
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 483,
+      "fixture": "S1 A1900,B1910; S2 B1911.",
+      "reference_output": "Ghi ngày tranh luận và nguồn; không suy nhân quả.",
+      "id": "ai-tao-dong-thoi-gian-lich-su",
+      "title": "Prompt lập dòng thời gian lịch sử có đối chiếu nguồn",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [tài liệu], lập mốc thời gian, sự kiện, bối cảnh, nguồn và mức chắc chắn. Giữ riêng ngày tranh luận và phân biệt nguyên nhân với trình tự.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 484,
+      "fixture": "Lan trồng3 cây,2 sống, thiếu mưa.",
+      "reference_output": "Câu mẫu: 2 sống, 1 không sống; chưa chứng minh mưa là nguyên nhân duy nhất; bộ đủ9 câu.",
+      "id": "ai-soan-cau-hoi-doc-hieu",
+      "title": "Prompt tạo câu hỏi đọc hiểu theo mức độ",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [đoạn đọc], tạo 4 câu tìm thông tin, 3 câu suy luận có căn cứ, 2 câu đánh giá lập luận. Ghi đáp án và đoạn hỗ trợ.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 485,
+      "fixture": "Quy định giả lập mục2 A1 bản,B2 bản, hiệu lực01/12.",
+      "reference_output": "Checklist A1 B2, nơi nộp thiếu; không áp dụng thủ tục thật.",
+      "id": "ai-lap-bang-thu-tuc-ho-so",
+      "title": "Prompt lập checklist chuẩn bị hồ sơ từ hướng dẫn chính thức",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [hướng dẫn chính thức đúng thủ tục], lập giấy tờ, số lượng, định dạng, đối tượng, nơi nộp và điều kiện ngoại lệ. Ghi ngày hiệu lực và mục nguồn.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 486,
+      "fixture": "X lịch25/12 đã duyệt hoãn, chưa lịch mới.",
+      "reference_output": "Thông báo tạm hoãn, lịch mới chưa xác định, không thêm lý do.",
+      "id": "ai-viet-thong-bao-nghi-su-kien",
+      "title": "Prompt soạn thông báo hoãn sự kiện",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [thông tin đã duyệt], soạn thông báo tên sự kiện, lịch cũ, trạng thái hoãn, lý do được phép công bố, lịch mới nếu đã chốt và kênh hỏi đáp.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 487,
+      "fixture": "Thích dữ liệu,5h/tuần, chưa biết ngành/học phí.",
+      "reference_output": "Hỏi yêu cầu, thử bài dữ liệu, chi phí/cơ hội cần xác minh.",
+      "id": "ai-lap-danh-sach-cau-hoi-tu-van-hoc",
+      "title": "Prompt chuẩn bị buổi hướng nghiệp",
+      "category": "Thư viện Prompt",
+      "prompt": "Từ [sở thích, kỹ năng, điều kiện], lập câu hỏi về nội dung ngành, yêu cầu học, trải nghiệm thử, chi phí và cơ hội nghề nghiệp cần xác minh. Đề xuất cách tự đánh giá.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 488,
+      "fixture": "A đơn100 hoàn20; B đơn50 không hoàn, mỗi kênh1 đơn.",
+      "reference_output": "A80,B50,tổng130; bình quân80/50.",
+      "id": "ai-lap-bang-doanh-so-theo-kenh",
+      "title": "Prompt tổng hợp doanh số theo kênh bán",
+      "category": "AI trong công việc",
+      "prompt": "Từ [giao dịch], chuẩn hóa kênh, kỳ, tiền tệ, trạng thái và quy tắc hoàn trả. Tính doanh thu thuần, số đơn và giá trị bình quân theo kênh.",
+      "rule_check": {
+        "n": 488,
+        "actual": [
+          80,
+          50,
+          130
+        ],
+        "expected": [
+          80,
+          50,
+          130
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 489,
+      "fixture": "Đơn A60,B40; P100 phân bổ A60/B40; Q10 không mã.",
+      "reference_output": "P khớp, Q10 chưa ghép, không tự phân bổ.",
+      "id": "ai-lap-bang-doi-chieu-thanh-toan",
+      "title": "Prompt đối chiếu khoản thanh toán với giao dịch",
+      "category": "AI trong công việc",
+      "prompt": "Từ [bảng đơn và thanh toán], xác định mã ghép, số tiền, kỳ, tiền tệ và quy tắc một–nhiều. Xuất khớp, thiếu, thừa và chưa xác minh.",
+      "rule_check": {
+        "n": 489,
+        "actual": 100,
+        "expected": 100,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 490,
+      "fixture": "200 đơn đủ theo dõi,10 hoàn; 30 chưa đủ theo dõi.",
+      "reference_output": "5%; 30 ghi riêng, không đưa vào mẫu số.",
+      "id": "ai-phan-tich-ty-le-hoan-hang",
+      "title": "Prompt phân tích tỷ lệ hoàn hàng",
+      "category": "AI trong công việc",
+      "prompt": "Từ [đơn giao và hoàn], định nghĩa mẫu số, kỳ giao hay kỳ hoàn, đơn vị đơn/sản phẩm và trạng thái. Tính n/N và số chưa đủ cửa sổ theo dõi.",
+      "rule_check": {
+        "n": 490,
+        "actual": 0.05,
+        "expected": 0.05,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 491,
+      "fixture": "A giá10 hiệu lực1–31/12, giá12 từ20/12 cùng đối tượng.",
+      "reference_output": "Chồng 20–31/12; cần xác nhận ưu tiên.",
+      "id": "ai-kiem-tra-danh-muc-gia",
+      "title": "Prompt rà soát danh mục giá theo phiên bản",
+      "category": "AI trong công việc",
+      "prompt": "Từ [danh mục giá], kiểm mã, đơn vị, tiền tệ, ngày bắt đầu/kết thúc và phạm vi áp dụng. Liệt kê giá chồng thời gian, thiếu hoặc chưa rõ hiệu lực.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 492,
+      "fixture": "Sao lưu mỗi7 ngày từ1/12; 8/12 chưa log.",
+      "reference_output": "Mốc8/12 chưa xác nhận hoàn thành.",
+      "id": "ai-lap-bang-theo-doi-cong-viec-lap",
+      "title": "Prompt lập lịch công việc định kỳ",
+      "category": "AI trong công việc",
+      "prompt": "Từ [quy định công việc], lập đầu việc, chu kỳ, mốc tính hạn, người phụ trách, minh chứng, ngoại lệ ngày nghỉ và việc quá hạn.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 493,
+      "fixture": "Tồn đầu20, phát sinh10, đóng8, điều chỉnh+2.",
+      "reference_output": "Tồn cuối24.",
+      "id": "ai-phan-tich-tinh-trang-ho-so",
+      "title": "Prompt phân tích hồ sơ tồn theo thời gian",
+      "category": "AI trong công việc",
+      "prompt": "Từ [nhật ký trạng thái], xác định ngày chốt và quy tắc hồ sơ mở lại. Đối chiếu tồn đầu + phát sinh − đóng ± điều chỉnh = tồn cuối.",
+      "rule_check": {
+        "n": 493,
+        "actual": 24,
+        "expected": 24,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 494,
+      "fixture": "A chờ30 xử lý5; B chờ5 xử lý20; 1 hồ sơ thiếu B.",
+      "reference_output": "A chờ cao, B xử lý lâu; chưa xác định nguyên nhân, báo thiếu.",
+      "id": "ai-lap-bang-phan-tich-diem-nghen",
+      "title": "Prompt nhận diện điểm nghẽn quy trình",
+      "category": "AI trong công việc",
+      "prompt": "Từ [mốc quy trình], tính thời gian chờ, xử lý, số hồ sơ và tỷ lệ thiếu mốc theo bước. Nêu giả thuyết điểm nghẽn và dữ liệu cần kiểm.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 495,
+      "fixture": "120 việc×30 phút; 40 giờ/FTE.",
+      "reference_output": "60 giờ công,1,5 FTE.",
+      "id": "ai-lap-bang-ke-hoach-nhan-luc",
+      "title": "Prompt lập bảng nhu cầu nhân lực theo khối lượng",
+      "category": "AI trong công việc",
+      "prompt": "Từ [số việc, thời gian chuẩn, giờ khả dụng], tính giờ công và nhu cầu tương đương toàn thời gian. Ghi giả định, nghỉ và công việc ngoài mẫu.",
+      "rule_check": {
+        "n": 495,
+        "actual": [
+          60,
+          1.5
+        ],
+        "expected": [
+          60,
+          1.5
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 496,
+      "fixture": "Cùng người ca08–16 và14–22.",
+      "reference_output": "Chồng2h; đề xuất người đủ điều kiện, chưa chốt.",
+      "id": "ai-lap-bang-kiem-tra-ca-truc",
+      "title": "Prompt rà soát lịch trực theo ràng buộc",
+      "category": "AI trong công việc",
+      "prompt": "Từ [ca, người đủ điều kiện, quy tắc nghỉ và phân công], kiểm đủ vị trí, chồng giờ, giờ nghỉ và ngoại lệ. Đề xuất phương án, chưa chốt lịch.",
+      "rule_check": {
+        "n": 496,
+        "actual": 2,
+        "expected": 2,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 497,
+      "fixture": "M v1 hết19/12, v2 từ20/12; dùng v1 ngày23.",
+      "reference_output": "v1 hết hiệu lực theo fixture; kiểm ngoại lệ/thay v2.",
+      "id": "ai-lap-bang-quan-ly-phien-ban-bieu-mau",
+      "title": "Prompt kiểm soát phiên bản biểu mẫu nội bộ",
+      "category": "AI trong công việc",
+      "prompt": "Từ [danh mục biểu mẫu], lập mã, tên, phiên bản, ngày hiệu lực, đơn vị quản lý, nơi lưu và bản bị thay thế. Ghi biểu mẫu chưa rõ trạng thái.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 498,
+      "fixture": "C01 số tiền100, thiếu chữ ký theo quy tắc giả lập.",
+      "reference_output": "Báo thiếu chữ ký, cần chuyên gia xác nhận, không kết luận gian lận.",
+      "id": "ai-lap-bang-kiem-tra-hop-le-chung-tu",
+      "title": "Prompt lập bảng rà soát chứng từ theo danh mục",
+      "category": "AI trong công việc",
+      "prompt": "Từ [quy tắc được cung cấp và chứng từ], kiểm mã, ngày, số tiền, nội dung, chữ ký hoặc tài liệu kèm theo. Ghi lỗi và phần cần chuyên gia xác nhận.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 499,
+      "fixture": "Tháng1 cam kết100, thực60; tháng2 dự kiến40.",
+      "reference_output": "Thực lũy kế60; 40 dự kiến, không cộng cam kết vào chi thực.",
+      "id": "ai-phan-tich-phan-bo-ngan-sach-theo-thang",
+      "title": "Prompt lập dòng chi ngân sách theo tháng",
+      "category": "AI trong công việc",
+      "prompt": "Từ [hạng mục, mốc triển khai, điều kiện thanh toán], lập bảng dự kiến theo tháng, khoản cam kết, khoản thực chi nếu có và tổng lũy kế.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 505,
+      "fixture": "TP80,FN20,TN90,FP10,5 ca chuẩn tham chiếu chưa rõ.",
+      "reference_output": "Nhạy80%, đặc hiệu90%; 5 ca chưa rõ riêng.",
+      "id": "ai-kiem-tra-bang-chan-doan",
+      "title": "Prompt rà soát chỉ số độ nhạy và độ đặc hiệu",
+      "category": "AI trong nghiên cứu",
+      "prompt": "Từ [bảng 2×2 đối chiếu chuẩn tham chiếu], xác định TP,FP,FN,TN, tính độ nhạy TP/(TP+FN), độ đặc hiệu TN/(TN+FP) và mẫu số. Ghi ca không xác định.",
+      "rule_check": {
+        "n": 505,
+        "actual": [
+          0.8,
+          0.9
+        ],
+        "expected": [
+          0.8,
+          0.9
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 506,
+      "fixture": "Đề cương2 mẫu, R1 chỉ1, chưa duyệt thay đổi.",
+      "reference_output": "Sai khác thiếu1; đánh giá ảnh hưởng, không sửa hồi cứu.",
+      "id": "ai-lap-bang-doi-chieu-protocol",
+      "title": "Prompt đối chiếu thực hiện với đề cương đã duyệt",
+      "category": "AI trong nghiên cứu",
+      "prompt": "Từ [đề cương và nhật ký thực hiện], lập mục, quy định, thực tế, sai khác, ảnh hưởng và trạng thái phê duyệt. Không sửa hồi cứu để che sai lệch.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 511,
+      "fixture": "A9,B9,C8,D thiếu; tie-break ID tăng, thiếu cuối.",
+      "reference_output": "A,B,C,D.",
+      "id": "ai-kiem-tra-ham-sort",
+      "title": "Prompt kiểm thử hàm sắp xếp và xếp hạng",
+      "category": "AI lập trình",
+      "prompt": "Từ [quy tắc xếp hạng], tạo ca điểm khác, bằng điểm, thiếu điểm, dấu tiếng Việt và truy vấn rỗng. Ghi tie-break ổn định và kết quả mong đợi.",
+      "rule_check": {
+        "n": 511,
+        "actual": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "expected": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 514,
+      "fixture": "Workflow giả lập push main; test chỉ pull_request; deploy main.",
+      "reference_output": "Push main chưa có bằng chứng test; rà trigger.",
+      "id": "ai-kiem-tra-ci-workflow",
+      "title": "Prompt rà soát quy trình CI cho website tĩnh",
+      "category": "AI lập trình",
+      "prompt": "Từ [workflow và yêu cầu], kiểm trigger, nhánh, dữ liệu đầu vào, build, test, quyền ghi và bước triển khai. Ghi kiểm thử nào thực sự chạy.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 516,
+      "fixture": "JSON600 KB,JS100,ảnh300; chưa đo nén/tốc độ.",
+      "reference_output": "1000 KB không nén; đo thực trước kết luận.",
+      "id": "ai-kiem-tra-kich-thuoc-tai-nguyen",
+      "title": "Prompt đánh giá dung lượng tài nguyên web",
+      "category": "AI lập trình",
+      "prompt": "Từ [danh sách tài nguyên và phép đo], ghi kích thước nén/không nén, thời gian tải, tài nguyên chặn hiển thị và tần suất cập nhật. Đề xuất tối ưu có thể kiểm thử.",
+      "rule_check": {
+        "n": 516,
+        "actual": 1000,
+        "expected": 1000,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 517,
+      "fixture": "Truy vấn dinh dang, A trước top1, sau top4.",
+      "reference_output": "Hồi quy top1/top3; kiểm index và trọng số.",
+      "id": "ai-kiem-tra-search-regression",
+      "title": "Prompt thiết kế kiểm thử hồi quy tìm kiếm",
+      "category": "AI lập trình",
+      "prompt": "Từ [tập truy vấn chuẩn và catalog], giữ ca tên chính xác, truy vấn tự nhiên, không dấu, lỗi chính tả, lĩnh vực và không có kết quả. Ghi top-1/top-3 và trường hợp hồi quy.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 518,
+      "fixture": "Icon tìm kiếm,lưu,sao chép,24×24, nét2px.",
+      "reference_output": "Kính lúp, bookmark, hai trang; giữ nét/đệm, chưa kiểm hình.",
+      "id": "ai-prompt-tao-bieu-tuong-dong-bo",
+      "title": "Prompt tạo bộ biểu tượng thống nhất phong cách",
+      "category": "AI hình ảnh và video",
+      "prompt": "Từ [danh mục biểu tượng], mô tả phong cách nét, độ dày, nền, tỷ lệ, khoảng đệm và ý nghĩa từng icon. Kiểm tra nhận diện ở kích thước nhỏ.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 519,
+      "fixture": "RAG ẩn dụ thủ thư tìm sách rồi trả lời.",
+      "reference_output": "Mô tả truy xuất rồi dùng nguồn, không bảo đảm đúng.",
+      "id": "ai-prompt-minh-hoa-khai-niem-truu-tuong",
+      "title": "Prompt tạo hình minh họa khái niệm trừu tượng",
+      "category": "AI hình ảnh và video",
+      "prompt": "Mô tả [khái niệm] bằng hình minh họa ẩn dụ [ví dụ], chỉ ra yếu tố đại diện và tránh chi tiết gây hiểu sai. Không trình bày ẩn dụ như cấu trúc thật.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 520,
+      "fixture": "Hướng dẫn sao chép công thức, chưa ảnh giao diện thật.",
+      "reference_output": "Sơ đồ A1→A2 có công thức kiểm được; không dựng menu giả.",
+      "id": "ai-prompt-anh-minh-hoa-bai-viet",
+      "title": "Prompt tạo ảnh minh họa bài hướng dẫn",
+      "category": "AI hình ảnh và video",
+      "prompt": "Từ [tiêu đề và mục đích], đề xuất hình minh họa có ích: chủ thể, bố cục, chi tiết cần đúng và phần không nên xuất hiện. Nếu ảnh không giúp hiểu, ghi không cần ảnh.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 521,
+      "fixture": "Video nhập CSV, không hứa sạch hoàn toàn.",
+      "reference_output": "Thumbnail bảng CSV, chữ Nhập CSV; không ghi 100% hết lỗi.",
+      "id": "ai-prompt-thiet-ke-thumbnail",
+      "title": "Prompt thiết kế thumbnail video hướng dẫn",
+      "category": "AI hình ảnh và video",
+      "prompt": "Từ [nội dung video], mô tả chủ thể, điểm nhấn, vùng chữ ngắn đặt riêng và bảng màu. Giữ đúng chủ đề, không hứa kết quả video không có.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 522,
+      "fixture": "Tham chiếu giả lập chủ thể trái, sáng phải, nền trống.",
+      "reference_output": "Áp dụng bố cục, không sao logo; chưa tạo ảnh.",
+      "id": "ai-prompt-tao-anh-tham-chieu-bocuc",
+      "title": "Prompt mô tả bố cục từ ảnh tham chiếu",
+      "category": "AI hình ảnh và video",
+      "prompt": "Từ [ảnh được phép dùng], mô tả tỷ lệ, vị trí chủ thể, hướng sáng, vùng trống và góc nhìn. Tạo hình mới cho [nội dung] mà không sao chép chi tiết nhận diện không cần thiết.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 525,
+      "fixture": "5 ca đạt/20 đủ điều kiện.",
+      "reference_output": "25%; đảo20/5=4 là tỷ số khác.",
+      "id": "ai-faq-ai-dao-tu-mau",
+      "title": "AI đảo tử số và mẫu số khi tính chỉ số",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [định nghĩa chỉ số], ghi tên tử số, mẫu số, đơn vị, giá trị và phép tính. Kiểm tra quan hệ tập con nếu chỉ số là tỷ lệ phần trăm.",
+      "rule_check": {
+        "n": 525,
+        "actual": [
+          0.25,
+          4
+        ],
+        "expected": [
+          0.25,
+          4
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 526,
+      "fixture": "100 người,60 A,50 B,20 cả hai.",
+      "reference_output": "110% lượt lựa chọn; 90 người ít nhất một; đa lựa chọn hợp lệ.",
+      "id": "ai-faq-ai-tong-phan-tram-vuot-100",
+      "title": "Tại sao tổng tỷ lệ các nhóm do AI tính vượt 100%?",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Kiểm tra [bảng] xem nhóm loại trừ lẫn nhau hay đa lựa chọn, mẫu số từng nhóm, số thiếu và quy tắc làm tròn. Giải thích tổng trước khi đề xuất sửa.",
+      "rule_check": {
+        "n": 526,
+        "actual": [
+          110,
+          90
+        ],
+        "expected": [
+          110,
+          90
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 527,
+      "fixture": "Nhóm10 người mean10, nhóm30 mean20, rời nhau.",
+      "reference_output": "(100+600)/40=17,5; không lấy15.",
+      "id": "ai-faq-ai-trung-binh-binh-quan-nhom",
+      "title": "AI tính trung bình chung sai từ các trung bình nhóm",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [trung bình và số quan sát mỗi nhóm], tính trung bình gộp có trọng số bằng số quan sát nếu phù hợp. Kiểm tra nhóm trùng và cùng đơn vị.",
+      "rule_check": {
+        "n": 527,
+        "actual": 17.5,
+        "expected": 17.5,
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 528,
+      "fixture": "Chốt30/6; ca29/6 nhưng dữ liệu sẵn2/7.",
+      "reference_output": "Không dùng trong bản biết đến30/6; hồi cứu riêng.",
+      "id": "ai-faq-ai-phan-tich-nham-moc-chot",
+      "title": "AI sử dụng dữ liệu sau ngày chốt báo cáo",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [ngày chốt và dữ liệu], xác định ngày sự kiện, ngày ghi nhận và ngày dữ liệu sẵn có. Tách bản báo cáo tại mốc chốt khỏi bản cập nhật hồi cứu.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 529,
+      "fixture": "1,2,3,4,100, n=5.",
+      "reference_output": "Mean22, median3; không giả định chuẩn, kiểm 100.",
+      "id": "ai-faq-ai-nham-phan-phoi-do",
+      "title": "AI tự giả định dữ liệu phân phối chuẩn",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [dữ liệu hoặc thống kê mô tả], kiểm kiểu biến, hình dạng phân bố, ngoại lai và mục tiêu. Đề xuất cách trình bày phù hợp và nêu phần chưa kiểm được.",
+      "rule_check": {
+        "n": 529,
+        "actual": [
+          22,
+          3
+        ],
+        "expected": [
+          22,
+          3
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 531,
+      "fixture": "Nhận thứ Sáu18/12/2026, 2 ngày làm việc từ hôm sau, chỉ nghỉ cuối tuần.",
+      "reference_output": "Thứ Hai21 và thứ Ba22/12; giả lập, không suy luật.",
+      "id": "ai-faq-ai-sai-phan-tich-ngay-nghi",
+      "title": "AI tính hạn xử lý sai vì tính cả ngày nghỉ",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [quy định thời hạn, ngày nhận và lịch nghỉ chính thức], xác định ngày bắt đầu tính, đơn vị ngày lịch/làm việc, thời điểm kết thúc và ngoại lệ. Liệt kê từng ngày tính hạn.",
+      "rule_check": {
+        "n": 531,
+        "actual": "2026-12-22",
+        "expected": "2026-12-22",
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 533,
+      "fixture": "100 mời,30 tích cực,10 tiêu cực,10 trung tính,50 không trả lời.",
+      "reference_output": "Trong50 phản hồi:60%,20%,20%; không phản hồi50% riêng.",
+      "id": "ai-faq-ai-nham-khong-phan-hoi",
+      "title": "AI coi không có phản hồi là phản hồi tiêu cực",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [bảng khảo sát], phân biệt phản hồi tích cực, tiêu cực, trung tính, bỏ câu và không tham gia. Tính tỷ lệ trên mẫu số đã định nghĩa và báo mức thiếu.",
+      "rule_check": {
+        "n": 533,
+        "actual": [
+          0.6,
+          0.2,
+          0.2,
+          0.5
+        ],
+        "expected": [
+          0.6,
+          0.2,
+          0.2,
+          0.5
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 534,
+      "fixture": "Văn bản giả lập B thay A từ1/12/2026; hỏi23/12.",
+      "reference_output": "B theo fixture, kiểm chuyển tiếp; không coi văn bản thật.",
+      "id": "ai-faq-ai-tai-lieu-cu-moi",
+      "title": "AI viện dẫn quy định đã bị thay thế",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Kiểm tra [tên, số văn bản, ngày] trên nguồn chính thức có thẩm quyền; đối chiếu sửa đổi, thay thế, bãi bỏ, điều khoản chuyển tiếp và mốc áp dụng. Ghi chưa xác minh nếu không truy cập được.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 535,
+      "fixture": "Hiện mắc=ca đang có; mới mắc=ca mới trong kỳ.",
+      "reference_output": "Không đồng nghĩa, cần mẫu số/quần thể/thời gian riêng.",
+      "id": "ai-faq-ai-nham-khai-niem-tuong-tu",
+      "title": "AI dùng hai thuật ngữ gần nghĩa như đồng nghĩa",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [nguồn thuật ngữ], lập hai định nghĩa, điều kiện áp dụng, điểm chung, điểm khác và ví dụ phân biệt. Chỉ thay từ khi nghĩa trong ngữ cảnh được bảo toàn.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 537,
+      "fixture": "AST dùng 2022, muốn đổi2026, thiếu MIC/đường kính.",
+      "reference_output": "Giữ phân loại gốc; không tự phân loại lại.",
+      "id": "ai-faq-ai-thieu-phien-ban-tieu-chuan",
+      "title": "AI áp dụng tiêu chuẩn kỹ thuật không rõ phiên bản",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [tiêu chuẩn, ngày dữ liệu và mục tiêu phân tích], xác định phiên bản thực tế đã dùng, phiên bản đối chiếu và quy tắc chuyển đổi có căn cứ. Ghi phần không thể quy đổi.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 538,
+      "fixture": "DOCX giả lập gốc3 bảng,2 chú thích; bản sửa2 bảng,2 chú thích.",
+      "reference_output": "Thiếu1 bảng; xác định và phục hồi từ gốc, chưa mở file.",
+      "id": "ai-faq-ai-doi-noi-dung-bang-word",
+      "title": "AI sửa Word làm mất bảng hoặc chú thích",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "So [file gốc] và [file sửa], kiểm số mục, bảng, hình, chú thích, trích dẫn và phụ lục; xác định phần mất và khôi phục từ bản gốc. Kiểm tra file mở được.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 539,
+      "fixture": "PDF dự kiến5 trang, xuất4, chưa ảnh trang.",
+      "reference_output": "Thiếu1 trang; chưa kiểm cắt chữ.",
+      "id": "ai-faq-ai-pdf-mat-trang",
+      "title": "PDF AI tạo bị mất trang hoặc cắt chữ",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Mở [PDF], kiểm số trang, kích thước, lề, bảng, hình, chữ bị cắt và phần cuối mỗi trang. Đối chiếu mục lục hoặc file nguồn, xuất lại nếu thiếu.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 541,
+      "fixture": "Slide12 ý/1 phút, phải giữ18/20=90%.",
+      "reference_output": "Giữ thông điệp90% (18/20), chuyển chi tiết sang note, chưa xem màn chiếu.",
+      "id": "ai-faq-ai-slide-qua-nhieu-chu",
+      "title": "Slide AI tạo quá nhiều chữ và khó trình chiếu",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Từ [slide và thời lượng], xác định thông điệp chính mỗi slide, giữ số liệu bắt buộc, chuyển giải thích dài sang note, kiểm độ đọc ở kích thước trình chiếu.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 542,
+      "fixture": "Ảnh1600×900, khung800×800.",
+      "reference_output": "Fit800×450; crop vuông cắt hai bên; không kéo méo.",
+      "id": "ai-faq-ai-hinh-anh-sai-ty-le",
+      "title": "Ảnh AI bị méo khi đưa vào Word hoặc PowerPoint",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Kiểm [kích thước ảnh và khung], giữ tỷ lệ chiều rộng/cao, chọn fit hoặc crop theo mục đích. Kiểm tra phần quan trọng có bị cắt không.",
+      "rule_check": {
+        "n": 542,
+        "actual": [
+          800,
+          450
+        ],
+        "expected": [
+          800,
+          450
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 547,
+      "fixture": "SUMIF đúng rank7/10; lọc mới rank2.",
+      "reference_output": "Top3 cải thiện theo fixture, cần test thêm.",
+      "id": "ai-faq-ai-truy-van-qua-rong",
+      "title": "Tìm kiếm AI trả nhiều kết quả không liên quan",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Thử [truy vấn] với chuyên mục, cụm từ, tên công cụ và từ khóa đặc trưng. So top-10 với đáp án kỳ vọng; kiểm trọng số title, category và nội dung.",
+      "rule_check": {
+        "n": 547,
+        "actual": [
+          false,
+          true
+        ],
+        "expected": [
+          false,
+          true
+        ],
+        "pass": true
+      },
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 548,
+      "fixture": "A có index nhưng bộ lọc B loại A.",
+      "reference_output": "Xóa lọc B theo giả định; chưa kiểm website thực.",
+      "id": "ai-faq-ai-search-khong-ket-qua",
+      "title": "Tìm kiếm không trả bài dù biết bài tồn tại",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Kiểm tiêu đề chính xác, ID, dữ liệu index, từ khóa, chuẩn hóa dấu, chuyên mục, loại bài và yêu thích. Thử xóa từng bộ lọc để xác định nguyên nhân.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 549,
+      "fixture": "A tránh mất0 khi nhập CSV; B phục hồi mã sau mất.",
+      "reference_output": "Khác mục tiêu/giai đoạn, giữ riêng và liên kết.",
+      "id": "ai-faq-ai-kiem-tra-tieu-de-giong",
+      "title": "Hai bài AI gần giống: giữ riêng, viết lại hay hợp nhất?",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Đọc [bài A] và [bài B]. Trả bảng 5 tiêu chí: người đọc, vấn đề, điều kiện áp dụng, thao tác/giải pháp, đầu ra. Chỉ ra giá trị độc lập của từng bài và đề xuất giữ riêng, viết lại hoặc hợp nhất. Nếu viết lại, đưa phạm vi và ví dụ mới cho bài B; không sửa ID.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    },
+    {
+      "n": 550,
+      "fixture": "Catalog550, CI kỹ thuật đạt, chuyên môn/public chưa kiểm.",
+      "reference_output": "Chỉ xác nhận lớp có bằng chứng, không nghiệm thu toàn diện.",
+      "id": "ai-faq-ai-bao-cao-dat-khi-chua-test",
+      "title": "AI báo nghiệm thu thành công khi mới đếm đủ bài",
+      "category": "Hỏi đáp và xử lý lỗi",
+      "prompt": "Đối chiếu [mục tiêu] với catalog, số lượng từng nhóm, tính đầy đủ, trùng lặp, build, test, phiên bản public và kiểm chứng nguồn/nội dung. Ghi trạng thái từng lớp, chỉ xác nhận lớp có bằng chứng.",
+      "rule_check": null,
+      "independent_model_run": false,
+      "external_platform_test": false
+    }
+  ]
+}

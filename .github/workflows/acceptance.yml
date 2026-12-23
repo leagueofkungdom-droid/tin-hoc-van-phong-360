@@ -24,6 +24,7 @@ jobs:
       - run: python3 scripts/build-search-index.py
       - run: python3 tests/full-catalog.py
       - run: python3 tests/ai-catalog.py
+      - run: node tests/ai-application-cases.cjs
       - run: node tests/search-test.cjs
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
