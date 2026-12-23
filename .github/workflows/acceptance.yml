@@ -33,9 +33,9 @@ jobs:
             const source=fs.readFileSync('tin-hoc.html','utf8');
             const start=source.indexOf('const guides=')+13;
             const guides=JSON.parse(source.slice(start,source.indexOf('];',start)+1));
-            assert(guides.length>=747); assert.equal(new Set(guides.map(g=>g.id)).size,guides.length);
+            assert(guides.length>=791); assert.equal(new Set(guides.map(g=>g.id)).size,guides.length);
             const index=JSON.parse(fs.readFileSync('data/search-index.json','utf8'));
-            assert.equal(index.filter(x=>x.domain==='tin-hoc').length,guides.length); assert(new Set(guides.map(g=>g.cat)).size>=27); assert(!fs.readFileSync('sitemap.xml','utf8').includes('leagueofkungdom'));
+            assert.equal(index.filter(x=>x.domain==='tin-hoc').length,guides.length); assert(new Set(guides.map(g=>g.cat)).size>=35); assert(!fs.readFileSync('sitemap.xml','utf8').includes('leagueofkungdom'));
             const sitemap=fs.readFileSync('sitemap.xml','utf8');
             for(const g of guides){assert(g.steps.length&&g.note&&g.example);assert(fs.existsSync(g.id+'.html'));const html=fs.readFileSync(g.id+'.html','utf8');assert(html.includes('data-guide-id="'+g.id+'"'));assert(html.includes('id="saveGuide"'));assert(sitemap.includes('/'+g.id+'.html'));assert(fs.readFileSync(g.cat.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/[^a-z0-9]+/g,'-')+'.html','utf8').includes('href="'+g.id+'.html"'))}
             for(const x of index){const p=decodeURIComponent(x.url.split('?')[0]);assert(fs.existsSync(p),p)}
@@ -102,6 +102,20 @@ jobs:
               await page.locator('[data-open="excel-filter"]').first().waitFor();
               await page.goto(base+'zotero-word-citation.html');
               assert(await page.locator('h1').textContent().then(t=>t.includes('Zotero')));
+              await page.goto(base+'tin-hoc.html');
+              await page.locator('#advancedFilters').evaluate(e=>e.open=true);
+              await page.locator('#platformFilter').selectOption('iOS');
+              await page.locator('#q').fill('Quét nhiều trang giấy thành một PDF bằng iPhone');
+              await page.locator('#go').click();
+              await page.locator('[data-open="iphone-scan-files"]').first().waitFor();
+              await page.goto(base+'python-csv-read.html');
+              assert(await page.locator('#guideKey').textContent().then(t=>t.includes('\n    for row')));
+              await page.locator('#copyKey').click();
+              await page.waitForFunction(()=>document.querySelector('#copyKey').textContent==='Đã sao chép');
+              assert(await page.evaluate(async()=> (await navigator.clipboard.readText()).includes('\n    for row')));
+              assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+              await page.goto(base+'web-js-button.html');
+              assert(await page.locator('#guideKey').textContent().then(t=>t.includes('</script>')));
               assert.equal(errors.length,0,errors.join('; '));
               await context.close();
               console.log('Browser passed width '+width);
