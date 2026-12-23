@@ -80,7 +80,7 @@ print("Learning path and distinct article formats: PASS")
 
 # Textbook is an independent learning layer, not extra entries in the 550-item reference catalog.
 textbook=sorted((ROOT/"ai-giao-trinh").glob("bai-*.html"))
-assert len(textbook)==9
+assert len(textbook)==15
 for p in textbook:
     s=p.read_text(encoding="utf-8")
     assert "data-textbook-id=" in s and "id=\"textbookDone\"" in s and "data-copy=" in s
@@ -95,11 +95,11 @@ print("Textbook pages and links: PASS")
 from html import escape
 outline=json.loads((ROOT/"data/ai-textbook-outline.json").read_text(encoding="utf-8"))
 assert len(outline["parts"])==8 and sum(len(p["titles"]) for p in outline["parts"])==36
-assert len(outline["published"])==9
-assert [c['n'] for c in outline['published']]==list(range(1,10))
-assert sum(len(c["tasks"]) for c in outline["published"])==23
+assert len(outline["published"])==15
+assert [c['n'] for c in outline['published']]==list(range(1,16))
+assert sum(len(c["tasks"]) for c in outline["published"])==41
 assert all(len(c["tasks"])==3 for c in outline["published"] if c["n"]>=5)
-assert sum(len(c["review"]) for c in outline["published"])==36
+assert sum(len(c["review"]) for c in outline["published"])==66
 for c in outline["published"]:
     p=ROOT/"ai-giao-trinh"/f'bai-{c["n"]:02d}.html'
     s=p.read_text(encoding="utf-8")
@@ -114,6 +114,8 @@ for c in outline["published"]:
         assert esc(t["check"]) in s
         if t.get("independent"):
             assert "Sao chép thông tin mẫu" in s
+        for name,label in t.get("resources",[]):
+            assert (p.parent/"mau"/name).exists() and esc(label) in s
         if t.get("filePrompt"):
             assert f'id="filePractice{i}"' in s and esc(t["filePrompt"]) in s
             assert all(esc(step) in s for step in t["fileSteps"])
@@ -130,7 +132,7 @@ assert 12/40==.3 and 18/20==.9 and 9/12==.75
 assert sum([5,15,7,3])==30 and sum([2,7,4,2])==15
 assert sum([10,20])==30 and sum([5,15])==20 and 30+20==50
 assert len(outline["part2Comparison"])==5
-print("Parts I–II: 9 chapters, 23 exercises, 36 review questions; data/page parity and numerical examples PASS")
+print("Parts I–III: 15 chapters, 41 exercises, 66 review questions; data/page parity and numerical examples PASS")
 
 import csv
 sample_dir=ROOT/"ai-giao-trinh"/"mau"
@@ -146,3 +148,18 @@ assert {g:sum(int(r["SoLuong"]) for r in rows if r["Nhom"]==g and r["SoLuong"]) 
 assert sum(not r["SoLuong"] for r in rows)==1
 assert "Mục 6." in (sample_dir/"claude-ke-hoach-6-muc.txt").read_text(encoding="utf-8")
 print("Part II sample data checks PASS")
+
+# Part III: independently calculate reference values; not model trials.
+from math import isclose
+assert isclose(1.2+450/1000+300/1000000,1.6503)
+assert round(7/12*100,1)==58.3 and 20/25==0.8
+assert isclose(5*.4+2*.6,3.2) and isclose(3*.4+4*.6,3.6)
+assert isclose(5*.7+2*.3,4.1) and isclose(3*.7+4*.3,3.3)
+assert 12/16==.75 and 6/10==.6 and 16-12==10-6==4
+part3=[c for c in outline["published"] if c["n"]>=10]
+assert len(part3)==6 and all(len(c["sections"])>=7 and len(c["review"])==5 for c in part3)
+assert sum(bool(t.get("independent")) for c in part3 for t in c["tasks"])==7
+with (sample_dir/"phieu-thu-prompt.csv").open(encoding="utf-8",newline="") as f:
+    rows=list(csv.DictReader(f,delimiter=";"))
+assert len(rows)==12 and all(not r["KetQuaThucTe"] and not r["TrangThai"] for r in rows)
+print("Part III reference math and empty learner test log PASS")
