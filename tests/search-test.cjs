@@ -7,7 +7,7 @@ const start = html.indexOf('const guides=');
 const end = html.indexOf('const teachingDiagrams=',start);
 if(start<0||end<0) throw new Error('Search source not found');
 const context = vm.createContext({localStorage:{getItem:()=>null}});
-vm.runInContext(html.slice(start,end)+'\n globalThis.lookup = q => {query=q;return search(docs,clean(q)).map(g=>g.id)};',context);
+vm.runInContext(html.slice(start,end)+'\n globalThis.lookup = q => {query=q;return search(docs,clean(q)).map(g=>g.id)};globalThis.catalog=guides;',context);
 const tests = [
   {
     "query": "Word Hoàn tác thao tác vừa làm",
@@ -545,3 +545,9 @@ let top1=0,top3=0;
 for(const t of tests){const ids=context.lookup(t.query);if(ids[0]===t.expected)top1++;if(ids.slice(0,3).includes(t.expected))top3++;else console.log('MISS',t.query,t.expected,ids.slice(0,3));}
 console.log({total:tests.length,top1,top3});
 if(top3/tests.length<0.95)process.exitCode=1;
+
+// Full catalog (not a sample): every article must be retrievable by exact title and category + title.
+let catalogPass=0;const catalogErrors=[];
+for(const g of context.catalog){for(const q of [g.title,g.cat+' '+g.title]){const ids=context.lookup(q);if(ids[0]===g.id)catalogPass++;else catalogErrors.push({id:g.id,q,actual:ids[0]});}}
+console.log({fullCatalogQueries:context.catalog.length*2,passed:catalogPass,failed:catalogErrors.length});
+if(catalogErrors.length){console.error(catalogErrors);process.exitCode=1;}
