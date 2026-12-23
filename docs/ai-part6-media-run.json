@@ -1,0 +1,38 @@
+{
+  "method": "AI-authored SVG and Python executed; rasterization and silent video assembly, not a generative image/video model trial.",
+  "video": {
+    "duration_seconds": 24.0,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "audio": false,
+    "decoded_without_error": true
+  },
+  "files": [
+    {
+      "name": "part6-anh-goc.png",
+      "bytes": 43105,
+      "sha256": "7c84592c30c5018b2c11d4106ae63d9f70572ad47b0ed6790af6366101d78898"
+    },
+    {
+      "name": "part6-anh-sua.png",
+      "bytes": 43152,
+      "sha256": "5744bbfc639ec2e2cebaa774cf3c23d0d2aa224d3a89c94063c3a4731bed3125"
+    },
+    {
+      "name": "part6-infographic.png",
+      "bytes": 105376,
+      "sha256": "b4b768f7f6b5d84e828602340ac3f68705716c8df1144276f32155507b110afc"
+    },
+    {
+      "name": "part6-video-poster.png",
+      "bytes": 38332,
+      "sha256": "a218f98b403226021709010e789f5c4828e9d0a62ae63f51a1d87f97d77ac580"
+    },
+    {
+      "name": "part6-video.mp4",
+      "bytes": 118089,
+      "sha256": "36d3b15f405921943c93a156e4ec9310c63b2cf48c3558f6cde1b968d7f3dee4"
+    }
+  ]
+}
