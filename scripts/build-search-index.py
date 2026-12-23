@@ -78,6 +78,29 @@ def sync_office(guides):
         (ROOT / (cat_slug(cat)+".html")).write_text(page,encoding="utf-8")
     print(f"Synchronized {len(guides)} office pages and {len(categories)} category pages")
 
+def sync_ai():
+    path = ROOT / "data/ai-guides.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    required = ("id","category","title","type","summary","bad","prompt","explanation","example","note","source","updated")
+    if len(data) < 53 or len({a["id"] for a in data}) != len(data) or len({cat_slug(a["title"]) for a in data}) != len(data):
+        raise ValueError("Incomplete or duplicate AI catalog")
+    target = ROOT / "ai-bai"
+    target.mkdir(exist_ok=True)
+    rows, urls = [], ["ai-hoc.html", "category.html?domain=ai"]
+    e = lambda v: escape(str(v), quote=True)
+    for a in data:
+        if any(not isinstance(a.get(k),str) or not a[k].strip() for k in required) or not re.fullmatch(r"ai-[a-z0-9-]+",a["id"]) or not a["source"].startswith("https://") or a["type"] not in ("Bài học","Prompt mẫu","Hỏi đáp"):
+            raise ValueError("Invalid AI guide: " + str(a.get("id")))
+        url = "ai-bai/" + a["id"] + ".html"
+        related = [x for x in data if x["category"] == a["category"] and x["id"] != a["id"]][:4]
+        links = "".join('<li><a href="'+e(x["id"])+'.html">'+e(x["title"])+'</a></li>' for x in related)
+        page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(a['title'])} – Tra Cứu 365</title><meta name="description" content="{e(a['summary'])}"><link rel="canonical" href="{BASE+url}"><link rel="icon" href="../tracuu360-icon.svg"><link rel="stylesheet" href="../ai-hoc.css"><script src="../ai-bai.js" defer></script></head><body><header><div class="wrap"><nav><a href="../">← Tra Cứu 365</a><a href="../ai-hoc.html">Thư viện AI</a></nav><p>{e(a['category'])} · {e(a['type'])}</p><h1>{e(a['title'])}</h1><p class="lead">{e(a['summary'])}</p></div></header><main class="wrap"><article class="panel" data-ai-id="{e(a['id'])}"><h2>Yêu cầu còn thiếu rõ ràng</h2><p id="weakPrompt">{e(a['bad'])}</p><h2>Prompt có thể sử dụng</h2><pre class="prompt" id="promptText">{e(a['prompt'])}</pre><div class="actions"><button class="primary" id="copyPrompt">Sao chép Prompt</button><button id="savePrompt" aria-pressed="false">♡ Lưu bài</button><span id="copyStatus" role="status"></span></div><h2>Cách áp dụng và lý do</h2><p id="explanation">{e(a['explanation'])}</p><h2>Ví dụ thực hành</h2><p id="example">{e(a['example'])}</p><p class="note" id="caution"><strong>Lưu ý:</strong> {e(a['note'])}</p><h2>Nguồn tham khảo</h2><p><a href="{e(a['source'])}" rel="noopener noreferrer">Tài liệu chính thức</a> · {e(a.get('sourceLabel',''))}</p><p class="small">Biên soạn: {e(a['updated'])}. Mẫu minh họa cần điều chỉnh và kiểm tra trước khi dùng.</p><h2>Bài liên quan</h2><ul>{links}</ul><a class="button" href="../ai-hoc.html#builder">Tạo Prompt theo nhu cầu</a></article></main><footer>Tra Cứu 365 · Học AI có kiểm chứng</footer></body></html>"""
+        (ROOT / url).write_text(page,encoding="utf-8")
+        urls.append(url)
+        rows.append({"id":a["id"],"domain":"ai","category":a["category"],"title":a["title"],"keywords":" ".join([a["type"],a["category"],a["bad"],a["prompt"],"AI prompt câu lệnh"]),"summary":a["summary"],"url":url})
+    print(f"Synchronized {len(data)} AI lessons and {len({a['category'] for a in data})} learning categories")
+    return rows, urls
+
 def build():
     html = (ROOT / "tin-hoc.html").read_text(encoding="utf-8")
     match = re.search(r"const guides\s*=\s*", html)
@@ -108,6 +131,9 @@ def build():
         rows.append({"id": a["id"], "domain": a["domain"], "category": a["category"],
                      "title": a["title"], "keywords": " ".join(a.get("keywords", [])),
                      "summary": a["summary"], "url": url})
+    ai_rows, ai_urls = sync_ai()
+    rows.extend(ai_rows)
+    urls.extend(ai_urls)
     if len({r["id"] for r in rows}) != len(rows):
         raise ValueError("Duplicate article ID")
     if len(guides) < 791:
