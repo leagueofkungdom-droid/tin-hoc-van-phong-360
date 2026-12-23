@@ -10,7 +10,7 @@ permissions:
   contents: write
 concurrency:
   group: part6-media
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   media:
     runs-on: ubuntu-latest
@@ -21,8 +21,9 @@ jobs:
         with:
           python-version: '3.12'
       - run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libcairo2
+          command -v ffmpeg
+          command -v ffprobe
+          test -f /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf
           pip install pillow==11.3.0 cairosvg==2.8.2
       - run: python scripts/build-part6-media.py
       - name: Publish checked media
