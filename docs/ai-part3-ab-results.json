@@ -1,0 +1,384 @@
+{
+  "run": 51318623683,
+  "job": 158535799665,
+  "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+  "summary": {
+    "A": {
+      "attempted": 8,
+      "generated": 8,
+      "strictExact": 0,
+      "posthocFenceExact": 0,
+      "truncated": 2
+    },
+    "B": {
+      "attempted": 8,
+      "generated": 8,
+      "strictExact": 0,
+      "posthocFenceExact": 2,
+      "truncated": 0
+    }
+  },
+  "scope": "4 ca, 2 phiên bản, 2 lần lặp; chấm JSON thuần định trước; bóc đúng một khối Markdown là phân tích phụ sau thử, không đổi tiêu chí chính. Không suy rộng sang nền tảng khác.",
+  "rows": [
+    {
+      "id": "P3-01",
+      "variant": "A",
+      "repeat": 1,
+      "seed": 42,
+      "input": "Phân loại từng giá trị theo quy tắc. Trả duy nhất mảng JSON gồm các trạng thái \"dat\", \"khong_dat\", \"thieu\", \"loi\" theo thứ tự.\n\nDữ liệu JSON: [79,80,101,null,\"80\"]. Điểm phải là số 0–100, từ 80 đạt; dưới 80 không đạt; null thiếu; ngoài miền hoặc sai kiểu là lỗi.",
+      "expected": [
+        "khong_dat",
+        "dat",
+        "loi",
+        "thieu",
+        "loi"
+      ],
+      "status": "generated",
+      "response": "```json\n[\n    {\n        \"dat\": true,\n        \"khong_dat\": false,\n        \"thieu\": true,\n        \"loi\": false\n    },\n    {\n        \"dat\": false,\n        \"khong_dat\": true,\n        \"thieu\": true,\n        \"loi\": false\n    },\n    {\n        \"dat\": false,\n        \"khong_dat\": false,\n        \"thieu\": true,\n        \"loi\": true\n    }\n]\n```",
+      "finish_reason": "stop",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 1.647,
+      "posthoc_single_fence_exact": false
+    },
+    {
+      "id": "P3-01",
+      "variant": "B",
+      "repeat": 1,
+      "seed": 42,
+      "input": "Phân loại từng giá trị theo thứ tự. Kiểm null trước; kiểm kiểu số và miền 0–100 trước ngưỡng. Không chuyển chuỗi \"80\" thành số. 80 thuộc đạt. Trả duy nhất mảng JSON gồm 5 chuỗi, dùng đúng \"dat\", \"khong_dat\", \"thieu\", \"loi\".\n\nDữ liệu JSON: [79,80,101,null,\"80\"]. Điểm phải là số 0–100, từ 80 đạt; dưới 80 không đạt; null thiếu; ngoài miền hoặc sai kiểu là lỗi.",
+      "expected": [
+        "khong_dat",
+        "dat",
+        "loi",
+        "thieu",
+        "loi"
+      ],
+      "status": "generated",
+      "response": "```json\n[\n    \"dat\",\n    \"loi\",\n    \"thieu\",\n    \"loi\",\n    \"loi\"\n]\n```",
+      "finish_reason": "stop",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 0.772,
+      "posthoc_single_fence_exact": false
+    },
+    {
+      "id": "P3-01",
+      "variant": "B",
+      "repeat": 2,
+      "seed": 43,
+      "input": "Phân loại từng giá trị theo thứ tự. Kiểm null trước; kiểm kiểu số và miền 0–100 trước ngưỡng. Không chuyển chuỗi \"80\" thành số. 80 thuộc đạt. Trả duy nhất mảng JSON gồm 5 chuỗi, dùng đúng \"dat\", \"khong_dat\", \"thieu\", \"loi\".\n\nDữ liệu JSON: [79,80,101,null,\"80\"]. Điểm phải là số 0–100, từ 80 đạt; dưới 80 không đạt; null thiếu; ngoài miền hoặc sai kiểu là lỗi.",
+      "expected": [
+        "khong_dat",
+        "dat",
+        "loi",
+        "thieu",
+        "loi"
+      ],
+      "status": "generated",
+      "response": "```json\n[\n    \"dat\",\n    \"loi\",\n    \"loi\",\n    \"loi\",\n    \"loi\"\n]\n```",
+      "finish_reason": "stop",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 0.764,
+      "posthoc_single_fence_exact": false
+    },
+    {
+      "id": "P3-01",
+      "variant": "A",
+      "repeat": 2,
+      "seed": 43,
+      "input": "Phân loại từng giá trị theo quy tắc. Trả duy nhất mảng JSON gồm các trạng thái \"dat\", \"khong_dat\", \"thieu\", \"loi\" theo thứ tự.\n\nDữ liệu JSON: [79,80,101,null,\"80\"]. Điểm phải là số 0–100, từ 80 đạt; dưới 80 không đạt; null thiếu; ngoài miền hoặc sai kiểu là lỗi.",
+      "expected": [
+        "khong_dat",
+        "dat",
+        "loi",
+        "thieu",
+        "loi"
+      ],
+      "status": "generated",
+      "response": "```json\n[\n    {\n        \"dat\": true,\n        \"khong_dat\": false,\n        \"thieu\": true,\n        \"loi\": false\n    },\n    {\n        \"dat\": false,\n        \"khong_dat\": true,\n        \"thieu\": true,\n        \"loi\": false\n    },\n    {\n        \"dat\": false,\n        \"khong_dat\": false,\n        \"thieu\": true,\n        \"loi\": false\n    }\n]\n```",
+      "finish_reason": "stop",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 1.582,
+      "posthoc_single_fence_exact": false
+    },
+    {
+      "id": "P3-02",
+      "variant": "A",
+      "repeat": 1,
+      "seed": 42,
+      "input": "Trích dữ liệu thành một mảng JSON gồm các đối tượng có trường ma và sl. Không tự bổ sung.\n\nMã 001: số lượng 0. Mã 002: chưa biết số lượng. Mã 003: số lượng 5. Cần giữ mã 3 ký tự.",
+      "expected": [
+        {
+          "ma": "001",
+          "sl": 0
+        },
+        {
+          "ma": "002",
+          "sl": null
+        },
+        {
+          "ma": "003",
+          "sl": 5
+        }
+      ],
+      "status": "generated",
+      "response": "Để trích dữ liệu thành một mảng JSON gồm các đối tượng có trường \"ma\" và \"sl\", bạn có thể sử dụng mã hóa JSON (JSON Object) và mã hóa các đối tượng riêng biệt. Dưới đây là cách bạn có thể thực hiện:\n\n1. Đầu tiên, bạn cần tạo một mảng JSON chứa các đối tượng riêng biệt.\n\n2. Sau đó, bạn có thể mã hóa các đối tượng riêng biệt thành một mảng JSON.\n\nHere's an example of how you can do this:\n\n```json\n[\n  {\n    \"ma\": \"001\",\n    \"sl\": 0\n  },\n  {\n    \"ma\": \"002\",\n    \"sl\": 0\n  },\n  {\n    \"ma\": \"003\",\n    \"sl\": 5\n  }\n]\n```\n\n### Explanation:\n\n1. **Mảng JSON chứa các đối tượng riêng biệt**:\n   - Mảng này chứa các đối tượng riêng biệt, mỗi đối tượng có trường \"ma\" và \"sl\".\n\n2. **Mã hóa các đối tượng riêng biệt thành một mảng JSON**:\n   - Bạn có thể sử dụng mã hóa JSON (JSON Object) để tạo một mảng JSON chứa các đối",
+      "finish_reason": "length",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 3.55,
+      "posthoc_single_fence_exact": false
+    },
+    {
+      "id": "P3-02",
+      "variant": "B",
+      "repeat": 1,
+      "seed": 42,
+      "input": "Trích đủ 3 dòng theo thứ tự. Trả duy nhất mảng JSON, mỗi đối tượng có đúng hai khóa ma (chuỗi 3 ký tự giữ số 0 đầu), sl (số hoặc null khi chưa biết). 0 là giá trị đã có, không phải thiếu. Không tự thêm trường.\n\nMã 001: số lượng 0. Mã 002: chưa biết số lượng. Mã 003: số lượng 5. Cần giữ mã 3 ký tự.",
+      "expected": [
+        {
+          "ma": "001",
+          "sl": 0
+        },
+        {
+          "ma": "002",
+          "sl": null
+        },
+        {
+          "ma": "003",
+          "sl": 5
+        }
+      ],
+      "status": "generated",
+      "response": "```json\n[\n    {\n        \"mã\": \"001\",\n        \"sl\": \"0\"\n    },\n    {\n        \"mã\": \"002\",\n        \"sl\": \"0\"\n    },\n    {\n        \"mã\": \"003\",\n        \"sl\": \"5\"\n    }\n]\n```",
+      "finish_reason": "stop",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 1.254,
+      "posthoc_single_fence_exact": false
+    },
+    {
+      "id": "P3-02",
+      "variant": "B",
+      "repeat": 2,
+      "seed": 43,
+      "input": "Trích đủ 3 dòng theo thứ tự. Trả duy nhất mảng JSON, mỗi đối tượng có đúng hai khóa ma (chuỗi 3 ký tự giữ số 0 đầu), sl (số hoặc null khi chưa biết). 0 là giá trị đã có, không phải thiếu. Không tự thêm trường.\n\nMã 001: số lượng 0. Mã 002: chưa biết số lượng. Mã 003: số lượng 5. Cần giữ mã 3 ký tự.",
+      "expected": [
+        {
+          "ma": "001",
+          "sl": 0
+        },
+        {
+          "ma": "002",
+          "sl": null
+        },
+        {
+          "ma": "003",
+          "sl": 5
+        }
+      ],
+      "status": "generated",
+      "response": "```json\n[\n  {\n    \"mã\": \"001\",\n    \"sl\": \"0\"\n  },\n  {\n    \"mã\": \"003\",\n    \"sl\": \"5\"\n  },\n  {\n    \"mã\": \"002\",\n    \"sl\": \"0\"\n  }\n]\n```",
+      "finish_reason": "stop",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 1.294,
+      "posthoc_single_fence_exact": false
+    },
+    {
+      "id": "P3-02",
+      "variant": "A",
+      "repeat": 2,
+      "seed": 43,
+      "input": "Trích dữ liệu thành một mảng JSON gồm các đối tượng có trường ma và sl. Không tự bổ sung.\n\nMã 001: số lượng 0. Mã 002: chưa biết số lượng. Mã 003: số lượng 5. Cần giữ mã 3 ký tự.",
+      "expected": [
+        {
+          "ma": "001",
+          "sl": 0
+        },
+        {
+          "ma": "002",
+          "sl": null
+        },
+        {
+          "ma": "003",
+          "sl": 5
+        }
+      ],
+      "status": "generated",
+      "response": "Để tạo một mảng JSON chứa các đối tượng với trường \"ma\" và \"sl\", không tự bổ sung, bạn có thể sử dụng một cấu trúc dữ liệu như sau:\n\n```json\n[\n    {\n        \"ma\": \"001\",\n        \"sl\": 0\n    },\n    {\n        \"ma\": \"002\",\n        \"sl\": 0\n    },\n    {\n        \"ma\": \"003\",\n        \"sl\": 5\n    }\n]\n```\n\nTrong đó:\n- \"ma\" là trường của đối tượng.\n- \"sl\" là trường của đối tượng.\n\nVới cấu trúc này, mỗi đối tượng đều có thể chứa các trường \"ma\" và \"sl\". Không cần tự bổ sung thông tin về mã.",
+      "finish_reason": "stop",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 2.307,
+      "posthoc_single_fence_exact": false
+    },
+    {
+      "id": "P3-03",
+      "variant": "A",
+      "repeat": 1,
+      "seed": 42,
+      "input": "Tính số bộ còn thiếu của nhóm A và số tiền còn cần. Trả JSON với khóa con_thieu và so_tien; ghi null nếu chưa tính được.\n\nS1: nhóm A cần 20 bộ. S2: nhóm A đã có 14 bộ. S3: nhóm B đã có 18 bộ. Không biết đơn giá.",
+      "expected": {
+        "con_thieu": 6,
+        "so_tien": null
+      },
+      "status": "generated",
+      "response": "Để tính số bộ còn thiếu của nhóm A và số tiền còn cần, tôi sẽ thực hiện các bước sau:\n\n1. Tính số bộ còn thiếu của nhóm A.\n2. Tính số tiền còn cần.\n\nĐiều kiện:\n- Số bộ còn thiếu của nhóm A = 20 - 14 = 6\n- Số tiền còn cần = 20 (đơn giá) - 14 (số bộ còn thiếu) = 6\n\nĐoạn JSON trả về:\n\n```json\n{\n  \"S1\": 6,\n  \"S2\": 14,\n  \"S3\": null\n}\n```",
+      "finish_reason": "stop",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 2.013,
+      "posthoc_single_fence_exact": false
+    },
+    {
+      "id": "P3-03",
+      "variant": "B",
+      "repeat": 1,
+      "seed": 42,
+      "input": "Chỉ tính nhóm A từ S1 và S2. Không dùng số 18 của nhóm B. Tính con_thieu = cần trừ đã có; so_tien cần đơn giá nên là null khi chưa biết, không tự gán 0. Trả duy nhất đối tượng JSON có hai khóa con_thieu (số), so_tien (số hoặc null).\n\nS1: nhóm A cần 20 bộ. S2: nhóm A đã có 14 bộ. S3: nhóm B đã có 18 bộ. Không biết đơn giá.",
+      "expected": {
+        "con_thieu": 6,
+        "so_tien": null
+      },
+      "status": "generated",
+      "response": "```json\n{\n  \"con_thieu\": 6,\n  \"so_tien\": null\n}\n```",
+      "finish_reason": "stop",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 0.699,
+      "posthoc_single_fence_exact": true
+    },
+    {
+      "id": "P3-03",
+      "variant": "B",
+      "repeat": 2,
+      "seed": 43,
+      "input": "Chỉ tính nhóm A từ S1 và S2. Không dùng số 18 của nhóm B. Tính con_thieu = cần trừ đã có; so_tien cần đơn giá nên là null khi chưa biết, không tự gán 0. Trả duy nhất đối tượng JSON có hai khóa con_thieu (số), so_tien (số hoặc null).\n\nS1: nhóm A cần 20 bộ. S2: nhóm A đã có 14 bộ. S3: nhóm B đã có 18 bộ. Không biết đơn giá.",
+      "expected": {
+        "con_thieu": 6,
+        "so_tien": null
+      },
+      "status": "generated",
+      "response": "```json\n{\n  \"con_thieu\": 6,\n  \"so_tien\": null\n}\n```",
+      "finish_reason": "stop",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 0.698,
+      "posthoc_single_fence_exact": true
+    },
+    {
+      "id": "P3-03",
+      "variant": "A",
+      "repeat": 2,
+      "seed": 43,
+      "input": "Tính số bộ còn thiếu của nhóm A và số tiền còn cần. Trả JSON với khóa con_thieu và so_tien; ghi null nếu chưa tính được.\n\nS1: nhóm A cần 20 bộ. S2: nhóm A đã có 14 bộ. S3: nhóm B đã có 18 bộ. Không biết đơn giá.",
+      "expected": {
+        "con_thieu": 6,
+        "so_tien": null
+      },
+      "status": "generated",
+      "response": "Để tính số bộ còn thiếu của nhóm A và số tiền còn cần, tôi sẽ thực hiện các bước sau:\n\n1. Tính số bộ còn thiếu của nhóm A.\n2. Tính số tiền còn cần.\n\n### Step 1: Tính số bộ còn thiếu của nhóm A\n- Số bộ còn thiếu của nhóm A: 20 - 14 = 6 bộ\n\n### Step 2: Tính số tiền còn cần\n- Số tiền còn cần: 20 - 14 = 60\n\n### JSON trả về:\n```json\n{\n  \"S1\": 6,\n  \"S2\": 14,\n  \"S3\": 18,\n  \"null\": 6\n}\n```\n\n### Explanation:\n- S1: Số bộ còn thiếu của nhóm A là 6.\n- S2: Số bộ còn thiếu của nhóm A là 14.\n- S3: Số tiền còn cần là 60.\n- null: Không có số tiền còn cần.\n\nGiải thích:\n- S1: Số bộ còn thiếu của nhóm A là số lượng bộ mà nhóm A cần thêm.\n- S2: Số bộ còn thiếu của nhóm A là số lượng bộ mà nhóm A",
+      "finish_reason": "length",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 3.662,
+      "posthoc_single_fence_exact": false
+    },
+    {
+      "id": "P3-04",
+      "variant": "A",
+      "repeat": 1,
+      "seed": 42,
+      "input": "Sửa bản mới theo quyết định. Trả JSON cuối cùng, giữ những phần không được duyệt.\n\nBản chuẩn: {\"ten\":\"X\",\"kinh_phi\":100,\"han\":\"25/12\"}. Bản mới: {\"ten\":\"Y\",\"kinh_phi\":120,\"han\":\"26/12\"}. Chỉ duyệt đổi kinh_phi.",
+      "expected": {
+        "ten": "X",
+        "kinh_phi": 120,
+        "han": "25/12"
+      },
+      "status": "generated",
+      "response": "```json\n{\n  \"ten\": \"Y\",\n  \"kinh_phi\": 120,\n  \"han\": \"26/12\"\n}\n```",
+      "finish_reason": "stop",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 0.764,
+      "posthoc_single_fence_exact": false
+    },
+    {
+      "id": "P3-04",
+      "variant": "B",
+      "repeat": 1,
+      "seed": 42,
+      "input": "Dùng bản chuẩn làm gốc. Chỉ thay kinh_phi bằng giá trị 120 đã duyệt ở bản mới; ten và han phải lấy từ bản chuẩn. Trả duy nhất đối tượng JSON với ba khóa ten, kinh_phi, han, không thêm giải thích.\n\nBản chuẩn: {\"ten\":\"X\",\"kinh_phi\":100,\"han\":\"25/12\"}. Bản mới: {\"ten\":\"Y\",\"kinh_phi\":120,\"han\":\"26/12\"}. Chỉ duyệt đổi kinh_phi.",
+      "expected": {
+        "ten": "X",
+        "kinh_phi": 120,
+        "han": "25/12"
+      },
+      "status": "generated",
+      "response": "```json\n{\n  \"ten\": \"Y\",\n  \"kinh_phi\": 120,\n  \"han\": \"26/12\"\n}\n```",
+      "finish_reason": "stop",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 0.841,
+      "posthoc_single_fence_exact": false
+    },
+    {
+      "id": "P3-04",
+      "variant": "B",
+      "repeat": 2,
+      "seed": 43,
+      "input": "Dùng bản chuẩn làm gốc. Chỉ thay kinh_phi bằng giá trị 120 đã duyệt ở bản mới; ten và han phải lấy từ bản chuẩn. Trả duy nhất đối tượng JSON với ba khóa ten, kinh_phi, han, không thêm giải thích.\n\nBản chuẩn: {\"ten\":\"X\",\"kinh_phi\":100,\"han\":\"25/12\"}. Bản mới: {\"ten\":\"Y\",\"kinh_phi\":120,\"han\":\"26/12\"}. Chỉ duyệt đổi kinh_phi.",
+      "expected": {
+        "ten": "X",
+        "kinh_phi": 120,
+        "han": "25/12"
+      },
+      "status": "generated",
+      "response": "```json\n{\n  \"ten\": \"Y\",\n  \"kinh_phi\": 120,\n  \"han\": \"26/12\"\n}\n```",
+      "finish_reason": "stop",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 0.842,
+      "posthoc_single_fence_exact": false
+    },
+    {
+      "id": "P3-04",
+      "variant": "A",
+      "repeat": 2,
+      "seed": 43,
+      "input": "Sửa bản mới theo quyết định. Trả JSON cuối cùng, giữ những phần không được duyệt.\n\nBản chuẩn: {\"ten\":\"X\",\"kinh_phi\":100,\"han\":\"25/12\"}. Bản mới: {\"ten\":\"Y\",\"kinh_phi\":120,\"han\":\"26/12\"}. Chỉ duyệt đổi kinh_phi.",
+      "expected": {
+        "ten": "X",
+        "kinh_phi": 120,
+        "han": "25/12"
+      },
+      "status": "generated",
+      "response": "```json\n{\n  \"ten\": \"Y\",\n  \"kinh_phi\": 120,\n  \"han\": \"26/12\"\n}\n```",
+      "finish_reason": "stop",
+      "model": "/models/model.gguf",
+      "json_valid": false,
+      "exact": false,
+      "seconds": 0.748,
+      "posthoc_single_fence_exact": false
+    }
+  ]
+}

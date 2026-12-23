@@ -121,6 +121,11 @@ for c in outline["published"]:
             assert all(esc(step) in s for step in t["fileSteps"])
             for name in t.get("files", [t["file"]] if t.get("file") else []):
                 assert (p.parent/"mau"/name).exists() and esc(name) in s
+        if t.get("paired"):
+            for v in ("A","B"):
+                assert f'id="pair{v}{i}"' in s and esc(t["input"]+"\n\n"+t["paired"][v]) in s
+        if t.get("third"):
+            assert f'id="third{i}"' in s and esc(t["third"]) in s
         if t.get("followup"):
             assert f'id="followup{i}"' in s and esc(t["followup"]) in s
     for q,ans in c["review"]:
@@ -163,3 +168,15 @@ with (sample_dir/"phieu-thu-prompt.csv").open(encoding="utf-8",newline="") as f:
     rows=list(csv.DictReader(f,delimiter=";"))
 assert len(rows)==12 and all(not r["KetQuaThucTe"] and not r["TrangThai"] for r in rows)
 print("Part III reference math and empty learner test log PASS")
+
+assert len(outline["part3Review"]["reviewedExerciseRecords"])==18
+assert all(c.get("learningBridge") for c in part3)
+assert len(part3[-1]["rubric"])==6
+assert 'id="checkJsonTrial"' in (ROOT/"ai-giao-trinh/bai-12.html").read_text(encoding="utf-8")
+assert len(json.loads(part3[2]["tasks"][1]["answer"]))==2
+assert round(7/8*100,1)==87.5 and 7/10==.7
+trial=json.loads((ROOT/"docs/ai-part3-ab-results.json").read_text(encoding="utf-8"))
+assert len(trial["rows"])==16
+assert all(not r.get("exact") for r in trial["rows"])
+assert trial["summary"]["A"]["posthocFenceExact"]==0 and trial["summary"]["B"]["posthocFenceExact"]==2
+print("Part III review: paired prompts, staged turns, rubric and observed trial records PASS")

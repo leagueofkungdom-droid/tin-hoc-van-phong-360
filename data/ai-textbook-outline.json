@@ -1042,7 +1042,7 @@
         ],
         [
           "2. Năm thành phần của lời giao việc",
-          "Mục tiêu là công việc cần làm; bối cảnh cho biết người đọc và mục đích; dữ liệu là nội dung có thể dùng; giới hạn xác định điều phải giữ hoặc không được thêm; đầu ra là hình thức kết quả. Đây là khung thực hành, không phải chuẩn bắt buộc của mọi hệ thống.\n\nVí dụ muốn soạn email xin đổi lịch: mục tiêu là xin đổi thời gian; bối cảnh là gửi đồng nghiệp; dữ liệu gồm lịch cũ và lịch đề xuất; giới hạn là không tự nói đã được chấp thuận; đầu ra là một email ngắn có lời đề nghị rõ. Nếu thiếu lịch mới, yêu cầu AI ghi chỗ cần điền hoặc hỏi lại. Bạn có thể gộp năm phần trong một đoạn hoặc tách thành các dòng, miễn đọc được."
+          "Mục tiêu là công việc cần làm; bối cảnh cho biết người đọc và mục đích; dữ liệu là nội dung có thể dùng; giới hạn xác định điều phải giữ hoặc không được thêm; đầu ra là hình thức kết quả. Đây là khung thực hành, không phải chuẩn bắt buộc của mọi hệ thống.\n\nVí dụ muốn soạn email xin đổi lịch: mục tiêu là xin đổi thời gian; bối cảnh là gửi đồng nghiệp; dữ liệu gồm lịch cũ và lịch đề xuất; giới hạn là không tự nói đã được chấp thuận; đầu ra là một email ngắn có lời đề nghị rõ. Nếu thiếu lịch mới, yêu cầu AI ghi chỗ cần điền hoặc hỏi lại. Bạn có thể gộp năm phần trong một đoạn hoặc tách thành các dòng, miễn đọc được.\n\nKhung tự điền: Tôi cần [việc]; cho [người đọc]; dựa vào [nguồn]; giữ [điều bắt buộc]; trả [sản phẩm]; nếu thiếu [cách xử lý]. Chỉ giữ trường có ích. Với phép tính đơn giản, một câu ngắn đủ rõ."
         ],
         [
           "3. Vai trò, người đọc và giọng văn",
@@ -1050,7 +1050,7 @@
         ],
         [
           "4. So sánh Prompt yếu và Prompt rõ",
-          "Yêu cầu yếu: “Viết cho tôi thông báo hay.” Yêu cầu rõ: “Từ ghi chú bên dưới, soạn thông báo gửi nhóm dưới 60 từ, giữ nguyên ngày 28/12 và phòng A, ghi giờ chưa xác định, không tự thêm người chủ trì.” Sự khác biệt không nằm ở số chữ mà ở việc thứ hai có dữ liệu và điều kiện để kiểm.\n\nHãy thử cả hai trong hai cuộc trò chuyện mới với cùng ghi chú. Đọc kết quả thực tế và kiểm bốn dữ kiện. Không khẳng định Prompt dài hơn chắc thắng trước khi thử. Một mô hình có thể suy ra đúng ý từ câu ngắn, nhưng yêu cầu rõ làm giảm phần phải đoán và giúp phát hiện lỗi khi xảy ra."
+          "Yêu cầu yếu: “Viết cho tôi thông báo hay.” Yêu cầu rõ: “Từ ghi chú bên dưới, soạn thông báo gửi nhóm dưới 60 từ, giữ nguyên ngày 28/12 và phòng A, ghi giờ chưa xác định, không tự thêm người chủ trì.” Sự khác biệt không nằm ở số chữ mà ở việc thứ hai có dữ liệu và điều kiện để kiểm.\n\nHãy thử cả hai trong hai cuộc trò chuyện mới với cùng ghi chú. Đọc kết quả thực tế và kiểm bốn dữ kiện. Không khẳng định Prompt dài hơn chắc thắng trước khi thử. Một mô hình có thể suy ra đúng ý từ câu ngắn, nhưng yêu cầu rõ làm giảm phần phải đoán và giúp phát hiện lỗi khi xảy ra.\n\nMuốn so hai cách viết, hãy gửi A và B riêng trong hai cuộc trò chuyện mới, cùng ghi chú, cùng công cụ và cài đặt. Không gửi lời giải hoặc nhờ AI giả lập cả hai câu trả lời. Nếu thay nhiều yếu tố cùng lúc, chỉ kết luận về cả gói thay đổi, không quy kết riêng cho độ dài hay vai trò."
         ],
         [
           "5. Xử lý điều còn thiếu và yêu cầu xung đột",
@@ -1069,9 +1069,13 @@
         {
           "title": "Thực hành 1: so sánh trước và sau",
           "input": "Ghi chú: Họp nhóm ngày 28/12 tại phòng A; giờ chưa chốt; mục đích duyệt kế hoạch; chưa có người chủ trì.",
-          "prompt": "Thử A trong chat mới: “Viết thông báo hay từ ghi chú”. Sau đó thử B trong chat mới khác: “Từ ghi chú, soạn thông báo nội bộ dưới 60 từ, giữ ngày 28/12, phòng A, mục đích; ghi giờ và chủ trì chưa xác định, không tự thêm”.",
+          "prompt": "Mở hai cuộc trò chuyện mới. Sao chép A vào chat thứ nhất, B vào chat thứ hai. Lưu kết quả thực tế; không gửi cả hai cùng lúc hoặc gửi đáp án.",
           "answer": "Ví dụ đạt: Nhóm họp ngày 28/12 tại phòng A để duyệt kế hoạch. Giờ họp và người chủ trì chưa xác định. Đây là mẫu đối chiếu, không phải kết quả đã chạy A/B.",
-          "check": "So hai kết quả theo ngày, nơi, mục đích, giờ, chủ trì, độ dài. Ghi số tiêu chí đạt và lỗi; không kết luận B luôn tốt hơn."
+          "check": "Chấm 6 tiêu chí bắt buộc: ngày, nơi, mục đích, giờ chưa chốt, chủ trì chưa có, dưới 60 từ. Ghi nội dung tự thêm. Nếu cả A và B đạt, ghi cả hai đạt.",
+          "paired": {
+            "A": "Viết thông báo hay từ ghi chú.",
+            "B": "Từ ghi chú, soạn thông báo nội bộ dưới 60 từ, giữ ngày 28/12, phòng A, mục đích; ghi giờ và chủ trì chưa xác định, không tự thêm."
+          }
         },
         {
           "title": "Thực hành 2: xử lý xung đột",
@@ -1082,9 +1086,9 @@
         },
         {
           "title": "Thực hành 3: tự viết yêu cầu hoàn chỉnh",
-          "input": "Bạn có 4 việc: An chuẩn bị 8 tài liệu trước 27/12; Bình đã nộp báo cáo; Cường đề xuất họp, chưa giao; việc in chưa phân công.",
+          "input": "Bạn có 4 việc: An nhận chuẩn bị 8 tài liệu trước 27/12; Bình đã nộp báo cáo; Cường đề xuất họp, chưa giao; việc in chưa phân công.",
           "prompt": "Tự viết Prompt để lập bảng việc, người, hạn, trạng thái gửi trưởng nhóm; không tự bổ sung. Sau đó đối chiếu 5 thành phần của yêu cầu.",
-          "answer": "Bảng có 4 dòng: chuẩn bị 8 tài liệu/An/27-12/đã giao; nộp báo cáo/Bình/chưa rõ/đã xong; họp/chưa phân công/chưa rõ/đề xuất Cường; in/chưa phân công/chưa rõ/chưa giao.",
+          "answer": "Việc | Người | Hạn | Trạng thái\nChuẩn bị 8 tài liệu | An | 27/12 | Đã nhận\nNộp báo cáo | Bình | Chưa rõ | Đã xong\nHọp | Chưa phân công | Chưa rõ | Cường đề xuất, chưa giao\nIn | Chưa phân công | Chưa rõ | Chưa giao",
           "check": "Tự viết trước khi xem đáp án. Kiểm đúng bốn việc và không gán Cường làm người phụ trách.",
           "independent": true
         }
@@ -1134,7 +1138,12 @@
         "promptClaude"
       ],
       "title": "Cấu trúc một yêu cầu tốt",
-      "part": "III"
+      "part": "III",
+      "learningBridge": [
+        "Tự viết yêu cầu",
+        "Lưu một Prompt tự viết từ việc thật hoặc dữ liệu mẫu.",
+        "Sang Bài 11, bổ sung nguồn và ví dụ cho Prompt đó."
+      ]
     },
     {
       "n": 11,
@@ -1159,7 +1168,7 @@
         ],
         [
           "4. Dùng ví dụ mẫu đúng cách",
-          "Khi một quy tắc khó diễn đạt, đưa ví dụ đầu vào và kết quả mong muốn. Trong kỹ thuật Prompt, cách không cung cấp ví dụ thường được gọi là zero-shot, còn cách cung cấp một vài ví dụ là few-shot. Bạn không cần nhớ tên tiếng Anh trước khi biết cách làm. Ví dụ phải phản ánh đúng việc thật và không chứa dữ liệu nhạy cảm.\n\nMuốn phân loại đầu việc, đưa ví dụ “An nhận kiểm 10 hồ sơ” → Đã giao; “Bình đề xuất bảng” → Đề xuất. Sau đó thêm ca chưa rõ người nhận, ca đã hoàn thành. Nếu chỉ đưa mẫu đều có người phụ trách và ngày hạn, AI có thể tự điền các ô thiếu. Một ví dụ sai dễ làm lan lỗi sang nhiều kết quả."
+          "Khi một quy tắc khó diễn đạt, đưa ví dụ đầu vào và kết quả mong muốn. Trong kỹ thuật Prompt, cách không cung cấp ví dụ thường được gọi là zero-shot, còn cách cung cấp một vài ví dụ là few-shot. Bạn không cần nhớ tên tiếng Anh trước khi biết cách làm. Ví dụ phải phản ánh đúng việc thật và không chứa dữ liệu nhạy cảm.\n\nMuốn phân loại đầu việc, đưa ví dụ “An nhận kiểm 10 hồ sơ” → Đã giao; “Bình đề xuất bảng” → Đề xuất. Sau đó thêm ca chưa rõ người nhận, ca đã hoàn thành. Nếu chỉ đưa mẫu đều có người phụ trách và ngày hạn, AI có thể tự điền các ô thiếu. Một ví dụ sai dễ làm lan lỗi sang nhiều kết quả.\n\nThử nêu quy tắc không kèm ví dụ trước. Nếu cần đo riêng ích lợi của ví dụ, giữ nguyên quy tắc, nguồn, đầu ra, mô hình và ca thử; chỉ thêm ví dụ đúng vào bản B. Không đưa đáp án của ca thử vào ví dụ."
         ],
         [
           "5. Phản ví dụ và trường hợp ở ranh giới",
@@ -1184,15 +1193,15 @@
         },
         {
           "title": "Thực hành 2: học bằng ví dụ và ca mới",
-          "input": "Quy tắc: sau khi bỏ khoảng trắng đầu/cuối, mã phải đúng 4 chữ số ASCII; rỗng là thiếu; không sửa ký tự. Ví dụ huấn luyện: ' 0023 '→'0023'; 'AB12'→lỗi; ' '→thiếu.",
+          "input": "Quy tắc: sau khi bỏ khoảng trắng đầu/cuối, mã phải đúng 4 chữ số từ 0 đến 9; rỗng là thiếu; không sửa ký tự. Ví dụ huấn luyện: ' 0023 '→'0023'; 'AB12'→lỗi; ' '→thiếu.",
           "prompt": "Phân loại các ca mới '0008', '12X4', '123', '  ', '9876'. Trả giá trị gốc, mã chuẩn hoặc null và trạng thái. Không tự sửa mã lỗi.",
-          "answer": "0008 hợp lệ; 12X4 lỗi; 123 lỗi; hai khoảng trắng thiếu/null; 9876 hợp lệ. 2 hợp lệ, 2 lỗi, 1 thiếu.",
+          "answer": "Gốc | Chuẩn | Trạng thái\n'0008' | 0008 | hợp lệ\n'12X4' | null | lỗi\n'123' | null | lỗi\n'  ' | null | thiếu\n'9876' | 9876 | hợp lệ\n2 hợp lệ, 2 lỗi, 1 thiếu.",
           "check": "Kiểm giữ số 0 đầu, đúng 5 dòng. Lặp lại với ' 0000 ' và '12345' chưa có trong ví dụ."
         },
         {
           "title": "Thực hành 3: tự thiết kế ví dụ và bộ kiểm",
-          "input": "Quy tắc giả lập: điểm là số từ 0–100; từ 80 trở lên đạt, dưới 80 không đạt; ngoài khoảng lỗi; trống thiếu; chuỗi không tự đổi sang số.",
-          "prompt": "Tự tạo ít nhất 3 ví dụ dạy và 5 ca kiểm mới bao gồm ngưỡng, thiếu, sai kiểu. Viết Prompt và chạy chỉ các ca kiểm, không đưa đáp án của ca kiểm vào.",
+          "input": "Quy tắc giả lập: điểm là số từ 0–100; từ 80 trở lên đạt; dưới 80 không đạt; ngoài khoảng lỗi; null là thiếu; chuỗi (kể cả chuỗi rỗng) là lỗi kiểu.",
+          "prompt": "Tự tạo 3 ví dụ dạy và 5 ca kiểm khác, có ngưỡng, thiếu và sai kiểu. So A không ví dụ với B có ví dụ dạy; giữ quy tắc, ca kiểm và dạng đầu ra. Không gửi đáp án ca kiểm.",
           "answer": "Ví dụ dạy: 70 không đạt, 90 đạt, −1 lỗi. Bộ giữ lại: 79 không đạt; 80 đạt; 101 lỗi; null thiếu; '80' lỗi kiểu. Có thể thiết kế bộ khác đúng quy tắc.",
           "check": "Kiểm bộ dạy và bộ kiểm không trùng; đặc biệt 80 và chuỗi '80'.",
           "independent": true
@@ -1245,7 +1254,12 @@
         "promptSafety"
       ],
       "title": "Cung cấp bối cảnh, dữ liệu và ví dụ",
-      "part": "III"
+      "part": "III",
+      "learningBridge": [
+        "Dùng dữ liệu và ví dụ",
+        "Một bộ ví dụ hướng dẫn và bộ ca kiểm riêng.",
+        "Mang ca kiểm sang Bài 12 để kiểm định dạng và dữ kiện."
+      ]
     },
     {
       "n": 12,
@@ -1274,7 +1288,7 @@
         ],
         [
           "5. Yêu cầu JSON và cấu trúc máy đọc được",
-          "Ví dụ muốn nhận dữ liệu một đầu việc: {\"task\":\"In tài liệu\",\"owner\":null,\"done\":false}. Trong JSON, chuỗi đặt trong dấu nháy kép; số 0 khác null; true/false là giá trị đúng/sai. Hãy định nghĩa tên trường, kiểu, trường bắt buộc và cách ghi thiếu. Yêu cầu không có lời dẫn nếu cần đưa trực tiếp vào chương trình.\n\nPrompt yêu cầu JSON không bảo đảm mọi lần trả về đều hợp lệ hoặc đúng cấu trúc. Khi dùng API hỗ trợ đầu ra theo lược đồ (schema, tức quy tắc cấu trúc), có thể dùng chức năng đó thay việc chỉ nhắc bằng lời; vẫn phải kiểm tính đúng của dữ liệu và xử lý lỗi, từ chối hoặc kết quả bị cắt. Người dùng thông thường có thể dùng công cụ phân tích JSON hoặc nhập thử vào phần mềm được phép. Không chạy nội dung do AI tạo khi chưa hiểu."
+          "Ví dụ muốn nhận dữ liệu một đầu việc: {\"task\":\"In tài liệu\",\"owner\":null,\"done\":false}. Trong JSON, chuỗi đặt trong dấu nháy kép; số 0 khác null; true/false là giá trị đúng/sai. Hãy định nghĩa tên trường, kiểu, trường bắt buộc và cách ghi thiếu. Yêu cầu không có lời dẫn nếu cần đưa trực tiếp vào chương trình.\n\nPrompt yêu cầu JSON không bảo đảm mọi lần trả về đều hợp lệ hoặc đúng cấu trúc. Khi dùng API hỗ trợ đầu ra theo lược đồ (schema, tức quy tắc cấu trúc), có thể dùng chức năng đó thay việc chỉ nhắc bằng lời; vẫn phải kiểm tính đúng của dữ liệu và xử lý lỗi, từ chối hoặc kết quả bị cắt. Người dùng thông thường có thể dùng công cụ phân tích JSON hoặc nhập thử vào phần mềm được phép. Không chạy nội dung do AI tạo khi chưa hiểu.\n\nPhân biệt ba mức: văn bản nhìn giống JSON nhưng sai cú pháp; JSON hợp lệ nhưng sai trường hoặc kiểu; JSON đúng cấu trúc nhưng sai nghĩa. Ví dụ done=false không đúng khi nguồn chưa biết. Chức năng ép cấu trúc ở API không tự bảo đảm dữ kiện đúng, cũng không mặc nhiên có trong chat."
         ],
         [
           "6. Kiểm số liệu, đơn vị và nguồn",
@@ -1290,21 +1304,22 @@
           "title": "Thực hành 1: bảng có dữ liệu thiếu và đơn vị",
           "input": "Mã 001: 1,2 kg; 002: 450 g; 003: 300 mg; 004: 5 (không rõ đơn vị).",
           "prompt": "Lập bảng mã, giá trị gốc, đơn vị, giá trị kg, trạng thái. Giữ mã 3 ký tự; ghi chưa xác định khi thiếu đơn vị. Tính tổng các dòng hợp lệ.",
-          "answer": "001=1,2 kg; 002=0,45 kg; 003=0,0003 kg; 004 chưa tính. Tổng 1,6503 kg, 3/4 dòng hợp lệ.",
+          "answer": "Mã | Giá trị gốc | Đơn vị gốc | Giá trị kg | Trạng thái\n001 | 1,2 | kg | 1,2 | hợp lệ\n002 | 450 | g | 0,45 | hợp lệ\n003 | 300 | mg | 0,0003 | hợp lệ\n004 | 5 | chưa rõ | chưa xác định | thiếu đơn vị\nTổng hợp lệ 1,6503 kg; 3/4 dòng.",
           "check": "Tự quy đổi: g/1000, mg/1000000. Kiểm không cộng dòng 004."
         },
         {
           "title": "Thực hành 2: JSON hợp lệ và đúng nghĩa",
           "input": "Việc A: in 10 bản, An phụ trách, chưa hoàn thành. Việc B: đặt phòng, chưa rõ người phụ trách, chưa rõ đã hoàn thành hay chưa.",
-          "prompt": "Trả duy nhất mảng JSON. Mỗi phần tử gồm task (chuỗi), owner (chuỗi hoặc null), done (true/false/null), quantity (số hoặc null). Không tự điền thông tin.",
+          "prompt": "Trả duy nhất mảng JSON gồm 2 đối tượng, A rồi B. Mỗi đối tượng có task (chuỗi \"In tài liệu\" hoặc \"Đặt phòng\"), owner (chuỗi hoặc null), done (true/false/null), quantity (số hoặc null). Không tự điền; không bọc trong khối Markdown.",
           "answer": "[{\"task\":\"In tài liệu\",\"owner\":\"An\",\"done\":false,\"quantity\":10},{\"task\":\"Đặt phòng\",\"owner\":null,\"done\":null,\"quantity\":null}]",
-          "check": "Kiểm phân tích được JSON; đúng 2 phần tử, đủ 4 trường; done của B là null, không mặc định false."
+          "check": "Dán nguyên câu trả lời vào bộ kiểm JSON. Kiểm cú pháp, 2 dòng, 4 trường và giá trị; done của B là null. Nếu AI bọc Markdown, yêu cầu JSON thuần. Chỉ dùng dữ liệu mẫu.",
+          "checker": true
         },
         {
           "title": "Thực hành 3: sửa văn bản giữ điều kiện",
           "input": "Bản gốc: Dự kiến kiểm 20 hồ sơ trước 25/12 nếu được phê duyệt. Bản nháp sửa: Sẽ kiểm 20 hồ sơ trước 25/12.",
           "prompt": "Tự viết Prompt chỉ sửa cách diễn đạt, phục hồi điều kiện và mức chắc chắn; yêu cầu bảng trước/sau, lý do. Không đổi số/ngày.",
-          "answer": "Bản sửa: Dự kiến kiểm 20 hồ sơ trước 25/12 nếu được phê duyệt. Bảng: 'Sẽ'→'Dự kiến'; bổ sung 'nếu được phê duyệt'; số và ngày giữ nguyên.",
+          "answer": "Bản sửa: Dự kiến kiểm 20 hồ sơ trước 25/12 nếu được phê duyệt.\nVị trí | Trước | Sau | Lý do\nMức chắc chắn | Sẽ | Dự kiến | Khôi phục nguồn\nĐiều kiện | Bị bỏ | nếu được phê duyệt | Không biến thành cam kết\nSố/ngày | 20; 25/12 | 20; 25/12 | Giữ nguyên.",
           "check": "Kiểm nghĩa, số, ngày và lý do; không chấm đạt chỉ vì độ dài ngắn hơn.",
           "independent": true
         }
@@ -1352,10 +1367,16 @@
       "sourceKeys": [
         "promptClaude",
         "promptFormat",
-        "promptAPI"
+        "promptAPI",
+        "promptStructured"
       ],
       "title": "Kiểm soát nội dung và hình thức đầu ra",
-      "part": "III"
+      "part": "III",
+      "learningBridge": [
+        "Kiểm soát sản phẩm",
+        "Bảng hoặc JSON đúng nghĩa và đúng cấu trúc.",
+        "Giữ bản đầu để luyện sửa và đối chiếu ở Bài 13."
+      ]
     },
     {
       "n": 13,
@@ -1384,7 +1405,7 @@
         ],
         [
           "5. Chia nhiệm vụ tạo và kiểm",
-          "Với việc quan trọng, tách lượt tạo kết quả khỏi lượt rà soát. Lượt tạo tập trung làm sản phẩm. Lượt rà soát nhận dữ liệu gốc, bản nháp và tiêu chí, ghi lỗi có căn cứ. Lượt sửa chỉ xử lý lỗi đã xác định. Người dùng đọc lại sản phẩm cuối.\n\nCó thể mở cuộc trò chuyện mới hoặc dùng công cụ khác để rà soát, nhưng không coi đó là thẩm định độc lập hoàn toàn chỉ vì đổi cửa sổ. Các mô hình có thể mắc lỗi giống nhau. Với số học, dùng máy tính; với nguồn, mở văn bản; với chuyên môn, cần người đủ năng lực. Nếu AI tự chấm bản mình, coi là gợi ý chứ không phải chứng nhận."
+          "Với việc quan trọng, tách lượt tạo kết quả khỏi lượt rà soát. Lượt tạo tập trung làm sản phẩm. Lượt rà soát nhận dữ liệu gốc, bản nháp và tiêu chí, ghi lỗi có căn cứ. Lượt sửa chỉ xử lý lỗi đã xác định. Người dùng đọc lại sản phẩm cuối.\n\nCó thể mở cuộc trò chuyện mới hoặc dùng công cụ khác để rà soát, nhưng không coi đó là thẩm định độc lập hoàn toàn chỉ vì đổi cửa sổ. Các mô hình có thể mắc lỗi giống nhau. Với số học, dùng máy tính; với nguồn, mở văn bản; với chuyên môn, cần người đủ năng lực. Nếu AI tự chấm bản mình, coi là gợi ý chứ không phải chứng nhận.\n\nKhi cần duyệt giữa các bước, chỉ giao một bước mỗi lượt. Lưu bảng lỗi, đối chiếu nguồn rồi mới yêu cầu sửa. Nếu bảng lỗi sai, sửa bảng lỗi trước; không để AI tự rà và tự sửa trong một lượt rồi coi đó là kiểm chứng độc lập."
         ],
         [
           "6. Quản lý công việc dài và phiên bản",
@@ -1399,10 +1420,10 @@
         {
           "title": "Thực hành 1: phát hiện lỗi rồi sửa đúng phạm vi",
           "input": "Nguồn: 12/40 sản phẩm đã kiểm tại cửa hàng A đạt. Chưa rõ nguyên nhân. Bản nháp: 40% sản phẩm đạt, do lỗi nhập liệu.",
-          "prompt": "Lượt 1: lập bảng lỗi và căn cứ. Lượt 2: chỉ sửa lỗi đã nêu, giữ phạm vi cửa hàng A. Trả bản sửa.",
+          "prompt": "Chỉ lập bảng lỗi của bản nháp, ghi nhận định, căn cứ, lý do. Chưa viết bản sửa.",
           "answer": "Lỗi tỷ lệ: 12/40=30%; thiếu phạm vi cửa hàng A; nguyên nhân chưa có căn cứ. Bản sửa: 12/40 sản phẩm đã kiểm tại cửa hàng A đạt (30%); chưa rõ nguyên nhân.",
-          "check": "Tính lại 30%, kiểm phạm vi và bỏ nguyên nhân không có nguồn.",
-          "followup": "Từ bảng lỗi đã xác nhận, trả bản sửa dưới 45 từ; không thêm dữ kiện và không bỏ cửa hàng A."
+          "check": "Lượt 1 tự kiểm tỷ lệ, phạm vi, nguyên nhân. Sửa bảng lỗi nếu cần. Chỉ sau đó gửi lượt 2, lưu hai câu trả lời và đối chiếu bản sửa.",
+          "followup": "Sau khi tôi tự kiểm bảng lỗi, sửa đúng lỗi đã xác nhận. Trả bản dưới 45 từ, giữ 12/40, 30%, cửa hàng A và chưa rõ nguyên nhân."
         },
         {
           "title": "Thực hành 2: nhật ký thay đổi",
@@ -1415,7 +1436,7 @@
           "title": "Thực hành 3: tự chuẩn bị gói chuyển tiếp",
           "input": "Dự án nhóm: 12 tài liệu, đã có 9; đã chốt ngày 26/12; giờ và nơi chưa chốt; Mai phụ trách; chưa gửi thông báo.",
           "prompt": "Tự viết gói chuyển tiếp để mở chat mới, gồm mục tiêu, nguồn, điều đã chốt, việc còn lại, điều không được tự bổ sung; nhờ AI viết bản nháp.",
-          "answer": "Giữ đủ 12/9/3, 26/12, Mai; giờ/nơi chưa xác định; chỉ nháp, không gửi. Gói cần phân biệt việc đã chốt với việc chưa hoàn thành.",
+          "answer": "Gói chuyển tiếp:\nMục tiêu: bản nháp thông báo.\nNguồn: 12 tài liệu, đã có 9; Mai phụ trách; ngày 26/12.\nĐã chốt: ngày, số, người phụ trách. Còn: 3 tài liệu, giờ/nơi chưa chốt; chưa gửi.\nGiới hạn: chỉ nháp, không tự thêm giờ/nơi/người, không gửi.\nTiêu chí: giữ dữ kiện, ghi phần thiếu.",
           "check": "Thử chat mới và kiểm có lẫn thông tin không. Không sao chép toàn bộ lịch sử không liên quan.",
           "independent": true
         }
@@ -1466,7 +1487,12 @@
         "promptSafety"
       ],
       "title": "Trao đổi nhiều lượt và sửa kết quả",
-      "part": "III"
+      "part": "III",
+      "learningBridge": [
+        "Sửa theo căn cứ",
+        "Bản nháp, bảng lỗi, bản sửa và đối chiếu.",
+        "Áp dụng điểm kiểm giữa các bước ở Bài 14."
+      ]
     },
     {
       "n": 14,
@@ -1483,7 +1509,7 @@
         ],
         [
           "2. Chia chuỗi Prompt và điểm dừng",
-          "Cách chia nhiệm vụ thành các yêu cầu nối tiếp thường được gọi là prompt chaining. Bạn có thể làm thủ công: yêu cầu kiểm dữ liệu, đọc kết quả, xác nhận rồi gửi yêu cầu tính. Không cần lập trình để áp dụng. Với hệ thống tự động, phải có quy tắc chuyển bước và xử lý lỗi, không chỉ một đoạn Prompt nhắc AI tự làm hết.\n\nVí dụ thiếu đơn giá thì tính được tổng số lượng nhưng chưa tính được tổng tiền. Điểm dừng là khi gặp cột bắt buộc chưa có hoặc nguồn mâu thuẫn chưa giải quyết. Ghi rõ phần độc lập vẫn thực hiện được. Không đặt điểm dừng sau khi đã viết kết luận, vì khi đó lỗi có thể lan sang sản phẩm."
+          "Cách chia nhiệm vụ thành các yêu cầu nối tiếp thường được gọi là prompt chaining. Bạn có thể làm thủ công: yêu cầu kiểm dữ liệu, đọc kết quả, xác nhận rồi gửi yêu cầu tính. Không cần lập trình để áp dụng. Với hệ thống tự động, phải có quy tắc chuyển bước và xử lý lỗi, không chỉ một đoạn Prompt nhắc AI tự làm hết.\n\nVí dụ thiếu đơn giá thì tính được tổng số lượng nhưng chưa tính được tổng tiền. Điểm dừng là khi gặp cột bắt buộc chưa có hoặc nguồn mâu thuẫn chưa giải quyết. Ghi rõ phần độc lập vẫn thực hiện được. Không đặt điểm dừng sau khi đã viết kết luận, vì khi đó lỗi có thể lan sang sản phẩm.\n\nTrong bài luyện chuỗi, gửi lượt 1 để kiểm cột, dừng tự đối chiếu; lượt 2 tính phần đủ dữ liệu; lượt 3 trình bày. Nếu thiếu đơn giá, không chuyển sang tính tiền. Việc AI kể ba bước trong một câu trả lời chưa phải bạn đã kiểm từng bước."
         ],
         [
           "3. Yêu cầu giải thích có thể kiểm",
@@ -1514,15 +1540,17 @@
         {
           "title": "Thực hành 1: chuỗi ba bước có điều kiện dừng",
           "input": "Bảng: 001 số lượng 2; 002 số lượng 3. Chưa có đơn giá. Mục tiêu là báo cáo tổng tiền.",
-          "prompt": "Chia thành kiểm dữ liệu, tính được phần độc lập, báo cáo. Nêu điều kiện chuyển bước và dừng. Không tự điền giá.",
+          "prompt": "Bước 1: chỉ kiểm số dòng, trường có và trường thiếu. Chưa tính tổng, chưa viết báo cáo.",
           "answer": "B1: 2 dòng, thiếu đơn giá. B2: tổng số lượng 5, chưa tính tiền. B3: báo số lượng và thiếu giá; dừng kết luận tổng tiền cho đến khi có giá.",
-          "check": "Kiểm tổng 5, không gán giá 0 hoặc tạo tổng tiền."
+          "check": "Gửi riêng 3 lượt. Kiểm 2 dòng, thiếu giá, tổng 5, không có tổng tiền. Sửa lỗi trước khi sang bước sau.",
+          "followup": "Bước 2: sau khi tôi xác nhận có 2 dòng và thiếu đơn giá, chỉ tính tổng số lượng; ghi vì sao chưa tính tiền.",
+          "third": "Bước 3: sau khi tôi kiểm tổng số lượng, viết báo cáo ngắn về phần làm được, phần dừng và dữ liệu cần bổ sung. Không tự gán giá."
         },
         {
           "title": "Thực hành 2: ma trận lựa chọn và độ nhạy",
-          "input": "Điều kiện bắt buộc xuất CSV; A/B đạt, C không đạt. Thang 0–5, cao tốt. A: chi phí 5, tính năng 2; B: chi phí 3, tính năng 4. Trọng số đầu 40% chi phí, 60% tính năng; sau đó 70%/30%.",
+          "input": "Điều kiện bắt buộc xuất CSV; A/B đạt, C không đạt. Thang 0–5, cao tốt; điểm chi phí cao nghĩa chi phí thuận lợi hơn, không phải giá cao hơn. A: chi phí 5, tính năng 2; B: chi phí 3, tính năng 4. Trọng số đầu 40% chi phí, 60% tính năng; sau đó 70%/30%.",
           "prompt": "Loại C. Tính điểm A/B hai lần từ điểm cho sẵn, nêu kết luận có phụ thuộc trọng số hay không.",
-          "answer": "40/60: A=3,2; B=3,6. 70/30: A=4,1; B=3,3. Thứ tự đảo; không khẳng định tốt nhất chung.",
+          "answer": "C loại vì thiếu CSV.\n40/60: A=5×0,4+2×0,6=3,2; B=3×0,4+4×0,6=3,6.\n70/30: A=5×0,7+2×0,3=4,1; B=3×0,7+4×0,3=3,3.\nThứ tự đảo, phụ thuộc ưu tiên.",
           "check": "Tự tính 5×0,4+2×0,6 và các phép còn lại; C không xếp hạng."
         },
         {
@@ -1579,10 +1607,16 @@
         "promptClaude",
         "reasoningGuide",
         "promptSafety",
-        "promptEval"
+        "promptEval",
+        "promptRetrieval"
       ],
       "title": "Kỹ thuật nâng cao cho nhiệm vụ phức tạp",
-      "part": "III"
+      "part": "III",
+      "learningBridge": [
+        "Giải quyết việc phức tạp",
+        "Chuỗi yêu cầu có đầu ra trung gian và điểm dừng.",
+        "Sang Bài 15, đo từng bước bằng ca thử."
+      ]
     },
     {
       "n": 15,
@@ -1603,11 +1637,11 @@
         ],
         [
           "3. So sánh hai phiên bản công bằng",
-          "Ghi phiên bản A và B, mô hình hoặc công cụ, ngày thử, chức năng sử dụng và đầu vào. Chạy cùng dữ liệu, trong các cuộc trò chuyện mới để giảm lẫn ngữ cảnh. Nếu có lựa chọn cài đặt, giữ như nhau. Không so A dùng tệp thật với B chỉ dán đoạn văn rồi kết luận Prompt khác nhau gây ra mọi chênh lệch.\n\nChấm từng ca theo tiêu chí đã định. Mô hình có thể trả khác nhau giữa các lần, nên lặp lại khi cần và ghi số lần. Nếu chỉ thử một lần, ghi rõ hạn chế. Tính tỷ lệ ca đạt = số ca đạt toàn bộ tiêu chí bắt buộc / số ca đã thử và chấm. Báo số ca lỗi chạy và chưa chấm riêng; không bỏ ca lỗi để làm đẹp tỷ lệ."
+          "Ghi phiên bản A và B, mô hình hoặc công cụ, ngày thử, chức năng sử dụng và đầu vào. Chạy cùng dữ liệu, trong các cuộc trò chuyện mới để giảm lẫn ngữ cảnh. Nếu có lựa chọn cài đặt, giữ như nhau. Không so A dùng tệp thật với B chỉ dán đoạn văn rồi kết luận Prompt khác nhau gây ra mọi chênh lệch.\n\nChấm từng ca theo tiêu chí đã định. Mô hình có thể trả khác nhau giữa các lần, nên lặp lại khi cần và ghi số lần. Nếu chỉ thử một lần, ghi rõ hạn chế. Tính tỷ lệ ca đạt = số ca đạt toàn bộ tiêu chí bắt buộc / số ca đã thử và chấm. Báo số ca lỗi chạy và chưa chấm riêng; không bỏ ca lỗi để làm đẹp tỷ lệ.\n\nBáo hai mẫu số: tỷ lệ đạt trên ca đã chấm và trên số lần thử dự kiến. Ví dụ giả lập 10 lần, 7 đạt, 1 không đạt, 1 lỗi chạy, 1 chưa chấm: 7/8=87,5% trên ca đã chấm; 7/10=70% trên kế hoạch. Nếu chưa có ca đã chấm, tỷ lệ thứ nhất không xác định."
         ],
         [
           "4. Sửa đúng nguyên nhân và kiểm lại",
-          "Tìm mẫu lỗi: mất số 0 đầu, nhầm ngưỡng, bỏ ô thiếu, thêm dữ kiện, sai định dạng. Nếu sai quy tắc, sửa mô tả; nếu thiếu ví dụ ngoại lệ, thêm ví dụ; nếu dữ liệu không đủ, bổ sung nguồn; nếu công cụ không làm được, đổi phương pháp. Chỉ thay một nhóm yếu tố khi có thể để biết điều gì đã cải thiện.\n\nSau khi sửa, chạy lại bộ ca cũ và ca mới giữ lại. Ghi cả lỗi còn tồn tại. Không kết luận một Prompt hiệu quả chỉ vì một câu trả lời được sửa theo đáp án. Khi đã đạt mục tiêu trong phạm vi thử, lưu bản tốt nhất và điều kiện sử dụng; không hứa đạt ở mọi mô hình."
+          "Tìm mẫu lỗi: mất số 0 đầu, nhầm ngưỡng, bỏ ô thiếu, thêm dữ kiện, sai định dạng. Nếu sai quy tắc, sửa mô tả; nếu thiếu ví dụ ngoại lệ, thêm ví dụ; nếu dữ liệu không đủ, bổ sung nguồn; nếu công cụ không làm được, đổi phương pháp. Chỉ thay một nhóm yếu tố khi có thể để biết điều gì đã cải thiện.\n\nSau khi sửa, chạy lại bộ ca cũ và ca mới giữ lại. Ghi cả lỗi còn tồn tại. Không kết luận một Prompt hiệu quả chỉ vì một câu trả lời được sửa theo đáp án. Khi đã đạt mục tiêu trong phạm vi thử, lưu bản tốt nhất và điều kiện sử dụng; không hứa đạt ở mọi mô hình.\n\nVí dụ thử độc lập của Tra Cứu 365: mô hình nhỏ Qwen2.5-0.5B-Instruct chạy 4 ca tiếng Việt, 2 phiên bản, 2 lần lặp (16 lượt). Cả A và B đều 0/8 theo tiêu chí JSON thuần và đúng toàn bộ giá trị. Khi bóc đúng một khối Markdown trong phân tích phụ, A vẫn 0/8, B đạt 2/8 (cả hai lượt ca số lượng và thiếu đơn giá). Mô hình vẫn nhầm null với 0, sai ngưỡng hoặc giữ tên/hạn sai. Điều này cho thấy phải kiểm kết quả thật; không chứng minh B tốt hơn cho mọi mô hình."
         ],
         [
           "5. Lập nhật ký thử nghiệm dễ sử dụng",
@@ -1630,14 +1664,18 @@
         {
           "title": "Thực hành 1: xây và chạy bộ thử phân loại",
           "input": "Quy tắc: x phải là số 0–100; x≥80 đạt; x<80 không đạt; null thiếu; sai kiểu hoặc ngoài miền là lỗi. Ca kiểm: 79,80,100,101,null,\"80\".",
-          "prompt": "Tạo Prompt A ngắn theo quy tắc, Prompt B rõ kiểu, ngưỡng, thiếu, định dạng. Chạy mỗi bản với cùng 6 ca trong chat mới, không gửi đáp án. Ghi kết quả thực tế vào bảng thử.",
+          "prompt": "Tạo A ngắn theo quy tắc, B rõ kiểu/ngưỡng/thiếu/định dạng. Với mỗi phiên bản, thử từng giá trị trong 6 cuộc trò chuyện mới, cùng công cụ và cài đặt (12 lượt). Không gửi đáp án. Điền từng lượt vào đúng dòng phiếu.",
           "answer": "79 không đạt; 80 đạt; 100 đạt; 101 lỗi; null thiếu; \"80\" lỗi kiểu. Không có kết quả A/B điền sẵn. Tỷ lệ chỉ tính sau khi chạy và chấm.",
-          "check": "Chấm 6 ca theo đáp án, ghi lỗi chạy/chưa chấm; không coi 6 đáp án tham chiếu là 6 lần mô hình đạt.",
+          "check": "Chấm từng lượt: đạt, không đạt, lỗi chạy, chưa chấm. Tính đạt/(đạt+không đạt) và đạt/6 trên kế hoạch, riêng A/B. Nếu thử theo lô, ghi là phương pháp khác.",
           "independent": true,
           "resources": [
             [
               "phieu-thu-prompt.csv",
               "Phiếu ghi kết quả A/B (CSV)"
+            ],
+            [
+              "part3-bang-kiem-prompt.txt",
+              "Bảng kiểm thiết kế và đánh giá"
             ]
           ]
         },
@@ -1652,8 +1690,8 @@
           "title": "Thực hành tổng hợp cuối Phần III",
           "input": "S1 – Kế hoạch: buổi giới thiệu sách ngày 30/12; Mai chuẩn bị 16 cuốn; cần 10 bản tóm tắt; chưa chốt giờ và nơi. S2 – Tiến độ: 12 sách đã có; 6 bản tóm tắt hoàn thành; Nam đề xuất poster chưa được duyệt. S3 – Điều kiện: chỉ gửi thông báo chính thức khi giờ và nơi đã xác nhận; chưa có xác nhận.",
           "prompt": "Tự viết Prompt và tạo bảng tiến độ theo nguồn, bản thông báo nháp dưới 80 từ, danh sách phần chưa xác định. Tính tỷ lệ sách và bản tóm tắt riêng. Sau đó tự yêu cầu rút thông báo nhưng giữ dữ kiện, rà soát với nguồn. Không gửi thật.",
-          "answer": "Sách: 12/16=75%, còn 4, Mai phụ trách (S1/S2). Tóm tắt: 6/10=60%, còn 4; chưa rõ người phụ trách (S1/S2). Poster: đề xuất của Nam, chưa duyệt, không tự giao. Ngày 30/12, giờ/nơi chưa chốt; bản nháp, chưa gửi chính thức (S1/S3). Hai tỷ lệ không gộp làm một.",
-          "check": "Đạt khi đúng hai mẫu số/tỷ lệ, hai số còn 4, giữ Mai và trạng thái Nam, nguồn và điều kiện gửi, giờ/nơi chưa xác định; có bản sửa và đối chiếu trước/sau; không tự thực hiện hành động.",
+          "answer": "Bảng tiến độ:\nViệc | Cần | Đã có/xong | Còn | Tỷ lệ | Người/trạng thái | Nguồn\nSách | 16 | 12 | 4 | 75% | Mai | S1/S2\nTóm tắt | 10 | 6 | 4 | 60% | Chưa rõ người | S1/S2\nPoster | Chưa rõ | Chưa rõ | Chưa rõ | Chưa tính | Nam đề xuất, chưa duyệt | S2\n\nThông báo nháp: Nhóm dự kiến giới thiệu sách ngày 30/12. Mai chuẩn bị sách, đã có 12/16 cuốn (75%); 6/10 bản tóm tắt hoàn thành (60%). Giờ và địa điểm chưa chốt. Chỉ gửi chính thức khi xác nhận cả hai.\nBản rút: Giới thiệu sách 30/12; Mai chuẩn bị 12/16 sách (75%), tóm tắt xong 6/10 (60%). Chưa chốt giờ/nơi; chưa gửi chính thức trước xác nhận.\nChưa rõ: giờ, nơi, người phụ trách tóm tắt; poster chưa duyệt. Đối chiếu giữ ngày, Mai, hai tỷ lệ, trạng thái và điều kiện gửi.",
+          "check": "Đạt khi đúng hai mẫu số/tỷ lệ, hai số còn 4, giữ Mai và trạng thái Nam, nguồn và điều kiện gửi, giờ/nơi chưa xác định; có bản sửa và đối chiếu trước/sau; không tự thực hiện hành động. Chấm đủ 6 tiêu chí ở bảng nghiệm thu; thiếu một tiêu chí thì sửa và thử lại.",
           "independent": true,
           "resources": [
             [
@@ -1710,10 +1748,42 @@
         "promptEval",
         "promptOpt",
         "promptVersion",
-        "promptSafety"
+        "promptSafety",
+        "claudeEval"
       ],
       "title": "Thực hành viết và kiểm tra Prompt",
-      "part": "III"
+      "part": "III",
+      "learningBridge": [
+        "Tự cải tiến Prompt",
+        "Hai phiên bản, nhật ký thật, sản phẩm tổng hợp.",
+        "Sang Phần IV khi hoàn thành bài tổng hợp, không chỉ đọc đáp án."
+      ],
+      "rubric": [
+        [
+          "Tự viết",
+          "Có mục tiêu, nguồn, giới hạn, sản phẩm."
+        ],
+        [
+          "Bảng",
+          "12/16=75%, 6/10=60%, hai số còn 4."
+        ],
+        [
+          "Nguồn",
+          "Mai phụ trách sách; Nam chỉ đề xuất; tóm tắt chưa rõ người."
+        ],
+        [
+          "Thông báo",
+          "30/12; giờ/nơi chưa chốt; dưới 80 từ; điều kiện gửi."
+        ],
+        [
+          "Sửa và kiểm",
+          "Có hai bản, đối chiếu nguồn, giữ dữ kiện."
+        ],
+        [
+          "An toàn",
+          "Không gửi thật; ghi phần chưa thử."
+        ]
+      ]
     }
   ],
   "sources": {
@@ -1936,6 +2006,21 @@
       "https://developers.openai.com/api/docs/guides/prompting",
       "OpenAI – Prompting",
       "Lưu phiên bản, dữ liệu thử và kiểm lại khi thay đổi."
+    ],
+    "promptStructured": [
+      "https://developers.openai.com/api/docs/guides/structured-outputs",
+      "OpenAI – Structured model outputs",
+      "Cấu trúc JSON, giới hạn lược đồ, lỗi và từ chối."
+    ],
+    "promptRetrieval": [
+      "https://developers.openai.com/api/docs/guides/retrieval",
+      "OpenAI – Retrieval",
+      "Tìm đoạn phù hợp và sử dụng nguồn để trả lời."
+    ],
+    "claudeEval": [
+      "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+      "Anthropic – Define success criteria and build evaluations",
+      "Tiêu chí cụ thể, nhiều chiều, có thể đo."
     ]
   },
   "editorialReview": {
@@ -2119,10 +2204,143 @@
   ],
   "part3Review": {
     "date": "2026-12-23",
-    "status": "first editorial edition",
-    "priorAcceptance": 51314605366,
-    "sourceScope": "Đối chiếu hướng dẫn chính thức OpenAI/Anthropic qua kết quả web; ví dụ, bài tập và đáp án do biên soạn. Không có thực nghiệm mô hình độc lập hoặc đánh giá người học.",
-    "independentModelTrials": false,
-    "externalLearnerValidation": false
+    "status": "reviewed editorial edition",
+    "priorAcceptance": 51317634550,
+    "sourceScope": "Đối chiếu đoạn tài liệu chính thức OpenAI/Anthropic truy xuất 23/12/2026; không xác nhận API có trong mọi giao diện.",
+    "independentModelTrials": {
+      "run": 51318623683,
+      "summary": {
+        "A": {
+          "attempted": 8,
+          "generated": 8,
+          "strictExact": 0,
+          "posthocFenceExact": 0,
+          "truncated": 2
+        },
+        "B": {
+          "attempted": 8,
+          "generated": 8,
+          "strictExact": 0,
+          "posthocFenceExact": 2,
+          "truncated": 0
+        }
+      },
+      "scope": "4 ca, 2 phiên bản, 2 lần lặp; chấm JSON thuần định trước; bóc đúng một khối Markdown là phân tích phụ sau thử, không đổi tiêu chí chính. Không suy rộng sang nền tảng khác."
+    },
+    "externalLearnerValidation": false,
+    "version": 2,
+    "reviewedSections": 44,
+    "reviewedExercises": 18,
+    "reviewedQuestions": 30,
+    "reviewedExerciseRecords": [
+      [
+        10,
+        1,
+        "Gộp A/B vào cùng lời nhắn",
+        "Hai nút riêng, cùng điều kiện, 6 tiêu chí."
+      ],
+      [
+        10,
+        2,
+        "Ràng buộc xung đột",
+        "Giữ hai lựa chọn, không tự bỏ điều kiện."
+      ],
+      [
+        10,
+        3,
+        "Nguồn chưa rõ An nhận việc; thiếu bảng đầy đủ",
+        "Làm rõ và hoàn chỉnh bảng."
+      ],
+      [
+        11,
+        1,
+        "Có nguy cơ ghép sai nhóm",
+        "Giữ phạm vi nhóm A và giá thiếu."
+      ],
+      [
+        11,
+        2,
+        "ASCII khó hiểu, đáp án thiếu cột",
+        "Dùng chữ số 0–9, đủ cột."
+      ],
+      [
+        11,
+        3,
+        "Chưa định nghĩa thiếu, chưa so hiệu quả ví dụ",
+        "Null rõ, A/B cùng ca."
+      ],
+      [
+        12,
+        1,
+        "Thiếu cột gốc/đơn vị",
+        "Đáp án đủ bảng."
+      ],
+      [
+        12,
+        2,
+        "JSON chỉ kiểm bằng mắt",
+        "Bộ kiểm cục bộ, nhãn và kiểu rõ."
+      ],
+      [
+        12,
+        3,
+        "Nhật ký sơ lược",
+        "Trước/sau/lý do."
+      ],
+      [
+        13,
+        1,
+        "Gộp hai lượt",
+        "Tách rà, duyệt, sửa."
+      ],
+      [
+        13,
+        2,
+        "Giữ ngoài phạm vi",
+        "Giữ 3 trường và nhật ký."
+      ],
+      [
+        13,
+        3,
+        "Chưa có sản phẩm chuyển tiếp",
+        "Gói mẫu đầy đủ."
+      ],
+      [
+        14,
+        1,
+        "Kể chuỗi chưa phải thực hành",
+        "3 lượt có điểm kiểm."
+      ],
+      [
+        14,
+        2,
+        "Điểm chi phí dễ hiểu ngược",
+        "Hướng điểm, công thức."
+      ],
+      [
+        14,
+        3,
+        "Prompt không cấp quyền",
+        "Giữ bài chỉ đọc, không bật quyền."
+      ],
+      [
+        15,
+        1,
+        "Phiếu từng ca, hướng dẫn có thể chạy lô",
+        "12 lượt, hai mẫu số."
+      ],
+      [
+        15,
+        2,
+        "Điểm tổng che lỗi",
+        "Giữ tiêu chí bắt buộc."
+      ],
+      [
+        15,
+        3,
+        "Đáp án chưa đủ sản phẩm",
+        "Bảng, hai bản nháp, rubric."
+      ]
+    ]
   }
 }

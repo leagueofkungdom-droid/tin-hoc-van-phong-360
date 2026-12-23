@@ -1,0 +1,8 @@
+BẢNG KIỂM PROMPT
+1. Rõ mục tiêu, nguồn, giới hạn và sản phẩm.
+2. Tách ví dụ dạy và ca kiểm.
+3. Chốt tiêu chí trước khi chạy.
+4. A/B cùng dữ liệu và cài đặt, chat mới, ghi kết quả thật.
+5. Báo đạt, không đạt, lỗi chạy, chưa chấm và hai mẫu số.
+6. Sửa đúng lỗi, thử lại ca cũ và mới.
+7. Mở sản phẩm thật nếu cần, không tự gửi thông báo.

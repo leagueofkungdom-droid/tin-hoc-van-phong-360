@@ -9,6 +9,7 @@ on:
       - 'ai-hoc.js'
       - 'ai-hoc.css'
       - 'ai-giao-trinh.js'
+      - 'ai-part3-practice.js'
       - 'ai-giao-trinh/**'
       - 'ai-bai.js'
       - 'data/ai-guides.json'
@@ -183,6 +184,29 @@ jobs:
               assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),await page.locator('#practice2').textContent());
               assert(!(await page.locator('#practice2').textContent()).includes('Tự viết Prompt'));
               assert((await page.request.get(base+'ai-giao-trinh/mau/phieu-thu-prompt.csv')).ok());
+              assert.equal(await page.locator('#part3Rubric tbody tr').count(),6);
+              await page.goto(base+'ai-giao-trinh/bai-10.html');
+              await page.locator('[data-copy="pairA0"]').click();
+              await page.waitForFunction(()=>document.querySelector('[data-copy="pairA0"]').nextElementSibling.textContent.includes('Đã sao chép'));
+              assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),await page.locator('#pairA0').textContent());
+              await page.locator('[data-copy="pairB0"]').click();
+              await page.waitForFunction(()=>document.querySelector('[data-copy="pairB0"]').nextElementSibling.textContent.includes('Đã sao chép'));
+              assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),await page.locator('#pairB0').textContent());
+              await page.goto(base+'ai-giao-trinh/bai-12.html');
+              await page.locator('#jsonTrial').fill('not json');
+              await page.locator('#checkJsonTrial').click();
+              assert((await page.locator('#jsonTrialStatus').textContent()).includes('không hợp lệ'));
+              const trialExample=[{task:'In tài liệu',owner:'An',done:false,quantity:10},{task:'Đặt phòng',owner:null,done:null,quantity:null}];
+              await page.locator('#jsonTrial').fill(JSON.stringify(trialExample));
+              await page.locator('#checkJsonTrial').click();
+              assert((await page.locator('#jsonTrialStatus').textContent()).startsWith('Đạt:'));
+              trialExample[1].done=false;
+              await page.locator('#jsonTrial').fill(JSON.stringify(trialExample));
+              await page.locator('#checkJsonTrial').click();
+              assert((await page.locator('#jsonTrialStatus').textContent()).includes('done chưa khớp'));
+              await page.goto(base+'ai-giao-trinh/bai-14.html');
+              assert(await page.locator('[data-copy="third0"]').isVisible());
+
               await page.goto(base+'ai-giao-trinh/bai-08.html');
               const sample=await page.request.get(base+'ai-giao-trinh/mau/copilot-excel-mau.csv');
               assert(sample.ok()&&(await sample.text()).includes('005;B;'));
