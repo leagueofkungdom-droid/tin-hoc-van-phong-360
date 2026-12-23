@@ -7,6 +7,8 @@ on:
       - 'index.html'
       - 'tin-hoc.html'
       - 'data/articles/**'
+      - 'data/ai-guides.json'
+      - 'ai-hoc.html'
       - 'scripts/build-search-index.py'
       - '.github/workflows/search-index.yml'
 permissions:
@@ -30,7 +32,7 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             python scripts/build-search-index.py
-            git add data/search-index.json sitemap.xml articles/ '*.html'
+            git add data/search-index.json sitemap.xml articles/ ai-bai/ '*.html'
             if git diff --cached --quiet; then exit 0; fi
             git commit -m "Regenerate search index"
             if git push origin HEAD:main; then exit 0; fi
