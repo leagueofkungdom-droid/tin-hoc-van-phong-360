@@ -110,7 +110,7 @@ def build():
                      "summary": a["summary"], "url": url})
     if len({r["id"] for r in rows}) != len(rows):
         raise ValueError("Duplicate article ID")
-    if len(guides) < 747:
+    if len(guides) < 791:
         raise ValueError("Office dataset unexpectedly reduced")
     target = ROOT / "data/search-index.json"
     target.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
