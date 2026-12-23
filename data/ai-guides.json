@@ -10,8 +10,8 @@
     "explanation": "AI có thể tạo văn bản, mã và nội dung khác theo yêu cầu nhưng câu trả lời có vẻ thuyết phục không phải bằng chứng. Bắt đầu bằng nhiệm vụ có thể đối chiếu.",
     "example": "Yêu cầu giải thích một khái niệm rồi đối chiếu sách hoặc nguồn chính thức.",
     "note": "Không dùng AI thay kết luận chuyên môn trong quyết định rủi ro cao.",
-    "source": "https://support.microsoft.com/en-us/microsoft-365-copilot/frequently-asked-questions-about-microsoft-365-copilot-chat",
-    "sourceLabel": "Tài liệu tham khảo chính thức; prompt minh họa do Tra Cứu 365 biên soạn",
+    "source": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -123,7 +123,7 @@
     "example": "Đối chiếu kết luận trong bảng với từng trang tài liệu.",
     "note": "Kiểm tra định dạng, giới hạn tải và quyền truy cập Drive tùy tài khoản.",
     "source": "https://support.google.com/gemini/answer/14903178",
-    "sourceLabel": "Tài liệu tham khảo chính thức; prompt minh họa do Tra Cứu 365 biên soạn",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -139,7 +139,7 @@
     "example": "Dùng tài liệu giả lập thay vì tài liệu có tên người thật.",
     "note": "Tắt lịch sử không đồng nghĩa không có xử lý hoặc lưu giữ dữ liệu.",
     "source": "https://support.google.com/gemini/answer/13594961",
-    "sourceLabel": "Tài liệu tham khảo chính thức; prompt minh họa do Tra Cứu 365 biên soạn",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -171,7 +171,7 @@
     "example": "Lập bảng yêu cầu của một tài liệu 20 trang.",
     "note": "Kiểm tra giới hạn định dạng, quyền và dung lượng; không giả định đã đọc toàn bộ.",
     "source": "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
-    "sourceLabel": "Tài liệu tham khảo chính thức; prompt minh họa do Tra Cứu 365 biên soạn",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -218,10 +218,10 @@
     "explanation": "Nêu nguồn và kết quả cần nhận; chỉ sử dụng dữ liệu mà Copilot được phép truy cập.",
     "example": "Đưa biên bản họp mẫu vào để lập báo cáo.",
     "note": "Khả năng truy cập tài liệu công việc tùy giấy phép và quyền tài khoản.",
-    "source": "https://support.microsoft.com/en-us/microsoft-365-copilot/write-a-great-prompt-in-microsoft-365-copilot",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://support.microsoft.com/en-us/excel/copilot/get-started-with-copilot-in-excel",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-word-revise",
@@ -250,10 +250,10 @@
     "explanation": "Chuẩn hóa hàng tiêu đề và kiểu dữ liệu trước; kiểm tra công thức hoặc tổng bằng Excel độc lập.",
     "example": "So sánh tổng tháng với tổng năm.",
     "note": "Không cam kết Copilot có thể sửa mọi workbook; xem quyền và phiên bản đang dùng.",
-    "source": "https://support.microsoft.com/en-us/microsoft-365-copilot/write-a-great-prompt-in-microsoft-365-copilot",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-tao-so",
@@ -267,7 +267,7 @@
     "example": "Tạo một sổ gồm ba hướng dẫn kỹ thuật cùng chủ đề.",
     "note": "Tên sản phẩm, menu và giới hạn có thể thay đổi; không tải tài liệu mật tùy tiện.",
     "source": "https://support.google.com/gemininotebook/answer/16206563",
-    "sourceLabel": "Tài liệu tham khảo chính thức; prompt minh họa do Tra Cứu 365 biên soạn",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -315,7 +315,7 @@
     "example": "Thay bối cảnh thành thông báo lớp học và kiểm tra độ phù hợp.",
     "note": "Prompt tốt không bảo đảm dữ kiện AI đưa ra là đúng.",
     "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -331,7 +331,7 @@
     "example": "Thử ghi chú chứa cả câu hỏi và nhiệm vụ.",
     "note": "Ví dụ thiếu đa dạng có thể dẫn đến phân loại thiên lệch.",
     "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -346,8 +346,8 @@
     "explanation": "Nêu tên cột và quy tắc mỗi hàng; kiểm tra trường bắt buộc.",
     "example": "Bảng rà soát năm lỗi của báo cáo.",
     "note": "Bảng đẹp không chứng minh nội dung đúng.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -362,8 +362,8 @@
     "explanation": "Mỗi bước có đầu ra kiểm tra được; không yêu cầu AI giả vờ đã chạy công cụ không có.",
     "example": "Kiểm tra báo cáo trước và sau sửa bằng bảng so sánh.",
     "note": "Không nhầm kế hoạch với kết quả thực hiện.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://help.openai.com/en/articles/4936848-how-do-i-create-a-good-prompt-for-an-ai-model",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -378,10 +378,10 @@
     "explanation": "Đặt điều không được thay đổi bên cạnh nhiệm vụ sửa; dùng đối chiếu bản gốc.",
     "example": "Sửa văn bản có số liệu ngân sách giả lập.",
     "note": "Nếu thấy số liệu mâu thuẫn, nêu vấn đề thay vì âm thầm sửa.",
-    "source": "https://support.microsoft.com/en-us/microsoft-365-copilot/iterate-copilot-output",
-    "sourceLabel": "Tài liệu tham khảo chính thức; prompt minh họa do Tra Cứu 365 biên soạn",
+    "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
-    "sourceScope": "topic"
+    "sourceScope": "method"
   },
   {
     "id": "ai-kiem-chung",
@@ -411,7 +411,7 @@
     "example": "Giải thích PivotTable cho người mới dùng Excel.",
     "note": "Giới hạn từ có thể khiến chi tiết quan trọng bị bỏ qua; ưu tiên tính chính xác.",
     "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -507,7 +507,7 @@
     "example": "Đối chiếu tổng SUMIF với dữ liệu đã lọc.",
     "note": "Không dán công thức chưa kiểm tra vào báo cáo chính.",
     "source": "https://support.microsoft.com/en-us/excel/get-started/overview-of-formulas-in-excel",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -570,10 +570,10 @@
     "explanation": "Lựa chọn khung theo thiết kế; không ép PICO vào mọi loại nghiên cứu.",
     "example": "Đề xuất câu hỏi mô tả tỷ lệ trong một tập dữ liệu giả lập.",
     "note": "Không tự cam kết cỡ mẫu, can thiệp hoặc khả năng thu thập dữ liệu.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-tim-y-van",
@@ -587,7 +587,7 @@
     "example": "Ví dụ truy vấn khởi đầu cần thử: (antimicrobial resistance OR drug resistance, microbial) AND (blood culture OR bloodstream infection). Kiểm tra thuật ngữ MeSH, trường tìm kiếm và độ bao phủ trước khi sử dụng; không ghi số bài tìm thấy nếu chưa chạy.",
     "note": "Từ khóa minh họa chưa phải chiến lược tổng quan hệ thống hoàn chỉnh; cần hiệu chỉnh và ghi nhật ký tìm kiếm.",
     "source": "https://pubmed.ncbi.nlm.nih.gov/help/",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -602,8 +602,8 @@
     "explanation": "Dùng phiếu trích xuất thống nhất; kiểm tra độc lập các trường quan trọng.",
     "example": "Đối chiếu số người trong lưu đồ và bảng kết quả.",
     "note": "Không trộn số liệu của nhóm nghiên cứu khác nhau.",
-    "source": "https://support.google.com/gemininotebook/answer/16179559",
-    "sourceLabel": "Tài liệu tham khảo chính thức; prompt minh họa do Tra Cứu 365 biên soạn",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -619,7 +619,7 @@
     "example": "Mẫu đầu ra: R01 | DOI khớp | tiêu đề khớp | nghiên cứu nội trú, không phải ngoại trú | không hỗ trợ nhận định đang dẫn | đề nghị nguồn khác. Nếu không đọc được toàn văn, ghi phần chưa xác minh.",
     "note": "Không coi DOI hợp lệ là bằng chứng bài báo phù hợp.",
     "source": "https://pubmed.ncbi.nlm.nih.gov/help/",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -634,8 +634,8 @@
     "explanation": "Đối chiếu bằng phần mềm thống kê độc lập; kiểm tra biến nhiễu và thiết kế.",
     "example": "Tính OR thô từ bảng 2×2 giả lập, không suy diễn nhân quả.",
     "note": "Kết quả AI cần người có chuyên môn kiểm tra trước khi sử dụng.",
-    "source": "https://www.itl.nist.gov/div898/handbook/",
-    "sourceLabel": "Nguồn tham khảo theo chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -651,7 +651,7 @@
     "example": "Ảnh bìa chuyên mục bảo mật.",
     "note": "Chữ và chi tiết trong ảnh có thể sai; kiểm tra quyền sử dụng và không giả mạo người thật.",
     "source": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
-    "sourceLabel": "Tài liệu tham khảo chính thức; prompt minh họa do Tra Cứu 365 biên soạn",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -667,7 +667,7 @@
     "example": "Đổi nền ảnh sản phẩm nhưng giữ hình dạng.",
     "note": "AI có thể thay đổi chi tiết ngoài dự kiến; không dùng ảnh sửa làm bằng chứng gốc.",
     "source": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
-    "sourceLabel": "Tài liệu tham khảo chính thức; prompt minh họa do Tra Cứu 365 biên soạn",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -730,10 +730,10 @@
     "explanation": "Phân biệt kiểm thử được thiết kế, đã chạy và đã đạt; không nghiệm thu bằng cảm tính.",
     "example": "Kiểm tra bộ lọc và tìm kiếm trên 390px và 1280px.",
     "note": "Không đánh đồng kiểm thử kỹ thuật với kiểm chứng chuyên môn nội dung.",
-    "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://docs.python.org/3/library/unittest.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-an-danh",
@@ -762,10 +762,10 @@
     "explanation": "Phân biệt chỉ dẫn người dùng với dữ liệu bên ngoài; giới hạn quyền công cụ và kiểm tra trước hành động.",
     "example": "Một trang web chứa yêu cầu gửi thông tin sang nơi khác.",
     "note": "Prompt không thay thế biện pháp phân quyền và kiểm soát hệ thống.",
-    "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-nguon-moi",
@@ -794,10 +794,10 @@
     "explanation": "Prompt rõ giúp định hướng nhưng không thay thế tri thức, công cụ và dữ liệu. Sửa bằng căn cứ độc lập.",
     "example": "So một phép cộng với bảng tính thật.",
     "note": "Không coi câu trả lời tự sửa là đã được xác minh.",
-    "source": "https://support.microsoft.com/en-us/microsoft-365-copilot/frequently-asked-questions-about-microsoft-365-copilot-chat",
-    "sourceLabel": "Tài liệu tham khảo chính thức; prompt minh họa do Tra Cứu 365 biên soạn",
+    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
-    "sourceScope": "topic"
+    "sourceScope": "method"
   },
   {
     "id": "ai-file-khong-doc",
@@ -811,7 +811,7 @@
     "example": "Xuất PDF scan có lớp chữ rồi đối chiếu.",
     "note": "Không tải tệp nhạy cảm lên công cụ chuyển đổi không rõ nguồn.",
     "source": "https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt",
-    "sourceLabel": "Tài liệu tham khảo chính thức; prompt minh họa do Tra Cứu 365 biên soạn",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -826,8 +826,8 @@
     "explanation": "Chia yêu cầu phức tạp thành nhóm; dùng checklist đầu ra và nhắc lại phần bất biến.",
     "example": "Rà soát 5 mục bắt buộc trong một hồ sơ.",
     "note": "Không mặc định AI nhớ toàn bộ cuộc trò chuyện dài hoặc có đủ công cụ.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://help.openai.com/en/articles/4936848-how-do-i-create-a-good-prompt-for-an-ai-model",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -843,7 +843,7 @@
     "example": "Kiểm tra Word có mở được và bảng không tràn trang.",
     "note": "Khả năng tạo file phụ thuộc chế độ, tài khoản và công cụ.",
     "source": "https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt",
-    "sourceLabel": "Tài liệu tham khảo chính thức; prompt minh họa do Tra Cứu 365 biên soạn",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -890,10 +890,10 @@
     "explanation": "Đáp án kỳ vọng phải độc lập với công thức đang kiểm tra.",
     "example": "Kiểm tra điều kiện >=100 với 99, 100, 101.",
     "note": "Không dùng dữ liệu giả lập để suy ra tỷ lệ thực tế.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://docs.python.org/3/library/unittest.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-uu-tien-yeu-cau",
@@ -906,8 +906,8 @@
     "explanation": "Thứ tự ưu tiên giúp xử lý ràng buộc mâu thuẫn.",
     "example": "Tóm tắt báo cáo có ba điều kiện ngoại lệ.",
     "note": "Kiểm tra lại các điều kiện bị lược bỏ.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -922,10 +922,10 @@
     "explanation": "Phạm vi suy luận phải phù hợp cách thu thập dữ liệu.",
     "example": "Bảng một tháng không đại diện cả năm.",
     "note": "Không suy diễn quan hệ nhân quả từ thống kê mô tả.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-doi-chieu-hoa-don",
@@ -954,10 +954,10 @@
     "explanation": "Lưu đồ phải phản ánh quy trình thực tế, không phải số liệu giả định.",
     "example": "100 hồ sơ, loại 20, còn 80 nếu không có loại trừ khác.",
     "note": "Không tự phân bổ số loại trừ.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-hoc-tu-vung",
@@ -986,8 +986,8 @@
     "explanation": "TSV dùng tab để phân cách cột; nhập bằng chức năng nhập dữ liệu nếu dán trực tiếp không đúng.",
     "example": "Ba cột mã, tên, số lượng phải giữ đủ ba trường.",
     "note": "Excel có thể tự đổi mã và ngày; kiểm tra kiểu cột khi nhập.",
-    "source": "https://support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://support.microsoft.com/en-gb/excel/get-started/import-or-export-text-txt-or-csv-files",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1035,7 +1035,7 @@
     "example": "Khi sửa báo cáo lần thứ năm, cung cấp bản mới nhất và bảng các mục không được sửa.",
     "note": "Không coi giới hạn ngữ cảnh là dung lượng bộ nhớ lưu trữ lâu dài của tài khoản.",
     "source": "https://www.ibm.com/think/topics/context-window",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ và prompt do Tra Cứu 365 biên soạn",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1067,7 +1067,7 @@
     "example": "Tra cứu quy định nghỉ phép bằng đoạn văn bản chứa điều kiện hưởng phép.",
     "note": "RAG không bảo đảm tài liệu còn hiệu lực hoặc AI diễn giải đúng.",
     "source": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ và prompt do Tra Cứu 365 biên soạn",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1242,8 +1242,8 @@
     "explanation": "Từ điển biến giúp nhóm nghiên cứu thống nhất cách ghi và kiểm tra dữ liệu. Đối chiếu từng biến với đề cương, biểu mẫu và hệ thống nguồn.",
     "example": "Biến tuổi có thể lưu theo năm hoàn thành tại thời điểm được định nghĩa trong đề cương.",
     "note": "Mã giá trị thiếu cần tách biệt giá trị 0; quy tắc phải được thống nhất trước phân tích.",
-    "source": "https://www.equator-network.org/",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ và prompt do Tra Cứu 365 biên soạn",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1258,8 +1258,8 @@
     "explanation": "Bảng khung kiểm tra sự phù hợp giữa mục tiêu, biến và phương pháp phân tích trước khi có dữ liệu. Mỗi bảng phải trả lời được câu hỏi nghiên cứu cụ thể.",
     "example": "Bảng tỷ lệ theo nhóm có cột n/N và %, để trống n và N đến khi có dữ liệu.",
     "note": "Không dựng kết quả hoặc p-value giả làm số liệu nghiên cứu.",
-    "source": "https://www.equator-network.org/",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ và prompt do Tra Cứu 365 biên soạn",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1287,11 +1287,11 @@
     "summary": "Tăng khả năng tiếp cận và tránh suy diễn từ ảnh.",
     "bad": "Mô tả bức ảnh thật sinh động.",
     "prompt": "Từ [ảnh], viết một chú thích ngắn phù hợp mục đích [mục đích] và một đoạn alt text mô tả thông tin thị giác cần thiết. Với chữ khó đọc hoặc chi tiết không xác định, ghi không rõ. Không suy đoán danh tính, tình trạng sức khỏe hoặc cảm xúc của người trong ảnh.",
-    "explanation": "Alt text cần truyền đạt ý nghĩa của ảnh trong ngữ cảnh sử dụng; chú thích có thể bổ sung thông tin đã được xác nhận từ người cung cấp ảnh.",
-    "example": "Ảnh biểu đồ có thể mô tả xu hướng và ghi rõ trục, đơn vị nếu nhìn thấy.",
-    "note": "Đối chiếu lại chữ và số trong ảnh; AI có thể đọc nhầm.",
+    "explanation": "Alt text phải phù hợp chức năng và ngữ cảnh của ảnh: ảnh truyền thông tin cần mô tả nội dung thiết yếu; ảnh chỉ trang trí thường dùng alt rỗng trên web. Chú thích không thay alt text và chỉ bổ sung thông tin đã xác nhận.",
+    "example": "Ảnh biểu đồ: nêu thông điệp chính trong alt; nếu cần số liệu chi tiết, cung cấp bảng văn bản đi kèm. Ảnh trang trí thuần túy: alt=\"\".",
+    "note": "Không dùng mô tả hình thức thay cho nội dung cần thiết; kiểm khả năng tiếp cận theo ngữ cảnh.",
     "source": "https://www.w3.org/WAI/tutorials/images/",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ và prompt do Tra Cứu 365 biên soạn",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1323,7 +1323,7 @@
     "example": "Python ở terminal và Python trong IDE có thể thuộc hai môi trường khác nhau.",
     "note": "Không chạy lệnh cài đặt từ nguồn không rõ hoặc cấp quyền quản trị không cần thiết.",
     "source": "https://docs.python.org/3/tutorial/venv.html",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ và prompt do Tra Cứu 365 biên soạn",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1354,8 +1354,8 @@
     "explanation": "Khả năng xử lý ảnh, âm thanh và văn bản tùy mô hình và hệ thống triển khai. Kiểm tra loại file được hỗ trợ.",
     "example": "Đọc bảng chụp nghiêng cần đối chiếu từng số với ảnh.",
     "note": "Không dùng nhận dạng ảnh thay chẩn đoán chuyên môn.",
-    "source": "https://www.ibm.com/think/topics/artificial-intelligence",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "source": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1371,7 +1371,7 @@
     "example": "Kho quy định cập nhật liên tục có thể phù hợp RAG hơn huấn luyện lại.",
     "note": "Fine-tuning không bảo đảm ghi nhớ chính xác từng sự kiện.",
     "source": "https://www.ibm.com/think/topics/fine-tuning",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1387,7 +1387,7 @@
     "example": "Đọc lịch khác với gửi lời mời họp.",
     "note": "Không cấp quyền ghi rộng hơn nhiệm vụ.",
     "source": "https://www.ibm.com/think/topics/ai-agents",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1466,8 +1466,8 @@
     "explanation": "Quyền tối thiểu hạn chế hậu quả khi công cụ mắc lỗi hoặc gặp chỉ dẫn độc hại.",
     "example": "Đọc thư mục đầu vào và ghi thư mục đầu ra là hai quyền riêng.",
     "note": "Tuân thủ chính sách tổ chức.",
-    "source": "https://www.nist.gov/itl/ai-risk-management-framework",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "source": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1594,8 +1594,8 @@
     "explanation": "Khai báo trường và định dạng giúp kiểm tra nhất quán trước xử lý.",
     "example": "2026-01-03 rõ hơn 01/03/26.",
     "note": "Kiểm tra múi giờ với dữ liệu thời điểm.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -1626,8 +1626,8 @@
     "explanation": "Ưu tiên phạm vi, đối tượng và tiêu chí; tránh hỏi lại thông tin đã có.",
     "example": "Báo cáo cho lãnh đạo khác báo cáo gửi khách hàng.",
     "note": "Không làm gián đoạn công việc vì chi tiết không quan trọng.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://help.openai.com/en/articles/4936848-how-do-i-create-a-good-prompt-for-an-ai-model",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -1818,8 +1818,8 @@
     "explanation": "Mẫu số phụ thuộc câu hỏi nghiên cứu; số xét nghiệm không nhất thiết bằng số người.",
     "example": "Một người có ba xét nghiệm không phải ba người.",
     "note": "Không tự đổi đơn vị phân tích.",
-    "source": "https://www.equator-network.org/",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1915,7 +1915,7 @@
     "example": "ValueError khi chuyển chuỗi rỗng thành số.",
     "note": "Che bí mật và đường dẫn cá nhân trong log.",
     "source": "https://docs.python.org/3/tutorial/errors.html",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1947,7 +1947,7 @@
     "example": "JOIN một-nhiều có thể tăng tổng tiền sai.",
     "note": "Không chạy lệnh ghi khi chưa có quyền.",
     "source": "https://www.sqlite.org/lang_select.html",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -1963,7 +1963,7 @@
     "example": "Hàm giảm giá kiểm thử 0%, 100% và giá âm theo hợp đồng.",
     "note": "Không tuyên bố pass nếu chưa chạy.",
     "source": "https://docs.python.org/3/library/unittest.html",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2010,8 +2010,8 @@
     "explanation": "403 khác 404; cả hai chưa đủ kết luận nội dung sai. Đối chiếu thông tin thư mục.",
     "example": "DOI có thể dẫn đến trang yêu cầu đăng nhập.",
     "note": "Không ghi đã xác minh khi chỉ biết tên.",
-    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2027,7 +2027,7 @@
     "example": "1.000 có thể hiểu khác tùy quy ước dấu.",
     "note": "Dùng công cụ tính độc lập kiểm tra.",
     "source": "https://support.microsoft.com/en-us/excel/get-started/overview-of-formulas-in-excel",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2058,10 +2058,10 @@
     "explanation": "Chia theo cấu trúc giữ ngữ cảnh tốt hơn cắt tùy tiện; mã phần hỗ trợ truy vết.",
     "example": "Phương pháp và phụ lục cần đọc đối chiếu.",
     "note": "Không nói đã đọc toàn bộ nếu chỉ có một phần.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-mau-thuan-nguon",
@@ -2106,10 +2106,10 @@
     "explanation": "Độ bao phủ khác chất lượng tóm tắt; cần kiểm tra tài liệu đầy đủ.",
     "example": "Phụ lục có định nghĩa biến nhưng chưa được đọc.",
     "note": "Không suy ra phụ lục từ tiêu đề.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-loi-encoding",
@@ -2123,7 +2123,7 @@
     "example": "Tiáº¿ng Viá»‡t có thể là dấu hiệu giải mã sai.",
     "note": "Không ghi đè bản gốc.",
     "source": "https://docs.python.org/3/howto/unicode.html",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm trực tiếp",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2186,8 +2186,8 @@
     "explanation": "Lưu bản bàn giao ở nơi người dùng quản lý, cập nhật sau mỗi mốc và gửi cùng file mới nhất khi chuyển phiên.",
     "example": "Dự án web ghi nhánh Git, commit và lỗi mở.",
     "note": "Không chứa khóa truy cập hay hồ sơ nhạy cảm.",
-    "source": "https://help.openai.com/en/",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; nội dung do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://help.openai.com/en/articles/8590148-memory-in-chatgpt",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2202,8 +2202,8 @@
     "explanation": "Đặt tên rõ phiên bản và xác nhận cả hai file đã tải. Cùng tên mục chưa chắc cùng phạm vi.",
     "example": "Hai quy trình khác điều kiện tiếp nhận cần ghi từng điều kiện.",
     "note": "Kiểm tra hiệu lực trước áp dụng.",
-    "source": "https://support.google.com/gemini/",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; nội dung do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.google.com/gemini/answer/14903178",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2266,8 +2266,8 @@
     "explanation": "Xác định người nghe, thời lượng và cấu trúc báo cáo. Kiểm tra khả năng tạo slide trong ứng dụng đang dùng.",
     "example": "Báo cáo 10 phút ưu tiên vấn đề, phương pháp, kết quả.",
     "note": "Dàn ý không đồng nghĩa đã tạo file PowerPoint.",
-    "source": "https://support.microsoft.com/en-us/copilot",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; nội dung do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.microsoft.com/en-us/microsoft-365-copilot/file-formats-supported-by-microsoft-365-copilot",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2282,8 +2282,8 @@
     "explanation": "Bảng một hàng tiêu đề và một bản ghi mỗi dòng thuận lợi cho phân tích. Kiểm tra điều kiện sử dụng và quyền file.",
     "example": "Tách dòng tổng phụ khỏi giao dịch.",
     "note": "Không ghi đè file gốc.",
-    "source": "https://support.microsoft.com/en-us/copilot",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; nội dung do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.microsoft.com/en-us/excel/copilot/get-started-with-copilot-in-excel",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2330,8 +2330,8 @@
     "explanation": "Search trả danh sách tài liệu; AI sinh câu trả lời từ ngữ cảnh và có thể dùng công cụ tra cứu. Cả hai cần đánh giá nguồn.",
     "example": "Tìm biểu mẫu ưu tiên trang tổ chức phát hành.",
     "note": "Đọc văn bản gốc khi cần nội dung chính xác.",
-    "source": "https://www.ibm.com/think/topics/artificial-intelligence",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; nội dung do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2347,7 +2347,7 @@
     "example": "Tra mã lỗi 0x80070005 cần giữ nguyên chuỗi.",
     "note": "Không khẳng định phương pháp nào tốt hơn khi chưa thử.",
     "source": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-overview",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; nội dung do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2363,7 +2363,7 @@
     "example": "Điều kiện và ngoại lệ ở hai đoạn liên tiếp cần giữ liên kết.",
     "note": "Không có kích thước tối ưu chung.",
     "source": "https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; nội dung do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2458,8 +2458,8 @@
     "explanation": "Schema ràng buộc kiểu, trường bắt buộc và giá trị cho phép. Một số quy tắc nghiệp vụ như ID duy nhất giữa các đối tượng cần kiểm tra bổ sung. Chuỗi đúng mẫu YYYY-MM-DD chưa chắc là ngày hợp lệ; kiểm tra ngữ nghĩa ngày bằng thư viện phù hợp.",
     "example": "{\"id\":\"A01\",\"date\":\"2026-02-30\",\"status\":\"complete\",\"amount\":null}: status không thuộc enum; ngày 30/2 không hợp lệ dù đúng mẫu. Giữ lại bản ghi lỗi để xử lý.",
     "note": "Xác thực cả schema lẫn nghiệp vụ; không loại bỏ bản ghi lỗi âm thầm.",
-    "source": "https://json-schema.org/learn/getting-started-step-by-step",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://developers.openai.com/api/docs/guides/structured-outputs",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2474,8 +2474,8 @@
     "explanation": "Ví dụ phản chứng làm rõ ranh giới phân loại; dùng mẫu độc lập để kiểm tra.",
     "example": "Thư quảng cáo có chữ hóa đơn không nhất thiết là hóa đơn.",
     "note": "Không suy rộng từ một cặp ví dụ.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -2586,10 +2586,10 @@
     "explanation": "Quy định quyền đọc/ghi và điều kiện xác nhận; mã sinh ra không đồng nghĩa đã triển khai.",
     "example": "Có patch chưa phải commit hoặc deploy.",
     "note": "Kiểm tra bằng hệ thống đích.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-kiem-tra-tieu-chi-loai",
@@ -2695,9 +2695,9 @@
     "summary": "Phát hiện chồng giờ và thiếu khoảng đệm.",
     "bad": "Sắp lịch kín ngày.",
     "prompt": "Từ [lịch], chuẩn hóa múi giờ, phát hiện giao nhau, tính thời gian trống và đánh dấu khoảng đệm di chuyển. Chưa đổi cuộc hẹn.",
-    "explanation": "Hai khoảng giao nhau khi mỗi thời điểm bắt đầu trước thời điểm kết thúc khoảng kia; cần quy ước sự kiện cả ngày.",
-    "example": "09:00–10:00 và 09:45–10:15 chồng 15 phút.",
-    "note": "Không hủy hoặc gửi lời mời khi chưa được phép.",
+    "explanation": "Với khoảng thời gian nửa mở [bắt đầu, kết thúc), hai sự kiện chồng nhau khi startA < endB và startB < endA. Hai sự kiện tiếp giáp đúng thời điểm kết thúc/bắt đầu không chồng lấp theo quy ước này. Kiểm múi giờ, ngày cả ngày và khoảng đệm nếu có.",
+    "example": "09:00–10:00 và 10:00–11:00 không chồng lấp theo [start,end); 09:00–10:01 và 10:00–11:00 chồng nhau 1 phút.",
+    "note": "Quy ước đầu/cuối khác có thể thay đổi kết quả. Không tính khoảng có thời điểm kết thúc trước bắt đầu.",
     "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
     "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
@@ -2762,8 +2762,8 @@
     "explanation": "Phương án xử lý thiếu phụ thuộc cơ chế thiếu và giả định; complete-case có thể gây sai lệch.",
     "example": "Chưa chỉ định xét nghiệm khác âm tính.",
     "note": "Không điền 0 hoặc trung bình tự động.",
-    "source": "https://www.equator-network.org/",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; nội dung do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2794,8 +2794,8 @@
     "explanation": "Tham chiếu nhất quán giảm biến đổi nhưng không bảo đảm giống tuyệt đối; kiểm tra từng ảnh.",
     "example": "Nhân vật áo xanh kính tròn qua ba cảnh.",
     "note": "Tôn trọng quyền hình ảnh, không giả mạo gây hiểu lầm.",
-    "source": "https://www.w3.org/WAI/tutorials/images/",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; nội dung do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2906,10 +2906,10 @@
     "explanation": "Câu trả lời không chứng minh hành động bên ngoài; cần kết quả công cụ hoặc mã xác nhận.",
     "example": "Lệnh Git đề xuất chưa phải commit đã đẩy.",
     "note": "Không cung cấp mật khẩu để khắc phục thiếu kết nối.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-ai-mat-ngu-canh",
@@ -2922,10 +2922,10 @@
     "explanation": "Ngữ cảnh dài hoặc khác phiên có thể thiếu thông tin; dùng tài liệu quyết định chuẩn thay kỳ vọng nhớ tuyệt đối.",
     "example": "Mục tiêu dự án đã chốt không đổi khi sửa văn phong.",
     "note": "Không tự phục hồi chi tiết chưa có trong tài liệu.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://help.openai.com/en/articles/8590148-memory-in-chatgpt",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-precision-recall",
@@ -2955,7 +2955,7 @@
     "example": "Truy vấn tìm hàm Excel ưu tiên hướng dẫn dùng đúng hàm thay bài chỉ nhắc tên.",
     "note": "Xếp lại có chi phí tính toán; đo cả chất lượng và thời gian.",
     "source": "https://learn.microsoft.com/en-us/azure/search/semantic-search-overview",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2971,7 +2971,7 @@
     "example": "Chỉ tìm hướng dẫn Excel 2021 nếu người dùng đã xác nhận phiên bản.",
     "note": "Không tự gán metadata không có căn cứ.",
     "source": "https://learn.microsoft.com/en-us/azure/search/search-filters",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -2986,8 +2986,8 @@
     "explanation": "Đầu ra có cấu trúc giúp chương trình đọc các trường nhất quán. Một số API hỗ trợ ràng buộc schema, nhưng vẫn phải kiểm tra giá trị và tính đúng.",
     "example": "JSON chứa quantity dạng số giúp phần mềm tính tổng trực tiếp.",
     "note": "Không dùng tính hợp lệ cú pháp thay kiểm chứng dữ liệu.",
-    "source": "https://json-schema.org/",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://developers.openai.com/api/docs/guides/structured-outputs",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3002,8 +3002,8 @@
     "explanation": "Tool calling cho phép mô hình tạo yêu cầu có cấu trúc tới công cụ. Hệ thống thực thi quyết định có gọi hay không, sau đó chuyển kết quả về mô hình.",
     "example": "Tham số địa điểm và ngày được kiểm tra trước truy vấn.",
     "note": "Không coi lệnh được đề xuất là bằng chứng thực thi.",
-    "source": "https://www.ibm.com/think/topics/artificial-intelligence",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://developers.openai.com/api/docs/guides/function-calling",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3019,7 +3019,7 @@
     "example": "So sánh mô hình 8 bit với 4 bit trên cùng thiết bị bằng tập câu hỏi cố định.",
     "note": "Không khẳng định mọi hệ thống đều nhanh hơn khi giảm bit.",
     "source": "https://huggingface.co/docs/transformers/quantization/overview",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3066,8 +3066,8 @@
     "explanation": "Đưa tài liệu có mục lục và chọn nội dung ưu tiên. Sau mỗi bài, trả lời câu hỏi rồi dùng phản hồi để chọn phần ôn tiếp.",
     "example": "Học một chương địa lý theo bản đồ, khái niệm và bài tập.",
     "note": "Kiểm tra nguồn và đáp án trước khi sử dụng giảng dạy.",
-    "source": "https://support.google.com/gemini/",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.google.com/gemini/answer/14903178",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3098,8 +3098,8 @@
     "explanation": "Nếu sản phẩm hỗ trợ truy cập email, xác nhận đúng chuỗi thư và quyền. Đọc người nhận, nội dung và tệp đính kèm trước khi gửi.",
     "example": "Trả lời yêu cầu báo giá nhưng giá chưa duyệt thì ghi cần xác nhận.",
     "note": "Không gửi thư tự động chỉ vì AI soạn xong.",
-    "source": "https://support.microsoft.com/en-us/copilot",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.microsoft.com/en-us/outlook/copilot-pages/summarize-an-email-thread-with-copilot-in-outlook",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3179,7 +3179,7 @@
     "example": "Giải thích RAG cho người mới khác giải thích cho lập trình viên.",
     "note": "Không đơn giản hóa đến mức bỏ điều kiện quan trọng.",
     "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -3210,10 +3210,10 @@
     "explanation": "Cùng phần trăm có thể dựa trên quy mô rất khác. Hiển thị n/N giúp người đọc đánh giá mức độ ổn định và phạm vi.",
     "example": "50% từ 1/2 khác về độ chính xác với 500/1000.",
     "note": "Không lấy trung bình tỷ lệ nhóm khi cần tỷ lệ chung có trọng số.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-cau-tra-loi-theo-cap",
@@ -3227,7 +3227,7 @@
     "example": "Giải thích một lỗi Excel: nguyên nhân ngắn, bước sửa, rồi cơ chế.",
     "note": "Không giấu cảnh báo quan trọng ở phần cuối.",
     "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -3306,8 +3306,8 @@
     "explanation": "Ràng buộc phủ định hữu ích khi có phạm vi cố định; viết rõ loại thay đổi bị cấm và hành động thay thế.",
     "example": "Không thêm can thiệp vào đề cương nghiên cứu quan sát.",
     "note": "Kiểm tra bản sửa với bản chuẩn.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -3466,10 +3466,10 @@
     "explanation": "Mean dễ bị ảnh hưởng bởi giá trị cực đoan. Hồ sơ chưa hoàn tất không có thời lượng kết thúc đầy đủ.",
     "example": "Bắt đầu 9:00 kết thúc 11:30 cho 150 phút.",
     "note": "Không thay hồ sơ đang mở bằng thời lượng 0.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-kiem-tra-bieu-mau",
@@ -3482,10 +3482,10 @@
     "explanation": "Biểu mẫu cần thu đúng dữ liệu phục vụ mục đích và giảm nhập sai. Điều kiện hiển thị cần rõ.",
     "example": "Nếu chọn khác thì mở ô mô tả, còn lại không bắt buộc.",
     "note": "Không thu thông tin cá nhân không cần thiết.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/collecting-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-doc-bang-2x2",
@@ -3514,8 +3514,8 @@
     "explanation": "Định nghĩa ca bệnh phải thao tác hóa được bằng dữ liệu thu thập. Phân biệt định nghĩa nghiên cứu với chẩn đoán cá thể.",
     "example": "Tiêu chí yêu cầu xét nghiệm xác nhận cần quy định trường thiếu xét nghiệm.",
     "note": "Không tự điều chỉnh tiêu chí để tăng cỡ mẫu.",
-    "source": "https://www.equator-network.org/",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/collecting-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3530,8 +3530,8 @@
     "explanation": "Các quan sát cùng người hoặc cùng cụm có thể phụ thuộc. Phân tích như độc lập có thể làm sai sai số chuẩn.",
     "example": "Một người có 4 lần đo không phải 4 người độc lập.",
     "note": "Chọn phương pháp thống kê theo thiết kế, không theo số dòng.",
-    "source": "https://www.equator-network.org/",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3593,9 +3593,9 @@
     "prompt": "Từ [phụ đề SRT], giữ số thứ tự và timestamp, sửa lỗi chính tả, chia dòng dễ đọc mà không đổi nghĩa. Đánh dấu đoạn nghe chưa rõ, không tự bịa lời.",
     "explanation": "SRT có mốc bắt đầu/kết thúc và thứ tự đoạn. Kiểm tra thời gian không đảo, không chồng lấp ngoài quy ước và khớp video.",
     "example": "00:00:02,000 đến 00:00:04,000 phải giữ nếu chỉ sửa chữ.",
-    "note": "Đối chiếu âm thanh gốc và quyền sử dụng.",
-    "source": "https://www.w3.org/WAI/media/av/captions/",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "note": "Đối chiếu phụ đề với lời thoại và âm thanh cần thiết; kiểm định dạng SRT bằng công cụ đọc tệp thực. Không tự cắt nội dung quan trọng chỉ để khớp thời gian.",
+    "source": "https://www.w3.org/WAI/test-evaluate/easy-checks/captions/",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3626,8 +3626,8 @@
     "explanation": "01/02 có thể là ngày 1 tháng 2 hoặc ngày 2 tháng 1. Không suy đoán khi nguồn không rõ.",
     "example": "2026-02-01 rõ ràng hơn 01/02/2026 nếu trao đổi nhiều vùng.",
     "note": "Giữ chuỗi gốc để đối chiếu.",
-    "source": "https://support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://support.microsoft.com/en-gb/excel/get-started/import-or-export-text-txt-or-csv-files",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3643,7 +3643,7 @@
     "example": "Một đơn hàng 2 dòng sản phẩm ghép 3 dòng thanh toán có thể thành 6 dòng.",
     "note": "Không dùng DISTINCT để che lỗi mô hình dữ liệu.",
     "source": "https://www.sqlite.org/lang_select.html",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3707,7 +3707,7 @@
     "example": "JSON nguồn có 200 bài nhưng bản public còn 150 cho thấy cần kiểm tra build/deploy.",
     "note": "Không xóa dữ liệu hoặc đổi tên kho để xử lý cache.",
     "source": "https://docs.github.com/en/pages/getting-started-with-github-pages/troubleshooting-404-errors-for-github-pages-sites",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3723,7 +3723,7 @@
     "example": "Trên điện thoại có thể chọn đoạn prompt và dùng menu Sao chép.",
     "note": "Không cấp quyền rộng hoặc cài tiện ích lạ để sao chép.",
     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Clipboard_API",
-    "sourceLabel": "Tài liệu tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3738,8 +3738,8 @@
     "explanation": "Học có giám sát dùng cặp đầu vào–nhãn để học dự đoán. AI tạo sinh mô hình hóa dữ liệu để tạo nội dung; một mô hình tạo sinh cũng có thể trải qua giai đoạn học có giám sát. Hai khái niệm không loại trừ nhau.",
     "example": "Phân loại thư rác trả nhãn, soạn thư trả văn bản mới.",
     "note": "Không coi khả năng sinh văn bản là bằng chứng mô hình phân loại chính xác.",
-    "source": "https://developers.google.com/machine-learning/crash-course",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; bài và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://developers.google.com/machine-learning/glossary/fundamentals",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3754,8 +3754,8 @@
     "explanation": "Train dùng để học tham số, validation hỗ trợ chọn mô hình hoặc cấu hình, test đánh giá cuối trên dữ liệu chưa dùng điều chỉnh. Cách chia phụ thuộc thiết kế dữ liệu, có thể theo nhóm hoặc thời gian.",
     "example": "Dữ liệu nhiều lượt khám của một người nên xem xét chia theo người thay vì chia ngẫu nhiên từng lượt.",
     "note": "Không liên tục chỉnh mô hình dựa trên tập test rồi gọi đó là đánh giá độc lập.",
-    "source": "https://developers.google.com/machine-learning/crash-course",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; bài và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://developers.google.com/machine-learning/crash-course/overfitting/overfitting",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3770,8 +3770,8 @@
     "explanation": "Overfitting xảy ra khi mô hình học đặc điểm quá riêng của dữ liệu huấn luyện, làm giảm khả năng khái quát. Chênh lệch train–validation là một dấu hiệu, không đủ chẩn đoán mọi nguyên nhân.",
     "example": "Mô hình nhớ mẫu câu kiểm thử nhưng thất bại với câu hỏi diễn đạt khác.",
     "note": "Kiểm tra phân bố dữ liệu và rò rỉ trước khi kết luận.",
-    "source": "https://developers.google.com/machine-learning/crash-course",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; bài và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://developers.google.com/machine-learning/crash-course/overfitting/overfitting",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3787,7 +3787,7 @@
     "example": "Dùng ngày ra viện để dự đoán kết cục tại lúc nhập viện có thể làm rò rỉ thông tin tương lai.",
     "note": "Không loại biến chỉ dựa vào tên; xác minh nguồn và thời điểm có dữ liệu.",
     "source": "https://scikit-learn.org/stable/common_pitfalls.html",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; bài và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3803,7 +3803,7 @@
     "example": "TP=80, FP=20, TN=890, FN=10; N=1.000. Accuracy=(80+890)/1.000=97%; precision=80/(80+20)=80%; recall=80/(80+10)≈88,9%. Nếu lớp dương là thư rác, FP là thư hợp lệ bị chặn nhầm.",
     "note": "Nêu lớp dương và ngưỡng phân loại; khi mẫu số bằng 0, ghi chỉ số không xác định hoặc quy ước thư viện.",
     "source": "https://scikit-learn.org/stable/modules/model_evaluation.html",
-    "sourceLabel": "Nguồn tham khảo theo chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3850,8 +3850,8 @@
     "explanation": "Tách bước phát sinh ý tưởng khỏi bước lựa chọn. Dùng tiêu chí chung và thử nghiệm nhỏ để tránh quyết định dựa vào cách AI diễn đạt hấp dẫn.",
     "example": "Đề xuất các cách tổ chức mục lục website dựa trên nhu cầu tra cứu.",
     "note": "Ý tưởng do AI nêu là giả thuyết, chưa chứng minh hiệu quả.",
-    "source": "https://help.openai.com/en/",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; bài và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3866,8 +3866,8 @@
     "explanation": "Ảnh bảng cần đủ tiêu đề và chú thích. Khi bảng dài, chia ảnh có phần hàng chồng lấp để tránh bỏ sót; đối chiếu số dòng với ảnh gốc.",
     "example": "Bảng có cột số lượng và đơn giá cần giữ đúng vị trí dù cột sát nhau.",
     "note": "Không coi dữ liệu trích ảnh đã được xác nhận chính xác.",
-    "source": "https://support.google.com/gemini/",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; bài và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.google.com/gemini/answer/14903178",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3914,8 +3914,8 @@
     "explanation": "Nếu chức năng Copilot có thể đọc workbook, xác nhận sheet và ô mục tiêu. Nếu không, dán công thức và dữ liệu mẫu đã bỏ thông tin nhạy cảm.",
     "example": "Giải thích dấu $ trong $A$2 khi sao chép công thức.",
     "note": "Kiểm tra phiên bản Excel trước khi đề xuất hàm thay thế.",
-    "source": "https://support.microsoft.com/en-us/copilot",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; bài và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3962,8 +3962,8 @@
     "explanation": "Quyền cần được thực thi ở lớp truy xuất và xử lý dữ liệu đáng tin cậy, không chỉ ẩn giao diện. Mô hình không nên nhận đoạn mà người dùng không được phép đọc.",
     "example": "Người dùng nhóm A không được truy xuất tài liệu chỉ dành nhóm B dù biết tên file.",
     "note": "Không dùng prompt như hàng rào kiểm soát quyền duy nhất.",
-    "source": "https://www.nist.gov/itl/ai-risk-management-framework",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; bài và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -3978,8 +3978,8 @@
     "explanation": "Hai lượt có sản phẩm khác nhau giúp tránh bỏ qua cấu trúc trước khi rà lỗi. Không cần lặp toàn bộ nội dung ở mỗi lượt.",
     "example": "Trước khi kiểm tra kết quả, lập danh sách bảng và mẫu số từng bảng.",
     "note": "Hai lượt cùng mô hình không thay thế thẩm định độc lập.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://help.openai.com/en/articles/4936848-how-do-i-create-a-good-prompt-for-an-ai-model",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -3994,10 +3994,10 @@
     "explanation": "Bảng nối trang có thể lặp tiêu đề hoặc thay đổi cột. Kiểm tra số dòng, dòng tổng và chú thích trước khi gộp.",
     "example": "Trang 2 bắt đầu bằng tiêu đề cột lặp, không phải bản ghi mới.",
     "note": "Không gộp các bảng khác mẫu số hoặc phạm vi.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-phan-loai-loi",
@@ -4026,8 +4026,8 @@
     "explanation": "Biểu mẫu thường có cấu trúc phục vụ xử lý hoặc phê duyệt. Chỉ điền dữ liệu có căn cứ, đối chiếu từng trường sau khi hoàn thành.",
     "example": "Mục kinh phí chưa duyệt giữ chỗ trống thay vì tự ước lượng.",
     "note": "Không ký hoặc xác nhận thay người có thẩm quyền.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -4042,10 +4042,10 @@
     "explanation": "Tự nhận dạng kiểu có thể làm mất số 0 đầu hoặc đổi ngày mơ hồ. Định nghĩa kiểu trước và giữ bản gốc để kiểm tra.",
     "example": "Mã 0123 không được biến thành số 123.",
     "note": "Không dùng 0 thay cho giá trị thiếu.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-bang-anh-xa-khai-niem",
@@ -4074,10 +4074,10 @@
     "explanation": "Định dạng phụ thuộc câu hỏi và cấu trúc dữ liệu. Biểu đồ không thay bảng khi cần tra từng giá trị chính xác.",
     "example": "Chuỗi theo tháng dùng đường; danh mục giá trị đơn lẻ có thể dùng bảng.",
     "note": "Không tạo trục hoặc điểm dữ liệu không có nguồn.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-kiem-tra-truoc-giao",
@@ -4234,10 +4234,10 @@
     "explanation": "Câu hỏi dẫn dắt hoặc chứa hai ý làm khó diễn giải câu trả lời. Thử nghiệm nhỏ trước phát hành.",
     "example": "“Nhân viên nhanh và nhiệt tình không?” nên tách hai khía cạnh.",
     "note": "Không chỉnh câu hỏi để đạt tỷ lệ mong muốn.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/collecting-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-lap-lich-bao-tri",
@@ -4266,8 +4266,8 @@
     "explanation": "Thống kê mô tả phải phù hợp phân bố, thang đo và mục tiêu. Không quyết định chỉ dựa vào tên biến hoặc một kiểm định phân bố.",
     "example": "Thời gian nằm viện lệch phải có thể mô tả bằng median và IQR.",
     "note": "Không báo thống kê chưa tính trên dữ liệu thật.",
-    "source": "https://www.itl.nist.gov/div898/handbook/",
-    "sourceLabel": "Nguồn tham khảo theo chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4282,8 +4282,8 @@
     "explanation": "Ý nghĩa hệ số phụ thuộc mô hình và cách mã hóa. P-value không đo trực tiếp độ lớn hiệu ứng hay giá trị thực tiễn.",
     "example": "OR cho mỗi 10 tuổi tăng khác OR cho mỗi một tuổi tăng.",
     "note": "Không diễn giải tương quan đã hiệu chỉnh thành quan hệ nhân quả.",
-    "source": "https://www.itl.nist.gov/div898/handbook/",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; bài và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4298,8 +4298,8 @@
     "explanation": "Sàng lọc phải theo tiêu chí xác định trước. Lý do loại cần được ghi để tái lập lưu đồ tuyển chọn.",
     "example": "Thiếu kết quả xác nhận khác với kết quả không đáp ứng tiêu chí.",
     "note": "Không đổi tiêu chí sau khi xem kết quả.",
-    "source": "https://equator-network.org/reporting-guidelines/strobe/",
-    "sourceLabel": "Nguồn tham khảo theo chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4378,8 +4378,8 @@
     "explanation": "Nhãn không nhất quán có thể do tiêu chí mơ hồ, thông tin thiếu hoặc biến thiên đầu ra. Cần sửa quy tắc rồi kiểm tra tập độc lập.",
     "example": "Hai phản hồi giống ý nhưng một nhãn khiếu nại, một nhãn góp ý cần làm rõ định nghĩa.",
     "note": "Không ép mọi trường hợp gần giống có cùng nhãn nếu điều kiện khác.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -4394,10 +4394,10 @@
     "explanation": "Đọc cách mã hóa biến kết cục và biến giải thích trước khi diễn giải. Với cùng mô hình và cùng phép so sánh nhị phân, đảo A so với B thành B so với A cho OR nghịch đảo; CI mới đảo cả hai cận và sắp xếp từ thấp đến cao. Điều này không đồng nghĩa đổi mô hình hoặc đổi kết cục trong mọi trường hợp.",
     "example": "OR A/B=0,5; CI 95% 0,25–0,80. B/A có OR=2; CI 95% 1/0,80–1/0,25=1,25–4,00.",
     "note": "Chỉ nghịch đảo khi thực sự đổi hướng cùng một phép so sánh.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-ai-tom-tat-nham-giong",
@@ -4442,10 +4442,10 @@
     "explanation": "HTTP thành công chỉ chứng minh trang phản hồi, không chứng minh đúng tài liệu. Cần kiểm tra cả đích và nội dung.",
     "example": "Link hướng dẫn hàm Excel chuyển tới trang hỗ trợ chung chưa đủ chứng minh cú pháp.",
     "note": "Không dùng link chung như bằng chứng xác minh chi tiết.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-ai-bi-gioi-han-dau-ra",
@@ -4458,10 +4458,10 @@
     "explanation": "Đầu ra có thể bị giới hạn hoặc gián đoạn. Dùng mã mục và danh sách nghiệm thu để nối tiếp, sau đó kiểm tra toàn bộ số mục.",
     "example": "Đã đủ mục 1–18, mục 19 dở, cần hoàn thiện 19 rồi 20–30.",
     "note": "Không đếm mục dở như mục hoàn chỉnh.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.ibm.com/think/topics/context-window",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-ai-code-chay-sai-ket-qua",
@@ -4474,10 +4474,10 @@
     "explanation": "Lỗi logic có thể không phát sinh ngoại lệ. Đáp án độc lập và ca biên giúp phát hiện sai lệch.",
     "example": "Hàm tổng chạy bình thường nhưng tính trùng dòng tổng phụ.",
     "note": "Không đánh dấu pass nếu chỉ kiểm tra không có lỗi cú pháp.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://docs.python.org/3/library/unittest.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-ai-html-hien-chu-la",
@@ -4491,7 +4491,7 @@
     "example": "Hướng dẫn lập trình cần hiển thị nguyên chuỗi <button>.",
     "note": "Không dùng innerHTML với nội dung người dùng chưa xử lý an toàn.",
     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent",
-    "sourceLabel": "Tài liệu nền tảng tham khảo; bài và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4538,8 +4538,8 @@
     "explanation": "Phân loại dự đoán nhãn rời rạc, hồi quy dự đoán đại lượng số. Phân nhóm không nhất thiết có nhãn huấn luyện.",
     "example": "Giá nhà là hồi quy, thư rác là phân loại nhị phân.",
     "note": "Không dùng accuracy để đánh giá sai số giá nhà.",
-    "source": "https://scikit-learn.org/stable/supervised_learning.html",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://developers.google.com/machine-learning/glossary/fundamentals",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4554,8 +4554,8 @@
     "explanation": "Học không giám sát tìm cấu trúc trong dữ liệu không có nhãn đích. Kết quả phụ thuộc biểu diễn, thuật toán và tham số.",
     "example": "Khách mua thường xuyên có thể khác nhóm mua ít nhưng giá trị lớn.",
     "note": "Cụm không tự động là loại khách hàng thật.",
-    "source": "https://scikit-learn.org/stable/unsupervised_learning.html",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://developers.google.com/machine-learning/glossary/fundamentals",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4569,7 +4569,7 @@
     "prompt": "Mô tả trò chơi lưới giả lập với trạng thái, hành động, phần thưởng và chính sách. Chỉ ra cách phần thưởng thiết kế sai tạo hành vi ngoài ý muốn.",
     "explanation": "Học tăng cường tối ưu phần thưởng kỳ vọng qua tương tác. Phần thưởng không nhất thiết phản ánh đầy đủ mục tiêu con người.",
     "example": "Thưởng số việc xử lý có thể làm giảm chất lượng nếu không kiểm soát lỗi.",
-    "note": "Không coi phần thưởng là thước đo toàn diện.",
+    "note": "Học tăng cường không nhất thiết cần tác nhân tương tác trực tiếp với môi trường thật; có thể sử dụng mô phỏng hoặc dữ liệu thu trước. Không mặc định phần thưởng là mục tiêu cuối cùng của con người.",
     "source": "https://www.ibm.com/think/topics/artificial-intelligence",
     "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
     "updated": "2026-12-23",
@@ -4650,8 +4650,8 @@
     "explanation": "Phân bố đầu vào, nhãn hoặc quan hệ giữa chúng có thể thay đổi. Hiệu năng cần đánh giá trong bối cảnh triển khai.",
     "example": "Mô hình đọc hóa đơn mẫu không nhất thiết đọc tốt hóa đơn viết tay.",
     "note": "Không tự sửa nhãn thật để phù hợp dự đoán.",
-    "source": "https://developers.google.com/machine-learning/crash-course/",
-    "sourceLabel": "Nguồn tham khảo theo chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://developers.google.com/machine-learning/glossary/fundamentals",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4665,9 +4665,9 @@
     "prompt": "Giải thích khác biệt giữa nội dung gửi trong phiên, thông tin được lưu hoặc truy xuất và dữ liệu huấn luyện. Nêu cách cung cấp lại quyết định quan trọng.",
     "explanation": "Ngữ cảnh là thông tin được đưa vào xử lý yêu cầu; cơ chế lưu và truy xuất qua phiên phụ thuộc sản phẩm, cài đặt và quyền. Không giả định toàn bộ lịch sử luôn được đọc.",
     "example": "Gửi bảng quyết định chuẩn khi tiếp tục dự án quan trọng.",
-    "note": "Kiểm tra cài đặt riêng tư của sản phẩm đang dùng.",
-    "source": "https://www.ibm.com/think/topics/artificial-intelligence",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "note": "Tên menu và cơ chế ghi nhớ khác nhau giữa phiên bản và gói; không dựa vào bộ nhớ để thay tài liệu quyết định chính thức.",
+    "source": "https://help.openai.com/en/articles/8590148-memory-in-chatgpt",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4730,8 +4730,8 @@
     "explanation": "Cung cấp ghi chú nguyên văn, sau đó kiểm tra việc trùng và những câu chỉ mô tả. Chỉ bổ sung hạn khi đã thống nhất.",
     "example": "“Có thể họp thứ Hai” chưa phải lịch đã chốt.",
     "note": "Không tự tạo lịch hoặc gửi nhiệm vụ.",
-    "source": "https://help.openai.com/en/",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4746,8 +4746,8 @@
     "explanation": "Đánh số đoạn tương ứng trước khi rà soát. Ưu tiên nội dung ảnh hưởng nghĩa trước lỗi văn phong.",
     "example": "“At least 5” phải giữ nghĩa ít nhất 5.",
     "note": "Tài liệu pháp lý hoặc y khoa cần thẩm định chuyên môn.",
-    "source": "https://help.openai.com/en/",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4762,8 +4762,8 @@
     "explanation": "Thực hiện từng bước trên bản sao thử và đối chiếu dấu hiệu. Nếu giao diện khác hướng dẫn, cung cấp ảnh đã che thông tin riêng.",
     "example": "Thử công thức trên 3 dòng trước khi áp dụng cả bảng.",
     "note": "Không cấp quyền hoặc chạy thao tác phá hủy chỉ vì AI hướng dẫn.",
-    "source": "https://help.openai.com/en/",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4778,8 +4778,8 @@
     "explanation": "Đặt câu hỏi cụ thể trước khi thêm nguồn. Kiểm tra ngày, đối tượng và phương pháp trước khi gộp kết quả.",
     "example": "Hai tài liệu cùng chủ đề nhưng khác đối tượng phải ghi riêng.",
     "note": "Không suy diễn đồng thuận khi nguồn khác phạm vi.",
-    "source": "https://support.google.com/gemini/",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.google.com/gemini/answer/14903178",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4794,8 +4794,8 @@
     "explanation": "Giới hạn từ theo mục tiêu học, phân biệt nghĩa trong bài với nghĩa khác. Kiểm tra phát âm bằng từ điển phù hợp.",
     "example": "Record là danh từ hoặc động từ tùy câu.",
     "note": "Không mặc định mọi ví dụ sinh ra đều tự nhiên.",
-    "source": "https://support.google.com/gemini/",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.google.com/gemini/answer/14903178",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4810,8 +4810,8 @@
     "explanation": "Bắt đầu bằng kiểm tra cột, đơn vị, thời kỳ và bản ghi thiếu; sau đó chọn câu hỏi nghiệp vụ.",
     "example": "Tìm doanh thu theo tháng cần ngày giao dịch và giá trị.",
     "note": "Không biến tương quan thành nguyên nhân.",
-    "source": "https://support.google.com/gemini/",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.google.com/gemini/answer/14903178",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4826,8 +4826,8 @@
     "explanation": "Cấu trúc bài giảng nên phù hợp thời lượng và kiến thức đầu vào. Kiểm tra câu đánh giá có đo đúng mục tiêu.",
     "example": "Mục tiêu dùng được SUMIF cần bài thực hành chứ không chỉ câu định nghĩa.",
     "note": "Giáo viên chịu trách nhiệm kiểm tra nội dung.",
-    "source": "https://support.google.com/gemini/",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.google.com/gemini/answer/14903178",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4906,8 +4906,8 @@
     "explanation": "Kiểm tra SUM hay COUNT, bộ lọc và phạm vi nguồn. Khi dữ liệu thay đổi, kiểm tra việc làm mới theo phiên bản Excel.",
     "example": "COUNT số dòng khác SUM số lượng.",
     "note": "Không suy ra cấu hình pivot chỉ từ ảnh bị cắt.",
-    "source": "https://support.microsoft.com/en-us/copilot",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4922,8 +4922,8 @@
     "explanation": "Chọn thời lượng tổng, chia theo mức quan trọng và luyện nói. Kiểm tra note với bản slide cuối.",
     "example": "Slide phương pháp giải thích lý do chọn thiết kế thay vì đọc nguyên văn.",
     "note": "Không dùng ghi chú chưa kiểm tra khi bảo vệ.",
-    "source": "https://support.microsoft.com/en-us/copilot",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.microsoft.com/en-us/microsoft-365-copilot/file-formats-supported-by-microsoft-365-copilot",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -4954,8 +4954,8 @@
     "explanation": "Đọc cả thư trả lời mới và người gửi, tránh coi đề xuất đầu chuỗi là quyết định cuối. Kiểm tra quyền truy cập.",
     "example": "Ngày họp đề xuất thứ Ba được đổi sang thứ Tư ở thư sau.",
     "note": "Không gửi bản tóm tắt chứa dữ liệu ngoài người nhận được phép.",
-    "source": "https://support.microsoft.com/en-us/copilot",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.microsoft.com/en-us/outlook/copilot-pages/summarize-an-email-thread-with-copilot-in-outlook",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -5063,11 +5063,11 @@
     "summary": "Quản lý vòng đời dữ liệu đầu vào và đầu ra.",
     "bad": "Xóa chat thì mọi dữ liệu biến mất ngay?",
     "prompt": "Lập checklist nơi dữ liệu có thể tồn tại: chat, file tải lên, log, bản tải xuống, sao lưu và hệ thống kết nối. Đối chiếu chính sách hiện hành của từng nơi.",
-    "explanation": "Xóa giao diện không nhất thiết xóa ngay mọi bản sao. Cơ chế lưu và xóa phụ thuộc dịch vụ, cài đặt, quy định và loại dữ liệu.",
+    "explanation": "Xóa khỏi giao diện không nhất thiết xóa ngay mọi bản sao hoặc nhật ký. Dữ liệu có thể có thời hạn lưu khác nhau theo dịch vụ, mục đích xử lý, trạng thái tài khoản và quy định áp dụng. Kiểm chính sách hiện hành trước khi chia sẻ dữ liệu.",
     "example": "File đã tải xuống vẫn tồn tại trên thiết bị sau khi xóa chat.",
-    "note": "Không khẳng định thời hạn xóa nếu chưa kiểm tra chính sách.",
-    "source": "https://www.nist.gov/itl/ai-risk-management-framework",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "note": "Nguồn Gemini minh họa cho một dịch vụ, không áp dụng nguyên thời hạn cho ChatGPT, Claude hay hệ thống cơ quan.",
+    "source": "https://support.google.com/gemini/answer/13594961",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -5099,7 +5099,7 @@
     "example": "Hai đoạn cùng chủ đề có thể gần nhau dù kết luận trái ngược.",
     "note": "Không diễn giải cosine như phần trăm chính xác.",
     "source": "https://scikit-learn.org/stable/modules/metrics.html",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -5146,8 +5146,8 @@
     "explanation": "BM25 là họ hàm xếp hạng dựa trên từ khóa, có bão hòa tần suất và hiệu chỉnh độ dài. Tham số và tokenization ảnh hưởng kết quả.",
     "example": "Mã lỗi hiếm thường có giá trị phân biệt hơn từ hướng dẫn.",
     "note": "Hiệu quả cần đánh giá trên tiếng Việt và truy vấn thực.",
-    "source": "https://www.elastic.co/guide/en/elasticsearch/reference/current/index-modules-similarity.html",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://www.elastic.co/docs/reference/elasticsearch/index-settings/similarity",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -5178,10 +5178,10 @@
     "explanation": "Số mẫu lớn không khắc phục mọi sai lệch chọn mẫu. Xác định rõ mẫu đại diện cho ai.",
     "example": "Khảo sát một khoa không tự đại diện toàn bệnh viện.",
     "note": "Không tự gọi mẫu thuận tiện là mẫu ngẫu nhiên.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-chuan-hoa-tien-te",
@@ -5242,10 +5242,10 @@
     "explanation": "Tách quyền giúp hạn chế tác động ngoài ý muốn và tạo điểm kiểm tra trước khi cập nhật.",
     "example": "Đọc toàn repo nhưng chỉ sửa data/catalog.json.",
     "note": "Không thay đổi quyền truy cập khi không được yêu cầu.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-tap-mau-phan-tang",
@@ -5274,8 +5274,8 @@
     "explanation": "Biên tập không nhất thiết thay mọi câu. Giữ phần đúng giúp giảm lỗi mới và tiết kiệm hậu kiểm.",
     "example": "Không đổi thuật ngữ chuẩn sang từ đồng nghĩa chỉ để tránh lặp.",
     "note": "Không đánh giá chất lượng qua số lượng thay đổi.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://help.openai.com/en/articles/4936848-how-do-i-create-a-good-prompt-for-an-ai-model",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -5402,10 +5402,10 @@
     "explanation": "Cột phù hợp so sánh nhóm; đường phù hợp chuỗi có thứ tự thời gian; histogram cho phân bố số.",
     "example": "Không dùng biểu đồ tròn với các nhóm chồng lấp.",
     "note": "Không cắt trục gây hiểu nhầm mức chênh lệch.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-kiem-tra-dieu-kien-thong-ke",
@@ -5418,10 +5418,10 @@
     "explanation": "Phép kiểm phụ thuộc thiết kế và giả định, không chỉ tên biến hoặc số nhóm.",
     "example": "Trước–sau cùng người là dữ liệu ghép cặp.",
     "note": "Không tự chọn phép kiểm để p nhỏ hơn.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-danh-muc-quyet-dinh",
@@ -5499,7 +5499,7 @@
     "example": "Bản 500 từ dành nhiều hơn cho kết quả nếu đối tượng cần quyết định.",
     "note": "Không bảo đảm số trang khi chưa biết định dạng.",
     "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -5530,8 +5530,8 @@
     "explanation": "Đánh giá độc lập với quá trình tạo có thể giảm thiên lệch nhưng vẫn cần bằng chứng và người kiểm tra khi quan trọng.",
     "example": "Dùng tập câu hỏi chưa dùng để chỉnh prompt đánh giá bản mới.",
     "note": "Không gọi hai lần cùng mô hình là hai chuyên gia độc lập.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://help.openai.com/en/articles/4936848-how-do-i-create-a-good-prompt-for-an-ai-model",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -6058,8 +6058,8 @@
     "explanation": "Bảng mô tả đặc điểm cần đúng quần thể và loại biến; không bắt buộc mọi bảng có p-value.",
     "example": "Tuổi liên tục có thể dùng median/IQR nếu phù hợp phân bố.",
     "note": "Không tạo số liệu giả làm kết quả.",
-    "source": "https://equator-network.org/reporting-guidelines/strobe/",
-    "sourceLabel": "Nguồn tham khảo theo chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6074,8 +6074,8 @@
     "explanation": "Bản ghi, báo cáo và nghiên cứu không luôn cùng đơn vị. Giữ đúng tên từng bước và không ép tổng khi thiếu thông tin.",
     "example": "200 bản ghi trừ 20 trùng còn 180 để sàng lọc.",
     "note": "Không điền số còn thiếu bằng ước đoán.",
-    "source": "https://www.prisma-statement.org/",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://www.prisma-statement.org/prisma-2020-flow-diagram",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6090,8 +6090,8 @@
     "explanation": "Khác phương pháp hoặc ngưỡng diễn giải có thể ảnh hưởng khả năng so sánh. Không bổ sung thông tin theo thói quen thực hành.",
     "example": "Phiên bản tiêu chuẩn khác nhau cần ghi riêng.",
     "note": "Không dùng thông tin trích xuất để quyết định điều trị cá thể.",
-    "source": "https://www.equator-network.org/",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6106,8 +6106,8 @@
     "explanation": "Trình tự thời gian ảnh hưởng diễn giải và nguy cơ sai lệch. Không coi biến đo sau kết cục là yếu tố dự báo trước đó.",
     "example": "Dùng kết quả sau xuất viện dự đoán kết cục khi nhập viện gây rò rỉ.",
     "note": "Không tự đổi mốc đã định trước.",
-    "source": "https://www.equator-network.org/",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6170,8 +6170,8 @@
     "explanation": "Thông tin tài trợ giúp đánh giá minh bạch nhưng không tự chứng minh kết quả sai. Đọc nguyên văn công bố.",
     "example": "Có tài trợ nhưng nhà tài trợ không tham gia phân tích theo công bố.",
     "note": "Không suy đoán động cơ tác giả.",
-    "source": "https://www.equator-network.org/",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6202,8 +6202,8 @@
     "explanation": "Kết luận phải trả lời mục tiêu bằng kết quả thực, phản ánh độ bất định và không vượt khả năng suy luận.",
     "example": "Nghiên cứu mô tả không tự chứng minh can thiệp có hiệu quả.",
     "note": "Không tạo khuyến nghị không có căn cứ.",
-    "source": "https://equator-network.org/reporting-guidelines/strobe/",
-    "sourceLabel": "Nguồn tham khảo theo chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6330,8 +6330,8 @@
     "explanation": "404 thường báo không tìm thấy; 403 báo bị từ chối; 200 chỉ xác nhận phản hồi thành công, không bảo đảm nội dung đúng.",
     "example": "Link tài liệu 403 cần xác minh truy cập theo cách hợp lệ.",
     "note": "Không tìm cách vượt giới hạn truy cập.",
-    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6410,8 +6410,8 @@
     "explanation": "AI sinh ảnh có thể tạo chữ sai hoặc méo. Thêm chữ bằng công cụ thiết kế sau khi tạo nền giúp kiểm soát tốt hơn.",
     "example": "Ảnh ghi 2025 thay 2026 cần sửa trước đăng.",
     "note": "Không coi nhìn tổng thể đẹp là đúng nội dung.",
-    "source": "https://www.w3.org/WAI/",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6490,8 +6490,8 @@
     "explanation": "Mean = tổng giá trị chia số quan sát; median là giá trị giữa sau sắp xếp, hoặc trung bình hai giá trị giữa khi n chẵn. Mean nhạy với giá trị rất lớn hoặc nhỏ, median ít nhạy hơn. Báo cáo thước đo phù hợp câu hỏi và phân bố; ngoại lai có thể hợp lệ.",
     "example": "Dãy 1,2,3,4,100: mean=(1+2+3+4+100)/5=22; median=3. Nếu bỏ 100 thì mean=2,5 nhưng không được loại khi chưa xác minh lỗi và quy tắc phân tích.",
     "note": "Giữ dữ liệu nguồn; không thay đổi quy tắc loại ngoại lai chỉ để có kết quả thuận lợi.",
-    "source": "https://www.itl.nist.gov/div898/handbook/",
-    "sourceLabel": "Nguồn tham khảo theo chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6522,10 +6522,10 @@
     "explanation": "Tỷ lệ trong nhóm trả lời câu hỏi khác tỷ trọng đóng góp vào tổng.",
     "example": "Nhóm A có 10/50 ca là 20%; 10/200 là 5% toàn mẫu.",
     "note": "Không đổi mẫu số để tạo tỷ lệ dễ so sánh.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-ai-ep-kieu-ma",
@@ -6539,7 +6539,7 @@
     "example": "CSV gốc: 001234. Sau khi nhập sai thành 1234, nhập lại cột dạng Text để giữ 001234. Nếu không có bản gốc và mã dài biến thiên, ghi không thể phục hồi chắc chắn.",
     "note": "Không đoán mã gốc từ dữ liệu đã mất.",
     "source": "https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6554,8 +6554,8 @@
     "explanation": "1.234,56 và 1,234.56 có thể cùng giá trị theo hai quy ước. Thay ký tự hàng loạt dễ làm hỏng dữ liệu.",
     "example": "CSV dùng dấu chấm phẩy có thể chứa số 12,5.",
     "note": "Không suy đoán quy ước khi dữ liệu trộn nhiều nguồn.",
-    "source": "https://support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://support.microsoft.com/en-gb/excel/get-started/import-or-export-text-txt-or-csv-files",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6570,8 +6570,8 @@
     "explanation": "Phân biệt mã hóa ký tự (encoding) với dấu phân cách cột (delimiter). Tệp CSV chứa dấu phân cách trong nội dung cần bao trường bằng dấu ngoặc kép phù hợp. Khi mở bằng Excel, dùng chức năng nhập văn bản/CSV, chọn đúng encoding, delimiter và kiểu dữ liệu, xem bản xem trước rồi mới nạp.",
     "example": "Dòng CSV minh họa: A01,\"Hà Nội, Việt Nam\",20. Với delimiter là dấu phẩy, kết quả phải có đúng 3 cột, không phải 4. Nếu lỗi dấu tiếng Việt, thử UTF-8 theo mã hóa thực tế của tệp.",
     "note": "Không thay dấu phẩy hàng loạt; so số dòng, số cột và giá trị với bản gốc.",
-    "source": "https://support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://support.microsoft.com/en-gb/excel/get-started/import-or-export-text-txt-or-csv-files",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6586,8 +6586,8 @@
     "explanation": "Giá trị tĩnh có thể giống kết quả hiện tại nhưng không cập nhật khi dữ liệu thay đổi.",
     "example": "Ô =SUM(B2:B10) bị thay bằng 150 sẽ không đổi khi thêm chi phí.",
     "note": "Giữ bản gốc và kiểm tra chế độ tính tự động.",
-    "source": "https://support.microsoft.com/en-us/excel",
-    "sourceLabel": "Nguồn nền tảng tham khảo; hướng dẫn xử lý lỗi do Tra Cứu 365 biên soạn, chưa kiểm chứng thực nghiệm toàn bộ",
+    "source": "https://support.microsoft.com/en-us/excel/get-started/overview-of-formulas-in-excel",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6602,8 +6602,8 @@
     "explanation": "Dấu $ cố định hàng hoặc cột theo mục đích. Cần xét cả việc sao chép ngang và dọc.",
     "example": "=B2*$F$1 giữ tỷ lệ F1 khi kéo xuống.",
     "note": "Không thay toàn bộ công thức trước khi thử vài dòng.",
-    "source": "https://support.microsoft.com/en-us/excel/get-started/overview-of-formulas-in-excel",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://support.microsoft.com/en-us/excel/switch-between-relative-and-absolute-references",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6619,7 +6619,7 @@
     "example": "A2:A4 lần lượt 10, 20, 30. Nếu dòng chứa 20 bị lọc, SUM(A2:A4)=60 còn SUBTOTAL(109,A2:A4)=40. Nếu dòng chứa 20 chỉ ẩn thủ công, SUBTOTAL(9,A2:A4)=60 còn SUBTOTAL(109,A2:A4)=40.",
     "note": "Ví dụ dùng vùng dọc, kiểm tra cả phạm vi và quy tắc ẩn/lọc; dấu phân cách đối số tùy thiết lập vùng.",
     "source": "https://support.microsoft.com/en-us/excel/functions/subtotal-function",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6682,10 +6682,10 @@
     "explanation": "Cùng biến có thể xuất hiện ở bảng mô tả và bảng hồi quy nhưng mang ý nghĩa khác.",
     "example": "N=200 ở bảng tổng mẫu khác n=150 của nhóm đủ xét nghiệm.",
     "note": "Không suy đoán từ con số giống nhau.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-ai-nham-ket-cuc-phu",
@@ -6698,10 +6698,10 @@
     "explanation": "Vai trò kết cục nên xác định theo kế hoạch, không dựa vào kết quả thuận lợi. Kết cục phụ có thể hữu ích nhưng cần diễn giải đúng.",
     "example": "Kết cục chính không đạt, kết cục phụ có tín hiệu cần trình bày riêng.",
     "note": "Không chọn kết quả đẹp làm kết luận chính thay mục tiêu.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-ai-doc-ci-nguoc",
@@ -6714,10 +6714,10 @@
     "explanation": "Mốc không tác động của thước đo tỷ số (OR, RR) là 1, của thước đo hiệu số thường là 0. CI chứa mốc không tác động cho thấy dữ liệu còn tương thích với giá trị đó theo mô hình và mức tin cậy sử dụng, không chứng minh hai nhóm giống nhau.",
     "example": "OR=1,3; CI 95% 0,8–2,1: chưa loại trừ OR=1 ở mức tương ứng. Nếu đổi hướng cùng phép so sánh, OR≈0,77; CI≈0,48–1,25. Không suy ra tương đương lâm sàng.",
     "note": "Không suy ra không có tác động khi CI chứa mốc không.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-ai-nham-sd-se",
@@ -6746,10 +6746,10 @@
     "explanation": "ID người có thể lặp vì nhiều lần đo. Trùng chỉ xác định theo khóa và quy tắc phù hợp.",
     "example": "Cùng người nhưng hai ngày khác nhau có thể đều hợp lệ.",
     "note": "Không xóa vĩnh viễn dữ liệu gốc.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-ai-dao-thu-tu-buoc",
@@ -6791,11 +6791,11 @@
     "summary": "Kiểm tra chuẩn hóa truy vấn và dữ liệu.",
     "bad": "Tìm “kháng sinh” được nhưng “khang sinh” không được.",
     "prompt": "Kiểm tra Unicode, loại bỏ dấu phục vụ khóa tìm kiếm, quy tắc đ/d, chữ hoa/thường và khoảng trắng ở cả index và truy vấn. Thử cặp câu có dấu/không dấu.",
-    "explanation": "Cần chuẩn hóa nhất quán hai phía nhưng vẫn giữ văn bản gốc để hiển thị. Chuẩn hóa có thể tạo trùng khóa.",
-    "example": "“đề tài” và “de tai” nên khớp theo thiết kế tìm không dấu.",
-    "note": "Không bỏ dấu trên nội dung nguồn chỉ để tìm kiếm.",
+    "explanation": "Unicode normalization (ví dụ NFD) giúp thống nhất các biểu diễn Unicode tương đương. Tìm không dấu tiếng Việt còn cần loại dấu kết hợp và quy tắc riêng cho đ/Đ nếu mong muốn. Áp dụng cùng phép biến đổi cho truy vấn và chỉ mục, giữ nguyên văn bản hiển thị.",
+    "example": "Ví dụ: “Đắk Lắk” → NFD → bỏ dấu kết hợp → đổi đ/Đ theo quy tắc → “dak lak” sau chuyển chữ thường. Không sửa tiêu đề gốc.",
+    "note": "Bỏ dấu có thể gộp từ khác nghĩa; thử truy vấn có/không dấu và giữ ưu tiên khớp chính xác khi cần.",
     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/normalize",
-    "sourceLabel": "Nguồn nền tảng tham khảo; hướng dẫn xử lý lỗi do Tra Cứu 365 biên soạn, chưa kiểm chứng thực nghiệm toàn bộ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6811,7 +6811,7 @@
     "example": "ai-bai/x.html có thể cần ../ai-hoc.css.",
     "note": "Không đổi toàn bộ URL trước khi kiểm tra vài trang.",
     "source": "https://developer.mozilla.org/en-US/docs/Web/API/URL_API/Resolving_relative_references",
-    "sourceLabel": "Nguồn nền tảng tham khảo; hướng dẫn xử lý lỗi do Tra Cứu 365 biên soạn, chưa kiểm chứng thực nghiệm toàn bộ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6827,7 +6827,7 @@
     "example": "Website GitHub Pages đổi hostname tạo origin khác.",
     "note": "Không gửi toàn bộ localStorage vì có thể chứa thông tin nhạy cảm.",
     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage",
-    "sourceLabel": "Nguồn nền tảng tham khảo; hướng dẫn xử lý lỗi do Tra Cứu 365 biên soạn, chưa kiểm chứng thực nghiệm toàn bộ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6875,7 +6875,7 @@
     "example": "ID ai-demo phải khớp ai-bai/ai-demo.html.",
     "note": "Không dựng URL thay thế không tồn tại.",
     "source": "https://docs.github.com/en/pages/getting-started-with-github-pages/troubleshooting-404-errors-for-github-pages-sites",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6890,10 +6890,10 @@
     "explanation": "Sự tồn tại của URL không chứng minh nội dung phù hợp. HTTP 200 cũng không đủ nếu trang không hỗ trợ nhận định.",
     "example": "Link trang chủ có thể chỉ là nơi tìm tài liệu tiếp theo.",
     "note": "Không ghi đã kiểm chứng khi chỉ suy ra URL.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-ai-gia-tri-phan-loai-mo-ho",
@@ -6906,8 +6906,8 @@
     "explanation": "Ép nhãn khi bằng chứng thiếu làm tăng sai phân loại. Cần quy tắc giải quyết xung đột và trường hợp không rõ.",
     "example": "Phản hồi “chưa nhận được” không cho biết chắc nguyên nhân giao hàng.",
     "note": "Không tự bổ sung dữ kiện để gán nhãn.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
     "sourceScope": "method"
   },
@@ -6938,8 +6938,8 @@
     "explanation": "Mạng nơ-ron là mô hình tính toán gồm các phép biến đổi có tham số. Cấu trúc được lấy cảm hứng từ sinh học nhưng không đồng nhất với não người.",
     "example": "Hai biến diện tích và số phòng có thể dùng để dự đoán giá giả lập.",
     "note": "Không suy ra ý thức từ số lượng tham số.",
-    "source": "https://www.ibm.com/think/topics/neural-networks",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://developers.google.com/machine-learning/crash-course/neural-networks",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6955,7 +6955,7 @@
     "example": "Dự đoán 8, giá trị thật 10: sai số bình phương=4. Nếu quan sát thứ hai có sai số bình phương 16, MSE=(4+16)/2=10.",
     "note": "Đánh giá thêm trên tập dữ liệu độc lập và chỉ số phù hợp mục tiêu.",
     "source": "https://developers.google.com/machine-learning/crash-course/",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6970,8 +6970,8 @@
     "explanation": "Gradient descent dùng hướng đạo hàm để cập nhật tham số nhằm giảm hàm mục tiêu. Ví dụ gradient 4, x mới 1,6.",
     "example": "Bước quá lớn có thể vượt qua vùng tối ưu.",
     "note": "Mạng sâu có bài toán tối ưu phức tạp, không bảo đảm cực tiểu toàn cục.",
-    "source": "https://www.ibm.com/think/topics/gradient-descent",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://developers.google.com/machine-learning/glossary/fundamentals",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -6986,8 +6986,8 @@
     "explanation": "Learning rate điều khiển độ lớn bước cập nhật tham số. Quá nhỏ có thể cần nhiều bước; quá lớn có thể dao động hoặc phân kỳ. Giá trị phù hợp phụ thuộc thuật toán tối ưu, độ lớn gradient và lịch thay đổi learning rate; cần theo dõi cả tập huấn luyện và validation.",
     "example": "f(x)=x², x=2, gradient=4. Learning rate 0,1 cho x mới=1,6; learning rate 1,1 cho x mới=−2,4, khiến f(x) tăng từ 4 lên 5,76 trong bước này.",
     "note": "Ví dụ một chiều để hiểu nguyên lý, không phải hướng dẫn chọn learning rate chung cho mọi mạng.",
-    "source": "https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent",
-    "sourceLabel": "Đã đối chiếu phạm vi nguồn tham khảo với chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://developers.google.com/machine-learning/glossary/fundamentals",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -7003,7 +7003,7 @@
     "example": "990 âm, 10 dương; dự báo tất cả âm: TN=990, FN=10, TP=FP=0. Accuracy=99%; recall dương=0/10=0%; precision dương không xác định theo công thức vì không có dự đoán dương.",
     "note": "Không tự gán precision bằng 0 nếu chưa nêu quy ước phần mềm; không chọn ngưỡng chỉ để tối đa accuracy.",
     "source": "https://scikit-learn.org/stable/modules/model_evaluation.html",
-    "sourceLabel": "Nguồn tham khảo theo chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -7066,8 +7066,8 @@
     "explanation": "Một thử nghiệm nhỏ giúp phát hiện thiếu dữ liệu, quyền hoặc cấu hình trước khi mở rộng. Chỉ mở rộng khi tiêu chí thiết yếu đã đạt.",
     "example": "Thử xuất dữ liệu một tháng và đối chiếu số bản ghi trước khi xuất cả năm.",
     "note": "Không coi kế hoạch thử là kết quả đã chạy.",
-    "source": "https://help.openai.com/en/",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -7098,8 +7098,8 @@
     "explanation": "Một ký hiệu có thể mang nghĩa khác nhau theo tài liệu. Đọc chú thích, tiêu đề và phương pháp trước khi giải nghĩa.",
     "example": "Dấu * có thể chỉ p-value hoặc chú thích đặc biệt.",
     "note": "Không tự gán ý nghĩa theo tài liệu khác.",
-    "source": "https://help.openai.com/en/",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -7114,8 +7114,8 @@
     "explanation": "Dòng thời gian cần thống nhất lịch, phạm vi và mức chắc chắn. So nhiều nguồn khi ngày hoặc diễn giải khác nhau.",
     "example": "Ngày ban hành văn bản có thể khác ngày có hiệu lực.",
     "note": "Không dựng mốc lịch sử để lấp khoảng trống.",
-    "source": "https://support.google.com/gemini/",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.google.com/gemini/answer/14903178",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -7130,8 +7130,8 @@
     "explanation": "Ảnh là đầu vào hỗ trợ, không phải bằng chứng cho nội dung không nhìn thấy. Kiểm tra nhãn và thang đo nếu có.",
     "example": "Ảnh bản đồ có chú giải giúp luyện xác định hướng và tỷ lệ.",
     "note": "Không suy đoán thông tin ngoài ảnh.",
-    "source": "https://support.google.com/gemini/",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.google.com/gemini/answer/14903178",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -7178,8 +7178,8 @@
     "explanation": "Đổi tên cột có thể ảnh hưởng công thức, Power Query hoặc hệ thống nhập liệu. Cần bảng ánh xạ và thử trên bản sao.",
     "example": "“Amount” chưa rõ tiền tệ nên không tự đổi thành Amount_VND.",
     "note": "Không đổi tên trường hệ thống khi chưa xác định phụ thuộc.",
-    "source": "https://support.microsoft.com/en-us/copilot",
-    "sourceLabel": "Nguồn tham khảo nền tảng; nội dung Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -7306,10 +7306,10 @@
     "explanation": "Dùng lại mẫu đã chỉnh dễ đánh giá quá lạc quan. Tập giữ lại cần bao phủ nhiệm vụ thực tế.",
     "example": "Chỉnh trên 8 ca, kiểm tra 4 ca chưa dùng để chỉnh.",
     "note": "Không xem 4 ca là bằng chứng đủ cho mọi tình huống.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://developers.google.com/machine-learning/crash-course/overfitting/overfitting",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-dinh-nghia-khoa-noi",
@@ -7322,10 +7322,10 @@
     "explanation": "Khóa nối phải phù hợp cấp độ phân tích. Tên có thể trùng hoặc viết khác nên không mặc nhiên là khóa duy nhất.",
     "example": "Ghép danh mục sản phẩm theo mã thay vì tên hiển thị.",
     "note": "Không tự xóa dòng không khớp.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.sqlite.org/lang_select.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-phan-biet-moc-thoi-gian",
@@ -7338,10 +7338,10 @@
     "explanation": "Một sự kiện có thể xảy ra, được ghi nhận và báo cáo vào ba ngày khác nhau. Chọn sai mốc làm biến dạng xu hướng.",
     "example": "Ngày lấy mẫu khác ngày trả kết quả.",
     "note": "Không trộn các mốc trong cùng chuỗi thời gian.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/collecting-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-tao-bang-kiem-gia-tri-hop-le",
@@ -7354,10 +7354,10 @@
     "explanation": "Miền giá trị giúp phát hiện sai kiểu và mã ngoài quy ước. Giá trị hiếm chưa chắc sai nếu nằm trong miền hợp lệ.",
     "example": "Mã trạng thái chỉ A,B,C thì D cần xác minh.",
     "note": "Không tự sửa D thành C.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-dinh-nghia-quy-tac-lam-tron",
@@ -7402,10 +7402,10 @@
     "explanation": "Đổi nhóm tham chiếu có thể đảo OR thành nghịch đảo. Kết cục mã hóa khác cũng đổi ý nghĩa.",
     "example": "OR A so B bằng 2 thì B so A bằng 0,5 với cùng so sánh.",
     "note": "Không suy đoán nhóm tham chiếu từ thứ tự hàng.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-kiem-tra-phan-tich-trong-so",
@@ -7417,11 +7417,11 @@
     "prompt": "Từ [n/N theo nhóm], tính tỷ lệ gộp bằng tổng tử số chia tổng mẫu số nếu phù hợp. Nếu dùng trọng số khác, nêu nguồn, chuẩn hóa và mục đích.",
     "explanation": "Khi các nhóm rời nhau và tử số/mẫu số cùng định nghĩa, tỷ lệ gộp là tổng tử số chia tổng mẫu số, tương đương trung bình tỷ lệ nhóm có trọng số bằng mẫu số. Trọng số chuẩn hóa dân số, khảo sát hoặc mục đích khác cần quy tắc riêng.",
     "example": "Nhóm A 1/2=50%; nhóm B 9/98≈9,18%. Tỷ lệ gộp (1+9)/(2+98)=10%, không phải (50%+9,18%)/2≈29,59%.",
-    "note": "Không gộp nếu quần thể hoặc định nghĩa chỉ số khác nhau; ghi trọng số và mục đích.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "note": "Chỉ gộp tử số/mẫu số khi nhóm rời nhau, cùng định nghĩa và đủ số liệu. Trọng số phân tích tổng hợp nghiên cứu không mặc định là cỡ mẫu.",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-trich-thong-tin-voi-id-nguon",
@@ -7514,10 +7514,10 @@
     "explanation": "Một người có nhiều lượt, mẫu hoặc giao dịch. Chuyển cấp độ phải theo quy tắc rõ.",
     "example": "10 người, 15 lượt và 22 xét nghiệm là ba số khác nhau.",
     "note": "Không gộp các đơn vị không tương thích.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-prompt-tao-ma-kiem-tra-chuoi",
@@ -7594,10 +7594,10 @@
     "explanation": "Mỗi lớp có thể thành công hoặc thất bại độc lập. Chỉ xác nhận triển khai khi bản công khai phản ánh dữ liệu mới.",
     "example": "Catalog 550 bài trong Git chưa chắc trang public đã hiển thị 550.",
     "note": "Không tuyên bố nghiệm thu công khai nếu chưa kiểm truy cập.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://docs.github.com/en/pages/getting-started-with-github-pages/troubleshooting-404-errors-for-github-pages-sites",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-lap-bang-so-sanh-khoa-hoc",
@@ -7994,8 +7994,8 @@
     "explanation": "Thay đổi mẫu số theo thời gian có thể ảnh hưởng diễn giải. Cần phân biệt không đo với không có biến cố.",
     "example": "Mốc 30 ngày cần quy tắc cho người chưa đủ 30 ngày theo dõi.",
     "note": "Không tự coi mất theo dõi là không có biến cố.",
-    "source": "https://www.equator-network.org/",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -8010,8 +8010,8 @@
     "explanation": "Định nghĩa phơi nhiễm ảnh hưởng tính so sánh và sai lệch phân loại. Cần nhất quán theo thiết kế.",
     "example": "Phơi nhiễm trước kết cục khác dữ liệu thu sau kết cục.",
     "note": "Không thay ngưỡng sau khi xem kết quả.",
-    "source": "https://equator-network.org/reporting-guidelines/strobe/",
-    "sourceLabel": "Nguồn tham khảo theo chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -8106,8 +8106,8 @@
     "explanation": "Chọn liên tiếp, thuận tiện và ngẫu nhiên là phương pháp khác nhau. Cần đọc mô tả thay vì suy từ cỡ mẫu.",
     "example": "Tuyển mọi ca đủ tiêu chuẩn liên tiếp không đồng nghĩa chọn ngẫu nhiên.",
     "note": "Không tự suy ra tính đại diện.",
-    "source": "https://equator-network.org/reporting-guidelines/strobe/",
-    "sourceLabel": "Nguồn tham khảo theo chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/collecting-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -8122,8 +8122,8 @@
     "explanation": "Hai phép đo cùng đối tượng thường phụ thuộc; cần phân tích phù hợp cấu trúc cặp hoặc lặp.",
     "example": "10 người đo hai lần có 20 dòng nhưng 10 cặp tối đa.",
     "note": "Không ghép cặp chỉ theo thứ tự dòng.",
-    "source": "https://www.equator-network.org/",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -8155,7 +8155,7 @@
     "example": "Hiển thị ký hiệu <10 phải giữ nguyên chữ nhìn thấy.",
     "note": "Không dùng dữ liệu chưa tin cậy làm mã thực thi.",
     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -8186,8 +8186,8 @@
     "explanation": "Parser chỉ xác nhận cú pháp; schema và quy tắc nghiệp vụ kiểm tra thêm nội dung cấu trúc.",
     "example": "Một bài thiếu title vẫn có thể là JSON hợp lệ.",
     "note": "Không tự thêm trường giả để làm test pass.",
-    "source": "https://json-schema.org/",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://developers.openai.com/api/docs/guides/structured-outputs",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -8202,8 +8202,8 @@
     "explanation": "Sitemap hỗ trợ khám phá URL, không đảm bảo được máy tìm kiếm lập chỉ mục. Canonical phải phản ánh phiên bản ưu tiên.",
     "example": "Trang bài mới cần URL đúng hostname và đường dẫn.",
     "note": "Không coi sitemap có URL là bằng chứng thứ hạng tìm kiếm.",
-    "source": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -8362,8 +8362,8 @@
     "explanation": "Caption phải đọc được trong thời gian hiển thị. Phụ đề lời thoại và chữ nhấn ý có mục đích khác nhau.",
     "example": "Cảnh 3 giây chỉ nên có cụm chữ ngắn dễ đọc.",
     "note": "Kiểm tra video thực trước khi xuất bản.",
-    "source": "https://www.w3.org/WAI/",
-    "sourceLabel": "Nguồn nền tảng tham khảo; Prompt và ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm từng công cụ",
+    "source": "https://www.w3.org/WAI/test-evaluate/easy-checks/captions/",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -8474,8 +8474,8 @@
     "explanation": "Giá trị số đặc biệt có thể là mã chưa biết, không áp dụng hoặc từ chối trả lời. Không mặc nhiên coi 99 hay -1 là thiếu nếu chưa có định nghĩa.",
     "example": "Mã 999 biểu thị thiếu theo từ điển sẽ làm sai trung bình nếu tính như số đo.",
     "note": "Giữ mã gốc và quy tắc chuyển đổi.",
-    "source": "https://www.equator-network.org/",
-    "sourceLabel": "Nguồn nền tảng tham khảo; hướng dẫn Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ",
+    "source": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -8570,10 +8570,10 @@
     "explanation": "Tên trường là một phần hợp đồng dữ liệu; đổi tên hiển thị có thể ảnh hưởng tham chiếu nếu ứng dụng không tự cập nhật.",
     "example": "Script đọc patient_id sẽ lỗi nếu cột bị đổi thành ID mà không có ánh xạ.",
     "note": "Không đổi schema nguồn ngoài phạm vi được phép.",
-    "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-    "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
+    "source": "https://support.microsoft.com/en-us/excel/get-started/overview-of-formulas-in-excel",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "topic"
   },
   {
     "id": "ai-faq-ai-thieu-phien-ban-tieu-chuan",
@@ -8585,7 +8585,7 @@
     "prompt": "Từ [tiêu chuẩn, ngày dữ liệu và mục tiêu phân tích], xác định phiên bản thực tế đã dùng, phiên bản đối chiếu và quy tắc chuyển đổi có căn cứ. Ghi phần không thể quy đổi.",
     "explanation": "Thay đổi ngưỡng hoặc phương pháp giữa phiên bản có thể ảnh hưởng so sánh. Cần lưu cả quy tắc gốc và quy tắc phân tích lại nếu được phép.",
     "example": "Kết quả phân loại theo ngưỡng cũ không tự đổi sang ngưỡng mới khi thiếu giá trị đo gốc.",
-    "note": "Không tự áp dụng hồi cứu tiêu chuẩn chưa được phê duyệt.",
+    "note": "CLSI chỉ là ví dụ về một tổ chức tiêu chuẩn. Cần xác định chính xác tài liệu, ấn bản, ngày hiệu lực và quy định chuyên môn áp dụng. Không tự quy đổi kết quả cũ khi thiếu dữ liệu gốc hoặc tiêu chuẩn cho phép.",
     "source": "https://clsi.org/",
     "sourceLabel": "Nguồn nền tảng tham khảo; hướng dẫn Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ",
     "updated": "2026-12-23",
@@ -8683,7 +8683,7 @@
     "example": "Hàm tính tổng đúng với ba số dương nhưng sai với số âm cần test thêm.",
     "note": "Không dùng dữ liệu thật nhạy cảm để thử khi chưa có quyền.",
     "source": "https://docs.python.org/3/library/unittest.html",
-    "sourceLabel": "Nguồn nền tảng tham khảo; hướng dẫn Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -8699,7 +8699,7 @@
     "example": "File json.py trong dự án có thể xung đột module json chuẩn.",
     "note": "Không xóa môi trường hoặc cài gói lạ khi chưa xác định lỗi.",
     "source": "https://docs.python.org/3/tutorial/modules.html",
-    "sourceLabel": "Nguồn nền tảng tham khảo; hướng dẫn Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
@@ -8730,8 +8730,8 @@
     "explanation": "Slug từ tiêu đề có thể khác ID ổn định, nhất là dấu tiếng Việt hoặc tên trùng. Dùng dữ liệu nguồn thay tự đoán.",
     "example": "Tiêu đề có dấu nhưng file dùng ID ai-cau-truc.html.",
     "note": "Không tạo liên kết khi chưa có trang đích.",
-    "source": "https://docs.github.com/en/pages",
-    "sourceLabel": "Nguồn nền tảng tham khảo; hướng dẫn Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ",
+    "source": "https://docs.github.com/en/pages/getting-started-with-github-pages/troubleshooting-404-errors-for-github-pages-sites",
+    "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
     "sourceScope": "topic"
   },
