@@ -9673,5 +9673,365 @@
     "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Đổi mọi dấu phẩy thành dấu chấm phẩy. Tôi dùng [thiết lập vùng và phiên bản], công thức [chuỗi] lỗi [mã]. Xác định dấu phân cách đối số, dấu thập phân và chuỗi văn bản; chỉ sửa phần cần thiết, thử bằng dữ liệu mẫu. AI prompt câu lệnh",
     "summary": "Điều chỉnh đúng thiết lập địa phương.",
     "url": "ai-bai/ai-ai-dinh-dang-cong-thuc-vung.html"
+  },
+  {
+    "id": "ai-classification-regression",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Phân loại và hồi quy trong học máy",
+    "keywords": "Bài học AI cơ bản Mọi bài toán dự đoán đều là phân loại? Phân loại các nhiệm vụ dự đoán giá nhà, nhận diện thư rác, dự báo lượng hàng bán và phân nhóm khách. Nêu kiểu đầu ra, dữ liệu cần và chỉ số đánh giá thích hợp. AI prompt câu lệnh",
+    "summary": "Phân biệt dự đoán nhãn và giá trị số.",
+    "url": "ai-bai/ai-classification-regression.html"
+  },
+  {
+    "id": "ai-unsupervised-learning",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Học không giám sát là gì?",
+    "keywords": "Bài học AI cơ bản AI tự chia nhóm thì nhóm nào cũng có ý nghĩa? Giải thích phân cụm trên dữ liệu giả lập gồm tần suất và giá trị mua. Nêu ảnh hưởng của chuẩn hóa, số cụm và cách đánh giá ý nghĩa thực tế. AI prompt câu lệnh",
+    "summary": "Hiểu phân cụm khi chưa có nhãn.",
+    "url": "ai-bai/ai-unsupervised-learning.html"
+  },
+  {
+    "id": "ai-reinforcement-learning",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Học tăng cường khác học có giám sát thế nào?",
+    "keywords": "Bài học AI cơ bản AI cứ được thưởng là học đúng? Mô tả trò chơi lưới giả lập với trạng thái, hành động, phần thưởng và chính sách. Chỉ ra cách phần thưởng thiết kế sai tạo hành vi ngoài ý muốn. AI prompt câu lệnh",
+    "summary": "Hiểu tác nhân, môi trường và phần thưởng.",
+    "url": "ai-bai/ai-reinforcement-learning.html"
+  },
+  {
+    "id": "ai-transformer",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Transformer và cơ chế attention",
+    "keywords": "Bài học AI cơ bản Attention có nghĩa AI tập trung như con người? Giải thích attention bằng câu có đại từ chỉ đối tượng ở đầu câu. Phân biệt trọng số attention với giải thích nhân quả của đầu ra. AI prompt câu lệnh",
+    "summary": "Hiểu cách mô hình kết hợp thông tin trong chuỗi.",
+    "url": "ai-bai/ai-transformer.html"
+  },
+  {
+    "id": "ai-pretraining",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Tiền huấn luyện mô hình ngôn ngữ",
+    "keywords": "Bài học AI cơ bản AI được cài sẵn mọi câu trả lời? Giải thích tiền huấn luyện dự đoán token trên văn bản giả lập, sau đó phân biệt với tinh chỉnh theo chỉ dẫn và truy xuất tài liệu khi sử dụng. AI prompt câu lệnh",
+    "summary": "Hiểu bước học biểu diễn từ dữ liệu lớn.",
+    "url": "ai-bai/ai-pretraining.html"
+  },
+  {
+    "id": "ai-instruction-tuning",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Instruction tuning và khả năng làm theo yêu cầu",
+    "keywords": "Bài học AI cơ bản Mô hình ngôn ngữ nào cũng làm theo lệnh tốt? Mô tả sự khác biệt giữa tiếp tục câu và trả lời yêu cầu tóm tắt theo bảng. Nêu cách đánh giá việc tuân thủ chỉ dẫn mà không dựa vào văn phong. AI prompt câu lệnh",
+    "summary": "Phân biệt học tiếp văn bản và học trả lời chỉ dẫn.",
+    "url": "ai-bai/ai-instruction-tuning.html"
+  },
+  {
+    "id": "ai-probability-calibration",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Hiệu chỉnh xác suất dự đoán AI",
+    "keywords": "Bài học AI cơ bản Mô hình báo 90% chắc chắn là 90% đúng? Giải thích calibration với nhóm 100 dự đoán xác suất khoảng 0,8 và 60 kết quả đúng. Phân biệt độ chính xác phân loại và hiệu chỉnh xác suất. AI prompt câu lệnh",
+    "summary": "Hiểu xác suất dự đoán và tần suất quan sát.",
+    "url": "ai-bai/ai-probability-calibration.html"
+  },
+  {
+    "id": "ai-distribution-shift",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Dịch chuyển phân bố dữ liệu AI",
+    "keywords": "Bài học AI cơ bản Mô hình đạt điểm cao sẽ luôn đạt điểm đó? So sánh hệ thống phân loại ảnh rõ trong tập thử với ảnh mờ từ thiết bị khác. Nêu dấu hiệu dịch chuyển và kế hoạch đánh giá lại. AI prompt câu lệnh",
+    "summary": "Nhận biết khi môi trường sử dụng khác dữ liệu đánh giá.",
+    "url": "ai-bai/ai-distribution-shift.html"
+  },
+  {
+    "id": "ai-context-vs-memory",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Ngữ cảnh phiên chat và bộ nhớ khác nhau thế nào?",
+    "keywords": "Bài học AI cơ bản AI nhớ mọi nội dung tôi từng gửi? Giải thích khác biệt giữa nội dung gửi trong phiên, thông tin được lưu hoặc truy xuất và dữ liệu huấn luyện. Nêu cách cung cấp lại quyết định quan trọng. AI prompt câu lệnh",
+    "summary": "Phân biệt dữ liệu phiên hiện tại và cá nhân hóa lâu dài.",
+    "url": "ai-bai/ai-context-vs-memory.html"
+  },
+  {
+    "id": "ai-model-versioning",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Quản lý phiên bản mô hình AI",
+    "keywords": "Bài học AI cơ bản Cùng tên AI thì kết quả luôn giống nhau? Lập nhật ký thử nghiệm gồm tên mô hình được hiển thị, phiên bản nếu có, ngày, công cụ, prompt, tập thử và tiêu chí. Nêu cách phát hiện hồi quy sau cập nhật. AI prompt câu lệnh",
+    "summary": "Giữ khả năng so sánh khi công cụ thay đổi.",
+    "url": "ai-bai/ai-model-versioning.html"
+  },
+  {
+    "id": "ai-bang-hoi-dap-tuong-tac",
+    "domain": "ai",
+    "category": "ChatGPT",
+    "title": "Tự học theo phương pháp hỏi gợi mở với ChatGPT",
+    "keywords": "Bài học ChatGPT Giải luôn bài này. Hướng dẫn tôi giải [bài], mỗi lượt chỉ đưa một câu hỏi gợi mở. Đợi tôi trả lời, nhận xét và chỉ đưa lời giải đầy đủ khi tôi yêu cầu. AI prompt câu lệnh",
+    "summary": "Luyện giải quyết vấn đề thay vì nhận đáp án ngay.",
+    "url": "ai-bai/ai-bang-hoi-dap-tuong-tac.html"
+  },
+  {
+    "id": "ai-phan-tich-anh-tai-lieu",
+    "domain": "ai",
+    "category": "ChatGPT",
+    "title": "Chuyển ảnh tài liệu thành văn bản có đối chiếu",
+    "keywords": "Bài học ChatGPT Gõ lại ảnh này cho tôi. Từ [ảnh đã được phép dùng], chép văn bản theo thứ tự đọc, giữ tiêu đề và số mục. Ghi [không rõ] ở chữ mờ, không tự bổ sung; lập bảng vị trí cần kiểm tra. AI prompt câu lệnh",
+    "summary": "Giữ cấu trúc và đánh dấu phần mờ.",
+    "url": "ai-bai/ai-phan-tich-anh-tai-lieu.html"
+  },
+  {
+    "id": "ai-chuyen-ghi-chu-thanh-viec",
+    "domain": "ai",
+    "category": "ChatGPT",
+    "title": "Chuyển ghi chú rời thành danh sách đầu việc",
+    "keywords": "Bài học ChatGPT Sắp xếp ghi chú này. Từ [ghi chú], lập bảng đầu việc, kết quả cần đạt, hạn đã ghi, người phụ trách đã xác nhận và việc phụ thuộc. Ghi không rõ nếu thiếu; tách ý tưởng khỏi cam kết. AI prompt câu lệnh",
+    "summary": "Tách việc cần làm khỏi thông tin tham khảo.",
+    "url": "ai-bai/ai-chuyen-ghi-chu-thanh-viec.html"
+  },
+  {
+    "id": "ai-kiem-tra-van-ban-song-ngu",
+    "domain": "ai",
+    "category": "ChatGPT",
+    "title": "Dùng ChatGPT đối chiếu hai bản ngôn ngữ",
+    "keywords": "Bài học ChatGPT Bản dịch có ổn không? So [bản gốc] với [bản dịch] theo đoạn. Ghi phần thiếu, thừa, số liệu sai, thuật ngữ và điều kiện bị đổi; đề xuất sửa từng vị trí. AI prompt câu lệnh",
+    "summary": "Phát hiện thiếu câu, số liệu và nghĩa khác.",
+    "url": "ai-bai/ai-kiem-tra-van-ban-song-ngu.html"
+  },
+  {
+    "id": "ai-lap-bang-kiem-thuc-hanh",
+    "domain": "ai",
+    "category": "ChatGPT",
+    "title": "Dùng ChatGPT luyện thao tác theo checklist",
+    "keywords": "Bài học ChatGPT Chỉ tôi cách làm nhanh. Với [nhiệm vụ và môi trường], lập checklist chuẩn bị, thao tác, dấu hiệu đúng và phương án khi lỗi. Hỏi phiên bản nếu cần, không dựng tên menu. AI prompt câu lệnh",
+    "summary": "Tạo hướng dẫn có điểm kiểm tra tại từng bước.",
+    "url": "ai-bai/ai-lap-bang-kiem-thuc-hanh.html"
+  },
+  {
+    "id": "ai-tom-tat-nhieu-nguon",
+    "domain": "ai",
+    "category": "Gemini",
+    "title": "Tổng hợp nhiều nguồn theo câu hỏi bằng Gemini",
+    "keywords": "Bài học Gemini Gộp tài liệu thành một kết luận. Từ [A,B,C] nếu truy cập được, lập bảng luận điểm, nguồn hỗ trợ, nguồn trái chiều và khoảng trống. Tổng hợp chỉ phần chung có căn cứ. AI prompt câu lệnh",
+    "summary": "Giữ danh tính và phạm vi từng nguồn.",
+    "url": "ai-bai/ai-tom-tat-nhieu-nguon.html"
+  },
+  {
+    "id": "ai-tao-bo-tu-vung",
+    "domain": "ai",
+    "category": "Gemini",
+    "title": "Dùng Gemini xây bộ từ vựng từ bài đọc",
+    "keywords": "Bài học Gemini Dịch hết từ khó. Từ [đoạn văn], chọn 12 từ theo mức [trình độ], ghi nghĩa trong ngữ cảnh, câu nguồn ngắn, ví dụ mới và câu kiểm tra. AI prompt câu lệnh",
+    "summary": "Học thuật ngữ ngay trong ngữ cảnh.",
+    "url": "ai-bai/ai-tao-bo-tu-vung.html"
+  },
+  {
+    "id": "ai-phan-tich-bang-mau",
+    "domain": "ai",
+    "category": "Gemini",
+    "title": "Dùng Gemini khám phá bảng dữ liệu mẫu",
+    "keywords": "Bài học Gemini Tìm mọi insight trong file. Từ [bảng giả lập], mô tả cấu trúc, kiểm tra giá trị bất thường và đề xuất 3 câu hỏi phân tích có thể trả lời. Chỉ tính khi có đủ dữ liệu và công cụ. AI prompt câu lệnh",
+    "summary": "Đặt câu hỏi có phạm vi và kiểm tra dữ liệu.",
+    "url": "ai-bai/ai-phan-tich-bang-mau.html"
+  },
+  {
+    "id": "ai-tao-dan-y-bai-giang",
+    "domain": "ai",
+    "category": "Gemini",
+    "title": "Dùng Gemini chuẩn bị dàn ý bài giảng",
+    "keywords": "Bài học Gemini Tạo bài giảng hay. Từ [tài liệu và đối tượng], viết mục tiêu có thể kiểm tra, nội dung theo trình tự, ví dụ, hoạt động và câu đánh giá. Ghi phần cần nguồn bổ sung. AI prompt câu lệnh",
+    "summary": "Tổ chức bài học theo mục tiêu đo được.",
+    "url": "ai-bai/ai-tao-dan-y-bai-giang.html"
+  },
+  {
+    "id": "ai-soan-quy-uoc-bien-tap",
+    "domain": "ai",
+    "category": "Claude",
+    "title": "Thiết lập quy ước biên tập tài liệu với Claude",
+    "keywords": "Bài học Claude Viết lại theo văn phong hay hơn. Từ [mẫu văn phong], lập quy ước ngắn về thuật ngữ, câu, tiêu đề, trích dẫn và phần không được sửa. Áp dụng thử một đoạn rồi đối chiếu nghĩa. AI prompt câu lệnh",
+    "summary": "Duy trì phong cách mà không đổi nội dung.",
+    "url": "ai-bai/ai-soan-quy-uoc-bien-tap.html"
+  },
+  {
+    "id": "ai-trich-bang-yeu-cau",
+    "domain": "ai",
+    "category": "Claude",
+    "title": "Trích yêu cầu bắt buộc từ tài liệu dài bằng Claude",
+    "keywords": "Bài học Claude Đọc tài liệu và cho tôi việc cần làm. Từ [văn bản], trích yêu cầu bắt buộc, khuyến nghị và thông tin mô tả riêng. Ghi điều kiện áp dụng, thời hạn và vị trí nguyên văn ngắn. AI prompt câu lệnh",
+    "summary": "Tạo danh sách điều kiện có vị trí nguồn.",
+    "url": "ai-bai/ai-trich-bang-yeu-cau.html"
+  },
+  {
+    "id": "ai-kiem-tra-chuoi-lap-luan",
+    "domain": "ai",
+    "category": "Claude",
+    "title": "Dùng Claude kiểm tra lập luận trong báo cáo",
+    "keywords": "Bài học Claude Đọc báo cáo và phản biện. Từ [báo cáo], lập bảng luận điểm, dữ kiện hỗ trợ, giả định ngầm, bước suy luận và kết luận. Chỉ ra điểm nhảy logic, đề xuất cách viết chính xác hơn. AI prompt câu lệnh",
+    "summary": "Phát hiện kết luận không theo tiền đề.",
+    "url": "ai-bai/ai-kiem-tra-chuoi-lap-luan.html"
+  },
+  {
+    "id": "ai-doi-chieu-phu-luc",
+    "domain": "ai",
+    "category": "Claude",
+    "title": "Dùng Claude đối chiếu phụ lục với nội dung chính",
+    "keywords": "Bài học Claude Đọc phụ lục có ổn không? So [nội dung chính] với [phụ lục], lập bảng tham chiếu, tên biến, số mục, đơn vị và phiên bản. Ghi phụ lục thiếu hoặc nội dung không có tham chiếu. AI prompt câu lệnh",
+    "summary": "Phát hiện bảng và biểu mẫu không đồng bộ.",
+    "url": "ai-bai/ai-doi-chieu-phu-luc.html"
+  },
+  {
+    "id": "ai-excel-giai-thich-pivot",
+    "domain": "ai",
+    "category": "Copilot",
+    "title": "Dùng Copilot hỗ trợ giải thích PivotTable",
+    "keywords": "Bài học Copilot Pivot này cho biết gì? Từ [bảng nguồn và cấu hình pivot], giải thích trường hàng, cột, giá trị, phép tổng hợp và bộ lọc; đối chiếu 2 ô kết quả với nguồn. AI prompt câu lệnh",
+    "summary": "Hiểu trường, phép tổng hợp và bộ lọc.",
+    "url": "ai-bai/ai-excel-giai-thich-pivot.html"
+  },
+  {
+    "id": "ai-powerpoint-loi-thuyet-trinh",
+    "domain": "ai",
+    "category": "Copilot",
+    "title": "Dùng Copilot hỗ trợ viết lời thuyết trình",
+    "keywords": "Bài học Copilot Viết lời đọc cho mọi slide. Từ [slide], tạo note mỗi slide trong [thời lượng], nêu thông điệp, chuyển ý và số liệu quan trọng. Không thêm kết quả hoặc lặp toàn bộ màn chiếu. AI prompt câu lệnh",
+    "summary": "Giữ lời nói phù hợp nội dung slide.",
+    "url": "ai-bai/ai-powerpoint-loi-thuyet-trinh.html"
+  },
+  {
+    "id": "ai-word-kiem-tra-muc-luc",
+    "domain": "ai",
+    "category": "Copilot",
+    "title": "Dùng Copilot rà soát bố cục và mục lục Word",
+    "keywords": "Bài học Copilot Sửa mục lục tự động. Từ [tài liệu], lập danh sách tiêu đề dự kiến và cấp, phát hiện mục trùng, bỏ cấp hoặc số thứ tự lệch. Đề xuất sửa và kiểm tra mục lục sau cập nhật. AI prompt câu lệnh",
+    "summary": "Kiểm tra cấp tiêu đề, số mục và tham chiếu.",
+    "url": "ai-bai/ai-word-kiem-tra-muc-luc.html"
+  },
+  {
+    "id": "ai-email-tom-tat-luong",
+    "domain": "ai",
+    "category": "Copilot",
+    "title": "Tóm tắt chuỗi thư dài với Copilot",
+    "keywords": "Bài học Copilot Tóm tắt tất cả email liên quan. Từ [chuỗi thư được phép đọc], lập dòng thời gian, câu hỏi mở, quyết định gần nhất có bằng chứng và đầu việc. Ghi thư chưa đọc hoặc thiếu tệp. AI prompt câu lệnh",
+    "summary": "Tách quyết định cuối cùng khỏi đề xuất cũ.",
+    "url": "ai-bai/ai-email-tom-tat-luong.html"
+  },
+  {
+    "id": "ai-nguon-tai-lieu-phien-ban",
+    "domain": "ai",
+    "category": "NotebookLM",
+    "title": "Quản lý phiên bản nguồn trong NotebookLM",
+    "keywords": "Bài học NotebookLM Thêm cả bản cũ và mới vào sổ. Từ [danh sách nguồn], lập bảng tên, phiên bản, ngày, trạng thái hiệu lực đã xác minh và mục đích sử dụng. Ghi nguồn nào chỉ dùng đối chiếu lịch sử. AI prompt câu lệnh",
+    "summary": "Tránh trích nhầm tài liệu đã thay thế.",
+    "url": "ai-bai/ai-nguon-tai-lieu-phien-ban.html"
+  },
+  {
+    "id": "ai-cau-hoi-khong-co-nguon",
+    "domain": "ai",
+    "category": "NotebookLM",
+    "title": "Đặt câu hỏi kiểm tra khoảng trống nguồn trong NotebookLM",
+    "keywords": "Bài học NotebookLM Tìm câu trả lời bằng mọi cách. Từ [nguồn đã chọn], xác định câu nào có căn cứ trực tiếp, câu nào chỉ có suy luận và câu nào không đủ thông tin. Gợi ý loại tài liệu cần bổ sung. AI prompt câu lệnh",
+    "summary": "Nhận diện nội dung chưa được cung cấp.",
+    "url": "ai-bai/ai-cau-hoi-khong-co-nguon.html"
+  },
+  {
+    "id": "ai-bang-doi-chieu-chuong",
+    "domain": "ai",
+    "category": "NotebookLM",
+    "title": "Tạo bảng đối chiếu chủ đề giữa các chương trong NotebookLM",
+    "keywords": "Bài học NotebookLM Tóm tắt tất cả các chương. Từ [các chương đã chọn], lập bảng khái niệm, định nghĩa ở chương nền, ví dụ ở chương ứng dụng, vị trí dẫn chứng và điểm khác. AI prompt câu lệnh",
+    "summary": "Liên kết định nghĩa với ví dụ và ứng dụng.",
+    "url": "ai-bai/ai-bang-doi-chieu-chuong.html"
+  },
+  {
+    "id": "ai-phishing-ai",
+    "domain": "ai",
+    "category": "Bảo mật và kiểm chứng",
+    "title": "Nhận diện email giả mạo có nội dung AI",
+    "keywords": "Bài học Bảo mật và kiểm chứng Email viết trôi chảy chắc là thật? Từ [email đã che dữ liệu], lập dấu hiệu cần kiểm tra: địa chỉ gửi, tên miền, link, yêu cầu chuyển tiền hoặc cung cấp mã. Đề xuất xác minh qua kênh đã biết. AI prompt câu lệnh",
+    "summary": "Kiểm tra người gửi và yêu cầu bất thường.",
+    "url": "ai-bai/ai-phishing-ai.html"
+  },
+  {
+    "id": "ai-du-lieu-ban-quyen-nguon",
+    "domain": "ai",
+    "category": "Bảo mật và kiểm chứng",
+    "title": "Lập hồ sơ xuất xứ nguồn dữ liệu cho AI",
+    "keywords": "Bài học Bảo mật và kiểm chứng Tài liệu công khai đều dùng tự do? Lập bảng [nguồn dữ liệu] gồm nơi phát hành, URL, ngày lấy, giấy phép, phạm vi được dùng, giới hạn và người xác nhận. Đánh dấu chưa rõ. AI prompt câu lệnh",
+    "summary": "Theo dõi nguồn, giấy phép và phạm vi dùng.",
+    "url": "ai-bai/ai-du-lieu-ban-quyen-nguon.html"
+  },
+  {
+    "id": "ai-ai-review-human",
+    "domain": "ai",
+    "category": "Bảo mật và kiểm chứng",
+    "title": "Thiết kế bước duyệt của con người trong quy trình AI",
+    "keywords": "Bài học Bảo mật và kiểm chứng Tự động phê duyệt tất cả kết quả AI. Từ [quy trình], phân loại tác vụ chỉ gợi ý, cần duyệt, không được tự động. Ghi người duyệt, bằng chứng cần có và cách xử lý khi AI không chắc. AI prompt câu lệnh",
+    "summary": "Xác định trường hợp không được tự động quyết định.",
+    "url": "ai-bai/ai-ai-review-human.html"
+  },
+  {
+    "id": "ai-data-retention-ai",
+    "domain": "ai",
+    "category": "Bảo mật và kiểm chứng",
+    "title": "Thời hạn lưu dữ liệu khi dùng AI",
+    "keywords": "Bài học Bảo mật và kiểm chứng Xóa chat thì mọi dữ liệu biến mất ngay? Lập checklist nơi dữ liệu có thể tồn tại: chat, file tải lên, log, bản tải xuống, sao lưu và hệ thống kết nối. Đối chiếu chính sách hiện hành của từng nơi. AI prompt câu lệnh",
+    "summary": "Quản lý vòng đời dữ liệu đầu vào và đầu ra.",
+    "url": "ai-bai/ai-data-retention-ai.html"
+  },
+  {
+    "id": "ai-safe-test-data",
+    "domain": "ai",
+    "category": "Bảo mật và kiểm chứng",
+    "title": "Tạo bộ dữ liệu thử không chứa thông tin thật",
+    "keywords": "Bài học Bảo mật và kiểm chứng Lấy một ít hồ sơ thật để thử AI. Tạo bảng giả lập theo [schema], không dùng tên, mã hoặc địa chỉ thật. Bao gồm giá trị thường, thiếu, trùng, ngoại lệ và kết quả kỳ vọng. AI prompt câu lệnh",
+    "summary": "Kiểm thử hệ thống mà không phát tán hồ sơ nhạy cảm.",
+    "url": "ai-bai/ai-safe-test-data.html"
+  },
+  {
+    "id": "ai-cosine-similarity",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Độ tương đồng cosine trong tìm kiếm vector",
+    "keywords": "Bài học AI cơ bản Cosine 0,9 nghĩa là đúng 90%? Giải thích cosine giữa vector bằng ví dụ hai vector đơn giản, phân biệt điểm tương đồng với xác suất đúng. Nêu cách chọn ngưỡng dựa trên tập kiểm thử. AI prompt câu lệnh",
+    "summary": "Hiểu so sánh hướng của vector.",
+    "url": "ai-bai/ai-cosine-similarity.html"
+  },
+  {
+    "id": "ai-top-k-search",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Top-k trong truy xuất tài liệu AI",
+    "keywords": "Bài học AI cơ bản Cứ lấy top 100 là tốt nhất? So sánh k=3,10,30 trên [tập truy vấn], đo recall@k, thời gian và lượng văn bản đưa vào mô hình. Đề xuất k phù hợp tiêu chí. AI prompt câu lệnh",
+    "summary": "Chọn số ứng viên theo độ bao phủ và chi phí.",
+    "url": "ai-bai/ai-top-k-search.html"
+  },
+  {
+    "id": "ai-inverted-index",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Chỉ mục đảo trong tìm kiếm từ khóa",
+    "keywords": "Bài học AI cơ bản Tìm kiếm phải đọc mọi bài mỗi lần? Minh họa chỉ mục đảo từ ba tài liệu giả lập, ghi mỗi từ xuất hiện trong tài liệu nào. Mô tả truy vấn giao và hợp danh sách kết quả. AI prompt câu lệnh",
+    "summary": "Hiểu cách tra từ đến tài liệu.",
+    "url": "ai-bai/ai-inverted-index.html"
+  },
+  {
+    "id": "ai-bm25",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "BM25 xếp hạng tìm kiếm từ khóa thế nào?",
+    "keywords": "Bài học AI cơ bản Bài nhắc từ khóa nhiều nhất luôn đứng đầu? Giải thích vai trò của tần suất, độ hiếm từ và chuẩn hóa độ dài trong BM25 bằng ba văn bản ngắn. So sánh với đếm số lần xuất hiện đơn giản. AI prompt câu lệnh",
+    "summary": "Hiểu tần suất từ, độ hiếm và độ dài văn bản.",
+    "url": "ai-bai/ai-bm25.html"
+  },
+  {
+    "id": "ai-grounding",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Grounding trong câu trả lời AI",
+    "keywords": "Bài học AI cơ bản AI có dẫn link thì đã grounded? Giải thích grounding bằng câu hỏi từ [tài liệu]. Lập bảng nhận định, đoạn nguồn hỗ trợ và phần suy luận; đánh dấu nhận định không có căn cứ. AI prompt câu lệnh",
+    "summary": "Liên kết nhận định với dữ liệu và nguồn.",
+    "url": "ai-bai/ai-grounding.html"
   }
 ]
