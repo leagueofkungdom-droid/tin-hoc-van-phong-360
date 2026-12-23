@@ -7546,8 +7546,8 @@
     "domain": "ai",
     "category": "Bảo mật và kiểm chứng",
     "title": "Ẩn danh dữ liệu trước khi đưa vào AI",
-    "keywords": "Bài học Bảo mật và kiểm chứng Tải file khách hàng để AI phân tích được không? Hãy hướng dẫn tạo một bộ dữ liệu giả lập có cùng cấu trúc cột với bảng [chỉ mô tả tên cột], không sử dụng dữ liệu người thật. Tạo 10 dòng để thử công thức. AI prompt câu lệnh",
-    "summary": "Giảm rủi ro lộ dữ liệu cá nhân và nội bộ.",
+    "keywords": "Bài học Bảo mật và kiểm chứng Xóa tên bệnh nhân là có thể gửi dữ liệu vào AI? Chỉ từ [tên cột, mục đích xử lý và quy định đơn vị], lập bảng nguy cơ nhận dạng trực tiếp và gián tiếp; đề xuất bỏ trường không cần thiết, tổng hợp hoặc làm thô biến hiếm, giả danh nếu cần liên kết nội bộ và kiểm soát khóa riêng. Nêu rủi ro tái nhận dạng còn lại, điều kiện phê duyệt và phương án dùng dữ liệu giả lập thay thế. Không yêu cầu tải hồ sơ thật. AI prompt câu lệnh",
+    "summary": "Phân biệt loại định danh, giả danh, ẩn danh và dữ liệu tổng hợp trước khi chia sẻ.",
     "url": "ai-bai/ai-an-danh.html"
   },
   {
@@ -8509,7 +8509,7 @@
     "domain": "ai",
     "category": "Kỹ thuật Prompt",
     "title": "Yêu cầu đầu ra theo schema",
-    "keywords": "Bài học Kỹ thuật Prompt Xuất đúng định dạng. Trích [dữ liệu] thành bản ghi id duy nhất, date YYYY-MM-DD, status thuộc pending/done/unknown, amount là số hoặc null. Liệt kê bản ghi lỗi riêng. AI prompt câu lệnh",
+    "keywords": "Bài học Kỹ thuật Prompt Xuất đúng định dạng. Với [dữ liệu], xuất mảng đối tượng có id chuỗi không rỗng, date dạng YYYY-MM-DD, status thuộc pending/done/unknown, amount là số hoặc null. Yêu cầu đủ bốn khóa, không thêm khóa. Kiểm tra JSON Schema và các quy tắc nghiệp vụ bổ sung: ID không trùng, ngày lịch hợp lệ. Liệt kê bản ghi lỗi riêng. AI prompt câu lệnh",
     "summary": "Kiểm soát miền giá trị và trường bắt buộc.",
     "url": "ai-bai/ai-schema-du-lieu.html"
   },
@@ -9553,7 +9553,7 @@
     "domain": "ai",
     "category": "AI trong nghiên cứu",
     "title": "Prompt kiểm tra diễn giải p-value",
-    "keywords": "Prompt mẫu AI trong nghiên cứu p=0,03 nghĩa là giả thuyết không đúng chỉ 3%? Giải thích p-value từ [giả thuyết, kiểm định và kết quả], nêu giả định, độ lớn hiệu ứng và CI nếu có. Đề xuất cách báo cáo phù hợp, không suy ra xác suất giả thuyết đúng. AI prompt câu lệnh",
+    "keywords": "Prompt mẫu AI trong nghiên cứu p = 0,03 nghĩa là xác suất H₀ đúng chỉ 3%? Từ [giả thuyết H₀ và H₁, phép kiểm định, thống kê kiểm định, p-value, ước lượng và CI], giải thích p-value có điều kiện theo H₀ và các giả định. Trình bày độ lớn hiệu ứng, CI, ý nghĩa thực tiễn và giới hạn. Không diễn giải p-value như xác suất H₀ đúng. AI prompt câu lệnh",
     "summary": "Tránh nhầm p-value với xác suất giả thuyết đúng.",
     "url": "ai-bai/ai-kiem-tra-pvalue.html"
   },
@@ -9660,9 +9660,9 @@
     "id": "ai-ai-bi-trung-noi-dung",
     "domain": "ai",
     "category": "Hỏi đáp và xử lý lỗi",
-    "title": "AI tạo nhiều bài khác tiêu đề nhưng trùng nội dung",
-    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Đổi tiêu đề để mỗi bài đều khác nhau. Từ [danh mục bài], nhóm theo câu hỏi người dùng, nhiệm vụ, phương pháp và đầu ra. Ghi cặp gần trùng, điểm khác thực chất và đề xuất gộp hoặc viết lại; giữ ID cho bài đã xuất bản nếu phù hợp. AI prompt câu lệnh",
-    "summary": "Phát hiện trùng ý định và nhiệm vụ.",
+    "title": "Rà soát trùng nội dung hàng loạt trong thư viện AI",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Đổi tiêu đề để mỗi bài đều khác nhau. Từ [danh mục bài gồm ID, câu hỏi, mục tiêu, thao tác, đầu ra và ví dụ], nhóm các bài có cùng ý định. Với mỗi cụm, lập bảng ID đại diện, ID nghi trùng, khác biệt có giá trị, hành động giữ/viết lại/hợp nhất và ảnh hưởng liên kết. Ưu tiên so cặp trong cụm thay vì kết luận theo tiêu đề. AI prompt câu lệnh",
+    "summary": "Phát hiện cụm bài gần trùng khi nghiệm thu cả danh mục.",
     "url": "ai-bai/ai-ai-bi-trung-noi-dung.html"
   },
   {
@@ -9733,7 +9733,7 @@
     "domain": "ai",
     "category": "AI cơ bản",
     "title": "Hiệu chỉnh xác suất dự đoán AI",
-    "keywords": "Bài học AI cơ bản Mô hình báo 90% chắc chắn là 90% đúng? Giải thích calibration với nhóm 100 dự đoán xác suất khoảng 0,8 và 60 kết quả đúng. Phân biệt độ chính xác phân loại và hiệu chỉnh xác suất. AI prompt câu lệnh",
+    "keywords": "Bài học AI cơ bản Mô hình báo 90% chắc chắn là 90% đúng? Giả sử mô hình nhị phân dự báo xác suất thuộc lớp dương bằng 0,8 cho 100 trường hợp; thực tế 60 trường hợp thuộc lớp dương. Tính tỷ lệ dương quan sát, chênh lệch với dự báo và giải thích hiệu chỉnh xác suất khác độ chính xác phân loại. AI prompt câu lệnh",
     "summary": "Hiểu xác suất dự đoán và tần suất quan sát.",
     "url": "ai-bai/ai-probability-calibration.html"
   },
@@ -11280,9 +11280,9 @@
     "id": "ai-prompt-phan-tach-tieu-chi-dat-va-minh-chung",
     "domain": "ai",
     "category": "Kỹ thuật Prompt",
-    "title": "Yêu cầu phân biệt tiêu chí nghiệm thu và bằng chứng",
-    "keywords": "Bài học Kỹ thuật Prompt Viết bảng nghiệm thu tất cả đạt. Với [tiêu chí], ghi phương pháp kiểm, dữ liệu hoặc log thực tế, trạng thái đạt/chưa đạt/chưa kiểm. Chỉ kết luận đạt nếu có bằng chứng tương ứng. AI prompt câu lệnh",
-    "summary": "Không nhầm danh sách yêu cầu với kết quả thực hiện.",
+    "title": "Lập ma trận tiêu chí và bằng chứng nghiệm thu trước khi kiểm thử",
+    "keywords": "Bài học Kỹ thuật Prompt Viết bảng nghiệm thu tất cả đạt. Trước khi kiểm thử [sản phẩm], lập ma trận ID tiêu chí, yêu cầu quan sát được, ngưỡng đạt, phương pháp, dữ liệu thử, bằng chứng cần lưu và người kiểm. Để trạng thái 'chưa kiểm' đến khi có kết quả thật; không tự báo đạt. AI prompt câu lệnh",
+    "summary": "Chuẩn bị biểu mẫu nghiệm thu có phép thử và ngưỡng đạt.",
     "url": "ai-bai/ai-prompt-phan-tach-tieu-chi-dat-va-minh-chung.html"
   },
   {
@@ -11659,7 +11659,7 @@
     "domain": "ai",
     "category": "AI trong nghiên cứu",
     "title": "Prompt kiểm tra bảng kháng sinh đồ tích lũy",
-    "keywords": "Prompt mẫu AI trong nghiên cứu Tính phần trăm kháng trên mọi chủng. Từ [dữ liệu vi sinh giả danh và quy tắc đã duyệt], lập loài, thuốc, số chủng đủ điều kiện, số có kết quả hợp lệ, S/I/R và tỷ lệ theo định nghĩa. Ghi panel khác nhau và trường thiếu. AI prompt câu lệnh",
+    "keywords": "Prompt mẫu AI trong nghiên cứu Tính phần trăm kháng trên mọi chủng. Từ [bảng tổng hợp không định danh và quy tắc đã duyệt theo CLSI M39], xác định loài, thuốc, số chủng đủ điều kiện, số kết quả AST hợp lệ, S/I/R và %S = nS/N hợp lệ × 100 khi phù hợp. Kiểm tra quy tắc chọn chủng, panel thử, phiên bản tiêu chuẩn diễn giải, thiếu dữ liệu, và tiêu chí tối thiểu để báo cáo. Không tự phân loại lại nếu thiếu MIC/đường kính vòng ức chế hoặc quy tắc đã phê duyệt. AI prompt câu lệnh",
     "summary": "Đối chiếu loài, kháng sinh và mẫu số xét nghiệm.",
     "url": "ai-bai/ai-kiem-tra-bang-ket-qua-amr.html"
   },
@@ -12063,9 +12063,9 @@
     "id": "ai-faq-ai-kiem-tra-tieu-de-giong",
     "domain": "ai",
     "category": "Hỏi đáp và xử lý lỗi",
-    "title": "AI tạo hai bài gần giống nhưng khác câu chữ",
-    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi ID khác nhau thì không trùng nội dung? So [hai bài] về câu hỏi người dùng, tình huống, thao tác, kết quả, ví dụ và lưu ý. Nếu mục tiêu và giải pháp giống nhau, đề xuất hợp nhất hoặc phân biệt rõ phạm vi. AI prompt câu lệnh",
-    "summary": "Hậu kiểm trùng lặp ngữ nghĩa theo mục tiêu sử dụng.",
+    "title": "Hai bài AI gần giống: giữ riêng, viết lại hay hợp nhất?",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi ID khác nhau thì không trùng nội dung? Đọc [bài A] và [bài B]. Trả bảng 5 tiêu chí: người đọc, vấn đề, điều kiện áp dụng, thao tác/giải pháp, đầu ra. Chỉ ra giá trị độc lập của từng bài và đề xuất giữ riêng, viết lại hoặc hợp nhất. Nếu viết lại, đưa phạm vi và ví dụ mới cho bài B; không sửa ID. AI prompt câu lệnh",
+    "summary": "Dùng tiêu chí cụ thể để quyết định với một cặp bài đã nghi trùng.",
     "url": "ai-bai/ai-faq-ai-kiem-tra-tieu-de-giong.html"
   },
   {
