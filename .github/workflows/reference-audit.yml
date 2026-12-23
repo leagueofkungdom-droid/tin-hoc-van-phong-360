@@ -19,8 +19,9 @@ jobs:
           from html import unescape
           raw=Path('tin-hoc.html').read_text()
           guides,_=json.JSONDecoder().raw_decode(raw[raw.index('const guides=')+13:])
+          ai=json.loads(Path('data/ai-guides.json').read_text())
           refs=collections.defaultdict(list)
-          for g in guides:
+          for g in guides+ai:
               for field in ('source','relatedSource'):
                   if g.get(field): refs[g[field]].append(g['id'])
           def request(url,limit=200000):
@@ -45,13 +46,18 @@ jobs:
               print('REFERENCE',json.dumps(r,ensure_ascii=False))
           print('REFERENCE_SUMMARY',json.dumps({'articles':len(guides),'distinct_urls':len(results),'reachable':sum(r['result']=='reachable' for r in results),'unresolved':sum(r['result']!='reachable' for r in results)}))
           base='https://tracuu365.github.io/'
-          for path in ['','tin-hoc.html','data/search-index.json','sitemap.xml']:
+          for path in ['','tin-hoc.html','ai-hoc.html','data/ai-guides.json','ai-bai/ai-cau-truc.html','data/search-index.json','sitemap.xml']:
               status,final,body,error=request(base+path,8000000)
               report={'path':path,'http':status,'error':error}
               if status==200 and path=='tin-hoc.html':
                   try:
                       published,_=json.JSONDecoder().raw_decode(body[body.index('const guides=')+13:])
                       report.update({'published_records':len(published),'matches_checkout':published==guides})
+                  except Exception as e:report['parse_error']=str(e)
+              if status==200 and path=='data/ai-guides.json':
+                  try:
+                      published=json.loads(body)
+                      report.update({'ai_records':len(published),'matches_checkout':published==ai})
                   except Exception as e:report['parse_error']=str(e)
               if status==200 and path=='data/search-index.json':
                   try:report['published_index_records']=len(json.loads(body))
