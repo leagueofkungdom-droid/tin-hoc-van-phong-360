@@ -1,0 +1,9 @@
+DuLieu!D2: =IF(C2="","Thieu",IF(ISNUMBER(C2),IF(C2>=0,"HopLe","Loi"),"Loi"))
+Sao chép đến D7.
+TongHop nhóm A: =SUMIFS(DuLieu!C2:C7,DuLieu!B2:B7,"A",DuLieu!D2:D7,"HopLe")
+Nhóm B: thay "A" bằng "B".
+Tổng: =SUMIF(DuLieu!D2:D7,"HopLe",DuLieu!C2:C7)
+Thiếu: =COUNTIF(DuLieu!D2:D7,"Thieu")
+Lỗi: =COUNTIF(DuLieu!D2:D7,"Loi")
+A=30, B=20, tổng=50; 4 hợp lệ, 1 thiếu, 1 lỗi.
+Đổi dấu phân cách đối số theo thiết lập Excel. Công thức là mẫu để tự nhập và kiểm, chưa phải workbook.

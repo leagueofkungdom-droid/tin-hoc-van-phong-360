@@ -51,7 +51,7 @@
         "Trình bày và thuyết trình",
         "Giải quyết vấn đề thường gặp trong đời sống"
       ],
-      "status": "outline"
+      "status": "published"
     },
     {
       "roman": "V",
@@ -1784,6 +1784,742 @@
           "Không gửi thật; ghi phần chưa thử."
         ]
       ]
+    },
+    {
+      "n": 16,
+      "lead": "Từ một đoạn ghi chú, bạn có thể tạo email, thông báo, biên bản và báo cáo Word. Học cách đi từ dữ kiện đến bản nháp, rồi đến tệp có thể mở và bàn giao. Không cần công cụ AI có chức năng tạo tệp: bạn vẫn có thể dùng Word hoặc trình soạn thảo tương thích để hoàn thành.",
+      "goals": [
+        "Soạn email và văn bản đúng người đọc, đúng dữ kiện.",
+        "Tạo và lưu một báo cáo Word có tiêu đề, bảng và phần cần xử lý.",
+        "Đối chiếu bản cuối với nguồn và kiểm định dạng tệp."
+      ],
+      "sections": [
+        [
+          "1. Chọn loại văn bản trước khi giao việc",
+          "Email để trao đổi và đề nghị hành động; thông báo để truyền đạt nội dung đã xác nhận; biên bản để ghi nhận diễn biến hoặc quyết định; báo cáo để tổng hợp kết quả và vấn đề. Cùng nguồn có thể tạo nhiều sản phẩm, nhưng không nên dùng một mẫu cho mọi mục đích. Hỏi: ai đọc, họ cần biết gì, họ cần làm gì sau khi đọc?\n\nVí dụ, người quản lý cần số đã hoàn thành, số còn thiếu và việc cần quyết định. Thành viên nhóm cần việc mình phải làm, thời hạn và những điều chưa chốt. Chưa có ngày giờ cụ thể thì chỉ soạn bản nháp, không gửi thông báo như lịch đã xác nhận."
+        ],
+        [
+          "2. Soạn email từ thông tin đã kiểm",
+          "Giao việc theo khung đã học ở Bài 10: nêu mục đích, người nhận, dữ liệu, điều bắt buộc và hình thức. Yêu cầu tiêu đề email riêng, lời chào, nội dung và đề nghị rõ. Nếu chưa biết người nhận hoặc hạn trả lời, để chỗ cần điền thay vì tự tạo. Đọc bản nháp bằng góc nhìn người nhận: có hiểu cần làm gì không?\n\nVí dụ: từ ghi chú họp, viết thư xin xác nhận địa điểm; không tự khẳng định địa điểm đã duyệt. Khi sửa giọng văn, giữ nguyên nội dung đề nghị và các dữ kiện. Kiểm người nhận, tệp đính kèm và quyền chia sẻ trước khi gửi thật."
+        ],
+        [
+          "3. Lập báo cáo có cấu trúc",
+          "Một báo cáo ngắn nên có tiêu đề, mục đích hoặc phạm vi, kết quả, việc còn lại và đề xuất. Đặt bảng số liệu trong phần kết quả; viết nhận xét dựa trên bảng. Không tự thêm nguyên nhân hoặc cam kết. Nếu báo cáo dự án, nêu rõ số liệu tại mốc nào; nếu chưa có mốc chốt, ghi theo dữ liệu mẫu đã cung cấp.\n\nKhi cần biên bản, phân biệt người đề xuất với người được giao, nội dung thảo luận với quyết định đã thống nhất. Với báo cáo có nhiều nguồn, dùng mã nguồn hoặc vị trí để kiểm lại. Không lấy một bản nháp chưa duyệt làm căn cứ cuối cùng."
+        ],
+        [
+          "4. Tạo tệp Word từng bước",
+          "Cách phổ thông: mở Word hoặc trình soạn thảo tương thích, tạo tài liệu mới, dán nội dung đã kiểm. Đặt tiêu đề tài liệu; dùng kiểu Heading 1 cho các mục lớn thay vì chỉ tô đậm. Chèn bảng thực sự với số cột cần thiết; nếu AI trả bảng Markdown, nhập lại hoặc chuyển thành bảng bằng tính năng phù hợp của ứng dụng. Lưu bản đầu dưới tên bao-cao.docx. Nếu ứng dụng có công cụ AI tạo tệp, có thể yêu cầu tạo .docx, nhưng phải tải và mở tệp thật.\n\nKiểm khổ giấy, lề, chữ tiếng Việt, khoảng cách, hàng bảng và ngắt trang. Không ép một bảng rộng vào trang bằng cách thu nhỏ chữ đến mức khó đọc. Nếu phải gửi PDF, xuất từ bản Word đã duyệt rồi mở PDF để kiểm lại. Giữ bản .docx để có thể sửa."
+        ],
+        [
+          "5. Chỉnh sửa mà không làm mất nội dung",
+          "Gửi bản gốc hoặc đoạn được phép sửa, nêu phạm vi như chỉ sửa phần mở đầu, giữ bảng và số liệu. Với văn bản đã duyệt, lưu một bản sao trước khi áp dụng thay đổi. Nếu yêu cầu nhật ký, kiểm từng thay đổi có đúng vị trí hay không. Khi nhận file từ AI, so mục lục, bảng, hình, chú thích, phụ lục với bản gốc; không chỉ đọc đoạn AI mô tả đã sửa.\n\nNếu thiếu một phần, yêu cầu khôi phục từ bản chuẩn, rồi mở lại file. Kết thúc khi đã đáp ứng tiêu chí; không chỉnh vô hạn vì có thể làm phát sinh lỗi."
+        ],
+        [
+          "6. Nghiệm thu và bàn giao",
+          "Tự kiểm nội dung trước, hình thức sau: số liệu, phạm vi, tên người, ngày, điều kiện và phần chưa biết; rồi kiểm tiêu đề, bố cục, bảng, lỗi chữ và khả năng mở tệp. Chỉ ghi 'đã tạo Word' khi có .docx mở được. Nếu mới nhận văn bản, ghi bản nháp và tự lưu theo hướng dẫn. Tệp mẫu dưới đây là nguồn và nội dung tham chiếu để bạn tự tạo sản phẩm, không phải chứng nhận một AI đã tạo file."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "Thực hành 1: email xin xác nhận",
+          "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận.",
+          "prompt": "Soạn email nháp gửi người điều phối, gồm tiêu đề, tình hình ngắn và đề nghị xác nhận giờ/địa điểm. Không tự đặt địa điểm, giờ, người nhận cụ thể hoặc hạn trả lời. Không gửi.",
+          "answer": "Tiêu đề: Đề nghị xác nhận giờ và địa điểm Ngày hội đọc sách\nChào anh/chị,\nNhóm đã chuẩn bị 12/16 cuốn sách và hoàn thành 6/10 bản tóm tắt. Xin anh/chị xác nhận giờ và địa điểm ngày 30/12 để nhóm hoàn thiện thông báo chính thức.\nTrân trọng.",
+          "check": "Giữ ngày 30/12, hai số liệu, yêu cầu xác nhận; không tự gửi."
+        },
+        {
+          "title": "Thực hành 2: tạo báo cáo Word",
+          "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận.",
+          "prompt": "Soạn báo cáo một trang gồm tiêu đề, kết quả dạng bảng (việc, cần, đã có, còn, tỷ lệ, phụ trách), việc chưa chốt và đề xuất. Không gán Nam phụ trách. Chỉ dùng nguồn. Sau đó tự đưa nội dung vào Word, định dạng và lưu .docx.",
+          "answer": "BÁO CÁO TIẾN ĐỘ NGÀY HỘI ĐỌC SÁCH\nKết quả: Sách 16 | 12 | 4 | 75% | Mai; Tóm tắt 10 | 6 | 4 | 60% | chưa phân công.\nViệc chưa chốt: giờ, địa điểm, người hoàn thiện tóm tắt, poster chưa duyệt.\nĐề xuất: hoàn thiện 4 sách và 4 bản tóm tắt, xác nhận giờ/nơi và quyết định về poster. Chỉ gửi thông báo chính thức khi giờ/nơi được xác nhận.",
+          "check": "Mở .docx, kiểm bảng 2 dòng, tiêu đề, chữ không tràn, 75%/60%; không coi bản chat là tệp.",
+          "resources": [
+            [
+              "part4-nguon.txt",
+              "Ghi chú dự án (TXT)"
+            ],
+            [
+              "part4-bao-cao-mau.txt",
+              "Nội dung báo cáo tham chiếu (TXT)"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 3: tự sửa báo cáo",
+          "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận.",
+          "prompt": "Tự viết yêu cầu sửa báo cáo thành bản ngắn cho quản lý, giữ hai tỷ lệ và điều kiện gửi. Lưu bản mới, ghi khác biệt, không sửa nguồn.",
+          "answer": "Bản ngắn: Sách 12/16 (75%, còn 4; Mai); tóm tắt 6/10 (60%, còn 4; chưa phân công). Poster Nam đề xuất, chưa duyệt. Ngày 30/12; giờ/nơi chưa chốt. Chỉ gửi khi cả hai được xác nhận.",
+          "check": "Kiểm bản gốc/bản mới, mở cả hai tệp nếu đã lưu; ghi phần chưa thực hiện.",
+          "independent": true
+        }
+      ],
+      "review": [
+        [
+          "Thông báo chính thức khác bản nháp thế nào?",
+          "Chỉ phát hành sau khi điều kiện và người có thẩm quyền xác nhận."
+        ],
+        [
+          "Tô đậm có thay Heading 1 không?",
+          "Không; kiểu tiêu đề giúp tổ chức cấu trúc."
+        ],
+        [
+          "Chat có bảng đã là .docx chưa?",
+          "Chưa, cần tệp thực tế."
+        ],
+        [
+          "Bản sửa thay đổi số phải làm gì?",
+          "Khôi phục từ nguồn và kiểm toàn văn."
+        ],
+        [
+          "Khi nào kiểm PDF?",
+          "Sau khi xuất, mở và kiểm trang, bảng, chữ."
+        ]
+      ],
+      "takeaways": [
+        "Chọn loại văn bản theo mục đích.",
+        "Tạo tệp bằng ứng dụng hoặc công cụ hỗ trợ, mở kiểm.",
+        "Giữ nguồn, bản gốc và điều kiện chưa chốt."
+      ],
+      "ready": [
+        "Tôi tự tạo được email nháp.",
+        "Tôi tự lưu và mở được .docx có bảng.",
+        "Tôi đối chiếu được bản sửa với nguồn."
+      ],
+      "refs": [
+        "ai-email",
+        "ai-word-revise",
+        "ai-word-tieu-de",
+        "ai-bao-cao-tuan"
+      ],
+      "sourceKeys": [
+        "wordStart",
+        "wordHeading",
+        "copWord",
+        "prompt"
+      ],
+      "title": "Email, văn bản và báo cáo",
+      "part": "IV",
+      "learningBridge": [
+        "Từ ghi chú đến văn bản",
+        "Bản Word và email nháp.",
+        "Dùng các việc chưa chốt để lập kế hoạch ở Bài 17."
+      ]
+    },
+    {
+      "n": 17,
+      "lead": "Kế hoạch tốt không chỉ là danh sách việc cần làm. Nó cho biết ai làm, khi nào, việc nào phụ thuộc việc nào và cách biết đã xong. Dùng AI để sắp xếp rồi tự kiểm thời gian, nguồn lực và điều kiện thực hiện.",
+      "goals": [
+        "Biến ghi chú thành bảng việc có trách nhiệm và hạn.",
+        "Phát hiện xung đột lịch và việc phụ thuộc.",
+        "Tạo kế hoạch thực hiện, theo dõi và cập nhật có căn cứ."
+      ],
+      "sections": [
+        [
+          "1. Phân biệt mục tiêu, đầu việc và kết quả",
+          "Mục tiêu là điều muốn đạt. Đầu việc là hành động cụ thể; kết quả là thứ có thể kiểm. Ví dụ mục tiêu tổ chức ngày hội đọc sách; đầu việc chuẩn bị sách; kết quả đủ 16 cuốn đã kiểm. Một kế hoạch ghi 'làm tốt' không có cách nghiệm thu. Hãy yêu cầu AI mô tả từng việc bằng động từ và sản phẩm.\n\nTách việc đã giao, đang làm, đã xong, đề xuất và chưa phân công. Không biến lời đề xuất thành việc được duyệt. Nêu hạn chỉ khi có căn cứ hoặc đánh dấu hạn đề xuất cần xác nhận."
+        ],
+        [
+          "2. Lập bảng công việc",
+          "Đặt các cột: mã việc, việc, người phụ trách, hạn, trạng thái, điều kiện/ghi chú. Mỗi việc một dòng. Có thể thêm cột ưu tiên hoặc phần trăm tiến độ khi định nghĩa rõ. Nếu chưa rõ người, ghi chưa phân công; nếu thiếu hạn, ghi chưa xác định. Đừng để AI tự giao người gần nhất được nhắc tên.\n\nTừ bảng, lọc việc cần quyết định, việc còn thiếu và việc đã xong. Tự xác nhận với người liên quan trước khi dùng. Bảng CSV mẫu có thể nhập vào bảng tính, nhưng nội dung đề xuất chưa phải quyết định thật."
+        ],
+        [
+          "3. Xác định thứ tự và việc phụ thuộc",
+          "Một số việc có thể làm song song, một số phải chờ. Ví dụ soạn bản nháp trước, gửi chính thức sau khi xác nhận giờ và địa điểm. Nếu chưa duyệt poster, không đặt in poster như việc bắt buộc. Yêu cầu AI vẽ luồng bằng chữ hoặc lập bảng việc trước/việc sau; mỗi điều kiện chuyển bước phải kiểm được.\n\nNếu một việc trễ, xem việc nào bị ảnh hưởng thay vì dời mọi hạn. Đề xuất phương án thay thế và nêu giả định. Không tự cam kết thay người phụ trách."
+        ],
+        [
+          "4. Kiểm xung đột lịch",
+          "Khi đưa lịch, ghi ngày, giờ bắt đầu/kết thúc và múi giờ nếu liên quan. Hai cuộc hẹn A 08:00–09:00 và B 09:00–10:00 không chồng nhau theo quy ước khoảng thời gian kết thúc không tính vào khoảng bận. Nhưng nếu khác địa điểm, có thể cần thời gian di chuyển. Cần dữ liệu địa điểm và thời gian đệm trước khi kết luận lịch khả thi.\n\nSo tất cả các cặp cùng ngày; tính phần chồng từ giờ bắt đầu muộn hơn đến giờ kết thúc sớm hơn. Nếu giờ kết thúc chưa biết, ghi cần xác minh. Khi đề xuất đổi lịch, không tự sửa lịch thật hoặc gửi lời mời."
+        ],
+        [
+          "5. Theo dõi tiến độ và cập nhật",
+          "Lưu bảng ban đầu và mỗi lần cập nhật. Ghi mốc, số đã hoàn thành, nguồn và lý do thay đổi nếu có. Nếu tổng số kế hoạch thay đổi, tính lại tỷ lệ theo mẫu số mới và ghi rõ. Không cộng tỷ lệ hai loại việc khác nhau nếu không có cách gộp phù hợp.\n\nDùng AI tóm tắt việc chậm, việc cần quyết định, việc tiếp theo. Kiểm lại từ bảng gốc. Khi chuyển tiếp sang chat mới, dùng gói thông tin ở Bài 13: bản hiện hành, việc đã chốt, phần còn mở, giới hạn."
+        ],
+        [
+          "6. Từ kế hoạch đến lịch thực tế",
+          "Có thể dùng bảng kế hoạch trong Excel, lịch hoặc ứng dụng quản lý việc nếu bạn có quyền. Trước khi nhập, xem cấu trúc ngày giờ, người nhận, trạng thái và quyền chia sẻ. Tạo bản nháp lịch khi còn thiếu dữ liệu; chỉ tạo sự kiện sau xác nhận. Với việc lặp lại, dùng mẫu và thay dữ liệu từng lần.\n\nSản phẩm cuối bài là bảng kế hoạch có thể lưu, danh sách xung đột và phương án xử lý đề xuất. Không yêu cầu cấp quyền tài khoản để học. Nếu chỉ dùng chat, bạn vẫn có thể tự nhập bảng đã kiểm vào công cụ đang dùng."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "Thực hành 1: tạo bảng kế hoạch",
+          "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận.",
+          "prompt": "Lập bảng mã, việc, người, hạn, trạng thái, điều kiện. Giữ poster là đề xuất; chỉ đưa hạn nếu nguồn có, không lấy ngày sự kiện làm hạn công việc.",
+          "answer": "V01 sách | Mai | chưa rõ | 12/16, còn 4 | theo dõi; V02 tóm tắt | chưa phân công | chưa rõ | 6/10, còn 4; V03 poster | chưa phân công | chưa rõ | đề xuất Nam, chưa duyệt; V04 xác nhận giờ/nơi | chưa phân công | chưa rõ | chưa chốt; V05 gửi thông báo | chưa phân công | chưa rõ | chờ V04.",
+          "check": "Kiểm đủ 5 việc, không giao Nam, không biến 30/12 thành hạn. Có thể lưu bảng CSV sau khi tự kiểm.",
+          "resources": [
+            [
+              "part4-ke-hoach-mau.csv",
+              "Bảng kế hoạch mẫu (CSV)"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 2: kiểm lịch",
+          "input": "Ngày 30/12, cùng UTC+7. A 08:00–09:00; B 09:00–10:00; C 08:50–09:20. Chưa rõ địa điểm. Quy ước khoảng bận không gồm thời điểm kết thúc.",
+          "prompt": "Kiểm từng cặp, tính số phút chồng. Ghi phần chưa xác minh về di chuyển; không tự đổi lịch.",
+          "answer": "A/B: 0 phút; A/C: 10 phút; B/C: 20 phút. Khoảng bận hợp nhất 08:00–10:00. Chưa đánh giá di chuyển.",
+          "check": "Tự tính giao khoảng, phân biệt chồng lấp với khả thi di chuyển."
+        },
+        {
+          "title": "Thực hành 3: cập nhật kế hoạch",
+          "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận. Cập nhật: đã có thêm 2 sách, tổng kế hoạch giữ nguyên; giờ và nơi vẫn chưa xác nhận.",
+          "prompt": "Tự viết yêu cầu chỉ cập nhật tiến độ sách, giữ các mục khác. Lưu bản trước/sau và danh sách việc cần quyết định.",
+          "answer": "Sách 14/16=87,5%, còn 2. Tóm tắt vẫn 6/10=60%, còn 4. Poster, giờ/nơi, điều kiện gửi giữ nguyên.",
+          "check": "Kiểm 14÷16; không đổi việc khác, không tự gửi.",
+          "independent": true
+        }
+      ],
+      "review": [
+        [
+          "Người đề xuất có mặc nhiên được giao việc?",
+          "Không."
+        ],
+        [
+          "Ngày sự kiện có phải hạn chuẩn bị?",
+          "Không nếu nguồn chưa xác nhận."
+        ],
+        [
+          "Hai lịch chạm đầu/cuối có chồng không?",
+          "Không theo quy ước của bài."
+        ],
+        [
+          "Có thể tự đổi lịch để hết xung đột?",
+          "Chỉ đề xuất, chờ người dùng xác nhận."
+        ],
+        [
+          "Khi mẫu số đổi phải làm gì?",
+          "Tính lại và ghi thay đổi."
+        ]
+      ],
+      "takeaways": [
+        "Tách việc, người, hạn và trạng thái.",
+        "Kiểm phụ thuộc, lịch và điều kiện dừng.",
+        "Cập nhật theo nguồn và giữ phiên bản."
+      ],
+      "ready": [
+        "Tôi lập được bảng kế hoạch.",
+        "Tôi kiểm được xung đột và việc phụ thuộc.",
+        "Tôi lưu bản trước/sau và xác nhận việc còn mở."
+      ],
+      "refs": [
+        "ai-phan-tich-lich",
+        "ai-viet-thu-xin-doi-lich",
+        "ai-chia-nhiem-vu"
+      ],
+      "sourceKeys": [
+        "promptClear",
+        "promptSafety"
+      ],
+      "title": "Lập kế hoạch, lịch và quản lý công việc",
+      "part": "IV",
+      "learningBridge": [
+        "Từ văn bản đến hành động",
+        "Bảng kế hoạch và xung đột lịch.",
+        "Đọc nguồn gốc để kiểm kế hoạch ở Bài 18."
+      ]
+    },
+    {
+      "n": 18,
+      "lead": "Đọc PDF bằng AI giúp tìm thông tin nhanh, nhưng kết quả chỉ dùng được khi biết đoạn nào hỗ trợ nhận định. Học cách chuẩn bị tài liệu, hỏi theo nguồn, đọc bảng và so sánh hai phiên bản; tự tạo một PDF mẫu rồi thử với tệp thật nếu công cụ hỗ trợ.",
+      "goals": [
+        "Chuẩn bị PDF và kiểm số trang, khả năng đọc chữ.",
+        "Trích thông tin có vị trí, giữ ngoại lệ.",
+        "Tổng hợp và so sánh nguồn mà không tự kết luận thiếu căn cứ."
+      ],
+      "sections": [
+        [
+          "1. Nhận biết PDF có chữ và PDF dạng ảnh",
+          "PDF có thể chứa văn bản chọn được, ảnh quét hoặc cả hai. Mở bằng trình đọc, thử chọn một đoạn và tìm từ khóa. Nếu không chọn được chữ, có thể là bản quét; công cụ nhận dạng chữ có thể đọc sai, nhất là bảng, chữ nhỏ và dấu tiếng Việt. Không mặc định mọi AI đọc được hình, bảng nhúng hoặc tất cả trang.\n\nTrước khi tải, kiểm số trang, thứ tự, chất lượng ảnh và quyền sử dụng. Với tài liệu nhiều trang, ghi tên, phiên bản và trang in nếu có. Nếu trang in khác số thứ tự tệp, nêu quy ước vị trí trong câu hỏi."
+        ],
+        [
+          "2. Thử với tệp thực sự",
+          "Tệp nguồn thực hành ở cuối bài là một trang HTML in được, gồm hai phần được ghi rõ. Mở bằng trình duyệt, chọn In (Ctrl+P hoặc chức năng in trên thiết bị), chọn Lưu dưới dạng PDF nếu có, mở PDF đã lưu và kiểm có đủ hai phần. Số trang có thể khác thiết bị; khi dẫn nguồn hãy dùng mục, không dựa vào số trang giả định.\n\nThêm PDF vào chat mới nếu công cụ hỗ trợ. Chỉ gửi câu hỏi dành cho tệp, không dán cả văn bản trong lần thử này. Nếu chưa đọc được, ghi chưa thử được PDF; có thể dùng nội dung TXT để luyện nguyên tắc. Không coi trả đúng khi dán văn bản là bằng chứng đọc PDF."
+        ],
+        [
+          "3. Đặt câu hỏi theo vị trí",
+          "Bắt đầu bằng danh sách nội dung và những phần chưa đọc được. Sau đó hỏi từng mục: số lượng, điều kiện, ngày, ngoại lệ. Yêu cầu bảng nhận định, giá trị, vị trí và câu trích ngắn. Mở nguồn để kiểm đúng vị trí và đầy đủ câu. Nếu AI trích không đúng nguyên văn, không đưa vào báo cáo dưới dạng trích dẫn.\n\nVí dụ nguồn nói 'chỉ gửi sau khi giờ và nơi được xác nhận'. Không rút thành 'gửi ngày 30/12' vì bỏ mất điều kiện. Khi chưa có thông tin, ghi chưa tìm thấy trong phần đã đọc; không khẳng định tài liệu không có nếu chưa kiểm hết."
+        ],
+        [
+          "4. Xử lý bảng và số liệu trong tài liệu",
+          "Khi PDF có bảng, kiểm tiêu đề, đơn vị, hàng/cột và chú thích. Có thể yêu cầu AI trích thành bảng nhỏ rồi đối chiếu từng ô. Không tính từ số đọc chưa xác nhận. Với bản quét mờ, dùng ảnh rõ hơn hoặc nhập tay những ô cần thiết; ghi phần chưa xác minh.\n\nSau khi trích, tính lại bằng máy tính hoặc bảng tính. Ví dụ sách 12/16 = 75%, tóm tắt 6/10 = 60%; không lấy trung bình hai tỷ lệ để gọi là tiến độ chung. Hai loại sản phẩm không có đơn vị chung đã định nghĩa."
+        ],
+        [
+          "5. So sánh tài liệu nhiều phiên bản",
+          "Đặt mã S1, S2, ghi ngày hoặc phiên bản và phạm vi. Lập bảng trường cần so: S1 ghi gì, S2 ghi gì, giống/khác, thông tin thiếu. Nếu chưa biết hiệu lực hoặc mốc cập nhật, không tự chọn bản mới. Một sự khác nhau có thể do thời điểm, đối tượng hoặc phạm vi.\n\nNếu nguồn mâu thuẫn, giữ cả hai giá trị và hỏi người có thẩm quyền. Không ép AI hợp nhất thành một con số. Nếu cùng nguồn ghi rõ bản cập nhật thay bản cũ, dùng căn cứ đó và ghi rõ."
+        ],
+        [
+          "6. Tạo bản tổng hợp có căn cứ",
+          "Bản tổng hợp nên có câu hỏi/mục tiêu, nguồn đã dùng, kết quả theo chủ đề, phần chưa biết và việc cần kiểm. Đưa vị trí cạnh nhận định quan trọng. Tách trích nguyên văn khỏi diễn giải, tách số nguồn khỏi số tính. Dùng công cụ theo nguồn như NotebookLM nếu phù hợp; vẫn mở dẫn chứng để kiểm.\n\nKhi bàn giao, lưu PDF gốc, bảng trích, bản tổng hợp và ghi chú các phần chưa đọc. Không công bố tài liệu chưa được phép. Nếu công cụ không đọc hết tệp, chỉ tổng hợp phạm vi đã kiểm."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "Thực hành 1: đọc PDF đã tự lưu",
+          "input": "S1 mục 1: sự kiện 30/12, giờ/nơi chưa chốt. S1 mục 2: Mai chuẩn bị 16 sách; cần 10 tóm tắt. S2 mục 1: 12 sách đã có; 6 tóm tắt hoàn thành. S2 mục 2: poster Nam đề xuất, chưa duyệt; chỉ gửi chính thức sau xác nhận giờ và nơi.",
+          "prompt": "Nếu đã tạo PDF từ tệp HTML mẫu, đính kèm rồi chỉ dùng yêu cầu dành cho tệp. Nếu không, dán đoạn nguồn mẫu. Trích bảng nhận định, dữ liệu, mục nguồn và phần thiếu.",
+          "answer": "Ngày 30/12, giờ/nơi chưa chốt (S1.1); 16 sách Mai, 10 tóm tắt (S1.2); 12 sách, 6 tóm tắt (S2.1); poster chưa duyệt và điều kiện gửi (S2.2).",
+          "check": "Mở PDF, kiểm cả bốn mục. Ghi rõ thử tệp hay văn bản; không tự nêu số trang.",
+          "resources": [
+            [
+              "part4-nguon-in.html",
+              "Mở nguồn in để lưu PDF"
+            ],
+            [
+              "part4-nguon.txt",
+              "Nguồn TXT để đối chiếu"
+            ]
+          ],
+          "filePrompt": "Đọc PDF vừa đính kèm. Chỉ dùng tệp; lập bảng nhận định, dữ liệu, mục S1/S2 và phần thiếu. Nếu chưa đọc được một phần, báo rõ.",
+          "fileSteps": [
+            "Mở HTML mẫu bằng trình duyệt, dùng In → Lưu PDF; mở lại PDF và kiểm nội dung.",
+            "Thêm PDF vào chat mới nếu được hỗ trợ.",
+            "Chỉ gửi yêu cầu dành cho tệp, đối chiếu từng mục."
+          ]
+        },
+        {
+          "title": "Thực hành 2: so phiên bản",
+          "input": "S1 phiên bản A: nộp 1 bản mẫu A, 1 bản B. S2 phiên bản B: nộp 1 bản mẫu A, 2 bản B. Không có ngày hiệu lực.",
+          "prompt": "Lập bảng so từng loại giấy tờ, số lượng và điểm khác. Ghi điều cần xác minh; không quyết bản áp dụng.",
+          "answer": "Mẫu A: 1/1 giống; B: 1/2 khác một bản. Chưa biết hiệu lực, không kết luận bản B áp dụng.",
+          "check": "Kiểm đủ số và không suy tên phiên bản là hiệu lực."
+        },
+        {
+          "title": "Thực hành 3: tự tổng hợp theo nguồn",
+          "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận.",
+          "prompt": "Tự viết yêu cầu báo cáo ngắn có số liệu, điều kiện, nguồn và phần thiếu; kiểm từng nhận định với HTML/TXT mẫu.",
+          "answer": "Sách 12/16 (75%) còn 4; tóm tắt 6/10 (60%) còn 4. Nguồn S1.2/S2.1. Ngày 30/12, giờ/nơi chưa chốt (S1.1); poster chưa duyệt và điều kiện gửi (S2.2).",
+          "check": "Không gộp tỷ lệ; ghi phần chưa đọc nếu dùng PDF.",
+          "independent": true
+        }
+      ],
+      "review": [
+        [
+          "PDF dạng ảnh có chắc đọc đúng?",
+          "Không; đối chiếu chữ/số và phần chưa đọc."
+        ],
+        [
+          "Đúng sau khi dán văn bản có chứng minh đọc tệp?",
+          "Không."
+        ],
+        [
+          "Số trang in khác số trang tệp thì sao?",
+          "Nêu quy ước hoặc dùng mục."
+        ],
+        [
+          "Nguồn mâu thuẫn xử lý thế nào?",
+          "Ghi hai nguồn, xác minh."
+        ],
+        [
+          "Có dùng trích dẫn không đúng nguyên văn?",
+          "Không; sửa hoặc chuyển thành diễn giải có căn cứ."
+        ]
+      ],
+      "takeaways": [
+        "Kiểm tệp và khả năng đọc trước khi hỏi.",
+        "Dẫn vị trí và giữ ngoại lệ.",
+        "Lưu bảng trích, bản tổng hợp, phần chưa xác minh."
+      ],
+      "ready": [
+        "Tôi tự lưu được nguồn thành PDF nếu thiết bị hỗ trợ.",
+        "Tôi trích và kiểm được vị trí nguồn.",
+        "Tôi tổng hợp không tự thêm điều chưa biết."
+      ],
+      "refs": [
+        "ai-doc-pdf",
+        "ai-doc-tai-lieu",
+        "ai-phan-biet-trich-dan"
+      ],
+      "sourceKeys": [
+        "chatFiles",
+        "chatData",
+        "noteChat",
+        "truth"
+      ],
+      "title": "Đọc PDF và tổng hợp tài liệu",
+      "part": "IV",
+      "learningBridge": [
+        "Từ tài liệu đến dữ kiện",
+        "Bảng trích có vị trí và PDF mẫu.",
+        "Đưa dữ kiện đã kiểm vào bảng tính ở Bài 19."
+      ]
+    },
+    {
+      "n": 19,
+      "lead": "AI có thể hỗ trợ làm sạch dữ liệu, viết công thức và giải thích biểu đồ. Bài này dùng một bảng sáu dòng có ô thiếu và số sai để bạn tự tạo một file Excel, tính đúng và kiểm từng kết quả. Không xóa hoặc sửa số gốc chỉ để bảng đẹp.",
+      "goals": [
+        "Nhập CSV vào Excel giữ mã và kiểu dữ liệu.",
+        "Tính tổng hợp lệ theo nhóm, tỷ lệ và số dòng lỗi.",
+        "Tạo .xlsx có công thức, biểu đồ và bảng kiểm."
+      ],
+      "sections": [
+        [
+          "1. Hiểu bảng trước khi tính",
+          "Xác định mỗi dòng là gì, mã nào duy nhất, cột nào là số, đơn vị, ngày và trạng thái. Mã 001 là chữ; số lượng là số; ô trống theo bài là chưa biết; số âm không hợp lệ. Không tự xóa mã giống nhau nếu chưa biết quy tắc. Giữ bản gốc, tạo bản sao để xử lý.\n\nĐề nghị AI kiểm tiêu đề, số dòng, kiểu dữ liệu, lỗi và thiếu trước khi phân tích. Nếu AI chỉ nhìn thấy vài dòng xem trước, không coi đã kiểm toàn bảng. Tải bảng thật nếu tính năng hỗ trợ, hoặc dùng mẫu nhỏ này và tự tính."
+        ],
+        [
+          "2. Nhập CSV và lưu .xlsx",
+          "Tải CSV mẫu có dấu ; phân cách cột. Trong Excel máy tính, dùng nhập dữ liệu văn bản/CSV, chọn dấu ; và đặt cột Ma dạng Text trước khi nạp. Giữ SoLuong dạng số; không biến ô trống thành 0. Nếu mở trực tiếp bị mất 0 đầu, nhập lại từ tệp gốc. Các ứng dụng khác có cách nhập tương tự tùy phiên bản.\n\nLưu bản sao dạng .xlsx. Đặt dữ liệu gốc trên sheet DuLieu; tạo sheet TongHop. Nếu thiết bị không hỗ trợ Excel, có thể dùng ứng dụng tương thích và xuất .xlsx, sau đó mở kiểm. CSV không chứa đầy đủ công thức, định dạng và nhiều sheet như workbook."
+        ],
+        [
+          "3. Kiểm dữ liệu và tạo cột trạng thái",
+          "Bảng mẫu có cột Ma, Nhom, SoLuong; thêm cột D tên TrangThai. Tại D2, nhập =IF(C2=\"\",\"Thieu\",IF(ISNUMBER(C2),IF(C2>=0,\"HopLe\",\"Loi\"),\"Loi\")) rồi sao chép xuống D7. Công thức kiểm ô trống trước, kiểu số, sau đó ngưỡng 0. Nếu Excel dùng dấu ; giữa đối số, thay dấu phẩy phân cách đối số bằng ;. Tên hàm có thể hiển thị khác theo ngôn ngữ.\n\nKiểm riêng các trường hợp: 0 hợp lệ, ô trống thiếu, -5 lỗi, số dạng chữ không được tự đổi. Không thay ô lỗi bằng 0; giữ cột gốc. Có thể yêu cầu AI giải thích công thức và tự thử trên dữ liệu có đáp án."
+        ],
+        [
+          "4. Tổng hợp bằng công thức",
+          "Dữ liệu ở DuLieu!A1:D7. Trong TongHop, tính nhóm A bằng =SUMIFS(DuLieu!C2:C7,DuLieu!B2:B7,\"A\",DuLieu!D2:D7,\"HopLe\"). Nhóm B thay A thành B. Tổng hợp lệ =SUMIF(DuLieu!D2:D7,\"HopLe\",DuLieu!C2:C7). Đếm dòng thiếu bằng =COUNTIF(DuLieu!D2:D7,\"Thieu\") và lỗi bằng COUNTIF với \"Loi\". Kiểm đủ 6 dòng bằng tổng số trạng thái.\n\nDùng dữ liệu mẫu: A=30, B=20, tổng=50; 4 dòng hợp lệ (ca 0 được thử riêng), 1 thiếu, 1 lỗi. Nếu dữ liệu thay đổi số dòng, mở rộng vùng tham chiếu hoặc dùng bảng Excel; không sao chép công thức cũ mà không kiểm."
+        ],
+        [
+          "5. Từ bảng tổng hợp đến biểu đồ và báo cáo",
+          "Tạo bảng hai nhóm, cột tổng hợp lệ, chọn đúng hai dòng dữ liệu rồi chèn biểu đồ cột. Ghi tiêu đề 'Tổng số lượng hợp lệ theo nhóm', đơn vị là số lượng. Không đưa ô thiếu hoặc lỗi như nhóm số 0. Kiểm giá trị biểu đồ A=30, B=20; không thêm đường xu hướng từ chỉ hai nhóm.\n\nTỷ trọng A trong tổng hợp lệ là 30/50=60%, B 40%. Đây không phải tỷ lệ đạt hay tỷ lệ hoàn thành vì không có mẫu số kế hoạch. Báo số dòng thiếu/lỗi cạnh biểu đồ. AI hỗ trợ viết nhận xét, nhưng kết luận phải bám dữ liệu."
+        ],
+        [
+          "6. Kiểm workbook trước khi dùng",
+          "Mở .xlsx, kiểm mã, kiểu, công thức, vùng tính, số dòng, lỗi và biểu đồ. Thử đổi một số trong bản sao: nếu A từ 10 thành 12, tổng A tăng từ 30 lên 32, tổng chung từ 50 lên 52. Khôi phục mẫu gốc. Nếu công thức không cập nhật, kiểm tính toán và vùng dữ liệu. Không coi số được AI điền bằng tay là công thức đã chạy.\n\nBàn giao workbook có dữ liệu gốc, cột trạng thái, sheet tổng hợp và biểu đồ. Nếu AI không tạo file, thực hiện các bước trong Excel và ghi rõ. Tệp CSV trên trang là đầu vào, không phải workbook đã hoàn thành."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "Thực hành 1: kiểm bảng 6 dòng",
+          "input": "Ma;Nhom;SoLuong\n001;A;10\n002;B;5\n003;A;20\n004;B;15\n005;B;\n006;A;-5\nLưu ý: thêm ca số 0 bằng cách thay 002 từ 5 thành 0 trong bản thử, sau đó phục hồi. Bảng gốc có 4 hợp lệ, 1 thiếu, 1 lỗi.",
+          "prompt": "Lập bảng trạng thái từng dòng theo quy tắc số không âm, ô trống thiếu. Tính tổng nhóm và chung. Không sửa gốc.",
+          "answer": "001,002,003,004 hợp lệ; 005 thiếu; 006 lỗi. A=30, B=20, tổng=50. Nếu thử thay 002 thành 0: A=30, B=15, tổng=45, vẫn 4 dòng hợp lệ.",
+          "check": "Tự cộng, kiểm mã. Bản gốc không có 0; ca thay đổi mới có 0.",
+          "resources": [
+            [
+              "part4-du-lieu.csv",
+              "Dữ liệu thực hành 6 dòng (CSV)"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 2: tạo workbook Excel",
+          "input": "Dùng CSV của bài; nhập vào DuLieu!A1:C7, thêm D TrangThai. Tạo TongHop.",
+          "prompt": "Yêu cầu AI đề xuất công thức như mục 3–4, giải thích vùng và tiêu chí. Tự nhập trong Excel, tạo bảng và biểu đồ A/B. Lưu .xlsx.",
+          "answer": "D2:D7 lần lượt HopLe, HopLe, HopLe, HopLe, Thieu, Loi. TongHop: A 30, B 20, chung 50, hợp lệ 4, thiếu 1, lỗi 1. Tỷ trọng 60%/40%.",
+          "check": "Mở .xlsx; kiểm công thức thật, không chỉ giá trị, biểu đồ đúng nguồn. Nếu chưa mở Excel, ghi chưa thực hiện.",
+          "resources": [
+            [
+              "part4-excel-cong-thuc.txt",
+              "Công thức và kết quả kiểm (TXT)"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 3: kiểm độ bền công thức",
+          "input": "Bản sao workbook: đổi số lượng 001 từ 10 thành 12; giữ các dòng còn lại.",
+          "prompt": "Tự viết yêu cầu dự kiến kết quả, sau đó thử công thức trong bản sao và ghi chênh lệch. Khôi phục dữ liệu gốc.",
+          "answer": "A=32, B=20, tổng=52. 4 hợp lệ, 1 thiếu, 1 lỗi. Khôi phục 001=10 thì A=30, tổng=50.",
+          "check": "Kiểm công thức cập nhật; giữ bản gốc.",
+          "independent": true
+        }
+      ],
+      "review": [
+        [
+          "Mã 001 phải nhập kiểu gì?",
+          "Văn bản."
+        ],
+        [
+          "Ô thiếu có phải 0?",
+          "Không."
+        ],
+        [
+          "Số âm có được cộng không?",
+          "Không theo quy tắc bài."
+        ],
+        [
+          "CSV có phải workbook Excel?",
+          "Không."
+        ],
+        [
+          "Kiểm công thức bằng cách nào?",
+          "Đối chiếu giá trị và thử thay đổi trong bản sao."
+        ]
+      ],
+      "takeaways": [
+        "Kiểm dữ liệu, giữ bản gốc.",
+        "Tính theo trạng thái và kiểm mẫu số.",
+        "Mở workbook, kiểm công thức và biểu đồ."
+      ],
+      "ready": [
+        "Tôi nhập CSV giữ mã và tạo .xlsx.",
+        "Tôi tính được tổng nhóm, thiếu và lỗi.",
+        "Tôi thử được công thức và biểu đồ."
+      ],
+      "refs": [
+        "ai-phan-tich-excel",
+        "ai-excel-cong-thuc",
+        "ai-excel-kiem-tra-bang"
+      ],
+      "sourceKeys": [
+        "excelStart",
+        "copImport",
+        "chatData",
+        "dataInsights"
+      ],
+      "title": "Bảng tính và xử lý dữ liệu",
+      "part": "IV",
+      "learningBridge": [
+        "Từ dữ liệu đến kết quả",
+        "Workbook có công thức và biểu đồ.",
+        "Dùng kết quả đã kiểm để tạo slide ở Bài 20."
+      ]
+    },
+    {
+      "n": 20,
+      "lead": "AI giúp tạo dàn ý, lời nói và gợi ý bố cục, nhưng một bài thuyết trình tốt cần thông điệp rõ và số liệu đúng. Bài này hướng dẫn tạo PowerPoint từ báo cáo đã kiểm, có slide thực tế, ghi chú và kiểm thử trình chiếu.",
+      "goals": [
+        "Chuyển báo cáo thành dàn ý theo người nghe và thời lượng.",
+        "Tạo, định dạng và lưu .pptx có bảng/biểu đồ đúng.",
+        "Tập thuyết trình, kiểm số liệu và phần cần quyết định."
+      ],
+      "sections": [
+        [
+          "1. Xác định người nghe và thông điệp",
+          "Trước khi nhờ AI làm slide, nói rõ mục đích: báo cáo tiến độ, xin quyết định, đào tạo hay giới thiệu. Với quản lý, nhấn kết quả và việc cần quyết định. Với người mới, giải thích bối cảnh và cách làm. Một slide nên phục vụ một ý chính, không bê nguyên báo cáo lên màn hình.\n\nVí dụ cần 5 phút báo cáo ngày hội đọc sách: mục tiêu, tiến độ sách/tóm tắt, vấn đề còn mở, kế hoạch và đề nghị quyết định. Mỗi slide cần trả lời một câu hỏi, không thêm hình ảnh trang trí nếu không hỗ trợ thông điệp."
+        ],
+        [
+          "2. Yêu cầu dàn ý và lời thuyết trình",
+          "Cung cấp báo cáo đã kiểm, số slide, thời lượng, người nghe, định dạng và điều kiện giữ số. Yêu cầu bảng slide: tiêu đề, nội dung hiển thị, lời nói, thời lượng. Nội dung hiển thị ngắn; lời nói bổ sung giải thích không đọc nguyên chữ trên màn hình. Không tự thêm biểu đồ hoặc kết quả mới nếu nguồn chưa có.\n\nKiểm tổng thời lượng. Năm phút là 300 giây, có thể chia 30, 75, 60, 75, 60 giây. Đây là gợi ý, cần tập nói thực tế để điều chỉnh."
+        ],
+        [
+          "3. Tạo file PowerPoint",
+          "Mở PowerPoint hoặc ứng dụng tương thích, chọn mẫu bố cục đơn giản và tạo năm slide. Dán tiêu đề, nội dung vào đúng khung, không dán tất cả slide lên một trang. Một số phiên bản có thể nhập dàn ý Word có kiểu tiêu đề hoặc công cụ AI tạo slide; kiểm tính năng và định dạng được hỗ trợ. Nếu không, tự tạo theo dàn ý. Lưu .pptx và mở lại.\n\nDùng chữ đủ đọc, tương phản, khoảng trống; hạn chế nhiều màu, kiểu chữ. Không ép mọi nội dung vừa bằng cách thu chữ quá nhỏ. Đặt nguồn hoặc ghi chú dưới số liệu quan trọng. Nếu công cụ tạo file, vẫn cần kiểm bố cục từng slide."
+        ],
+        [
+          "4. Đưa số liệu thành hình dễ đọc",
+          "Với sách 75% và tóm tắt 60%, có thể dùng hai thanh tiến độ riêng, ghi cả tử/mẫu: 12/16 và 6/10. Không gộp hai tỷ lệ thành tiến độ chung. Nếu dùng biểu đồ từ Excel, kiểm vùng và nhãn; khi chỉnh dữ liệu, kiểm biểu đồ đã cập nhật.\n\nChọn biểu đồ phù hợp. So hai nhóm dùng cột/thanh; diễn biến theo thời gian cần dữ liệu nhiều mốc. Không vẽ đường xu hướng từ một mốc. Tránh hình minh họa khiến người đọc tưởng dữ liệu giả lập là ảnh sự kiện thật."
+        ],
+        [
+          "5. Ghi chú, luyện nói và kiểm bản cuối",
+          "Đưa lời thuyết trình vào vùng ghi chú (nếu ứng dụng hỗ trợ), không nhét toàn bộ lời nói lên slide. Đọc thử theo thời gian, kiểm slide nào khó hiểu hoặc lặp. Chuẩn bị câu trả lời cho câu hỏi dự kiến, phân biệt điều có căn cứ và điều cần xác minh.\n\nMở chế độ trình chiếu để xem từng trang: chữ có tràn không, bảng có cắt, tỷ lệ đúng, dấu tiếng Việt rõ, thứ tự đúng, không có phần ghi chú lộ ngoài ý muốn. Nếu xuất PDF, mở PDF kiểm trang; PDF không thay file .pptx chỉnh sửa."
+        ],
+        [
+          "6. Chuyển đề xuất thành quyết định rõ ràng",
+          "Slide cuối nêu chính xác việc cần chốt: giờ, địa điểm, người hoàn thiện tóm tắt và có duyệt poster hay không. Không ghi đã chốt nếu chưa có. Sau buổi họp, cập nhật báo cáo từ biên bản đã xác nhận, giữ bản trước/sau. Không tự gửi bài trình bày hoặc công khai tài liệu nội bộ.\n\nSản phẩm là .pptx mở được có năm slide, lời nói và kiểm nguồn. Dàn ý mẫu có thể tải và sử dụng, nhưng không phải tệp PowerPoint đã hoàn thành."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "Thực hành 1: dàn ý năm slide",
+          "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận.",
+          "prompt": "Tạo dàn ý 5 slide báo cáo quản lý trong 5 phút. Mỗi slide có tiêu đề, nội dung hiển thị, ý nói, thời lượng; giữ hai tỷ lệ, giờ/nơi chưa chốt, không gán Nam.",
+          "answer": "1 Mục tiêu/ngày 30/12 (30s); 2 Tiến độ sách 12/16=75%, tóm tắt 6/10=60% (75s); 3 Việc còn mở, poster chưa duyệt (60s); 4 Kế hoạch hoàn thiện 4 sách/4 tóm tắt (75s); 5 Đề nghị xác nhận giờ/nơi, phân công và duyệt poster; chỉ gửi sau xác nhận (60s).",
+          "check": "Tổng 300 giây, đủ 5 slide, số liệu không đổi.",
+          "resources": [
+            [
+              "part4-slide-mau.txt",
+              "Dàn ý và lời nói tham chiếu (TXT)"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 2: tạo .pptx và kiểm slide",
+          "input": "Dùng dàn ý đã kiểm và bảng tiến độ 12/16, 6/10.",
+          "prompt": "Tự tạo 5 slide trong PowerPoint, thêm hai thanh hoặc biểu đồ có nhãn tử/mẫu, ghi chú. Lưu .pptx, mở chế độ trình chiếu và kiểm.",
+          "answer": "5 slide theo dàn ý, hai tỷ lệ 75%/60%; không có tỷ lệ chung; slide cuối giữ điều kiện gửi. Có ghi chú riêng và tệp mở được.",
+          "check": "Kiểm đủ slide, nguồn, bố cục và tổng thời gian. Nếu chỉ nhận dàn ý, ghi chưa tạo .pptx."
+        },
+        {
+          "title": "Thực hành 3: rút thời lượng",
+          "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận.",
+          "prompt": "Tự viết yêu cầu rút bài còn 3 phút, giữ số liệu, điều kiện và đề nghị quyết định. Chỉnh bản sao .pptx và tập nói.",
+          "answer": "Phương án 3 slide: mục tiêu 30s; tiến độ/vấn đề 90s; đề nghị quyết định 60s. Giữ 75%, 60%, hai phần còn 4, poster chưa duyệt, giờ/nơi chưa chốt.",
+          "check": "Tổng 180 giây; kiểm không mất dữ kiện; mở bản rút gọn nếu đã tạo.",
+          "independent": true
+        }
+      ],
+      "review": [
+        [
+          "Một dàn ý có phải file slide?",
+          "Không."
+        ],
+        [
+          "Nên gộp hai tỷ lệ tiến độ không?",
+          "Không nếu chưa định nghĩa cách gộp."
+        ],
+        [
+          "Lời nói đặt ở đâu?",
+          "Ghi chú hoặc bản lời riêng."
+        ],
+        [
+          "Biểu đồ cần kiểm gì?",
+          "Nguồn, nhãn, đơn vị, giá trị."
+        ],
+        [
+          "Slide cuối cần gì?",
+          "Đề nghị cụ thể và điều kiện chưa chốt."
+        ]
+      ],
+      "takeaways": [
+        "Thông điệp trước bố cục.",
+        "Dùng số đã kiểm, ghi nguồn.",
+        "Mở trình chiếu và luyện nói thực tế."
+      ],
+      "ready": [
+        "Tôi tạo được dàn ý và .pptx.",
+        "Tôi kiểm số liệu, nhãn và ghi chú.",
+        "Tôi rút thời lượng mà giữ thông điệp."
+      ],
+      "refs": [
+        "ai-powerpoint-tu-noi-dung",
+        "ai-powerpoint-loi-thuyet-trinh"
+      ],
+      "sourceKeys": [
+        "powerStart",
+        "powerOutline",
+        "copPower"
+      ],
+      "title": "Trình bày và thuyết trình",
+      "part": "IV",
+      "learningBridge": [
+        "Từ số liệu đến trình bày",
+        "PowerPoint có ghi chú, số và đề nghị quyết định.",
+        "Kết hợp sản phẩm ở Bài 21."
+      ]
+    },
+    {
+      "n": 21,
+      "lead": "Khi biết tạo văn bản, kế hoạch, bảng tính và slide, bạn có thể dùng cùng phương pháp cho việc đời sống: mua sắm, sắp xếp thời gian, dự toán và lựa chọn phương án. Bài cuối yêu cầu kết hợp các kỹ năng để tự hoàn thành một bộ sản phẩm.",
+      "goals": [
+        "Dùng AI so sánh phương án dựa trên dữ liệu và điều kiện.",
+        "Lập kế hoạch đời sống có giới hạn, chi phí và phần cần xác minh.",
+        "Tự làm bộ sản phẩm tổng hợp và kiểm theo tiêu chí."
+      ],
+      "sections": [
+        [
+          "1. Bắt đầu từ vấn đề thực tế",
+          "Ví dụ cần chuẩn bị bữa gặp mặt, chuyến đi hoặc chuyển nhà. Đừng hỏi 'phương án tốt nhất' khi chưa xác định ngân sách, thời gian, số người và điều kiện bắt buộc. Hãy cung cấp những gì đã biết, yêu cầu phương án và danh sách cần xác minh. Nếu có thông tin thay đổi như giá, giờ mở cửa hoặc lịch xe, cần kiểm nguồn hiện hành; không dùng giá AI nhớ làm căn cứ mua.\n\nDữ liệu trong bài là tự tạo để luyện, không phải báo giá hoặc lịch thật. Khi áp dụng, kiểm quyền riêng tư, không đưa số tài khoản, giấy tờ cá nhân hoặc thông tin người khác chưa được phép."
+        ],
+        [
+          "2. Dự toán và so sánh phương án",
+          "Lập bảng khoản mục, số lượng, đơn giá, thành tiền, nguồn và trạng thái đã xác minh. Chưa biết đơn giá thì ghi chưa tính; không mặc định 0. Ví dụ 4 món giá 25 nghìn và 2 món giá 40 nghìn: tổng 180 nghìn; nếu phí giao chưa biết, 180 chỉ là tổng phần đã biết.\n\nĐặt điều kiện bắt buộc trước: phương án vượt ngân sách đã xác định hoặc thiếu điều kiện thiết yếu cần ghi không phù hợp/chưa đủ dữ liệu, không bù bằng điểm đẹp. Nếu dùng trọng số, ghi điểm và căn cứ; thử đổi ưu tiên như Bài 14. AI chỉ giúp tổ chức lựa chọn, người dùng quyết định."
+        ],
+        [
+          "3. Lập lịch và phương án dự phòng",
+          "Từ danh sách việc, xếp việc phụ thuộc, hạn đã chốt, khoảng đệm và việc có thể làm song song. Tách lịch dự kiến với lịch đã đặt. Nếu thời gian di chuyển hoặc thời tiết chưa biết, đưa mục cần xác minh và phương án dự phòng; không cam kết lịch chắc chắn. Trước khi mua hoặc đặt dịch vụ, xem giá và điều kiện thực tế.\n\nKhi có thay đổi, cập nhật từng việc và tính lại ngân sách. Không tự động gửi lời mời, đặt dịch vụ hoặc thanh toán chỉ vì AI đề xuất."
+        ],
+        [
+          "4. Nhận biết việc cần chuyên gia hoặc nguồn chính thức",
+          "AI có thể giải thích khái niệm, giúp chuẩn bị câu hỏi và sắp xếp thông tin. Với sức khỏe, pháp luật, an toàn hoặc quyết định tài chính quan trọng, phải đối chiếu nguồn đáng tin cậy và người đủ chuyên môn. Không giao quyết định thay người có trách nhiệm. Nếu tình huống khẩn cấp, dùng kênh hỗ trợ phù hợp thay vì chờ AI phân tích.\n\nKhông coi một kế hoạch có nhiều chi tiết là đúng. Kiểm dữ kiện, giả định, điều kiện và thao tác thật. Ghi phần chưa xác minh thay vì điền cho đủ."
+        ],
+        [
+          "5. Bài tổng hợp: bộ hồ sơ công việc",
+          "Dùng lại dự án ngày hội đọc sách nhưng bổ sung nguồn chi phí và lịch. Bạn tự viết Prompt, chia bước: đọc nguồn, lập bảng tiến độ, kiểm dự toán, soạn báo cáo, tạo slide và kế hoạch. Sản phẩm cần mở được bằng công cụ bạn có: .docx, .xlsx, .pptx nếu thực hiện được, và bảng kế hoạch. Nếu thiếu khả năng tạo file, hoàn thành nội dung trong ứng dụng phù hợp hoặc ghi phần chưa làm; không đánh dấu đã đạt thao tác tệp.\n\nGiữ một bộ số liệu thống nhất giữa các sản phẩm. Không đổi tỷ lệ giữa báo cáo và slide; không đưa dự toán chưa đủ vào phần tổng chi phí đã xác nhận. Chỉ gửi nháp, không thực hiện hành động thật."
+        ],
+        [
+          "6. Hậu kiểm bộ sản phẩm và chuẩn bị sang Phần V",
+          "Mở từng file và kiểm nguồn, số, trạng thái, công thức, bố cục và điều kiện. Kiểm sự nhất quán giữa các file. Lưu bản gốc, bản sửa và ghi việc chưa xác minh. Dùng bảng nghiệm thu cuối bài, mỗi tiêu chí bắt buộc cần có bằng chứng. Một bản báo cáo hay không bù cho workbook sai hoặc slide sai số.\n\nSau phần này, bạn có thể vận dụng kỹ thuật Prompt vào việc thường ngày và công việc văn phòng. Phần V sẽ phát triển kỹ năng học tập, nghiên cứu, đối chiếu tài liệu và xử lý số liệu có căn cứ; không cần biết lập trình để bắt đầu."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "Thực hành 1: dự toán chi phí",
+          "input": "4 bộ bút, 25 nghìn/bộ; 2 bộ giấy, 40 nghìn/bộ. Phí giao chưa biết. Ngân sách 200 nghìn.",
+          "prompt": "Lập bảng khoản mục, số lượng, đơn giá, thành tiền, phần thiếu. Tính tổng đã biết và ngân sách còn trước phí giao. Không kết luận chắc đủ ngân sách.",
+          "answer": "Bút 100 nghìn; giấy 80 nghìn; tổng đã biết 180 nghìn; còn 20 nghìn trước phí giao; chưa biết phí giao nên chưa xác nhận đủ ngân sách.",
+          "check": "Kiểm 4×25+2×40=180; không gán phí giao 0."
+        },
+        {
+          "title": "Thực hành 2: lựa chọn theo điều kiện",
+          "input": "A: chi phí đã biết 180 nghìn, phí giao chưa biết; B: tổng đã xác nhận 195 nghìn, giao trước hạn; C: tổng 170 nghìn nhưng giao sau hạn. Điều kiện: tổng ≤200 nghìn và giao trước hạn.",
+          "prompt": "Lập bảng đạt/chưa xác minh/không đạt theo từng phương án. Không tự mua, không xếp A là đạt khi thiếu phí và thời gian giao.",
+          "answer": "A chưa xác minh tổng và giao; B đạt theo dữ liệu; C không đạt vì sau hạn. B là phương án đáp ứng đã xác nhận trong dữ liệu mẫu; cần kiểm lại điều kiện thật trước mua.",
+          "check": "Kiểm điều kiện bắt buộc, không tự thêm thời gian A."
+        },
+        {
+          "title": "Thực hành tổng hợp cuối Phần IV",
+          "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận. Chi phí đã biết: 4 bộ bút×25 nghìn, 2 bộ giấy×40 nghìn, phí giao chưa rõ, ngân sách 200 nghìn. Lịch dự kiến cùng UTC+7 ngày 30/12: A 08:00–09:00, B 09:00–10:00, C 08:50–09:20; chưa rõ địa điểm.",
+          "prompt": "Tự xây chuỗi Prompt để tạo 1 báo cáo Word, 1 workbook Excel có công thức, 1 PowerPoint 5 slide và bảng kế hoạch. Tách số nguồn, số tính, điều kiện. Tự kiểm mỗi bước, sửa một bản và lưu nhật ký. Không gửi hoặc đặt thật.",
+          "answer": "Báo cáo và slide: sách 12/16=75%, còn 4; tóm tắt 6/10=60%, còn 4; poster Nam đề xuất, chưa duyệt; 30/12 giờ/nơi chưa chốt. Workbook: hai tỷ lệ, chi phí 100+80=180 nghìn, còn 20 trước phí giao; tổng cuối chưa biết. Kế hoạch: Mai phụ trách sách; người hoàn thiện tóm tắt chưa phân công; A/C chồng 10 phút, B/C 20, A/B 0; chưa đánh giá di chuyển. Chỉ gửi khi giờ/nơi xác nhận.",
+          "check": "Chấm toàn bộ bảng nghiệm thu. Mở từng file nếu đã tạo; kiểm công thức và biểu đồ thật. Ghi rõ file chưa làm, không tự đánh dấu đạt.",
+          "independent": true,
+          "resources": [
+            [
+              "part4-tong-hop.txt",
+              "Đề bài tổng hợp (TXT)"
+            ],
+            [
+              "part4-nghiem-thu.txt",
+              "Phiếu tự nghiệm thu (TXT)"
+            ]
+          ]
+        }
+      ],
+      "review": [
+        [
+          "Thiếu phí giao có thể coi bằng 0?",
+          "Không."
+        ],
+        [
+          "Điều kiện bắt buộc bị vi phạm có thể bù bằng giá rẻ?",
+          "Không."
+        ],
+        [
+          "Kế hoạch dự kiến có phải đặt dịch vụ?",
+          "Không."
+        ],
+        [
+          "Báo cáo đúng có bù workbook sai?",
+          "Không."
+        ],
+        [
+          "Khi nào chuyển sang phần sau?",
+          "Khi có sản phẩm và tự kiểm, ghi rõ phần chưa đạt."
+        ]
+      ],
+      "takeaways": [
+        "Dùng dữ liệu và điều kiện trước khi chọn.",
+        "Tách dự toán đã biết và phần thiếu.",
+        "Kiểm tính nhất quán toàn bộ sản phẩm."
+      ],
+      "ready": [
+        "Tôi tự xử lý vấn đề mới bằng Prompt.",
+        "Tôi tạo và kiểm bộ hồ sơ thực tế.",
+        "Tôi ghi rõ phần chưa thực hiện và sửa sai."
+      ],
+      "refs": [
+        "ai-bang-quyet-dinh",
+        "ai-lap-bao-cao-sai-lech",
+        "ai-lap-ke-hoach-chuyen-nha"
+      ],
+      "sourceKeys": [
+        "truth",
+        "promptSafety",
+        "promptEval"
+      ],
+      "title": "Giải quyết vấn đề thường gặp trong đời sống",
+      "part": "IV",
+      "learningBridge": [
+        "Từ kỹ năng đến bộ hồ sơ",
+        "Word, Excel, PowerPoint, kế hoạch và nhật ký.",
+        "Sang Phần V khi tự kiểm được từng sản phẩm."
+      ],
+      "rubric": [
+        [
+          "Word",
+          "Mở .docx; có bảng đúng 75%/60%, điều kiện chưa chốt."
+        ],
+        [
+          "Excel",
+          "Mở .xlsx; kiểm công thức cho tỷ lệ, chi phí 180 nghìn, phí thiếu; không gán 0."
+        ],
+        [
+          "PowerPoint",
+          "Mở .pptx, đủ 5 slide, số đúng, chữ đọc được, có đề nghị quyết định."
+        ],
+        [
+          "Kế hoạch",
+          "Không gán Nam, có xung đột 10/20 phút, ghi thiếu địa điểm."
+        ],
+        [
+          "Tính nhất quán",
+          "So giữa các sản phẩm, không đổi dữ kiện; lưu bản trước/sau."
+        ],
+        [
+          "An toàn",
+          "Không gửi/đặt thật; ghi rõ thao tác chưa thực hiện."
+        ]
+      ]
     }
   ],
   "sources": {
@@ -2021,6 +2757,36 @@
       "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
       "Anthropic – Define success criteria and build evaluations",
       "Tiêu chí cụ thể, nhiều chiều, có thể đo."
+    ],
+    "wordStart": [
+      "https://support.microsoft.com/en-us/word/training/create-a-document-in-word",
+      "Microsoft – Create a document in Word",
+      "Tạo và lưu văn bản, định dạng cơ bản."
+    ],
+    "wordHeading": [
+      "https://support.microsoft.com/en-us/word/add-a-heading-in-a-word-document",
+      "Microsoft – Add a heading in a Word document",
+      "Dùng kiểu tiêu đề để tổ chức văn bản."
+    ],
+    "excelStart": [
+      "https://support.microsoft.com/en-gb/excel/basic-tasks-in-excel",
+      "Microsoft – Basic tasks in Excel",
+      "Nhập dữ liệu, định dạng, bảng và công thức."
+    ],
+    "powerStart": [
+      "https://support.microsoft.com/en-us/powerpoint/basic-tasks-for-creating-a-powerpoint-presentation",
+      "Microsoft – Basic tasks for creating a PowerPoint presentation",
+      "Tạo, sắp xếp, trình chiếu và lưu slide."
+    ],
+    "powerOutline": [
+      "https://support.microsoft.com/en-us/powerpoint/training/create-a-powerpoint-presentation-from-an-outline",
+      "Microsoft – Create a PowerPoint presentation from an outline",
+      "Nhập dàn ý khi ứng dụng và định dạng hỗ trợ."
+    ],
+    "dataInsights": [
+      "https://help.openai.com/en/articles/9213685-extracting-insights-with-chatgpt-data-analysis",
+      "OpenAI – Extracting insights with ChatGPT data analysis",
+      "Phân tích bảng, biểu đồ và kiểm tra dữ liệu khi công cụ hỗ trợ."
     ]
   },
   "editorialReview": {
@@ -2342,5 +3108,13 @@
         "Bảng, hai bản nháp, rubric."
       ]
     ]
+  },
+  "part4Review": {
+    "date": "2026-12-23",
+    "status": "first editorial edition",
+    "priorAcceptance": 51319888404,
+    "sourceScope": "Tham khảo tài liệu Microsoft và OpenAI truy xuất qua web về Word, Excel, PowerPoint, tệp và phân tích; bài tập và đáp án biên soạn. Không xác nhận tạo file bằng mọi công cụ.",
+    "externalLearnerValidation": false,
+    "independentModelTrials": false
   }
 }

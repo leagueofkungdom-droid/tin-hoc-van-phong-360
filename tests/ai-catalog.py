@@ -80,7 +80,7 @@ print("Learning path and distinct article formats: PASS")
 
 # Textbook is an independent learning layer, not extra entries in the 550-item reference catalog.
 textbook=sorted((ROOT/"ai-giao-trinh").glob("bai-*.html"))
-assert len(textbook)==15
+assert len(textbook)==21
 for p in textbook:
     s=p.read_text(encoding="utf-8")
     assert "data-textbook-id=" in s and "id=\"textbookDone\"" in s and "data-copy=" in s
@@ -95,11 +95,11 @@ print("Textbook pages and links: PASS")
 from html import escape
 outline=json.loads((ROOT/"data/ai-textbook-outline.json").read_text(encoding="utf-8"))
 assert len(outline["parts"])==8 and sum(len(p["titles"]) for p in outline["parts"])==36
-assert len(outline["published"])==15
-assert [c['n'] for c in outline['published']]==list(range(1,16))
-assert sum(len(c["tasks"]) for c in outline["published"])==41
+assert len(outline["published"])==21
+assert [c['n'] for c in outline['published']]==list(range(1,22))
+assert sum(len(c["tasks"]) for c in outline["published"])==59
 assert all(len(c["tasks"])==3 for c in outline["published"] if c["n"]>=5)
-assert sum(len(c["review"]) for c in outline["published"])==66
+assert sum(len(c["review"]) for c in outline["published"])==96
 for c in outline["published"]:
     p=ROOT/"ai-giao-trinh"/f'bai-{c["n"]:02d}.html'
     s=p.read_text(encoding="utf-8")
@@ -137,7 +137,7 @@ assert 12/40==.3 and 18/20==.9 and 9/12==.75
 assert sum([5,15,7,3])==30 and sum([2,7,4,2])==15
 assert sum([10,20])==30 and sum([5,15])==20 and 30+20==50
 assert len(outline["part2Comparison"])==5
-print("Parts I–III: 15 chapters, 41 exercises, 66 review questions; data/page parity and numerical examples PASS")
+print("Parts I–IV: 21 chapters, 59 exercises, 96 review questions; data/page parity and numerical examples PASS")
 
 import csv
 sample_dir=ROOT/"ai-giao-trinh"/"mau"
@@ -161,7 +161,7 @@ assert round(7/12*100,1)==58.3 and 20/25==0.8
 assert isclose(5*.4+2*.6,3.2) and isclose(3*.4+4*.6,3.6)
 assert isclose(5*.7+2*.3,4.1) and isclose(3*.7+4*.3,3.3)
 assert 12/16==.75 and 6/10==.6 and 16-12==10-6==4
-part3=[c for c in outline["published"] if c["n"]>=10]
+part3=[c for c in outline["published"] if 10<=c["n"]<=15]
 assert len(part3)==6 and all(len(c["sections"])>=7 and len(c["review"])==5 for c in part3)
 assert sum(bool(t.get("independent")) for c in part3 for t in c["tasks"])==7
 with (sample_dir/"phieu-thu-prompt.csv").open(encoding="utf-8",newline="") as f:
@@ -180,3 +180,20 @@ assert len(trial["rows"])==16
 assert all(not r.get("exact") for r in trial["rows"])
 assert trial["summary"]["A"]["posthocFenceExact"]==0 and trial["summary"]["B"]["posthocFenceExact"]==2
 print("Part III review: paired prompts, staged turns, rubric and observed trial records PASS")
+
+part4=[c for c in outline["published"] if 16<=c["n"]<=21]
+assert len(part4)==6 and all(len(c["sections"])==6 and len(c["tasks"])==3 and len(c["review"])==5 for c in part4)
+assert len(part4[-1]["rubric"])==6
+with (sample_dir/"part4-du-lieu.csv").open(encoding="utf-8",newline="") as f:
+    r=list(csv.DictReader(f,delimiter=";"))
+assert [x["Ma"] for x in r]==["001","002","003","004","005","006"]
+valid=[x for x in r if x["SoLuong"] and int(x["SoLuong"])>=0]
+assert len(valid)==4 and sum(not x["SoLuong"] for x in r)==1
+assert sum(bool(x["SoLuong"]) and int(x["SoLuong"])<0 for x in r)==1
+assert {g:sum(int(x["SoLuong"]) for x in valid if x["Nhom"]==g) for g in ("A","B")}=={"A":30,"B":20}
+assert 30+20==50 and 30/50==.6 and 14/16==.875 and 4*25+2*40==180 and 200-180==20
+intervals=[(480,540),(540,600),(530,560)]
+overlap=lambda a,b:max(0,min(a[1],b[1])-max(a[0],b[0]))
+assert [overlap(intervals[0],intervals[1]),overlap(intervals[0],intervals[2]),overlap(intervals[1],intervals[2])]==[0,10,20]
+assert sum([30,75,60,75,60])==300
+print("Part IV: CSV, totals, budget, time overlaps and duration reference checks PASS")
