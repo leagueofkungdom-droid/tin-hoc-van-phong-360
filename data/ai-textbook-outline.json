@@ -1808,7 +1808,7 @@
         ],
         [
           "4. Tạo tệp Word từng bước",
-          "Cách phổ thông: mở Word hoặc trình soạn thảo tương thích, tạo tài liệu mới, dán nội dung đã kiểm. Đặt tiêu đề tài liệu; dùng kiểu Heading 1 cho các mục lớn thay vì chỉ tô đậm. Chèn bảng thực sự với số cột cần thiết; nếu AI trả bảng Markdown, nhập lại hoặc chuyển thành bảng bằng tính năng phù hợp của ứng dụng. Lưu bản đầu dưới tên bao-cao.docx. Nếu ứng dụng có công cụ AI tạo tệp, có thể yêu cầu tạo .docx, nhưng phải tải và mở tệp thật.\n\nKiểm khổ giấy, lề, chữ tiếng Việt, khoảng cách, hàng bảng và ngắt trang. Không ép một bảng rộng vào trang bằng cách thu nhỏ chữ đến mức khó đọc. Nếu phải gửi PDF, xuất từ bản Word đã duyệt rồi mở PDF để kiểm lại. Giữ bản .docx để có thể sửa."
+          "Cách phổ thông: mở Word hoặc trình soạn thảo tương thích, tạo tài liệu mới, dán nội dung đã kiểm. Đặt tiêu đề tài liệu; dùng kiểu Heading 1 cho các mục lớn thay vì chỉ tô đậm. Chèn bảng thực sự với số cột cần thiết; nếu AI trả bảng Markdown, nhập lại hoặc chuyển thành bảng bằng tính năng phù hợp của ứng dụng. Lưu bản đầu dưới tên bao-cao.docx. Nếu ứng dụng có công cụ AI tạo tệp, có thể yêu cầu tạo .docx, nhưng phải tải và mở tệp thật.\n\nKiểm khổ giấy, lề, chữ tiếng Việt, khoảng cách, hàng bảng và ngắt trang. Không ép một bảng rộng vào trang bằng cách thu nhỏ chữ đến mức khó đọc. Nếu phải gửi PDF, xuất từ bản Word đã duyệt rồi mở PDF để kiểm lại. Giữ bản .docx để có thể sửa.\n\nSau khi tự thử, tải báo cáo Word tham chiếu bên dưới và mở trong ứng dụng. Tệp có bảng thật, tiêu đề và số liệu thống nhất từ S1/S2. So với bản của mình, không chỉ đổi tên tệp mẫu để coi là đã thực hành. Nếu AI có chức năng tạo tệp, hãy yêu cầu rõ định dạng .docx và sản phẩm mở được; nếu không, tự dùng trình soạn thảo."
         ],
         [
           "5. Chỉnh sửa mà không làm mất nội dung",
@@ -1824,7 +1824,7 @@
           "title": "Thực hành 1: email xin xác nhận",
           "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận.",
           "prompt": "Soạn email nháp gửi người điều phối, gồm tiêu đề, tình hình ngắn và đề nghị xác nhận giờ/địa điểm. Không tự đặt địa điểm, giờ, người nhận cụ thể hoặc hạn trả lời. Không gửi.",
-          "answer": "Tiêu đề: Đề nghị xác nhận giờ và địa điểm Ngày hội đọc sách\nChào anh/chị,\nNhóm đã chuẩn bị 12/16 cuốn sách và hoàn thành 6/10 bản tóm tắt. Xin anh/chị xác nhận giờ và địa điểm ngày 30/12 để nhóm hoàn thiện thông báo chính thức.\nTrân trọng.",
+          "answer": "Tiêu đề: Đề nghị xác nhận giờ và địa điểm Ngày hội đọc sách\nChào anh/chị,\nNhóm đã chuẩn bị 12/16 cuốn sách và hoàn thành 6/10 bản tóm tắt. Xin anh/chị xác nhận giờ và địa điểm Ngày hội đọc sách ngày 30/12 để nhóm hoàn thiện thông báo chính thức.\nTrân trọng.",
           "check": "Giữ ngày 30/12, hai số liệu, yêu cầu xác nhận; không tự gửi."
         },
         {
@@ -1832,7 +1832,7 @@
           "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận.",
           "prompt": "Soạn báo cáo một trang gồm tiêu đề, kết quả dạng bảng (việc, cần, đã có, còn, tỷ lệ, phụ trách), việc chưa chốt và đề xuất. Không gán Nam phụ trách. Chỉ dùng nguồn. Sau đó tự đưa nội dung vào Word, định dạng và lưu .docx.",
           "answer": "BÁO CÁO TIẾN ĐỘ NGÀY HỘI ĐỌC SÁCH\nKết quả: Sách 16 | 12 | 4 | 75% | Mai; Tóm tắt 10 | 6 | 4 | 60% | chưa phân công.\nViệc chưa chốt: giờ, địa điểm, người hoàn thiện tóm tắt, poster chưa duyệt.\nĐề xuất: hoàn thiện 4 sách và 4 bản tóm tắt, xác nhận giờ/nơi và quyết định về poster. Chỉ gửi thông báo chính thức khi giờ/nơi được xác nhận.",
-          "check": "Mở .docx, kiểm bảng 2 dòng, tiêu đề, chữ không tràn, 75%/60%; không coi bản chat là tệp.",
+          "check": "Mở .docx, kiểm bảng 2 dòng, tiêu đề, chữ không tràn, 75%/60%; không coi bản chat là tệp. Tự tạo bản trước khi tải đáp án DOCX. Kiểm thêm số còn 4/4, hai tỷ lệ riêng, tình trạng poster, điều kiện gửi.",
           "resources": [
             [
               "part4-nguon.txt",
@@ -1841,6 +1841,10 @@
             [
               "part4-bao-cao-mau.txt",
               "Nội dung báo cáo tham chiếu (TXT)"
+            ],
+            [
+              "part4-bao-cao.docx",
+              "Báo cáo Word hoàn chỉnh để đối chiếu"
             ]
           ]
         },
@@ -1895,7 +1899,8 @@
         "wordStart",
         "wordHeading",
         "copWord",
-        "prompt"
+        "prompt",
+        "workProducts"
       ],
       "title": "Email, văn bản và báo cáo",
       "part": "IV",
@@ -1920,7 +1925,7 @@
         ],
         [
           "2. Lập bảng công việc",
-          "Đặt các cột: mã việc, việc, người phụ trách, hạn, trạng thái, điều kiện/ghi chú. Mỗi việc một dòng. Có thể thêm cột ưu tiên hoặc phần trăm tiến độ khi định nghĩa rõ. Nếu chưa rõ người, ghi chưa phân công; nếu thiếu hạn, ghi chưa xác định. Đừng để AI tự giao người gần nhất được nhắc tên.\n\nTừ bảng, lọc việc cần quyết định, việc còn thiếu và việc đã xong. Tự xác nhận với người liên quan trước khi dùng. Bảng CSV mẫu có thể nhập vào bảng tính, nhưng nội dung đề xuất chưa phải quyết định thật."
+          "Đặt các cột: mã việc, việc, người phụ trách, hạn, trạng thái, điều kiện/ghi chú. Mỗi việc một dòng. Có thể thêm cột ưu tiên hoặc phần trăm tiến độ khi định nghĩa rõ. Nếu chưa rõ người, ghi chưa phân công; nếu thiếu hạn, ghi chưa xác định. Đừng để AI tự giao người gần nhất được nhắc tên.\n\nTừ bảng, lọc việc cần quyết định, việc còn thiếu và việc đã xong. Tự xác nhận với người liên quan trước khi dùng. Bảng CSV mẫu có thể nhập vào bảng tính, nhưng nội dung đề xuất chưa phải quyết định thật.\n\nWorkbook tham chiếu có sheet KeHoach và KiemLich để kiểm từng việc, giờ và số phút giao nhau. Các mốc 30/12 là ngày sự kiện, không phải hạn từng việc. Dùng bản sao nếu muốn cập nhật."
         ],
         [
           "3. Xác định thứ tự và việc phụ thuộc",
@@ -1944,12 +1949,16 @@
           "title": "Thực hành 1: tạo bảng kế hoạch",
           "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận.",
           "prompt": "Lập bảng mã, việc, người, hạn, trạng thái, điều kiện. Giữ poster là đề xuất; chỉ đưa hạn nếu nguồn có, không lấy ngày sự kiện làm hạn công việc.",
-          "answer": "V01 sách | Mai | chưa rõ | 12/16, còn 4 | theo dõi; V02 tóm tắt | chưa phân công | chưa rõ | 6/10, còn 4; V03 poster | chưa phân công | chưa rõ | đề xuất Nam, chưa duyệt; V04 xác nhận giờ/nơi | chưa phân công | chưa rõ | chưa chốt; V05 gửi thông báo | chưa phân công | chưa rõ | chờ V04.",
+          "answer": "Mã | Việc | Người | Hạn | Trạng thái | Điều kiện\nV01 | Sách | Mai | chưa rõ | 12/16, còn 4 | theo dõi\nV02 | Tóm tắt | chưa phân công | chưa rõ | 6/10, còn 4 | cần phân công\nV03 | Poster | chưa phân công | chưa rõ | Nam đề xuất | chưa duyệt\nV04 | Xác nhận giờ/nơi | chưa phân công | chưa rõ | chưa chốt | cần xác nhận cả hai\nV05 | Gửi thông báo | chưa phân công | chưa rõ | chờ | sau V04.",
           "check": "Kiểm đủ 5 việc, không giao Nam, không biến 30/12 thành hạn. Có thể lưu bảng CSV sau khi tự kiểm.",
           "resources": [
             [
               "part4-ke-hoach-mau.csv",
               "Bảng kế hoạch mẫu (CSV)"
+            ],
+            [
+              "part4-san-pham.xlsx",
+              "Workbook hoàn chỉnh (sheet KeHoach, KiemLich)"
             ]
           ]
         },
@@ -1965,7 +1974,7 @@
           "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận. Cập nhật: đã có thêm 2 sách, tổng kế hoạch giữ nguyên; giờ và nơi vẫn chưa xác nhận.",
           "prompt": "Tự viết yêu cầu chỉ cập nhật tiến độ sách, giữ các mục khác. Lưu bản trước/sau và danh sách việc cần quyết định.",
           "answer": "Sách 14/16=87,5%, còn 2. Tóm tắt vẫn 6/10=60%, còn 4. Poster, giờ/nơi, điều kiện gửi giữ nguyên.",
-          "check": "Kiểm 14÷16; không đổi việc khác, không tự gửi.",
+          "check": "Kiểm 14÷16; không đổi việc khác, không tự gửi. Chỉ cập nhật số sách và phần tính liên quan; ghi mốc cập nhật nếu biết, không tự đặt ngày báo cáo.",
           "independent": true
         }
       ],
@@ -2033,7 +2042,7 @@
         ],
         [
           "2. Thử với tệp thực sự",
-          "Tệp nguồn thực hành ở cuối bài là một trang HTML in được, gồm hai phần được ghi rõ. Mở bằng trình duyệt, chọn In (Ctrl+P hoặc chức năng in trên thiết bị), chọn Lưu dưới dạng PDF nếu có, mở PDF đã lưu và kiểm có đủ hai phần. Số trang có thể khác thiết bị; khi dẫn nguồn hãy dùng mục, không dựa vào số trang giả định.\n\nThêm PDF vào chat mới nếu công cụ hỗ trợ. Chỉ gửi câu hỏi dành cho tệp, không dán cả văn bản trong lần thử này. Nếu chưa đọc được, ghi chưa thử được PDF; có thể dùng nội dung TXT để luyện nguyên tắc. Không coi trả đúng khi dán văn bản là bằng chứng đọc PDF."
+          "Tải PDF nguồn thực tế ở bài thực hành. Mở tệp, kiểm S1 và S2; đây là PDF có lớp chữ, không phải ảnh quét. Nếu muốn luyện tự tạo PDF, có thể mở HTML nguồn rồi dùng chức năng In/Lưu PDF trên thiết bị. PDF tạo từ HTML có thể có số trang khác; dùng mã mục S1.1, S1.2, S2.1, S2.2 để đối chiếu.\n\nThêm PDF vào một cuộc trò chuyện mới nếu tài khoản hỗ trợ. Chỉ gửi yêu cầu dành cho tệp, không dán lại nội dung trong lần thử. Nếu công cụ không đọc được, ghi lỗi hoặc phần chưa thử; dùng TXT để luyện riêng cách đối chiếu."
         ],
         [
           "3. Đặt câu hỏi theo vị trí",
@@ -2054,12 +2063,16 @@
       ],
       "tasks": [
         {
-          "title": "Thực hành 1: đọc PDF đã tự lưu",
+          "title": "Thực hành 1: đọc tệp PDF thật",
           "input": "S1 mục 1: sự kiện 30/12, giờ/nơi chưa chốt. S1 mục 2: Mai chuẩn bị 16 sách; cần 10 tóm tắt. S2 mục 1: 12 sách đã có; 6 tóm tắt hoàn thành. S2 mục 2: poster Nam đề xuất, chưa duyệt; chỉ gửi chính thức sau xác nhận giờ và nơi.",
-          "prompt": "Nếu đã tạo PDF từ tệp HTML mẫu, đính kèm rồi chỉ dùng yêu cầu dành cho tệp. Nếu không, dán đoạn nguồn mẫu. Trích bảng nhận định, dữ liệu, mục nguồn và phần thiếu.",
-          "answer": "Ngày 30/12, giờ/nơi chưa chốt (S1.1); 16 sách Mai, 10 tóm tắt (S1.2); 12 sách, 6 tóm tắt (S2.1); poster chưa duyệt và điều kiện gửi (S2.2).",
+          "prompt": "Dùng đoạn nguồn mẫu nếu không thể tải PDF. Trích bảng nhận định, dữ liệu, mục nguồn và phần thiếu. Không tự tạo số trang.",
+          "answer": "Nhận định | Dữ liệu | Vị trí | Phần thiếu\nSự kiện | 30/12 | S1.1 | giờ/nơi\nChuẩn bị sách | 16, Mai | S1.2 | hạn chuẩn bị\nBản tóm tắt | 10 cần | S1.2 | người hoàn thiện\nTiến độ | 12 sách, 6 bản tóm tắt | S2.1 | mốc cập nhật\nPoster | Nam đề xuất, chưa duyệt | S2.2 | quyết định\nThông báo | chỉ gửi sau xác nhận giờ/nơi | S2.2 | chưa xác nhận.",
           "check": "Mở PDF, kiểm cả bốn mục. Ghi rõ thử tệp hay văn bản; không tự nêu số trang.",
           "resources": [
+            [
+              "part4-nguon.pdf",
+              "Tải PDF nguồn hoàn chỉnh"
+            ],
             [
               "part4-nguon-in.html",
               "Mở nguồn in để lưu PDF"
@@ -2071,9 +2084,9 @@
           ],
           "filePrompt": "Đọc PDF vừa đính kèm. Chỉ dùng tệp; lập bảng nhận định, dữ liệu, mục S1/S2 và phần thiếu. Nếu chưa đọc được một phần, báo rõ.",
           "fileSteps": [
-            "Mở HTML mẫu bằng trình duyệt, dùng In → Lưu PDF; mở lại PDF và kiểm nội dung.",
-            "Thêm PDF vào chat mới nếu được hỗ trợ.",
-            "Chỉ gửi yêu cầu dành cho tệp, đối chiếu từng mục."
+            "Tải PDF, mở và kiểm đủ S1/S2. Nếu muốn tự tạo PDF, dùng HTML nguồn và In/Lưu PDF.",
+            "Thêm PDF vào chat mới nếu công cụ hỗ trợ.",
+            "Chỉ gửi yêu cầu dành cho tệp; đối chiếu với bốn mục. Không dán dữ liệu nguồn trong lần thử này."
           ]
         },
         {
@@ -2086,7 +2099,7 @@
         {
           "title": "Thực hành 3: tự tổng hợp theo nguồn",
           "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận.",
-          "prompt": "Tự viết yêu cầu báo cáo ngắn có số liệu, điều kiện, nguồn và phần thiếu; kiểm từng nhận định với HTML/TXT mẫu.",
+          "prompt": "Tự viết yêu cầu báo cáo có số liệu, điều kiện, nguồn và phần thiếu; kiểm từng nhận định với PDF hoặc TXT mẫu.",
           "answer": "Sách 12/16 (75%) còn 4; tóm tắt 6/10 (60%) còn 4. Nguồn S1.2/S2.1. Ngày 30/12, giờ/nơi chưa chốt (S1.1); poster chưa duyệt và điều kiện gửi (S2.2).",
           "check": "Không gộp tỷ lệ; ghi phần chưa đọc nếu dùng PDF.",
           "independent": true
@@ -2174,14 +2187,14 @@
         ],
         [
           "6. Kiểm workbook trước khi dùng",
-          "Mở .xlsx, kiểm mã, kiểu, công thức, vùng tính, số dòng, lỗi và biểu đồ. Thử đổi một số trong bản sao: nếu A từ 10 thành 12, tổng A tăng từ 30 lên 32, tổng chung từ 50 lên 52. Khôi phục mẫu gốc. Nếu công thức không cập nhật, kiểm tính toán và vùng dữ liệu. Không coi số được AI điền bằng tay là công thức đã chạy.\n\nBàn giao workbook có dữ liệu gốc, cột trạng thái, sheet tổng hợp và biểu đồ. Nếu AI không tạo file, thực hiện các bước trong Excel và ghi rõ. Tệp CSV trên trang là đầu vào, không phải workbook đã hoàn thành."
+          "Mở .xlsx, kiểm mã, kiểu, công thức, vùng tính, số dòng, lỗi và biểu đồ. Thử đổi một số trong bản sao: nếu A từ 10 thành 12, tổng A tăng từ 30 lên 32, tổng chung từ 50 lên 52. Khôi phục mẫu gốc. Nếu công thức không cập nhật, kiểm tính toán và vùng dữ liệu. Không coi số được AI điền bằng tay là công thức đã chạy.\n\nBàn giao workbook có dữ liệu gốc, cột trạng thái, sheet tổng hợp và biểu đồ. Nếu AI không tạo file, thực hiện các bước trong Excel và ghi rõ. Tệp CSV trên trang là đầu vào, không phải workbook đã hoàn thành.\n\nTệp tham chiếu .xlsx có sáu sheet: DuLieu, TongHop, TienDo, ChiPhi, KeHoach, KiemLich. Công thức được lưu trong các ô, kèm giá trị ban đầu đã đối chiếu bằng phép tính chương trình. Mở trong Excel hoặc ứng dụng tương thích, kiểm công thức trên thanh công thức và thực hiện thử thay 10 thành 12 ở bản sao. Việc đọc giá trị lưu sẵn bằng thư viện không phải thử tính lại trong Excel."
         ]
       ],
       "tasks": [
         {
           "title": "Thực hành 1: kiểm bảng 6 dòng",
-          "input": "Ma;Nhom;SoLuong\n001;A;10\n002;B;5\n003;A;20\n004;B;15\n005;B;\n006;A;-5\nLưu ý: thêm ca số 0 bằng cách thay 002 từ 5 thành 0 trong bản thử, sau đó phục hồi. Bảng gốc có 4 hợp lệ, 1 thiếu, 1 lỗi.",
-          "prompt": "Lập bảng trạng thái từng dòng theo quy tắc số không âm, ô trống thiếu. Tính tổng nhóm và chung. Không sửa gốc.",
+          "input": "Ma;Nhom;SoLuong\n001;A;10\n002;B;5\n003;A;20\n004;B;15\n005;B;\n006;A;-5\nQuy tắc thử bổ sung: sau khi kiểm bảng gốc, đổi riêng 002 từ 5 thành 0 trong bản sao, sau đó phục hồi. Không đổi quy tắc ô thiếu.",
+          "prompt": "Kiểm bảng gốc theo quy tắc số không âm và ô trống thiếu. Trả trạng thái từng dòng, tổng nhóm, tổng chung. Sau đó tính riêng ca thử 002=0; không sửa gốc.",
           "answer": "001,002,003,004 hợp lệ; 005 thiếu; 006 lỗi. A=30, B=20, tổng=50. Nếu thử thay 002 thành 0: A=30, B=15, tổng=45, vẫn 4 dòng hợp lệ.",
           "check": "Tự cộng, kiểm mã. Bản gốc không có 0; ca thay đổi mới có 0.",
           "resources": [
@@ -2196,11 +2209,15 @@
           "input": "Dùng CSV của bài; nhập vào DuLieu!A1:C7, thêm D TrangThai. Tạo TongHop.",
           "prompt": "Yêu cầu AI đề xuất công thức như mục 3–4, giải thích vùng và tiêu chí. Tự nhập trong Excel, tạo bảng và biểu đồ A/B. Lưu .xlsx.",
           "answer": "D2:D7 lần lượt HopLe, HopLe, HopLe, HopLe, Thieu, Loi. TongHop: A 30, B 20, chung 50, hợp lệ 4, thiếu 1, lỗi 1. Tỷ trọng 60%/40%.",
-          "check": "Mở .xlsx; kiểm công thức thật, không chỉ giá trị, biểu đồ đúng nguồn. Nếu chưa mở Excel, ghi chưa thực hiện.",
+          "check": "Mở .xlsx; kiểm công thức thật, không chỉ giá trị, biểu đồ đúng nguồn. Nếu chưa mở Excel, ghi chưa thực hiện. Kiểm cả 6 dòng trạng thái; nếu file mở chỉ hiển thị giá trị cũ, yêu cầu tính lại bằng ứng dụng và ghi kết quả thực tế.",
           "resources": [
             [
               "part4-excel-cong-thuc.txt",
               "Công thức và kết quả kiểm (TXT)"
+            ],
+            [
+              "part4-san-pham.xlsx",
+              "Tải workbook hoàn chỉnh có công thức và biểu đồ"
             ]
           ]
         },
@@ -2210,7 +2227,13 @@
           "prompt": "Tự viết yêu cầu dự kiến kết quả, sau đó thử công thức trong bản sao và ghi chênh lệch. Khôi phục dữ liệu gốc.",
           "answer": "A=32, B=20, tổng=52. 4 hợp lệ, 1 thiếu, 1 lỗi. Khôi phục 001=10 thì A=30, tổng=50.",
           "check": "Kiểm công thức cập nhật; giữ bản gốc.",
-          "independent": true
+          "independent": true,
+          "resources": [
+            [
+              "part4-san-pham.xlsx",
+              "Workbook gốc để tạo bản sao"
+            ]
+          ]
         }
       ],
       "review": [
@@ -2254,7 +2277,9 @@
         "excelStart",
         "copImport",
         "chatData",
-        "dataInsights"
+        "dataInsights",
+        "sumifs",
+        "workProducts"
       ],
       "title": "Bảng tính và xử lý dữ liệu",
       "part": "IV",
@@ -2283,7 +2308,7 @@
         ],
         [
           "3. Tạo file PowerPoint",
-          "Mở PowerPoint hoặc ứng dụng tương thích, chọn mẫu bố cục đơn giản và tạo năm slide. Dán tiêu đề, nội dung vào đúng khung, không dán tất cả slide lên một trang. Một số phiên bản có thể nhập dàn ý Word có kiểu tiêu đề hoặc công cụ AI tạo slide; kiểm tính năng và định dạng được hỗ trợ. Nếu không, tự tạo theo dàn ý. Lưu .pptx và mở lại.\n\nDùng chữ đủ đọc, tương phản, khoảng trống; hạn chế nhiều màu, kiểu chữ. Không ép mọi nội dung vừa bằng cách thu chữ quá nhỏ. Đặt nguồn hoặc ghi chú dưới số liệu quan trọng. Nếu công cụ tạo file, vẫn cần kiểm bố cục từng slide."
+          "Mở PowerPoint hoặc ứng dụng tương thích, chọn mẫu bố cục đơn giản và tạo năm slide. Dán tiêu đề, nội dung vào đúng khung, không dán tất cả slide lên một trang. Một số phiên bản có thể nhập dàn ý Word có kiểu tiêu đề hoặc công cụ AI tạo slide; kiểm tính năng và định dạng được hỗ trợ. Nếu không, tự tạo theo dàn ý. Lưu .pptx và mở lại.\n\nDùng chữ đủ đọc, tương phản, khoảng trống; hạn chế nhiều màu, kiểu chữ. Không ép mọi nội dung vừa bằng cách thu chữ quá nhỏ. Đặt nguồn hoặc ghi chú dưới số liệu quan trọng. Nếu công cụ tạo file, vẫn cần kiểm bố cục từng slide.\n\nTệp PPTX tham chiếu bên dưới có 5 slide chỉnh sửa được, thanh tiến độ và ghi chú thời lượng. Tự làm bản của bạn trước khi xem mẫu. Khi đối chiếu, mở chế độ trình chiếu và vùng ghi chú; không chỉ kiểm bản xem trước. Tổng thời lượng 300 giây là kế hoạch, chưa phải thời gian nói đo được."
         ],
         [
           "4. Đưa số liệu thành hình dễ đọc",
@@ -2303,7 +2328,7 @@
           "title": "Thực hành 1: dàn ý năm slide",
           "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận.",
           "prompt": "Tạo dàn ý 5 slide báo cáo quản lý trong 5 phút. Mỗi slide có tiêu đề, nội dung hiển thị, ý nói, thời lượng; giữ hai tỷ lệ, giờ/nơi chưa chốt, không gán Nam.",
-          "answer": "1 Mục tiêu/ngày 30/12 (30s); 2 Tiến độ sách 12/16=75%, tóm tắt 6/10=60% (75s); 3 Việc còn mở, poster chưa duyệt (60s); 4 Kế hoạch hoàn thiện 4 sách/4 tóm tắt (75s); 5 Đề nghị xác nhận giờ/nơi, phân công và duyệt poster; chỉ gửi sau xác nhận (60s).",
+          "answer": "Slide | Nội dung hiển thị | Ý nói | Giây\n1. Mục tiêu | Ngày hội 30/12; giờ/nơi chưa chốt | Báo tiến độ, xin quyết định | 30\n2. Tiến độ | Sách 12/16=75%; tóm tắt 6/10=60% | Mỗi loại còn 4, không gộp | 75\n3. Việc mở | Giờ/nơi, tóm tắt chưa phân công, poster chưa duyệt | Chưa coi đề xuất là quyết định | 60\n4. Kế hoạch | Mai: 4 sách; cần phân công 4 tóm tắt | Chưa chốt hạn | 75\n5. Quyết định | Xác nhận giờ/nơi, phân công, duyệt poster | Chỉ gửi sau xác nhận cả hai | 60\nTổng 300 giây.",
           "check": "Tổng 300 giây, đủ 5 slide, số liệu không đổi.",
           "resources": [
             [
@@ -2317,7 +2342,13 @@
           "input": "Dùng dàn ý đã kiểm và bảng tiến độ 12/16, 6/10.",
           "prompt": "Tự tạo 5 slide trong PowerPoint, thêm hai thanh hoặc biểu đồ có nhãn tử/mẫu, ghi chú. Lưu .pptx, mở chế độ trình chiếu và kiểm.",
           "answer": "5 slide theo dàn ý, hai tỷ lệ 75%/60%; không có tỷ lệ chung; slide cuối giữ điều kiện gửi. Có ghi chú riêng và tệp mở được.",
-          "check": "Kiểm đủ slide, nguồn, bố cục và tổng thời gian. Nếu chỉ nhận dàn ý, ghi chưa tạo .pptx."
+          "check": "Kiểm đủ slide, nguồn, bố cục và tổng thời gian. Nếu chỉ nhận dàn ý, ghi chưa tạo .pptx. Mở file tham chiếu sau khi tự làm; kiểm cả hai thanh 75% và 60%, ghi chú 5 slide, điều kiện gửi.",
+          "resources": [
+            [
+              "part4-trinh-bay.pptx",
+              "PowerPoint hoàn chỉnh (5 slide, ghi chú)"
+            ]
+          ]
         },
         {
           "title": "Thực hành 3: rút thời lượng",
@@ -2367,7 +2398,9 @@
       "sourceKeys": [
         "powerStart",
         "powerOutline",
-        "copPower"
+        "copPower",
+        "pptNotes",
+        "workProducts"
       ],
       "title": "Trình bày và thuyết trình",
       "part": "IV",
@@ -2408,7 +2441,7 @@
         ],
         [
           "6. Hậu kiểm bộ sản phẩm và chuẩn bị sang Phần V",
-          "Mở từng file và kiểm nguồn, số, trạng thái, công thức, bố cục và điều kiện. Kiểm sự nhất quán giữa các file. Lưu bản gốc, bản sửa và ghi việc chưa xác minh. Dùng bảng nghiệm thu cuối bài, mỗi tiêu chí bắt buộc cần có bằng chứng. Một bản báo cáo hay không bù cho workbook sai hoặc slide sai số.\n\nSau phần này, bạn có thể vận dụng kỹ thuật Prompt vào việc thường ngày và công việc văn phòng. Phần V sẽ phát triển kỹ năng học tập, nghiên cứu, đối chiếu tài liệu và xử lý số liệu có căn cứ; không cần biết lập trình để bắt đầu."
+          "Mở từng file và kiểm nguồn, số, trạng thái, công thức, bố cục và điều kiện. Kiểm sự nhất quán giữa các file. Lưu bản gốc, bản sửa và ghi việc chưa xác minh. Dùng bảng nghiệm thu cuối bài, mỗi tiêu chí bắt buộc cần có bằng chứng. Một bản báo cáo hay không bù cho workbook sai hoặc slide sai số.\n\nSau phần này, bạn có thể vận dụng kỹ thuật Prompt vào việc thường ngày và công việc văn phòng. Phần V sẽ phát triển kỹ năng học tập, nghiên cứu, đối chiếu tài liệu và xử lý số liệu có căn cứ; không cần biết lập trình để bắt đầu.\n\nBộ sản phẩm tham chiếu gồm Word, Excel, PowerPoint và PDF nguồn. Đây là kết quả thật của quy trình AI viết mã tạo tệp rồi chạy chương trình, đọc lại bằng thư viện và so dữ kiện; không phải kết quả thử thao tác giao diện Word, Excel, PowerPoint hoặc mọi chatbot. Có thể tải sau khi tự làm. Trong workbook, phí giao chưa biết và tổng cuối chưa xác định; không gọi tổng phần đã biết 180 nghìn là tổng cuối."
         ]
       ],
       "tasks": [
@@ -2431,7 +2464,7 @@
           "input": "Dự án giả lập: Ngày hội đọc sách, ngày 30/12. Cần 16 sách, đã có 12; Mai phụ trách. Cần 10 bản tóm tắt, đã xong 6; chưa phân công người hoàn thiện. Nam đề xuất poster, chưa duyệt. Giờ và địa điểm chưa chốt; chỉ gửi thông báo chính thức sau khi cả hai được xác nhận. Chi phí đã biết: 4 bộ bút×25 nghìn, 2 bộ giấy×40 nghìn, phí giao chưa rõ, ngân sách 200 nghìn. Lịch dự kiến cùng UTC+7 ngày 30/12: A 08:00–09:00, B 09:00–10:00, C 08:50–09:20; chưa rõ địa điểm.",
           "prompt": "Tự xây chuỗi Prompt để tạo 1 báo cáo Word, 1 workbook Excel có công thức, 1 PowerPoint 5 slide và bảng kế hoạch. Tách số nguồn, số tính, điều kiện. Tự kiểm mỗi bước, sửa một bản và lưu nhật ký. Không gửi hoặc đặt thật.",
           "answer": "Báo cáo và slide: sách 12/16=75%, còn 4; tóm tắt 6/10=60%, còn 4; poster Nam đề xuất, chưa duyệt; 30/12 giờ/nơi chưa chốt. Workbook: hai tỷ lệ, chi phí 100+80=180 nghìn, còn 20 trước phí giao; tổng cuối chưa biết. Kế hoạch: Mai phụ trách sách; người hoàn thiện tóm tắt chưa phân công; A/C chồng 10 phút, B/C 20, A/B 0; chưa đánh giá di chuyển. Chỉ gửi khi giờ/nơi xác nhận.",
-          "check": "Chấm toàn bộ bảng nghiệm thu. Mở từng file nếu đã tạo; kiểm công thức và biểu đồ thật. Ghi rõ file chưa làm, không tự đánh dấu đạt.",
+          "check": "Chấm toàn bộ bảng nghiệm thu. Mở từng file nếu đã tạo; kiểm công thức và biểu đồ thật. Ghi rõ file chưa làm, không tự đánh dấu đạt. Đối chiếu 6 tiêu chí, lưu nhật ký thao tác và bản tự sửa của chính mình; tệp tham chiếu không thay cho bài tự làm.",
           "independent": true,
           "resources": [
             [
@@ -2441,6 +2474,22 @@
             [
               "part4-nghiem-thu.txt",
               "Phiếu tự nghiệm thu (TXT)"
+            ],
+            [
+              "part4-bao-cao.docx",
+              "Đáp án sản phẩm Word"
+            ],
+            [
+              "part4-san-pham.xlsx",
+              "Đáp án sản phẩm Excel và kế hoạch"
+            ],
+            [
+              "part4-trinh-bay.pptx",
+              "Đáp án sản phẩm PowerPoint"
+            ],
+            [
+              "part4-nguon.pdf",
+              "PDF nguồn để đối chiếu"
             ]
           ]
         }
@@ -2501,7 +2550,7 @@
         ],
         [
           "Excel",
-          "Mở .xlsx; kiểm công thức cho tỷ lệ, chi phí 180 nghìn, phí thiếu; không gán 0."
+          "Mở .xlsx; kiểm công thức, 75%/60%, chi phí đã biết 180 nghìn, còn 20 trước phí giao, phí và tổng cuối chưa xác định."
         ],
         [
           "PowerPoint",
@@ -2787,6 +2836,21 @@
       "https://help.openai.com/en/articles/9213685-extracting-insights-with-chatgpt-data-analysis",
       "OpenAI – Extracting insights with ChatGPT data analysis",
       "Phân tích bảng, biểu đồ và kiểm tra dữ liệu khi công cụ hỗ trợ."
+    ],
+    "workProducts": [
+      "https://help.openai.com/en/articles/20001278-creating-and-editing-documents-spreadsheets-and-presentations-with-chatgpt",
+      "OpenAI – Creating and editing documents, spreadsheets and presentations",
+      "Tạo/chỉnh tệp tùy gói, chế độ và quyền; cung cấp nguồn, kiểm sản phẩm."
+    ],
+    "sumifs": [
+      "https://support.microsoft.com/vi-vn/excel/functions/sumifs-function",
+      "Microsoft – Hàm SUMIFS",
+      "Tính tổng theo nhiều tiêu chí; kiểm vùng dữ liệu."
+    ],
+    "pptNotes": [
+      "https://support.microsoft.com/en-us/powerpoint/create-and-print-notes-pages",
+      "Microsoft – Create and print notes pages",
+      "Ghi chú thuyết trình, kiểm chế độ Notes Page."
     ]
   },
   "editorialReview": {
@@ -3111,10 +3175,187 @@
   },
   "part4Review": {
     "date": "2026-12-23",
-    "status": "first editorial edition",
-    "priorAcceptance": 51319888404,
-    "sourceScope": "Tham khảo tài liệu Microsoft và OpenAI truy xuất qua web về Word, Excel, PowerPoint, tệp và phân tích; bài tập và đáp án biên soạn. Không xác nhận tạo file bằng mọi công cụ.",
+    "status": "reviewed with generated product samples",
+    "priorAcceptance": 51321996599,
+    "sourceScope": "Đối chiếu tài liệu OpenAI về tạo tệp, tải tệp và phân tích; Microsoft SUMIFS và ghi chú PowerPoint. Không xác nhận mọi gói hỗ trợ.",
     "externalLearnerValidation": false,
-    "independentModelTrials": false
+    "independentModelTrials": false,
+    "version": 2,
+    "reviewedSections": 36,
+    "reviewedExercises": 18,
+    "reviewedQuestions": 30,
+    "reviewedExerciseRecords": [
+      [
+        16,
+        1,
+        "Email chưa nêu rõ ngày sự kiện ở phần đề nghị",
+        "Làm rõ 30/12, không gửi thật."
+      ],
+      [
+        16,
+        2,
+        "Chỉ có TXT, chưa có tệp Word thực sự",
+        "Bổ sung DOCX, bảng 6 cột, đối chiếu nguồn."
+      ],
+      [
+        16,
+        3,
+        "Bản sửa cần bằng chứng",
+        "Giữ bản trước/sau, mở tệp và ghi phần chưa thực hiện."
+      ],
+      [
+        17,
+        1,
+        "Đáp án một dòng khó đối chiếu từng cột",
+        "Bảng 5 việc, 6 cột và workbook."
+      ],
+      [
+        17,
+        2,
+        "Cần kiểm quy ước khoảng bận và thiếu nơi",
+        "0/10/20 phút, chưa suy thời gian di chuyển."
+      ],
+      [
+        17,
+        3,
+        "Cần kiểm cập nhật không đổi phạm vi",
+        "14/16, 87,5%, giữ các mục khác."
+      ],
+      [
+        18,
+        1,
+        "Chỉ có HTML để tự in, chưa có PDF tải trực tiếp",
+        "PDF có lớp chữ, tách lệnh đọc tệp, bảng đầy đủ."
+      ],
+      [
+        18,
+        2,
+        "Tên phiên bản không chứng minh hiệu lực",
+        "Giữ hai giá trị và trạng thái chưa xác minh."
+      ],
+      [
+        18,
+        3,
+        "Cần nối nguồn thực với báo cáo",
+        "Dùng PDF/TXT, dẫn mã mục."
+      ],
+      [
+        19,
+        1,
+        "Đề bài có đáp án sẵn và chưa rõ ca thay số 0",
+        "Loại đáp án khỏi đầu vào, thử riêng bản gốc và bản sao."
+      ],
+      [
+        19,
+        2,
+        "Chỉ có công thức văn bản, chưa có workbook",
+        "XLSX có 6 sheet, công thức và biểu đồ; phân biệt cache và tính lại."
+      ],
+      [
+        19,
+        3,
+        "Cần thử độ bền trên bản sao",
+        "Tải workbook, thử 10→12 và phục hồi."
+      ],
+      [
+        20,
+        1,
+        "Đáp án chưa tách nội dung, lời nói và thời gian",
+        "Bảng đủ 5 slide, 300 giây dự kiến."
+      ],
+      [
+        20,
+        2,
+        "Chưa có PPTX thật",
+        "5 slide, thanh tiến độ, ghi chú."
+      ],
+      [
+        20,
+        3,
+        "Thời lượng là kế hoạch, không phải số đo",
+        "Tập nói, kiểm bản rút gọn."
+      ],
+      [
+        21,
+        1,
+        "Thiếu phí giao không đồng nghĩa 0",
+        "180 đã biết, còn 20 trước phí, tổng cuối chưa rõ."
+      ],
+      [
+        21,
+        2,
+        "Phương án A thiếu hai căn cứ",
+        "Không xếp đạt; B đạt theo dữ liệu giả lập."
+      ],
+      [
+        21,
+        3,
+        "Chưa có bộ sản phẩm hoàn chỉnh",
+        "Bộ DOCX/XLSX/PPTX/PDF, rubric và quy trình đã chạy."
+      ]
+    ],
+    "productExperiment": {
+      "run": 51322874859,
+      "commit": "0aa70707f0dbe4434f56336a8fb28f4f39296b05",
+      "files": [
+        {
+          "name": "part4-bao-cao.docx",
+          "bytes": 38157,
+          "sha256": "fdacf9f2fe4047356b050613069c53422044abbf9d520a8c68d5c77a094a6635"
+        },
+        {
+          "name": "part4-san-pham.xlsx",
+          "bytes": 12938,
+          "sha256": "5dab5302cf9b0e77d110deb2acf365b5d348cf858de230dac972d6ede261b15b"
+        },
+        {
+          "name": "part4-trinh-bay.pptx",
+          "bytes": 43429,
+          "sha256": "b428142909a38ebc1c32a00b89796c65a941fd75f82227697cf172c864e197a3"
+        },
+        {
+          "name": "part4-nguon.pdf",
+          "bytes": 25494,
+          "sha256": "543961d8dd29053ba295eb00abacdbb42dd6d2e4fb32dc09b0a03fcd328dd80c"
+        }
+      ],
+      "checks": {
+        "word_table": true,
+        "xlsx_codes_and_formulas": true,
+        "xlsx_cached_values": {
+          "TongHop": {
+            "B2": 30,
+            "B3": 20,
+            "B4": 50,
+            "B5": 4,
+            "B6": 1,
+            "B7": 1,
+            "B8": 0.6,
+            "B9": 0.4
+          },
+          "TienDo": {
+            "D2": 4,
+            "E2": 0.75,
+            "D3": 4,
+            "E3": 0.6
+          },
+          "ChiPhi": {
+            "D2": 100,
+            "D3": 80,
+            "D5": 180,
+            "D7": 20
+          },
+          "KiemLich": {
+            "B7": 0,
+            "B8": 10,
+            "B9": 20
+          }
+        },
+        "pptx_five_slides_notes": true,
+        "pdf_extracted_source": true
+      },
+      "method": "AI-authored Python executed; reopen actual formats using libraries; spreadsheet formula strings plus independent arithmetic/cached values, not native Excel calculation; no external AI trial or human learner validation."
+    },
+    "visualInspection": false
   }
 }

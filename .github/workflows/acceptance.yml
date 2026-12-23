@@ -225,6 +225,11 @@ jobs:
               assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),await page.locator('#filePractice0').textContent());
               assert((await page.request.get(base+'ai-giao-trinh/mau/part4-nguon-in.html')).ok());
               assert((await page.request.get(base+'ai-giao-trinh/mau/part4-du-lieu.csv')).ok());
+              for(const n of ['part4-bao-cao.docx','part4-san-pham.xlsx','part4-trinh-bay.pptx','part4-nguon.pdf']){
+                const file=await page.request.get(base+'ai-giao-trinh/mau/'+n);
+                assert(file.ok()&&(await file.body()).length>1000);
+              }
+
               await page.goto(base+'ai-giao-trinh/bai-08.html');
               const sample=await page.request.get(base+'ai-giao-trinh/mau/copilot-excel-mau.csv');
               assert(sample.ok()&&(await sample.text()).includes('005;B;'));

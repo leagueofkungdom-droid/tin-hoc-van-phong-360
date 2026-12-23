@@ -1,7 +1,7 @@
 PHIẾU TỰ NGHIỆM THU – ghi Đạt/Không đạt/Chưa thực hiện và bằng chứng
 1. Word: Mở .docx; có bảng đúng 75%/60%, điều kiện chưa chốt.
 Trạng thái: __________ Bằng chứng: __________
-2. Excel: Mở .xlsx; kiểm công thức cho tỷ lệ, chi phí 180 nghìn, phí thiếu; không gán 0.
+2. Excel: Mở .xlsx; kiểm công thức, 75%/60%, chi phí đã biết 180 nghìn, còn 20 trước phí giao, phí và tổng cuối chưa xác định.
 Trạng thái: __________ Bằng chứng: __________
 3. PowerPoint: Mở .pptx, đủ 5 slide, số đúng, chữ đọc được, có đề nghị quyết định.
 Trạng thái: __________ Bằng chứng: __________

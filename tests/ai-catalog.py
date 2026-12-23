@@ -197,3 +197,20 @@ overlap=lambda a,b:max(0,min(a[1],b[1])-max(a[0],b[0]))
 assert [overlap(intervals[0],intervals[1]),overlap(intervals[0],intervals[2]),overlap(intervals[1],intervals[2])]==[0,10,20]
 assert sum([30,75,60,75,60])==300
 print("Part IV: CSV, totals, budget, time overlaps and duration reference checks PASS")
+
+# Published Part IV product samples: format signatures, hashes and experiment evidence.
+import hashlib, zipfile
+experiment=json.loads((ROOT/"docs/ai-part4-product-run.json").read_text(encoding="utf-8"))
+assert len(outline["part4Review"]["reviewedExerciseRecords"])==18
+assert len(experiment["files"])==4
+for record in experiment["files"]:
+    p=sample_dir/record["name"]
+    b=p.read_bytes()
+    assert len(b)==record["bytes"] and hashlib.sha256(b).hexdigest()==record["sha256"]
+    if p.suffix==".pdf":assert b.startswith(b"%PDF-")
+    else:
+        with zipfile.ZipFile(p) as z:assert z.testzip() is None and "[Content_Types].xml" in z.namelist()
+assert experiment["checks"]["word_table"] and experiment["checks"]["pptx_five_slides_notes"] and experiment["checks"]["pdf_extracted_source"]
+assert experiment["checks"]["xlsx_cached_values"]["ChiPhi"]["D5"]==180
+assert experiment["checks"]["xlsx_cached_values"]["KiemLich"]=={"B7":0,"B8":10,"B9":20}
+print("Part IV actual product files and experiment manifest PASS")
