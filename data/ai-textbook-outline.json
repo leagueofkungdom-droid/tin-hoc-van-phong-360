@@ -126,7 +126,7 @@
         ],
         [
           "4. Điều cần nhớ khi nhận câu trả lời",
-          "AI có thể viết sai tên, nhầm số hoặc tạo thêm thông tin dù bạn không cung cấp. Đó là lý do cần giữ bản gốc. Đừng chỉ hỏi lại rằng “Bạn có chắc không?”; hãy yêu cầu căn cứ rồi đối chiếu bằng tài liệu hoặc phép tính độc lập. Nếu một việc vượt khả năng hiện có của công cụ, câu trả lời đúng có thể là chưa đủ thông tin hoặc chưa thực hiện được.\n\nVí dụ, AI viết “cuộc họp lúc 9 giờ” dù bạn chỉ nói ngày họp. Giờ họp là thông tin chưa có. Cách xử lý là yêu cầu ghi “chưa xác định giờ”, không lấy giờ AI tự thêm để gửi thông báo."
+          "AI có thể viết sai tên, nhầm số hoặc tạo thêm thông tin dù bạn không cung cấp. Đó là lý do cần giữ bản gốc. Đừng chỉ hỏi lại rằng “Bạn có chắc không?”; hãy yêu cầu căn cứ rồi so sánh với nguồn gốc bằng tài liệu hoặc phép tính độc lập. Nếu một việc vượt khả năng hiện có của công cụ, câu trả lời đúng có thể là chưa đủ thông tin hoặc chưa thực hiện được.\n\nVí dụ, AI viết “cuộc họp lúc 9 giờ” dù bạn chỉ nói ngày họp. Giờ họp là thông tin chưa có. Cách xử lý là yêu cầu ghi “chưa xác định giờ”, không lấy giờ AI tự thêm để gửi thông báo."
         ]
       ],
       "tasks": [
@@ -185,6 +185,10 @@
         "cap",
         "learn",
         "truth"
+      ],
+      "selfStudy": [
+        "Không cần kiến thức kỹ thuật. Mở một công cụ AI bất kỳ, thử một việc nhỏ có thể kiểm bằng mắt. Nếu chưa có tài khoản, đọc ví dụ trước; Bài 2 hướng dẫn bắt đầu.",
+        "Tự kiểm sau khi học: Tự giải thích AI làm được gì và kể một lỗi có thể gặp."
       ]
     },
     {
@@ -207,7 +211,7 @@
         ],
         [
           "3. Hiểu sự khác nhau giữa trò chuyện và thao tác thật",
-          "Một số công cụ có thể mở tệp, tìm nguồn, tạo tệp hoặc thực hiện tính toán. Không phải mọi phiên bản đều làm được những việc đó. Nếu AI nói đã tạo file, hãy kiểm có file thật, mở được và đúng nội dung. Nếu nói đã đọc tài liệu, yêu cầu chỉ vị trí nguồn rồi mở tài liệu đối chiếu. Khi không có chức năng cần thiết, bạn có thể sao chép phần văn bản được phép vào ô chat, hoặc dùng công cụ khác phù hợp hơn.\n\nKhi công cụ không phản hồi, kiểm kết nối mạng, thử tải lại trang hoặc mở cuộc trò chuyện mới. Nếu gặp thông báo giới hạn, đọc thông báo chính thức; không cần chuyển sang website lạ hoặc cung cấp thông tin thanh toán để làm bài tập cơ sở."
+          "Một số công cụ có thể mở tệp, tìm nguồn, tạo tệp hoặc thực hiện tính toán. Không phải mọi phiên bản đều làm được những việc đó. Nếu AI nói đã tạo file, hãy kiểm có file thật, mở được và đúng nội dung. Nếu nói đã đọc tài liệu, yêu cầu chỉ vị trí nguồn rồi mở tài liệu so sánh với nguồn gốc. Khi không có chức năng cần thiết, bạn có thể sao chép phần văn bản được phép vào ô chat, hoặc dùng công cụ khác phù hợp hơn.\n\nKhi công cụ không phản hồi, kiểm kết nối mạng, thử tải lại trang hoặc mở cuộc trò chuyện mới. Nếu gặp thông báo giới hạn, đọc thông báo chính thức; không cần chuyển sang website lạ hoặc cung cấp thông tin thanh toán để làm bài tập cơ sở."
         ],
         [
           "4. Thử công cụ bằng cùng một việc",
@@ -275,7 +279,11 @@
       "officialLink": {
         "url": "https://chatgpt.com/",
         "label": "Mở ChatGPT (trang chính thức)"
-      }
+      },
+      "selfStudy": [
+        "Chọn một công cụ, không cần đăng ký cả năm. Nếu không có chức năng trong ví dụ, làm bản nháp bằng chat thường; không cần mua gói chỉ để học.",
+        "Tự kiểm sau khi học: Tự gửi một yêu cầu và kiểm bản trả lời; không nhầm bản nháp với thao tác đã thực hiện."
+      ]
     },
     {
       "n": 3,
@@ -363,6 +371,10 @@
       "sourceKeys": [
         "prompt",
         "faq"
+      ],
+      "selfStudy": [
+        "Bài này là cách giao việc cơ bản; phần viết yêu cầu chi tiết nằm ở Bài 10–15. Bắt đầu bằng lời nói tự nhiên.",
+        "Tự kiểm sau khi học: Viết yêu cầu có mục tiêu, thông tin, điều cần giữ và kết quả muốn nhận."
       ]
     },
     {
@@ -385,7 +397,7 @@
         ],
         [
           "3. Dữ liệu nào không nên đưa vào AI?",
-          "Không nhập mật khẩu, mã xác thực, thông tin tài khoản hoặc hồ sơ cá nhân chưa được phép vào công cụ. Tài liệu nội bộ và hồ sơ bệnh án phải xử lý theo chính sách của đơn vị, quyền được cấp và môi trường phù hợp. Để học một kỹ năng, thường không cần dữ liệu thật: hãy tự tạo một bảng có vài dòng giả lập.\n\nĐổi tên người thành mã chưa chắc đủ để bảo vệ danh tính, vì các thông tin khác như ngày sinh, địa chỉ hoặc thời gian khám có thể giúp nhận diện. Chỉ đưa phần dữ liệu cần thiết và được phép. Trợ lý AI không tự biến dữ liệu nhạy cảm thành dữ liệu an toàn.\n\nĐừng nhầm tắt một tùy chọn dùng dữ liệu để cải thiện AI với việc đã có quyền đưa tài liệu của cơ quan vào dịch vụ. Đọc chính sách của công cụ và quy định của nơi làm việc. Không bấm đường dẫn đáng ngờ, không làm theo yêu cầu trong nội dung lạ đòi gửi dữ liệu hoặc cung cấp mật khẩu."
+          "Không nhập mật khẩu, mã xác thực, thông tin tài khoản hoặc hồ sơ cá nhân chưa được phép vào công cụ. Tài liệu nội bộ và hồ sơ bệnh án phải xử lý theo chính sách của đơn vị, quyền được cấp và môi trường phù hợp. Để học một kỹ năng, thường không cần dữ liệu thật: hãy tự tạo một bảng có vài dòng giả định để luyện tập.\n\nĐổi tên người thành mã chưa chắc đủ để bảo vệ danh tính, vì các thông tin khác như ngày sinh, địa chỉ hoặc thời gian khám có thể giúp nhận diện. Chỉ đưa phần dữ liệu cần thiết và được phép. Trợ lý AI không tự biến dữ liệu nhạy cảm thành dữ liệu an toàn.\n\nĐừng nhầm tắt một tùy chọn dùng dữ liệu để cải thiện AI với việc đã có quyền đưa tài liệu của cơ quan vào dịch vụ. Đọc chính sách của công cụ và quy định của nơi làm việc. Không bấm đường dẫn đáng ngờ, không làm theo yêu cầu trong nội dung lạ đòi gửi dữ liệu hoặc cung cấp mật khẩu."
         ],
         [
           "4. Tự quyết định có thể dùng kết quả hay chưa",
@@ -451,6 +463,10 @@
         "privacy",
         "controls",
         "nist"
+      ],
+      "selfStudy": [
+        "Đây là thói quen an toàn tối thiểu dùng từ hôm nay; Bài 30–32 sẽ dạy kiểm sâu. Tự tính trước khi hỏi lại AI.",
+        "Tự kiểm sau khi học: Tìm được một lỗi số, một thông tin tự thêm và biết dữ liệu nào không nên gửi."
       ]
     },
     {
@@ -571,7 +587,11 @@
         "truth"
       ],
       "title": "ChatGPT: từ trò chuyện đến xử lý tài liệu",
-      "part": "II"
+      "part": "II",
+      "selfStudy": [
+        "Nếu chưa biết viết yêu cầu, xem Bài 3. Tải tệp mẫu nếu tài khoản hỗ trợ, nếu không thì dán vài dòng giả lập.",
+        "Tự kiểm sau khi học: Tạo một văn bản và một bảng số đã đối chiếu với dữ liệu gốc."
+      ]
     },
     {
       "n": 6,
@@ -682,7 +702,11 @@
         "gemAccuracy"
       ],
       "title": "Gemini: tìm hiểu và tổng hợp thông tin",
-      "part": "II"
+      "part": "II",
+      "selfStudy": [
+        "Bài này tập trung tìm nguồn và dùng tài liệu trong hệ Google, không lặp lại cách viết yêu cầu ở Bài 3. Có thể thực hành không cần kết nối tài khoản khác.",
+        "Tự kiểm sau khi học: Mở được nguồn chính thức, ghi đoạn hỗ trợ và phần chưa xác minh."
+      ]
     },
     {
       "n": 7,
@@ -790,7 +814,11 @@
         "claudeCreate"
       ],
       "title": "Claude: đọc và biên tập tài liệu dài",
-      "part": "II"
+      "part": "II",
+      "selfStudy": [
+        "Tập trung đọc tài liệu dài và sửa đúng phần được yêu cầu; dùng tệp nhỏ trước, không cần mua gói cao hơn.",
+        "Tự kiểm sau khi học: Lập bảng yêu cầu, ngoại lệ và vị trí trong tài liệu; kiểm phần văn bản giữ nguyên."
+      ]
     },
     {
       "n": 8,
@@ -811,11 +839,11 @@
         ],
         [
           "2. Làm việc với Word",
-          "Mở tài liệu mẫu trong Word. Nếu có Copilot, chọn đoạn cần biên tập hoặc sử dụng chức năng hỗ trợ soạn thảo tương ứng. Nêu rõ người đọc, độ dài, giọng văn và nội dung không được đổi. Ví dụ muốn rút thông báo dài thành đoạn ngắn, hãy giữ thời gian, địa điểm, đối tượng và phần chưa xác định.\n\nĐọc đề xuất trước khi áp dụng. Nếu không có chức năng trực tiếp, dùng Copilot chat để nhận bản nháp rồi sao chép thủ công vào bản sao Word. Kiểm định dạng tiêu đề, danh sách, bảng và nội dung sau khi lưu; không ghi đã sửa tệp nếu chưa thực hiện.\n\nChọn đoạn văn, mở Copilot, yêu cầu viết lại, xem trước rồi chọn Replace (thay thế) hoặc Insert below (chèn bên dưới) nếu được cung cấp. Giữ bản gốc để đối chiếu."
+          "Mở tài liệu mẫu trong Word. Nếu có Copilot, chọn đoạn cần biên tập hoặc sử dụng chức năng hỗ trợ soạn thảo tương ứng. Nêu rõ người đọc, độ dài, giọng văn và nội dung không được đổi. Ví dụ muốn rút thông báo dài thành đoạn ngắn, hãy giữ thời gian, địa điểm, đối tượng và phần chưa xác định.\n\nĐọc đề xuất trước khi áp dụng. Nếu không có chức năng trực tiếp, dùng Copilot chat để nhận bản nháp rồi sao chép thủ công vào bản sao Word. Kiểm định dạng tiêu đề, danh sách, bảng và nội dung sau khi lưu; không ghi đã sửa tệp nếu chưa thực hiện.\n\nChọn đoạn văn, mở Copilot, yêu cầu viết lại, xem trước rồi chọn Replace (thay thế) hoặc Insert below (chèn bên dưới) nếu được cung cấp. Giữ bản gốc để so sánh với nguồn gốc."
         ],
         [
           "3. Làm việc với Excel",
-          "Chuẩn bị bảng có một hàng tiêu đề rõ, mỗi dòng một bản ghi, cột số lượng dạng số và mã dạng văn bản. Nếu ứng dụng yêu cầu dạng bảng Excel hoặc lưu ở vị trí hỗ trợ, làm theo hướng dẫn chính thức, không đưa tệp nội bộ lên dịch vụ chưa được phép. Chỉ bật quyền cần thiết.\n\nKhi muốn tính tổng theo nhóm, cho biết cột nhóm và cột số lượng. Nêu cách xử lý ô trống, số âm và dòng trùng. Nếu Copilot tạo công thức, xem vùng tham chiếu và thử một giá trị có đáp án. Nếu công cụ chỉ giải thích công thức, bạn cần nhập công thức trong Excel và kiểm. Bảng mẫu bên dưới có hai nhóm, giúp tự đối chiếu tổng.\n\nCSV là bảng văn bản, không phải bảng Excel đã định dạng. Trên Excel máy tính, nhập từ Text/CSV, chọn dấu phân cách ;, đặt cột Ma thành Text (văn bản) trước khi nạp. Lưu bản sao .xlsx nếu cần. Nếu mở CSV trực tiếp, mã 001 có thể thành 1; nhập lại từ tệp gốc nếu mất mã."
+          "Chuẩn bị bảng có một hàng tiêu đề rõ, mỗi dòng một bản ghi, cột số lượng dạng số và mã dạng văn bản. Nếu ứng dụng yêu cầu dạng bảng Excel hoặc lưu ở vị trí hỗ trợ, làm theo hướng dẫn chính thức, không đưa tệp nội bộ lên dịch vụ chưa được phép. Chỉ bật quyền cần thiết.\n\nKhi muốn tính tổng theo nhóm, cho biết cột nhóm và cột số lượng. Nêu cách xử lý ô trống, số âm và dòng trùng. Nếu Copilot tạo công thức, xem vùng tham chiếu và thử một giá trị có đáp án. Nếu công cụ chỉ giải thích công thức, bạn cần nhập công thức trong Excel và kiểm. Bảng mẫu bên dưới có hai nhóm, giúp tự so sánh với nguồn gốc tổng.\n\nCSV là bảng văn bản, không phải bảng Excel đã định dạng. Trên Excel máy tính, nhập từ Text/CSV, chọn dấu phân cách ;, đặt cột Ma thành Text (văn bản) trước khi nạp. Lưu bản sao .xlsx nếu cần. Nếu mở CSV trực tiếp, mã 001 có thể thành 1; nhập lại từ tệp gốc nếu mất mã."
         ],
         [
           "4. Chuẩn bị nội dung PowerPoint và email",
@@ -902,7 +930,11 @@
         "copPrompt"
       ],
       "title": "Copilot: hỗ trợ công việc văn phòng",
-      "part": "II"
+      "part": "II",
+      "selfStudy": [
+        "Không cần có Microsoft 365 Copilot để hiểu bài. Nếu tài khoản thiếu tích hợp, làm bản nháp bằng chat rồi đưa vào Word/Excel thủ công.",
+        "Tự kiểm sau khi học: Có văn bản hoặc bảng tính mở được, kiểm một công thức và một con số."
+      ]
     },
     {
       "n": 9,
@@ -919,7 +951,7 @@
       "sections": [
         [
           "1. NotebookLM khác cuộc trò chuyện thông thường ở đâu?",
-          "NotebookLM tổ chức công việc thành các sổ tài liệu theo chủ đề. Bạn thêm nguồn được phép, rồi hỏi về nội dung trong các nguồn đã chọn. Một cuộc trò chuyện thông thường có thể giúp viết, lập kế hoạch hoặc hỏi nhiều chủ đề; sổ tài liệu hữu ích khi muốn học từ một tập nguồn cụ thể và xem căn cứ. Không có nghĩa mọi câu trả lời trong sổ đều chính xác.\n\nMở trang chính thức, tạo sổ mới nếu tài khoản hỗ trợ và đặt tên rõ như “Kế hoạch giới thiệu sách”. Giao diện, loại nguồn, hạn mức và chức năng có thể thay đổi. Một sổ nhỏ có hai tài liệu mẫu đủ để bắt đầu; không cần đưa hàng trăm trang.\n\nHướng dẫn hiện tại của Google mở sổ tại notebook.google.com. Bạn có thể gặp tên NotebookLM hoặc Gemini Notebook. Phân biệt hỏi trực tiếp trong sổ với hỏi về sổ trong ứng dụng Gemini: Gemini có thể sử dụng thêm web hoặc công cụ khác."
+          "NotebookLM tổ chức công việc thành các sổ tài liệu theo chủ đề. Bạn thêm nguồn được phép, rồi hỏi về nội dung trong các nguồn đã chọn. Một cuộc trò chuyện thông thường có thể giúp viết, lập kế hoạch hoặc hỏi nhiều chủ đề; sổ tài liệu hữu ích khi muốn học từ một tập nguồn cụ thể và xem căn cứ. Không có nghĩa mọi câu trả lời trong sổ đều chính xác.\n\nMở trang chính thức, tạo sổ mới nếu tài khoản hỗ trợ và đặt tên rõ như “Kế hoạch giới thiệu sách”. Giao diện, loại nguồn, hạn mức và chức năng có thể thay đổi. Một sổ nhỏ có hai tài liệu mẫu đủ để bắt đầu; không cần đưa hàng trăm trang.\n\nMở trang sổ tài liệu chính thức của Google bằng nút ở đầu bài. Bạn có thể gặp tên NotebookLM hoặc Gemini Notebook. Phân biệt hỏi trực tiếp trong sổ với hỏi về sổ trong ứng dụng Gemini: Gemini có thể sử dụng thêm web hoặc công cụ khác."
         ],
         [
           "2. Thêm nguồn và tổ chức sổ",
@@ -931,7 +963,7 @@
         ],
         [
           "4. Biến tài liệu thành công cụ học tập",
-          "Sau khi đọc nguồn, có thể nhờ NotebookLM tạo câu hỏi ôn tập, giải thích thuật ngữ hoặc tóm tắt theo chủ đề. Một số trải nghiệm còn có các dạng tổng quan âm thanh hay trình bày khác, tùy tính năng. Hãy xem chúng là tài liệu hỗ trợ: kiểm lại dữ kiện và tránh dùng bản tổng quan thay nguồn gốc. Nếu tính năng không có, luyện bằng câu hỏi và bảng tự kiểm.\n\nĐể học chủ động, đừng chỉ đọc tóm tắt. Hãy tự trả lời câu hỏi trước, mở nguồn kiểm đáp án, rồi nhờ AI giải thích điểm còn chưa hiểu. Nếu nguồn mâu thuẫn, lập bảng nêu khác biệt và thông tin cần bổ sung thay vì buộc AI chọn một bên."
+          "Sau khi đọc nguồn, có thể nhờ NotebookLM tạo câu hỏi ôn tập, giải thích thuật ngữ hoặc tóm tắt theo chủ đề. Một số tài khoản còn có bản tổng quan bằng âm thanh hoặc các dạng trình bày khác; không cần dùng chúng để hoàn thành bài. Hãy xem chúng là tài liệu hỗ trợ: kiểm lại dữ kiện và tránh dùng bản tổng quan thay nguồn gốc. Nếu tính năng không có, luyện bằng câu hỏi và bảng tự kiểm.\n\nĐể học chủ động, đừng chỉ đọc tóm tắt. Hãy tự trả lời câu hỏi trước, mở nguồn kiểm đáp án, rồi nhờ AI giải thích điểm còn chưa hiểu. Nếu nguồn mâu thuẫn, lập bảng nêu khác biệt và thông tin cần bổ sung thay vì buộc AI chọn một bên."
         ],
         [
           "5. Chọn công cụ sau khi học năm bài",
@@ -1025,7 +1057,11 @@
         "noteGemini"
       ],
       "title": "NotebookLM (Gemini Notebook): học và nghiên cứu từ nguồn đã chọn",
-      "part": "II"
+      "part": "II",
+      "selfStudy": [
+        "Sổ tài liệu là tập các nguồn cho một chủ đề. Dùng hai nguồn mẫu, mở đoạn trích gốc sau mỗi câu trả lời; chưa cần tính năng âm thanh/video.",
+        "Tự kiểm sau khi học: Tạo sổ mẫu, chọn đúng nguồn và giải thích vì sao câu trả lời có hoặc chưa có căn cứ."
+      ]
     },
     {
       "n": 10,
@@ -1042,7 +1078,7 @@
         ],
         [
           "2. Năm thành phần của lời giao việc",
-          "Mục tiêu là công việc cần làm; bối cảnh cho biết người đọc và mục đích; dữ liệu là nội dung có thể dùng; giới hạn xác định điều phải giữ hoặc không được thêm; đầu ra là hình thức kết quả. Đây là khung thực hành, không phải chuẩn bắt buộc của mọi hệ thống.\n\nVí dụ muốn soạn email xin đổi lịch: mục tiêu là xin đổi thời gian; bối cảnh là gửi đồng nghiệp; dữ liệu gồm lịch cũ và lịch đề xuất; giới hạn là không tự nói đã được chấp thuận; đầu ra là một email ngắn có lời đề nghị rõ. Nếu thiếu lịch mới, yêu cầu AI ghi chỗ cần điền hoặc hỏi lại. Bạn có thể gộp năm phần trong một đoạn hoặc tách thành các dòng, miễn đọc được.\n\nKhung tự điền: Tôi cần [việc]; cho [người đọc]; dựa vào [nguồn]; giữ [điều bắt buộc]; trả [sản phẩm]; nếu thiếu [cách xử lý]. Chỉ giữ trường có ích. Với phép tính đơn giản, một câu ngắn đủ rõ."
+          "Mục tiêu là công việc cần làm; bối cảnh cho biết người đọc và mục đích; dữ liệu là nội dung có thể dùng; giới hạn xác định điều phải giữ hoặc không được thêm; kết quả là hình thức kết quả. Đây là khung thực hành, không phải chuẩn bắt buộc của mọi hệ thống.\n\nVí dụ muốn soạn email xin đổi lịch: mục tiêu là xin đổi thời gian; bối cảnh là gửi đồng nghiệp; dữ liệu gồm lịch cũ và lịch đề xuất; giới hạn là không tự nói đã được chấp thuận; đầu ra là một email ngắn có lời đề nghị rõ. Nếu thiếu lịch mới, yêu cầu AI ghi chỗ cần điền hoặc hỏi lại. Bạn có thể gộp năm phần trong một đoạn hoặc tách thành các dòng, miễn đọc được.\n\nKhung tự điền: Tôi cần [việc]; cho [người đọc]; dựa vào [nguồn]; giữ [điều bắt buộc]; trả [sản phẩm]; nếu thiếu [cách xử lý]. Chỉ giữ trường có ích. Với phép tính đơn giản, một câu ngắn đủ rõ."
         ],
         [
           "3. Vai trò, người đọc và giọng văn",
@@ -1143,6 +1179,10 @@
         "Tự viết yêu cầu",
         "Lưu một Prompt tự viết từ việc thật hoặc dữ liệu mẫu.",
         "Sang Bài 11, bổ sung nguồn và ví dụ cho Prompt đó."
+      ],
+      "selfStudy": [
+        "Bài 3 đã dạy cách giao việc đơn giản. Bài này chỉ học sâu hơn về sản phẩm, điều bắt buộc và cách xử lý yêu cầu không rõ; không cần học thuộc một công thức viết Prompt.",
+        "Tự kiểm sau khi học: Viết hai yêu cầu cho cùng công việc, kiểm kết quả bằng tiêu chí đã định."
       ]
     },
     {
@@ -1168,11 +1208,11 @@
         ],
         [
           "4. Dùng ví dụ mẫu đúng cách",
-          "Khi một quy tắc khó diễn đạt, đưa ví dụ đầu vào và kết quả mong muốn. Trong kỹ thuật Prompt, cách không cung cấp ví dụ thường được gọi là zero-shot, còn cách cung cấp một vài ví dụ là few-shot. Bạn không cần nhớ tên tiếng Anh trước khi biết cách làm. Ví dụ phải phản ánh đúng việc thật và không chứa dữ liệu nhạy cảm.\n\nMuốn phân loại đầu việc, đưa ví dụ “An nhận kiểm 10 hồ sơ” → Đã giao; “Bình đề xuất bảng” → Đề xuất. Sau đó thêm ca chưa rõ người nhận, ca đã hoàn thành. Nếu chỉ đưa mẫu đều có người phụ trách và ngày hạn, AI có thể tự điền các ô thiếu. Một ví dụ sai dễ làm lan lỗi sang nhiều kết quả.\n\nThử nêu quy tắc không kèm ví dụ trước. Nếu cần đo riêng ích lợi của ví dụ, giữ nguyên quy tắc, nguồn, đầu ra, mô hình và ca thử; chỉ thêm ví dụ đúng vào bản B. Không đưa đáp án của ca thử vào ví dụ."
+          "Khi một quy tắc khó diễn đạt, đưa ví dụ đầu vào và kết quả mong muốn. Trong kỹ thuật Prompt, cách không cung cấp ví dụ thường được gọi là zero-shot, còn cách cung cấp một vài ví dụ là few-shot. Bạn không cần nhớ tên tiếng Anh trước khi biết cách làm. Ví dụ phải phản ánh đúng việc thật và không chứa dữ liệu nhạy cảm.\n\nMuốn phân loại đầu việc, đưa ví dụ “An nhận kiểm 10 hồ sơ” → Đã giao; “Bình đề xuất bảng” → Đề xuất. Sau đó thêm ca chưa rõ người nhận, ca đã hoàn thành. Nếu chỉ đưa mẫu đều có người phụ trách và ngày hạn, AI có thể tự điền các ô thiếu. Một ví dụ sai dễ làm lan lỗi sang nhiều kết quả.\n\nThử nêu quy tắc không kèm ví dụ trước. Nếu cần đo riêng ích lợi của ví dụ, giữ nguyên quy tắc, nguồn, kết quả, mô hình và ca thử; chỉ thêm ví dụ đúng vào bản B. Không đưa đáp án của ca thử vào ví dụ."
         ],
         [
           "5. Phản ví dụ và trường hợp ở ranh giới",
-          "Phản ví dụ cho thấy điều không thuộc một nhóm hoặc điều không được làm. Ví dụ, quy tắc mã gồm đúng 4 chữ số: 0047 hợp lệ, 9X21 không hợp lệ, 123 không được tự thêm số 0. Nếu ngưỡng đạt là từ 100 trở lên, phải có ca 99, 100, 101. Số 100 là trường hợp ở ranh giới, rất dễ nhầm nếu viết dấu > thay vì ≥.\n\nCác ví dụ nên đủ khác nhau để làm rõ quy tắc, không chỉ lặp lại một trường hợp. Khi dữ liệu thiếu, nêu đầu ra mong muốn như null hoặc “chưa xác định”. Nếu dùng null, giải thích đó là ký hiệu không có dữ liệu, không phải số 0."
+          "Phản ví dụ cho thấy điều không thuộc một nhóm hoặc điều không được làm. Ví dụ, quy tắc mã gồm đúng 4 chữ số: 0047 hợp lệ, 9X21 không hợp lệ, 123 không được tự thêm số 0. Nếu ngưỡng đạt là từ 100 trở lên, phải có ca 99, 100, 101. Số 100 là trường hợp ở ranh giới, rất dễ nhầm nếu viết dấu > thay vì ≥.\n\nCác ví dụ nên đủ khác nhau để làm rõ quy tắc, không chỉ lặp lại một trường hợp. Khi dữ liệu thiếu, nêu kết quả mong muốn như null hoặc “chưa xác định”. Nếu dùng null, giải thích đó là ký hiệu không có dữ liệu, không phải số 0."
         ],
         [
           "6. Dữ liệu mẫu và dữ liệu kiểm tra",
@@ -1259,6 +1299,10 @@
         "Dùng dữ liệu và ví dụ",
         "Một bộ ví dụ hướng dẫn và bộ ca kiểm riêng.",
         "Mang ca kiểm sang Bài 12 để kiểm định dạng và dữ kiện."
+      ],
+      "selfStudy": [
+        "Đọc Bài 10 trước. Dùng đoạn văn ngắn có một thông tin thiếu; tập phân biệt phần giao việc với phần tài liệu.",
+        "Tự kiểm sau khi học: AI không tự làm theo chỉ dẫn trong tài liệu và không tự điền dữ liệu thiếu."
       ]
     },
     {
@@ -1280,7 +1324,7 @@
         ],
         [
           "3. Giữ dữ kiện và giới hạn được phép sửa",
-          "Khi sửa tài liệu, ghi phần bất biến: tên, số, ngày, ý nghĩa, điều kiện, phạm vi và phần đã duyệt. Giới hạn “không đổi số” chưa đủ nếu AI đổi “dự kiến” thành “cam kết”. Ví dụ, “Dự kiến làm trước 25/12 nếu được duyệt” không đồng nghĩa “Sẽ làm trước 25/12”.\n\nĐịnh rõ phần được phép sửa: câu chữ, thứ tự, cách trình bày hoặc một mục cụ thể. Nếu không phát hiện lỗi, cho phép giữ nguyên. Yêu cầu nhật ký thay đổi khi cần truy vết; kiểm bản gốc và bản sửa. Với văn bản dài, không dùng lời xác nhận đã giữ nguyên thay cho so sánh thực tế."
+          "Khi sửa tài liệu, ghi phần bất biến: tên, số, ngày, ý nghĩa, điều kiện, phạm vi và phần đã duyệt. Giới hạn “không đổi số” chưa đủ nếu AI đổi “dự kiến” thành “cam kết”. Ví dụ, “Dự kiến làm trước 25/12 nếu được duyệt” không đồng nghĩa “Sẽ làm trước 25/12”.\n\nĐịnh rõ phần được phép sửa: câu chữ, thứ tự, cách trình bày hoặc một mục cụ thể. Nếu không phát hiện lỗi, cho phép giữ nguyên. Yêu cầu nhật ký thay đổi khi cần tìm lại nguồn; kiểm bản gốc và bản sửa. Với văn bản dài, không dùng lời xác nhận đã giữ nguyên thay cho so sánh thực tế."
         ],
         [
           "4. Độ dài, người đọc và yêu cầu ưu tiên",
@@ -1288,7 +1332,7 @@
         ],
         [
           "5. Yêu cầu JSON và cấu trúc máy đọc được",
-          "Ví dụ muốn nhận dữ liệu một đầu việc: {\"task\":\"In tài liệu\",\"owner\":null,\"done\":false}. Trong JSON, chuỗi đặt trong dấu nháy kép; số 0 khác null; true/false là giá trị đúng/sai. Hãy định nghĩa tên trường, kiểu, trường bắt buộc và cách ghi thiếu. Yêu cầu không có lời dẫn nếu cần đưa trực tiếp vào chương trình.\n\nPrompt yêu cầu JSON không bảo đảm mọi lần trả về đều hợp lệ hoặc đúng cấu trúc. Khi dùng API hỗ trợ đầu ra theo lược đồ (schema, tức quy tắc cấu trúc), có thể dùng chức năng đó thay việc chỉ nhắc bằng lời; vẫn phải kiểm tính đúng của dữ liệu và xử lý lỗi, từ chối hoặc kết quả bị cắt. Người dùng thông thường có thể dùng công cụ phân tích JSON hoặc nhập thử vào phần mềm được phép. Không chạy nội dung do AI tạo khi chưa hiểu.\n\nPhân biệt ba mức: văn bản nhìn giống JSON nhưng sai cú pháp; JSON hợp lệ nhưng sai trường hoặc kiểu; JSON đúng cấu trúc nhưng sai nghĩa. Ví dụ done=false không đúng khi nguồn chưa biết. Chức năng ép cấu trúc ở API không tự bảo đảm dữ kiện đúng, cũng không mặc nhiên có trong chat."
+          "Ví dụ muốn nhận dữ liệu một đầu việc: {\"task\":\"In tài liệu\",\"owner\":null,\"done\":false}. Trong JSON, chuỗi đặt trong dấu nháy kép; số 0 khác null; true/false là giá trị đúng/sai. Hãy định nghĩa tên trường, kiểu, trường bắt buộc và cách ghi thiếu. Yêu cầu không có lời dẫn nếu cần đưa trực tiếp vào chương trình.\n\nPrompt yêu cầu JSON không bảo đảm mọi lần trả về đều hợp lệ hoặc đúng cấu trúc. Khi dùng API hỗ trợ kết quả theo lược đồ (schema, tức quy tắc cấu trúc), có thể dùng chức năng đó thay việc chỉ nhắc bằng lời; vẫn phải kiểm tính đúng của dữ liệu và xử lý lỗi, từ chối hoặc kết quả bị cắt. Người dùng thông thường có thể dùng công cụ phân tích JSON hoặc nhập thử vào phần mềm được phép. Không chạy nội dung do AI tạo khi chưa hiểu.\n\nPhân biệt ba mức: văn bản nhìn giống JSON nhưng sai cú pháp; JSON hợp lệ nhưng sai trường hoặc kiểu; JSON đúng cấu trúc nhưng sai nghĩa. Ví dụ done=false không đúng khi nguồn chưa biết. Chức năng ép cấu trúc ở API không tự bảo đảm dữ kiện đúng, cũng không mặc nhiên có trong chat."
         ],
         [
           "6. Kiểm số liệu, đơn vị và nguồn",
@@ -1376,6 +1420,10 @@
         "Kiểm soát sản phẩm",
         "Bảng hoặc JSON đúng nghĩa và đúng cấu trúc.",
         "Giữ bản đầu để luyện sửa và đối chiếu ở Bài 13."
+      ],
+      "selfStudy": [
+        "Bắt đầu bằng bảng hoặc đoạn văn. JSON (dạng văn bản có cấu trúc để máy đọc) là mục nâng cao, có thể đọc sau nếu chỉ học văn phòng.",
+        "Tự kiểm sau khi học: Tạo đúng cột, giữ số và điều kiện; kiểm nội dung chứ không chỉ hình thức."
       ]
     },
     {
@@ -1397,7 +1445,7 @@
         ],
         [
           "3. Giữ phần đúng, sửa phần sai",
-          "Cách giao việc hiệu quả là nêu bản chuẩn, phạm vi được sửa và tiêu chí sau sửa. Ví dụ “Bản V1 là bản gốc; chỉ sửa mục 2; giữ tên, ngày và số liệu; trả bản sửa và nhật ký”. Đừng chỉ nói “giữ mọi thứ” nếu nội dung có nhiều phiên bản. Khi phần trước đã duyệt, có thể dán lại đoạn đó để tránh lẫn.\n\nSau khi sửa, đối chiếu cả phần ngoài phạm vi, không chỉ đọc phần mới. Với tệp thật, dùng chức năng so sánh văn bản hoặc kiểm bảng, hình, chú thích. Nếu công cụ không mở được tệp, không ghi đã hậu kiểm tệp. Giữ bản gốc và bản đã sửa riêng để có thể phục hồi."
+          "Cách giao việc hiệu quả là nêu bản chuẩn, phạm vi được sửa và tiêu chí sau sửa. Ví dụ “Bản V1 là bản gốc; chỉ sửa mục 2; giữ tên, ngày và số liệu; trả bản sửa và nhật ký”. Đừng chỉ nói “giữ mọi thứ” nếu nội dung có nhiều phiên bản. Khi phần trước đã duyệt, có thể dán lại đoạn đó để tránh lẫn.\n\nSau khi sửa, đối chiếu cả phần ngoài phạm vi, không chỉ đọc phần mới. Với tệp thật, dùng chức năng so sánh văn bản hoặc kiểm bảng, hình, chú thích. Nếu công cụ không mở được tệp, không ghi đã kiểm tra lại tệp. Giữ bản gốc và bản đã sửa riêng để có thể phục hồi."
         ],
         [
           "4. Dùng câu hỏi làm rõ và phản hồi có trọng tâm",
@@ -1492,6 +1540,10 @@
         "Sửa theo căn cứ",
         "Bản nháp, bảng lỗi, bản sửa và đối chiếu.",
         "Áp dụng điểm kiểm giữa các bước ở Bài 14."
+      ],
+      "selfStudy": [
+        "Giữ bản đầu tiên để so sánh. Chỉ yêu cầu sửa một lỗi mỗi lượt và kiểm cả phần đáng lẽ không đổi.",
+        "Tự kiểm sau khi học: Có bản trước/sau và ghi được nội dung sửa, lý do, việc còn thiếu."
       ]
     },
     {
@@ -1505,7 +1557,7 @@
       "sections": [
         [
           "1. Khi nào cần kỹ thuật nâng cao?",
-          "Một câu hỏi đơn giản không cần chuỗi Prompt dài. Kỹ thuật nâng cao hữu ích khi nhiệm vụ có nhiều nguồn, nhiều điều kiện, phép tính hoặc bước thực hiện phụ thuộc nhau. Ví dụ làm báo cáo từ bảng số liệu: kiểm bảng, làm sạch theo quy tắc, tính, trình bày rồi hậu kiểm. Nếu dữ liệu chưa đúng, không nên làm slide ngay.\n\nXác định đầu ra trung gian cho mỗi bước. Bước kiểm bảng trả số dòng, cột, lỗi và phần thiếu. Bước tính dùng bảng đã kiểm. Bước viết dùng con số đã đối chiếu. Bước duyệt mở sản phẩm cuối. Chỉ chuyển bước khi điều kiện bắt buộc đạt."
+          "Một câu hỏi đơn giản không cần chuỗi Prompt dài. Kỹ thuật nâng cao hữu ích khi nhiệm vụ có nhiều nguồn, nhiều điều kiện, phép tính hoặc bước thực hiện phụ thuộc nhau. Ví dụ làm báo cáo từ bảng số liệu: kiểm bảng, làm sạch theo quy tắc, tính, trình bày rồi kiểm tra lại. Nếu dữ liệu chưa đúng, không nên làm slide ngay.\n\nXác định kết quả trung gian cho mỗi bước. Bước kiểm bảng trả số dòng, cột, lỗi và phần thiếu. Bước tính dùng bảng đã kiểm. Bước viết dùng con số đã đối chiếu. Bước duyệt mở sản phẩm cuối. Chỉ chuyển bước khi điều kiện bắt buộc đạt."
         ],
         [
           "2. Chia chuỗi Prompt và điểm dừng",
@@ -1521,11 +1573,11 @@
         ],
         [
           "5. So sánh phương án theo tiêu chí",
-          "Khi nhờ AI chọn phương án, bắt đầu bằng điều kiện bắt buộc. Sau đó xác định tiêu chí, trọng số, cách chấm và nguồn điểm. Ví dụ yêu cầu bắt buộc xuất CSV; công cụ không có chức năng này phải loại nếu điều kiện không thể thay. Không cho điểm cao ở tiêu chí khác bù điều kiện bắt buộc.\n\nNếu tính điểm tổng, dùng cùng thang đo và trọng số. Sau đó thử thay đổi trọng số để xem kết luận có đổi. Đây là phân tích độ nhạy. Nếu kết luận đổi khi ưu tiên đổi, hãy trình bày sự phụ thuộc này, không tuyên bố một phương án luôn tốt nhất. Điểm do người dùng cung cấp hoặc có căn cứ; AI không tự chấm theo cảm tính."
+          "Khi nhờ AI chọn phương án, bắt đầu bằng điều kiện bắt buộc. Sau đó xác định tiêu chí, trọng số, cách chấm và nguồn điểm. Ví dụ yêu cầu bắt buộc xuất CSV; công cụ không có chức năng này phải loại nếu điều kiện không thể thay. Không cho điểm cao ở tiêu chí khác bù điều kiện bắt buộc.\n\nNếu tính điểm tổng, dùng cùng thang đo và trọng số. Sau đó thử thay đổi trọng số để xem kết luận có đổi. Đây là phân tích mức thay đổi kết quả khi đổi giả định. Nếu kết luận đổi khi ưu tiên đổi, hãy trình bày sự phụ thuộc này, không tuyên bố một phương án luôn tốt nhất. Điểm do người dùng cung cấp hoặc có căn cứ; AI không tự chấm theo cảm tính."
         ],
         [
           "6. Phản biện và giả định",
-          "Yêu cầu AI tìm phản ví dụ hoặc điều kiện làm kết luận không còn đúng. Ví dụ dự báo 12 sách sẽ đủ cho sự kiện dựa trên 12 người; nếu số người chưa chốt, kết luận cần điều kiện. Tách điều biết từ nguồn, điều giả định và điều đề xuất. Đừng coi một phản biện được tạo ra là bằng chứng thật nếu không có nguồn.\n\nKhi so nhiều phương án, có thể yêu cầu bảng: lợi ích, hạn chế, thông tin cần xác minh, điều kiện áp dụng. Nếu dữ liệu chưa đủ để xếp hạng, ghi cần bổ sung. Phản biện có ích khi nêu được cách kiểm hoặc lý do, không phải tạo tranh luận dài."
+          "Yêu cầu AI tìm ví dụ cho thấy quy tắc không đúng trong mọi trường hợp hoặc điều kiện làm kết luận không còn đúng. Ví dụ dự báo 12 sách sẽ đủ cho sự kiện dựa trên 12 người; nếu số người chưa chốt, kết luận cần điều kiện. Tách điều biết từ nguồn, điều giả định và điều đề xuất. Đừng coi một phản biện được tạo ra là bằng chứng thật nếu không có nguồn.\n\nKhi so nhiều phương án, có thể yêu cầu bảng: lợi ích, hạn chế, thông tin cần xác minh, điều kiện áp dụng. Nếu dữ liệu chưa đủ để xếp hạng, ghi cần bổ sung. Phản biện có ích khi nêu được cách kiểm hoặc lý do, không phải tạo tranh luận dài."
         ],
         [
           "7. Quyền công cụ và hành động thực tế",
@@ -1616,6 +1668,10 @@
         "Giải quyết việc phức tạp",
         "Chuỗi yêu cầu có đầu ra trung gian và điểm dừng.",
         "Sang Bài 15, đo từng bước bằng ca thử."
+      ],
+      "selfStudy": [
+        "Học sau Bài 10–13. Chỉ dùng kỹ thuật nhiều bước khi một yêu cầu đơn giản chưa đủ; không cần lập trình.",
+        "Tự kiểm sau khi học: Giải một nhiệm vụ ba bước, mỗi bước có điều kiện dừng. Bài 33 sẽ mở rộng thành quy trình bàn giao."
       ]
     },
     {
@@ -1633,7 +1689,7 @@
         ],
         [
           "2. Xây bộ ca thử có đáp án riêng",
-          "Bộ thử cần đại diện cho tình huống thường gặp, trường hợp ở ngưỡng, dữ liệu thiếu, sai kiểu và mâu thuẫn. Ví dụ quy tắc đạt từ 80 điểm trở lên, điểm phải là số 0–100: thử 79, 80, 100, 101, null và chuỗi '80'. Đáp án phải do quy tắc hoặc phép kiểm độc lập xác định trước, không lấy đầu ra AI làm chuẩn.\n\nGiữ một nhóm ca chưa dùng để thiết kế Prompt. Khi sửa, không chỉ chạy lại ca đã sai mà còn thử ca mới. Với dữ liệu thật, phải được phép sử dụng và đại diện đúng công việc. Trong giáo trình chỉ dùng dữ liệu tự tạo; bộ nhỏ này để học phương pháp, không phải bằng chứng một mô hình đủ tin cậy cho mọi ứng dụng."
+          "Bộ thử cần đại diện cho tình huống thường gặp, trường hợp ở ngưỡng, dữ liệu thiếu, sai kiểu và mâu thuẫn. Ví dụ quy tắc đạt từ 80 điểm trở lên, điểm phải là số 0–100: thử 79, 80, 100, 101, null và chuỗi '80'. Đáp án phải do quy tắc hoặc phép kiểm độc lập xác định trước, không lấy kết quả AI làm chuẩn.\n\nGiữ một nhóm ca chưa dùng để thiết kế Prompt. Khi sửa, không chỉ chạy lại ca đã sai mà còn thử ca mới. Với dữ liệu thật, phải được phép sử dụng và đại diện đúng công việc. Trong giáo trình chỉ dùng dữ liệu tự tạo; bộ nhỏ này để học phương pháp, không phải bằng chứng một mô hình đủ tin cậy cho mọi ứng dụng."
         ],
         [
           "3. So sánh hai phiên bản công bằng",
@@ -1657,7 +1713,7 @@
         ],
         [
           "8. Chuẩn bị sang phần ứng dụng",
-          "Sau Phần III, bạn cần tự viết yêu cầu, biết cung cấp nguồn, mô tả đầu ra, sửa qua nhiều lượt và kiểm bằng ca mới. Nếu một kỹ năng chưa làm được, quay lại bài tương ứng và thử với dữ liệu khác. Việc đánh dấu đã học không thay đánh giá thực hành.\n\nPhần IV sẽ dùng các kỹ năng này để xử lý email, văn bản, lịch, PDF, bảng tính và thuyết trình. Bạn không cần học thêm hàng trăm thuật ngữ trước khi bắt đầu. Khi gặp lỗi, trở lại phương pháp: xác định nhiệm vụ, kiểm dữ liệu, giới hạn, kết quả và bằng chứng."
+          "Sau Phần III, bạn cần tự viết yêu cầu, biết cung cấp nguồn, mô tả kết quả, sửa qua nhiều lượt và kiểm bằng ca mới. Nếu một kỹ năng chưa làm được, quay lại bài tương ứng và thử với dữ liệu khác. Việc đánh dấu đã học không thay đánh giá thực hành.\n\nPhần IV sẽ dùng các kỹ năng này để xử lý email, văn bản, lịch, PDF, bảng tính và thuyết trình. Bạn không cần học thêm hàng trăm thuật ngữ trước khi bắt đầu. Khi gặp lỗi, trở lại phương pháp: xác định nhiệm vụ, kiểm dữ liệu, giới hạn, kết quả và bằng chứng."
         ]
       ],
       "tasks": [
@@ -1783,6 +1839,10 @@
           "An toàn",
           "Không gửi thật; ghi phần chưa thử."
         ]
+      ],
+      "selfStudy": [
+        "Chọn một yêu cầu đã dùng ở các bài trước. Tự viết đáp án và tiêu chí trước khi thử AI; có thể kiểm bằng tay.",
+        "Tự kiểm sau khi học: Có ít nhất một ca đúng, một ca sai và một ca thiếu thông tin; ghi cả lỗi sau khi sửa."
       ]
     },
     {
@@ -1908,6 +1968,10 @@
         "Từ ghi chú đến văn bản",
         "Bản Word và email nháp.",
         "Dùng các việc chưa chốt để lập kế hoạch ở Bài 17."
+      ],
+      "selfStudy": [
+        "Nếu chưa quen giao việc, ôn Bài 3 và 12. Mở Word hoặc phần mềm đọc tệp tương thích; có thể làm bản văn bản trước khi tạo tệp.",
+        "Tự kiểm sau khi học: Email có người nhận, việc cần xác nhận; báo cáo đúng số, không thêm cam kết."
       ]
     },
     {
