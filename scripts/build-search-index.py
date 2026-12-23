@@ -88,13 +88,44 @@ def sync_ai():
     target.mkdir(exist_ok=True)
     rows, urls = [], ["ai-hoc.html", "category.html?domain=ai"]
     e = lambda v: escape(str(v), quote=True)
+    course = sorted([x for x in data if x.get("lesson")], key=lambda x:x["lesson"]["order"])
     for a in data:
         if any(not isinstance(a.get(k),str) or not a[k].strip() for k in required) or not re.fullmatch(r"ai-[a-z0-9-]+",a["id"]) or not a["source"].startswith("https://") or a["type"] not in ("Bài học","Prompt mẫu","Hỏi đáp"):
             raise ValueError("Invalid AI guide: " + str(a.get("id")))
         url = "ai-bai/" + a["id"] + ".html"
         related = [x for x in data if x["category"] == a["category"] and x["id"] != a["id"]][:4]
         links = "".join('<li><a href="'+e(x["id"])+'.html">'+e(x["title"])+'</a></li>' for x in related)
-        page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(a['title'])} – Tra Cứu 365</title><meta name="description" content="{e(a['summary'])}"><link rel="canonical" href="{BASE+url}"><link rel="icon" href="../tracuu360-icon.svg"><link rel="stylesheet" href="../ai-hoc.css"><script src="../ai-bai.js" defer></script></head><body><header><div class="wrap"><nav><a href="../">← Tra Cứu 365</a><a href="../ai-hoc.html">Thư viện AI</a></nav><p>{e(a['category'])} · {e('Kỹ thuật Prompt' if a['category']=='Kỹ thuật Prompt' else a['type'])}</p><h1>{e(a['title'])}</h1><p class="lead">{e(a['summary'])}</p></div></header><main class="wrap"><article class="panel" data-ai-id="{e(a['id'])}"><h2>Yêu cầu còn thiếu rõ ràng</h2><p id="weakPrompt">{e(a['bad'])}</p><h2>Prompt có thể sử dụng</h2><pre class="prompt" id="promptText">{e(a['prompt'])}</pre><div class="actions"><button class="primary" id="copyPrompt">Sao chép Prompt</button><button id="savePrompt" aria-pressed="false">♡ Lưu bài</button><span id="copyStatus" role="status"></span></div><h2>Cách áp dụng và lý do</h2><p id="explanation">{e(a['explanation'])}</p><h2>Ví dụ thực hành</h2><p id="example">{e(a['example'])}</p><p class="note" id="caution"><strong>Lưu ý:</strong> {e(a['note'])}</p><h2>Nguồn tham khảo</h2><p><a href="{e(a['source'])}" rel="noopener noreferrer">{'Nguồn về phương pháp Prompt' if a.get('sourceScope')=='method' else 'Nguồn theo chủ đề'}</a> · {e(a.get('sourceLabel',''))}</p><p class="small">Biên soạn: {e(a['updated'])}. Thay nội dung trong dấu [ ] bằng dữ liệu được phép (nếu có). Ví dụ là minh họa biên soạn, không phải kết quả thử nghiệm trên mọi mô hình.</p><h2>Bài liên quan</h2><ul>{links}</ul><a class="button" href="../ai-hoc.html#builder">Tạo Prompt theo nhu cầu</a></article></main><footer>Tra Cứu 365 · Học AI có kiểm chứng</footer></body></html>"""
+        lesson = a.get("lesson")
+        kind = "Bài học đầy đủ" if lesson else ("Trả lời nhanh" if a["type"]=="Hỏi đáp" else "Prompt mẫu" if a["type"]=="Prompt mẫu" else "Kỹ thuật ngắn" if a["category"]=="Kỹ thuật Prompt" else "Kiến thức ngắn")
+        weak = f'<h2>Yêu cầu còn thiếu rõ ràng</h2><p id="weakPrompt">{e(a["bad"])}</p>'
+        prompt = f'<h2>Prompt có thể sử dụng</h2><pre class="prompt" id="promptText">{e(a["prompt"])}</pre><div class="actions"><button class="primary" id="copyPrompt">Sao chép Prompt</button><button id="savePrompt" aria-pressed="false">♡ Lưu bài</button><span id="copyStatus" role="status"></span></div>'
+        explanation = f'<p id="explanation">{e(a["explanation"])}</p>'
+        example = f'<h2>Ví dụ thực hành</h2><p class="example-text" id="example">{e(a["example"])}</p>'
+        caution = f'<p class="note" id="caution"><strong>Lưu ý:</strong> {e(a["note"])}</p>'
+        lesson_nav = ""
+        if lesson:
+            objectives = "".join("<li>"+e(t)+"</li>" for t in lesson["objectives"])
+            sections = "".join("<section><h2>"+e(t["title"])+"</h2><p>"+e(t["text"])+"</p></section>" for t in lesson["sections"])
+            pos = course.index(a)
+            back = '<a class="button light" href="'+e(course[pos-1]["id"])+'.html">← Bài trước</a>' if pos else ""
+            forward = '<a class="button" href="'+e(course[pos+1]["id"])+'.html">Bài tiếp theo →</a>' if pos+1<len(course) else '<a class="button" href="../ai-hoc.html#course">Về lộ trình học</a>'
+            title = lesson["title"]
+            heading = f'Bài {lesson["order"]}/{len(course)} · {e(lesson["module"])} · {lesson["minutes"]} phút đọc và thực hành (ước tính)'
+            content = f'<div class="lesson-objectives"><h2>Mục tiêu bài học</h2><ul>{objectives}</ul></div>{sections}<h2>Ghi nhớ</h2>{explanation}<section class="lesson-practice"><h2>Thực hành</h2><p>{e(lesson["exercise"])}</p><details><summary>Xem đáp án đối chiếu</summary><p>{e(lesson["answer"])}</p></details></section>{weak}{prompt}{example}{caution}<section class="lesson-practice"><h2>Tự kiểm tra</h2><p>{e(lesson["question"])}</p><details><summary>Xem giải thích</summary><p>{e(lesson["solution"])}</p></details></section>'
+            lesson_nav = f'<div class="lesson-nav"><button id="completeLesson" aria-pressed="false">Đánh dấu đã học</button>{back}{forward}</div><span class="small completion-status" id="completionStatus" role="status">Tiến độ tự học, không phải kết quả kiểm tra năng lực.</span>'
+        elif a["type"]=="Hỏi đáp":
+            title = a["title"]
+            heading = "TRẢ LỜI NHANH · "+e(a["category"])
+            content = f'<section class="quick-answer"><h2>Trả lời nhanh</h2>{explanation}</section>{example}{caution}<details class="quick-details"><summary>Prompt hỗ trợ xử lý (nếu cần)</summary>{weak}{prompt}</details>'
+        elif a["type"]=="Prompt mẫu":
+            title = a["title"]
+            heading = "PROMPT MẪU · "+e(a["category"])
+            content = f'{prompt}<h2>Cách dùng và điều kiện</h2>{explanation}{example}{caution}<details class="quick-details"><summary>So sánh với yêu cầu chưa rõ</summary>{weak}</details>'
+        else:
+            title = a["title"]
+            heading = kind.upper()+" · "+e(a["category"])
+            content = f'<h2>Kiến thức cần nhớ</h2>{explanation}{example}{caution}<h2>Áp dụng với AI</h2>{weak}{prompt}<p class="small">Đây là hướng dẫn ngắn để tra cứu; xem lộ trình nếu muốn học từ căn bản.</p>'
+        page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(a['title'])} – Tra Cứu 365</title><meta name="description" content="{e(a['summary'])}"><link rel="canonical" href="{BASE+url}"><link rel="icon" href="../tracuu360-icon.svg"><link rel="stylesheet" href="../ai-hoc.css"><script src="../ai-bai.js" defer></script></head><body><header><div class="wrap"><nav><a href="../">← Tra Cứu 365</a><a href="../ai-hoc.html#course">Lộ trình học</a><a href="../ai-hoc.html#library">Thư viện AI</a></nav><p>{heading}</p><h1>{e(title)}</h1><p class="lead">{e(a['summary'])}</p></div></header><main class="wrap"><article class="panel {'lesson-body' if lesson else ''}" data-ai-id="{e(a['id'])}" data-format="{e(kind)}">{content}<h2>Nguồn tham khảo</h2><p><a href="{e(a['source'])}" rel="noopener noreferrer">{'Nguồn về phương pháp Prompt' if a.get('sourceScope')=='method' else 'Nguồn theo chủ đề'}</a> · {e(a.get('sourceLabel',''))}</p><p class="small">Biên soạn: {e(a['updated'])}. Ví dụ và bài tập là minh họa; kiểm chứng kết quả AI trước khi áp dụng. Thay nội dung trong dấu [ ] bằng dữ liệu được phép (nếu có).</p>{lesson_nav}<h2>Bài liên quan</h2><ul>{links}</ul><a class="button" href="../ai-hoc.html#builder">Tạo Prompt theo nhu cầu</a></article></main><footer>Tra Cứu 365 · Học AI có kiểm chứng</footer></body></html>"""
         (ROOT / url).write_text(page,encoding="utf-8")
         urls.append(url)
         rows.append({"id":a["id"],"domain":"ai","category":a["category"],"title":a["title"],"keywords":" ".join([a["type"],a["category"],a["bad"],a["prompt"],"AI prompt câu lệnh"]),"summary":a["summary"],"url":url})

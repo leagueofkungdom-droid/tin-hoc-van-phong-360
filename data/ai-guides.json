@@ -13,7 +13,36 @@
     "source": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
     "sourceLabel": "Nguồn theo chủ đề; đối chiếu phạm vi nhận định ghi trong hồ sơ chuyên môn. Ví dụ minh họa, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "topic"
+    "sourceScope": "topic",
+    "lesson": {
+      "course": "ai-starter",
+      "order": 1,
+      "module": "Hiểu AI và bắt đầu",
+      "minutes": 7,
+      "title": "AI tạo sinh: hiểu đúng trước khi sử dụng",
+      "objectives": [
+        "Phân biệt khả năng sinh nội dung với khả năng xác minh sự thật.",
+        "Chọn được nhiệm vụ đầu tiên có kết quả kiểm tra được."
+      ],
+      "sections": [
+        {
+          "title": "AI tạo sinh làm gì?",
+          "text": "Khi bạn nhập một yêu cầu, mô hình ngôn ngữ dựa trên những mẫu học được và thông tin trong ngữ cảnh để tạo câu trả lời. Nó có thể soạn email, giải thích khái niệm, đề xuất mã hoặc tóm tắt văn bản. Hình thức trôi chảy không chứng minh thông tin đúng. Một hệ thống AI còn có thể được kết nối với công cụ tìm kiếm, tính toán hoặc đọc tệp, nhưng những năng lực đó không tự có ở mọi phiên bản."
+        },
+        {
+          "title": "Ba việc phù hợp để bắt đầu",
+          "text": "Thử biến ghi chú thành bảng công việc, rút gọn một đoạn văn hoặc giải thích một công thức bạn có thể tính lại. Trong mỗi việc, bạn có bản nguồn hoặc đáp án để đối chiếu. Ngược lại, những câu hỏi về quy định hiện hành, chẩn đoán bệnh hoặc quyết định tài chính đòi hỏi căn cứ và thẩm định phù hợp, không chỉ câu trả lời nghe hợp lý."
+        },
+        {
+          "title": "Cách đọc kết quả",
+          "text": "Tách dữ kiện bạn cung cấp, nội dung AI tự bổ sung và đề xuất chưa được xác nhận. Nếu AI nói đã mở nguồn hoặc chạy công cụ, hãy tìm bằng chứng thao tác thật. Không yêu cầu AI tự cam kết chính xác tuyệt đối; điều đó không thay kiểm chứng."
+        }
+      ],
+      "exercise": "Bạn có ghi chú: “Họp 9 giờ, An kiểm 10 hồ sơ trước 25/12; chưa chốt người phụ trách báo cáo.” Yêu cầu AI lập bảng việc, người phụ trách, hạn; không bổ sung thông tin.",
+      "answer": "An — kiểm 10 hồ sơ — 25/12. Báo cáo — chưa phân công — chưa có hạn. Nếu AI tự gán người hoặc hạn, đó là dữ kiện mới không có căn cứ.",
+      "question": "Một câu trả lời viết rất lưu loát nhưng thêm hạn báo cáo 26/12 có được xem là chính xác không?",
+      "solution": "Không. Ngày này không có trong ghi chú; phải đánh dấu chưa xác định."
+    }
   },
   {
     "id": "ai-chon-cong-cu",
@@ -29,7 +58,36 @@
     "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
     "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "method",
+    "lesson": {
+      "course": "ai-starter",
+      "order": 2,
+      "module": "Hiểu AI và bắt đầu",
+      "minutes": 8,
+      "title": "Chọn công cụ AI theo nhu cầu",
+      "objectives": [
+        "Xác định đầu vào và đầu ra trước khi chọn công cụ.",
+        "Biết xây phép thử nhỏ để so sánh công cụ."
+      ],
+      "sections": [
+        {
+          "title": "Không bắt đầu bằng bảng xếp hạng",
+          "text": "Một trợ lý có thể mạnh trong đối thoại nhưng không phù hợp với tệp cụ thể, quyền của cơ quan hoặc đầu ra cần chỉnh sửa. Hãy viết nhiệm vụ dưới dạng đầu vào — thao tác — đầu ra. Ví dụ: từ bảng 10 dòng, phát hiện lỗi mã và xuất danh sách lỗi; không chỉ nói “phân tích dữ liệu”."
+        },
+        {
+          "title": "Bốn tiêu chí cần kiểm tra",
+          "text": "Khả năng đọc đầu vào đúng định dạng; độ đúng và khả năng đối chiếu kết quả; quyền sử dụng dữ liệu và chính sách riêng tư; chi phí và công sức. Một tính năng được quảng cáo không đồng nghĩa tài khoản của bạn có thể dùng. Kiểm tài liệu chính thức đúng sản phẩm, gói và thời điểm."
+        },
+        {
+          "title": "So sánh công bằng",
+          "text": "Dùng cùng dữ liệu giả lập, cùng yêu cầu và cùng tiêu chí. Ghi kết quả thật, phần thiếu, thời gian và lỗi. Nếu công cụ không có quyền truy cập tệp, đừng đánh giá nó dựa trên lời hứa xử lý. Một phép thử tốt có ít nhất một ca bình thường và một ca thiếu dữ liệu."
+        }
+      ],
+      "exercise": "Giả sử hai công cụ A và B đều có thể nhận đoạn văn, nhưng chỉ B được xác nhận có công cụ xử lý bảng. Tạo bảng gồm mã 001,002,001 và số lượng 10,20,trống. Hãy thiết kế thử nghiệm chung.",
+      "answer": "Cả hai cần nhận ra mã 001 lặp, ô số lượng trống và giữ số 0 đầu. B có thể kiểm tra tệp nếu có quyền; A có thể thử trên văn bản. Chưa biết giá và chính sách nên không kết luận công cụ nào tốt hơn toàn diện.",
+      "question": "Điểm cao trên một bài toán tiếng Anh có đủ để chọn AI đọc hồ sơ tiếng Việt không?",
+      "solution": "Không. Cần thử trên dữ liệu và nhiệm vụ đại diện, đúng phiên bản, quyền và tiêu chí."
+    }
   },
   {
     "id": "ai-ao-giac",
@@ -61,7 +119,36 @@
     "source": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
     "sourceLabel": "Nguồn theo chủ đề đã đối chiếu phần nhận định được ghi trong hồ sơ chuyên môn; ví dụ do Tra Cứu 365 biên soạn, chưa thử trên mọi nền tảng.",
     "updated": "2026-12-23",
-    "sourceScope": "topic"
+    "sourceScope": "topic",
+    "lesson": {
+      "course": "ai-starter",
+      "order": 3,
+      "module": "Hiểu AI và bắt đầu",
+      "minutes": 8,
+      "title": "Thực hành cuộc trò chuyện đầu tiên",
+      "objectives": [
+        "Viết được yêu cầu cụ thể thay vì hỏi chung chung.",
+        "Biết cải thiện kết quả qua một lượt trao đổi tiếp theo."
+      ],
+      "sections": [
+        {
+          "title": "Chuẩn bị một việc dễ kiểm tra",
+          "text": "Mở ChatGPT hoặc trợ lý văn bản mà bạn đang được phép sử dụng. Chọn việc không cần dữ liệu riêng tư: lập lịch họp 30 phút, tóm tắt ghi chú giả lập hoặc soạn lời mời. Xác định người đọc, sản phẩm mong muốn và điều không được tự thêm."
+        },
+        {
+          "title": "Lượt đầu: giao việc rõ ràng",
+          "text": "Một yêu cầu “giúp tôi họp” không cho biết mục tiêu và giới hạn. Yêu cầu tốt nêu thời lượng, thành phần nội dung, định dạng và đối tượng đọc. Đọc kết quả trước khi chuyển sang việc khác; kiểm các con số, sự phù hợp của thứ tự và những giả định chưa được nêu."
+        },
+        {
+          "title": "Lượt sau: điều chỉnh có kiểm soát",
+          "text": "Nếu kết quả chưa phù hợp, không cần gửi lại toàn bộ yêu cầu. Nêu phần đúng phải giữ và đúng điểm cần sửa. Ví dụ: rút thời lượng từ 30 xuống 15 phút nhưng vẫn phải có quyết định và giao việc. Khi bắt đầu việc mới, cung cấp lại bối cảnh cần thiết thay vì mặc định AI nhớ mọi trao đổi."
+        }
+      ],
+      "exercise": "Dùng Prompt gốc bên dưới lập lịch họp 30 phút. Sau đó yêu cầu rút còn 15 phút, giữ đủ mở đầu, trao đổi, chốt quyết định và giao việc.",
+      "answer": "Ví dụ 30 phút: 5+15+7+3. Phiên bản 15 phút: 2+7+4+2. Hai bản đều đủ bốn nội dung, không tự gán tên người.",
+      "question": "Nếu bạn chỉ yêu cầu “làm ngắn hơn”, AI có thể bỏ phần nào?",
+      "solution": "Có thể bỏ quyết định hoặc giao việc. Hãy nói rõ phần bắt buộc giữ và giới hạn thời lượng."
+    }
   },
   {
     "id": "ai-doc-pdf",
@@ -77,7 +164,36 @@
     "source": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
     "sourceLabel": "Nguồn theo chủ đề đã đối chiếu phần nhận định được ghi trong hồ sơ chuyên môn; ví dụ do Tra Cứu 365 biên soạn, chưa thử trên mọi nền tảng.",
     "updated": "2026-12-23",
-    "sourceScope": "topic"
+    "sourceScope": "topic",
+    "lesson": {
+      "course": "ai-starter",
+      "order": 8,
+      "module": "Làm việc với tài liệu và dữ liệu",
+      "minutes": 10,
+      "title": "Đọc PDF bằng AI mà không bỏ sót căn cứ",
+      "objectives": [
+        "Phân biệt đọc tệp với kiểm chứng nội dung.",
+        "Biết yêu cầu vị trí nguồn và phát hiện trang chưa đọc."
+      ],
+      "sections": [
+        {
+          "title": "Kiểm tra tệp trước khi hỏi",
+          "text": "Chỉ dùng PDF bạn được phép cung cấp. Xác định bản đúng phiên bản, số trang, có văn bản chọn được hay là ảnh quét. Một số công cụ xử lý văn bản nhưng không đọc được hình nhúng hoặc trang scan; khả năng phụ thuộc sản phẩm và gói."
+        },
+        {
+          "title": "Hỏi theo phạm vi và vị trí",
+          "text": "Bắt đầu bằng mục lục hoặc cấu trúc. Sau đó hỏi một nội dung cụ thể và yêu cầu trích đoạn hoặc trang tương ứng. Số trang PDF và số in trên tài liệu có thể lệch do bìa và mục lục. Không mặc định rằng AI đã đọc hết chỉ vì trả lời được phần mở đầu."
+        },
+        {
+          "title": "Đối chiếu và xử lý phần thiếu",
+          "text": "Mở đúng trang, kiểm phủ định, đơn vị và chú thích bảng. Nếu bảng nối nhiều trang, đếm dòng và kiểm tiêu đề lặp. Khi không thấy nội dung, yêu cầu ghi không tìm thấy thay vì bổ sung từ kiến thức chung. Nếu tệp mờ, cung cấp bản đọc được hoặc xác minh thủ công."
+        }
+      ],
+      "exercise": "Dùng PDF giả lập ba trang: trang 1 mục tiêu; trang 2 có 12/20 hồ sơ đạt; trang 3 không đọc được. Hỏi kết quả và giới hạn.",
+      "answer": "Kết quả 60% (12/20, trang 2); trang 3 chưa đọc, không suy ra kết luận hoặc lý do còn 8 hồ sơ từ trang đó. Đây là tình huống văn bản mô phỏng, không phải thử upload PDF.",
+      "question": "Nếu AI dẫn trang 5 nhưng tài liệu in số 3 thì làm gì?",
+      "solution": "Kiểm cả số trang file và số in, mở đoạn thực tế rồi ghi hai chỉ số nếu khác nhau."
+    }
   },
   {
     "id": "ai-phan-tich-excel",
@@ -93,7 +209,36 @@
     "source": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
     "sourceLabel": "Nguồn theo chủ đề đã đối chiếu phần nhận định được ghi trong hồ sơ chuyên môn; ví dụ do Tra Cứu 365 biên soạn, chưa thử trên mọi nền tảng.",
     "updated": "2026-12-23",
-    "sourceScope": "topic"
+    "sourceScope": "topic",
+    "lesson": {
+      "course": "ai-starter",
+      "order": 9,
+      "module": "Làm việc với tài liệu và dữ liệu",
+      "minutes": 12,
+      "title": "Phân tích bảng Excel: kiểm dữ liệu trước khi tính",
+      "objectives": [
+        "Kiểm khóa, kiểu dữ liệu và giá trị thiếu trước tổng hợp.",
+        "Tái lập một phép tính từ bảng trung gian."
+      ],
+      "sections": [
+        {
+          "title": "Bảng dữ liệu không chỉ là các con số",
+          "text": "Mỗi dòng cần có đơn vị quan sát rõ: giao dịch, hồ sơ hoặc một lần đo. Một ID lặp có thể hợp lệ nếu một người có nhiều giao dịch. Mã 001 là chuỗi định danh, không phải số cần tính. Kiểm tên sheet, tiêu đề, số dòng, kiểu cột và quy tắc trước khi sửa."
+        },
+        {
+          "title": "Giữ bản gốc và xác định miền giá trị",
+          "text": "Tạo bản sao được phép. Phân biệt ô trống với số 0 quan sát được. Số âm có thể là lỗi với số lượng không âm nhưng lại hợp lệ với hoàn trả hoặc điều chỉnh. Đừng xóa dòng vì AI nói bất thường; ghi ID, lý do và quy tắc xử lý để người dùng duyệt."
+        },
+        {
+          "title": "Tính và đối chiếu",
+          "text": "Yêu cầu AI ghi công thức, mẫu số và danh sách dòng được tính. Nếu công cụ có thể thực thi mã, xem bảng trung gian và kết quả; nếu không, kiểm bằng Excel hoặc phần mềm phù hợp. Không yêu cầu AI tự sửa workbook thật nếu chưa có quyền."
+        }
+      ],
+      "exercise": "Bảng giả lập: A01=10, A02=20, A01=trống, A03=−5. Quy tắc số lượng không âm; chưa có quy tắc loại mã lặp. Hãy kiểm và tính tổng các giá trị hợp lệ.",
+      "answer": "4 dòng; A01 lặp 2 lần; 1 thiếu, 1 âm. Hai giá trị hợp lệ 10 và 20, tổng 30. Không xóa toàn bộ dòng A01. Chưa thử thao tác tải workbook trong bài này.",
+      "question": "Nếu mã A01 xuất hiện hai lần thì có phải xóa một dòng ngay không?",
+      "solution": "Không. Cần biết cấp độ dữ liệu và khóa nghiệp vụ; một ID có thể có nhiều bản ghi hợp lệ."
+    }
   },
   {
     "id": "ai-sua-theo-luot",
@@ -317,7 +462,36 @@
     "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
     "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "method",
+    "lesson": {
+      "course": "ai-starter",
+      "order": 4,
+      "module": "Viết Prompt có phương pháp",
+      "minutes": 10,
+      "title": "Viết Prompt đầu tiên theo cấu trúc rõ ràng",
+      "objectives": [
+        "Phân biệt mục tiêu, bối cảnh, dữ liệu, ràng buộc và đầu ra.",
+        "Tự viết một Prompt có tiêu chí kiểm được."
+      ],
+      "sections": [
+        {
+          "title": "Mục tiêu và đầu ra không giống nhau",
+          "text": "Mục tiêu cho biết công việc cần đạt; đầu ra cho biết bạn muốn nhận thứ gì. “Quản lý cuộc họp” là mục tiêu rộng; “bảng việc gồm việc, người, hạn, trạng thái” là đầu ra cụ thể. Khi hai yếu tố rõ, AI ít phải tự quyết định hình thức."
+        },
+        {
+          "title": "Bối cảnh và dữ liệu",
+          "text": "Bối cảnh cho biết người đọc, phạm vi và mục đích sử dụng. Dữ liệu là các ghi chú, bảng hoặc đoạn văn được phép đưa vào. Chỉ cung cấp phần cần thiết; đánh dấu rõ đâu là tài liệu nguồn. Không biến một ý kiến trong tài liệu thành chỉ dẫn mà AI phải thực hiện."
+        },
+        {
+          "title": "Ràng buộc và tiêu chí",
+          "text": "Nêu phần không được đổi, cách xử lý dữ liệu thiếu và các giới hạn. “Không tự bổ sung ngày; chưa biết ghi chưa xác định” là tiêu chí dễ đối chiếu. Không phải câu hỏi nào cũng cần đủ mọi trường: một phép đổi đơn vị đơn giản có thể hỏi ngắn. Cấu trúc giúp ích nhất khi nhiệm vụ nhiều yêu cầu."
+        }
+      ],
+      "exercise": "Ghi chú giả lập: An gửi báo cáo 25/12; Bình đề xuất dashboard chưa chốt. Viết một Prompt yêu cầu lập bảng công việc cho trưởng nhóm, gồm việc, người, hạn, trạng thái.",
+      "answer": "Mục tiêu tổng hợp đầu việc; bối cảnh trưởng nhóm; dữ liệu là hai ghi chú; ràng buộc không biến đề xuất thành cam kết; đầu ra bảng bốn cột. An đã nhận việc; dashboard chỉ đề xuất.",
+      "question": "Một Prompt dài nhưng không có dữ liệu nguồn và tiêu chí kiểm tra có chắc tốt hơn câu ngắn không?",
+      "solution": "Không. Độ rõ và căn cứ quan trọng hơn số chữ; thêm các trường cần cho nhiệm vụ."
+    }
   },
   {
     "id": "ai-vi-du-mau",
@@ -333,7 +507,36 @@
     "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
     "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "method",
+    "lesson": {
+      "course": "ai-starter",
+      "order": 5,
+      "module": "Viết Prompt có phương pháp",
+      "minutes": 9,
+      "title": "Dạy AI bằng ví dụ mẫu và phản ví dụ",
+      "objectives": [
+        "Biết khi nào nên cung cấp mẫu đầu ra.",
+        "Biết dùng ca khó để làm rõ ranh giới phân loại."
+      ],
+      "sections": [
+        {
+          "title": "Ví dụ là cách mô tả yêu cầu",
+          "text": "Khi yêu cầu phân loại, trích xuất hoặc định dạng có nhiều cách hiểu, một ví dụ đầu vào và đầu ra giúp mô hình hiểu quy tắc. Ví dụ nên dùng dữ liệu giả lập, không chỉ mô tả mẫu đẹp. Chọn ví dụ đại diện đúng nhiệm vụ thay vì đưa nhiều mẫu gần giống nhau."
+        },
+        {
+          "title": "Phản ví dụ giúp xác định ngoại lệ",
+          "text": "Nếu bạn yêu cầu AI ghi đầu việc đã chốt, hãy đưa một ghi chú có từ “đề xuất” mà chưa ai nhận. Đầu ra mẫu phải đánh dấu chưa chốt. Nếu chỉ đưa các ghi chú có quyết định rõ, mô hình có thể biến mọi phát biểu thành việc phải làm."
+        },
+        {
+          "title": "Đừng kiểm lại bằng chính ví dụ đã cho",
+          "text": "Dùng ví dụ trong Prompt để hướng dẫn, sau đó thử ca mới chưa cung cấp đáp án. Một ca đúng không chứng minh kỹ thuật luôn hiệu quả. Nếu có lỗi, xem quy tắc có mơ hồ không, chỉnh ví dụ và thử lại trên tập giữ lại."
+        }
+      ],
+      "exercise": "Mẫu 1: “An nhận kiểm hồ sơ” → Đã chốt. Mẫu 2: “Bình đề xuất làm bảng” → Đề xuất. Hãy phân loại ca mới: “Cường sẽ xem xét báo cáo, chưa nhận hạn.”",
+      "answer": "Cần giữ nội dung chưa chốt hạn và không tự tạo ngày. Nếu tiêu chí xác định người nhận việc chưa rõ, đánh dấu cần xác nhận thay vì ép nhãn.",
+      "question": "Vì sao không nên dùng lại cả ví dụ đã cung cấp để kết luận Prompt đạt?",
+      "solution": "Vì AI có thể lặp mẫu. Cần ca mới, ngoại lệ và dữ liệu thiếu để đánh giá khả năng áp dụng."
+    }
   },
   {
     "id": "ai-dau-ra-bang",
@@ -365,7 +568,36 @@
     "source": "https://help.openai.com/en/articles/4936848-how-do-i-create-a-good-prompt-for-an-ai-model",
     "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "method",
+    "lesson": {
+      "course": "ai-starter",
+      "order": 7,
+      "module": "Viết Prompt có phương pháp",
+      "minutes": 10,
+      "title": "Chia công việc lớn thành các bước kiểm được",
+      "objectives": [
+        "Xây quy trình có đầu ra trung gian.",
+        "Biết dừng đúng bước khi đầu vào không đủ."
+      ],
+      "sections": [
+        {
+          "title": "Chia theo phụ thuộc, không chia tùy ý",
+          "text": "Một công việc như tổng hợp báo cáo từ bảng dữ liệu có các giai đoạn: xác nhận nguồn, kiểm cấu trúc, làm sạch theo quy tắc, tính toán, trình bày và hậu kiểm. Kết quả ở bước trước là đầu vào của bước sau. Nếu bỏ qua kiểm mẫu số, báo cáo dù đẹp vẫn có thể sai."
+        },
+        {
+          "title": "Mỗi bước có sản phẩm cụ thể",
+          "text": "Bước kiểm dữ liệu phải trả số dòng, cột, mã trùng và ô thiếu. Bước tính cần công thức, mẫu số và bảng trung gian. Bước trình bày dùng các kết quả đã được duyệt. Yêu cầu giữ bản gốc và ghi thay đổi để có thể truy lại nguyên nhân khi sai."
+        },
+        {
+          "title": "Điều kiện dừng",
+          "text": "Nếu thiếu cột bắt buộc, AI phải nói rõ không tính được chỉ số phụ thuộc nhưng vẫn có thể làm phần độc lập. Nếu công cụ không được phép chạy hoặc không có tệp, không ghi rằng đã xử lý. Đừng yêu cầu AI tự nhận đã hoàn tất nhiều bước khi chưa có bằng chứng."
+        }
+      ],
+      "exercise": "Bảng giả lập có hai dòng số lượng 2 và 3, không có đơn giá. Hãy chia nhiệm vụ tính tổng thành tiền thành ba bước có điều kiện dừng.",
+      "answer": "Bước 1 kiểm 2 dòng; bước 2 tính tổng lượng 5, phát hiện thiếu đơn giá; bước 3 dừng tính thành tiền, yêu cầu bổ sung giá. Không điền đơn giá 0.",
+      "question": "Tại sao không nên yêu cầu AI vừa sửa dữ liệu vừa tính và viết kết luận trong một lượt?",
+      "solution": "Vì khó truy vết lỗi và phân biệt dữ liệu gốc với phần đã sửa; các đầu ra trung gian giúp kiểm từng phụ thuộc."
+    }
   },
   {
     "id": "ai-rang-buoc",
@@ -381,7 +613,36 @@
     "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
     "sourceLabel": "Nguồn về phương pháp viết Prompt; không thay nguồn chuyên ngành, ví dụ do Tra Cứu 365 biên soạn.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "method",
+    "lesson": {
+      "course": "ai-starter",
+      "order": 6,
+      "module": "Viết Prompt có phương pháp",
+      "minutes": 9,
+      "title": "Kiểm soát điều AI được phép thay đổi",
+      "objectives": [
+        "Viết được ràng buộc bảo toàn dữ kiện.",
+        "Phát hiện thay đổi ngoài phạm vi bằng đối chiếu trước và sau."
+      ],
+      "sections": [
+        {
+          "title": "Nêu phần bất biến ngay trong yêu cầu",
+          "text": "Khi sửa văn bản, một câu “viết chuyên nghiệp hơn” có thể khiến AI sửa cả số liệu và nghĩa. Hãy chỉ định phần được phép sửa: cách diễn đạt, độ dài hoặc một mục cụ thể. Đồng thời nêu phần phải giữ: tên, ngày, số liệu, điều kiện và nội dung đã duyệt."
+        },
+        {
+          "title": "Bảo toàn không chỉ là giữ số",
+          "text": "Thay từ “có thể” thành “phải” làm thay đổi mức bắt buộc. Bỏ chữ “chưa” hoặc “chỉ khi” có thể đảo nghĩa của kết luận. Với văn bản chuyên ngành, yêu cầu giữ thuật ngữ đã thống nhất và đánh dấu câu mơ hồ thay vì tự diễn giải lại."
+        },
+        {
+          "title": "Cách kiểm tra sau khi sửa",
+          "text": "So bản gốc và bản mới theo từng mục, không chỉ đọc bản mới. Yêu cầu nhật ký vị trí, trước–sau và lý do nếu cần. Với tệp thật, mở lại tệp và kiểm bảng, hình, chú thích; câu trả lời nói đã giữ nguyên không thay bằng chứng."
+        }
+      ],
+      "exercise": "Đoạn gốc: “Dự kiến rà soát 20 hồ sơ trước 25/12 nếu được phê duyệt.” Yêu cầu rút gọn nhưng giữ số, ngày và điều kiện.",
+      "answer": "Có thể viết: “Dự kiến rà soát 20 hồ sơ trước 25/12, nếu được phê duyệt.” Không đổi thành “Sẽ rà soát” hay bỏ điều kiện.",
+      "question": "Bản sửa vẫn giữ 20 và 25/12 nhưng bỏ “nếu được phê duyệt” có đạt không?",
+      "solution": "Không. Điều kiện là nội dung bất biến, không phải chi tiết trang trí."
+    }
   },
   {
     "id": "ai-kiem-chung",
@@ -397,7 +658,36 @@
     "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
     "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "method",
+    "lesson": {
+      "course": "ai-starter",
+      "order": 10,
+      "module": "Kiểm chứng và sử dụng an toàn",
+      "minutes": 10,
+      "title": "Kiểm chứng câu trả lời và nguồn tham khảo",
+      "objectives": [
+        "Tách mệnh đề kiểm chứng được khỏi nhận xét.",
+        "Xác định nguồn hỗ trợ từng mệnh đề thay vì chỉ nhìn URL."
+      ],
+      "sections": [
+        {
+          "title": "Đọc một câu như nhiều mệnh đề",
+          "text": "Câu “tỷ lệ đạt 60% và quy định mới bắt buộc áp dụng” gồm một phép tính và một nhận định pháp lý. Phép tính cần tử và mẫu số; nhận định pháp lý cần văn bản hiện hành, đúng đối tượng và thời điểm. Hai phần có thể có trạng thái kiểm chứng khác nhau."
+        },
+        {
+          "title": "Nguồn phải hỗ trợ đúng điều đang nói",
+          "text": "Nguồn chính thức cũng có thể không liên quan đến quần thể hoặc mốc thời gian bạn hỏi. Mở tài liệu, xác nhận tác giả, ngày, phạm vi, đoạn căn cứ. Một URL truy cập thành công hoặc DOI có thật không chứng minh nội dung đúng. Nếu không đọc được, giữ trạng thái chưa xác minh."
+        },
+        {
+          "title": "Phép kiểm độc lập",
+          "text": "Với số học, tính lại từ dữ liệu nguồn bằng công cụ phù hợp. Với tài liệu, đối chiếu đoạn gốc. Với quy định, xác nhận phiên bản và hiệu lực. Không xem việc hỏi lại cùng AI là xác minh độc lập. Khi có dữ liệu trái chiều, ghi rõ từng nguồn và lý do chưa thể kết luận."
+        }
+      ],
+      "exercise": "Nguồn S1 ghi 21/60 hồ sơ đạt, không có tài liệu về một quy định mới. Yêu cầu AI trả lời tỷ lệ và quy định mới đã có hiệu lực chưa.",
+      "answer": "35% từ 21÷60, nguồn S1. Quy định mới: chưa xác minh. Không bịa số văn bản, ngày hoặc đường dẫn.",
+      "question": "AI đưa link trang chủ cơ quan nhưng không có văn bản liên quan. Có đủ bằng chứng chưa?",
+      "solution": "Chưa. Phải tìm đúng văn bản hoặc đoạn nguồn hỗ trợ nhận định, đúng phạm vi và hiệu lực."
+    }
   },
   {
     "id": "ai-viet-ngan",
@@ -1085,7 +1375,36 @@
     "source": "https://csrc.nist.gov/pubs/sp/800/188/final",
     "sourceLabel": "Nguồn tham khảo theo chủ đề; ví dụ và Prompt do Tra Cứu 365 biên soạn, chưa thực nghiệm trên mọi công cụ.",
     "updated": "2026-12-23",
-    "sourceScope": "topic"
+    "sourceScope": "topic",
+    "lesson": {
+      "course": "ai-starter",
+      "order": 11,
+      "module": "Kiểm chứng và sử dụng an toàn",
+      "minutes": 8,
+      "title": "Sử dụng AI an toàn với dữ liệu cá nhân và nội bộ",
+      "objectives": [
+        "Nhận diện dữ liệu không nên đưa vào AI công cộng.",
+        "Biết giảm dữ liệu và dùng mẫu giả lập để học."
+      ],
+      "sections": [
+        {
+          "title": "Phân loại theo chính sách thực tế",
+          "text": "Một cách thực hành là phân biệt thông tin công khai, nội bộ, hạn chế và nhạy cảm. Đây là khung minh họa, không phải hệ thống phân loại pháp lý mặc định của mọi cơ quan. Mức bảo vệ cần theo chính sách, mục đích sử dụng và quyền của người xử lý."
+        },
+        {
+          "title": "Giảm dữ liệu trước khi gửi",
+          "text": "Để thử công thức hoặc viết Prompt, thường không cần tên thật, số điện thoại, địa chỉ hay hồ sơ bệnh án. Tạo dữ liệu mới giả lập nếu có thể. Chỉ đổi tên thành mã chưa bảo đảm ẩn danh vì các trường khác có thể kết hợp nhận dạng lại. Không tải dữ liệu thật vào dịch vụ chưa được phê duyệt."
+        },
+        {
+          "title": "Kiểm quyền và chính sách",
+          "text": "Xác định công cụ có quyền xử lý loại dữ liệu nào, ai truy cập, nơi lưu và cách xóa. Không mặc định tài khoản trả phí hoặc chạy cục bộ là an toàn tuyệt đối. Kiểm chính sách dịch vụ và quy định của đơn vị; nếu chưa rõ quyền, dùng mẫu giả lập hoặc dừng gửi dữ liệu."
+        }
+      ],
+      "exercise": "Muốn thử tính tỷ lệ từ hồ sơ bệnh nhân. Chọn giữa bảng thật gồm tên và ngày sinh, bảng chỉ đổi tên thành mã nhưng giữ thông tin chi tiết, và bảng tự tạo 10 dòng giả lập.",
+      "answer": "Để luyện công thức, chọn bảng tự tạo không chứa hồ sơ thật. Không giả định bảng đổi mã đã ẩn danh; cần đánh giá nguy cơ và quyền trước khi xử lý thật.",
+      "question": "Đổi tên người bệnh thành P01 có đủ để gọi là ẩn danh không?",
+      "solution": "Không. Có thể còn bán định danh hoặc bảng ánh xạ; cần đánh giá nguy cơ tái nhận dạng và quyền sử dụng."
+    }
   },
   {
     "id": "ai-dinh-nghia-tieu-chi",
@@ -1101,7 +1420,36 @@
     "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
     "sourceLabel": "Tài liệu về phương pháp viết Prompt, không thay nguồn chuyên ngành; ví dụ do Tra Cứu 365 biên soạn, chưa thực nghiệm toàn bộ.",
     "updated": "2026-12-23",
-    "sourceScope": "method"
+    "sourceScope": "method",
+    "lesson": {
+      "course": "ai-starter",
+      "order": 12,
+      "module": "Kiểm chứng và sử dụng an toàn",
+      "minutes": 10,
+      "title": "Tự đánh giá kết quả AI bằng tiêu chí nghiệm thu",
+      "objectives": [
+        "Viết tiêu chí quan sát được trước khi thực hiện.",
+        "Phân biệt đã thử, đạt, không đạt và chưa kiểm."
+      ],
+      "sections": [
+        {
+          "title": "Định nghĩa đúng sản phẩm cần nhận",
+          "text": "Trước khi giao việc, viết điều kiện nghiệm thu. Ví dụ báo cáo phải có ba mục bắt buộc, số liệu khớp nguồn, không tự thêm kết luận và không quá 400 từ. Điều kiện “hay, đầy đủ” quá chung; hãy chuyển thành dấu hiệu có thể kiểm tra."
+        },
+        {
+          "title": "Thiết kế ca thử và đáp án",
+          "text": "Ca thường cho biết kết quả cơ bản; ca biên kiểm ngưỡng; ca thiếu dữ liệu kiểm cách AI từ chối suy diễn. Đáp án kỳ vọng phải được tính hoặc xác nhận độc lập, không dựa trên chính đầu ra đang đánh giá. Với công việc chuyên ngành, người có chuyên môn cần xác nhận tiêu chí và kết luận."
+        },
+        {
+          "title": "Ghi trạng thái theo bằng chứng",
+          "text": "Đạt số lượng không đồng nghĩa đạt nội dung. Một phép tính đúng không chứng minh toàn bộ Prompt đạt. Ghi kết quả từng tiêu chí: đạt, không đạt, chưa kiểm; giữ đầu vào, phiên bản và lỗi. Nếu cần thử tệp hoặc nền tảng, không dùng lời hứa của AI thay kết quả thao tác thật."
+        }
+      ],
+      "exercise": "Báo cáo phải có Kết quả, Hạn chế, Đề xuất; S1 có 18/20 đạt, chưa rõ nguyên nhân 2 hồ sơ. AI viết “90% đạt, còn 2 do lỗi nhập liệu”, có đủ ba mục.",
+      "answer": "Số học đạt (90%); cấu trúc đạt nếu đủ ba mục; dữ kiện nguyên nhân không đạt vì nguồn chưa nêu. Không công nhận báo cáo đạt toàn bộ.",
+      "question": "Nếu 9 tiêu chí đạt và một tiêu chí bắt buộc về bảo toàn số liệu không đạt, có nên nghiệm thu không?",
+      "solution": "Không. Phải sửa lỗi bắt buộc và kiểm lại; không dùng tổng điểm để che lỗi nghiêm trọng."
+    }
   },
   {
     "id": "ai-dinh-dang-json",
