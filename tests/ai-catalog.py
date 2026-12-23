@@ -80,7 +80,7 @@ print("Learning path and distinct article formats: PASS")
 
 # Textbook is an independent learning layer, not extra entries in the 550-item reference catalog.
 textbook=sorted((ROOT/"ai-giao-trinh").glob("bai-*.html"))
-assert len(textbook)==32
+assert len(textbook)==36
 for p in textbook:
     s=p.read_text(encoding="utf-8")
     assert "data-textbook-id=" in s and "id=\"textbookDone\"" in s and "data-copy=" in s
@@ -95,21 +95,34 @@ print("Textbook pages and links: PASS")
 from html import escape
 outline=json.loads((ROOT/"data/ai-textbook-outline.json").read_text(encoding="utf-8"))
 assert len(outline["parts"])==8 and sum(len(p["titles"]) for p in outline["parts"])==36
-assert len(outline["published"])==32
-assert [c['n'] for c in outline['published']]==list(range(1,33))
-assert sum(len(c["tasks"]) for c in outline["published"])==95
+assert len(outline["published"])==36 and all(p["status"]=="published" for p in outline["parts"])
+assert [c['n'] for c in outline['published']]==list(range(1,37))
+assert sum(len(c["tasks"]) for c in outline["published"])==111
 assert all(len(c["tasks"])==(4 if c["n"]>=30 else 3) for c in outline["published"] if c["n"]>=5)
-assert sum(len(c["review"]) for c in outline["published"])==160
+assert sum(len(c["review"]) for c in outline["published"])==180
 for c in outline["published"]:
     p=ROOT/"ai-giao-trinh"/f'bai-{c["n"]:02d}.html'
     s=p.read_text(encoding="utf-8")
     esc=lambda t:escape(t,quote=True).replace("&#x27;","&#39;")
     assert esc(c["title"]) in s and len(c["sections"])>=4
     assert len(c["takeaways"])==3 and len(c["ready"])==3
-    for t,body in c["sections"]:
-        assert esc(t) in s and all(esc(para) in s for para in body.split("\n\n")), (p,t)
+    import re
+    from html import unescape
+    def plain(fragment):
+        return unescape(re.sub(r"<[^>]+>", "", fragment))
+    for j,(t,body) in enumerate(c["sections"],1):
+        match=re.search(r'<section id="m'+str(j)+r'">([\s\S]*?)</section>',s)
+        assert match and t in plain(match.group(1)), (p,t)
+        assert all(para in plain(match.group(1)) for para in body.split("\n\n")), (p,t)
+    study=re.search(r'<section id="tu-hoc-nhanh"[^>]*>([\s\S]*?)</section>',s)
+    assert study and len(c["selfStudy"])==2 and all(t in plain(study.group(1)) for t in c["selfStudy"]),p
+    ids=re.findall(r'\bid="([^"]+)"',s)
+    assert len(ids)==len(set(ids)),p
+    assert all(value in ids for pair in re.findall(r'href="#([^"]+)"|data-copy="([^"]+)"',s) for value in pair if value),p
+    if c["n"]>1: assert f'href="bai-{c["n"]-1:02d}.html"' in s,p
+    if c["n"]<36: assert f'href="bai-{c["n"]+1:02d}.html"' in s,p
     for i,t in enumerate(c["tasks"]):
-        prompt=t["input"] if t.get("independent") else t["input"]+"\n\n"+t["prompt"]
+        prompt=t["promptText"] if "promptText" in t else (t["input"] if t.get("independent") else t["input"]+"\n\n"+t["prompt"])
         assert f'id="practice{i}"' in s and esc(prompt) in s and esc(t["answer"]) in s
         assert esc(t["check"]) in s
         if t.get("independent"):
@@ -132,12 +145,14 @@ for c in outline["published"]:
         assert esc(q) in s and esc(ans) in s
     for k in c["sourceKeys"]:
         assert outline["sources"][k][0] in s
+    if c["n"]>=33:
+        assert c["refs"] and all(url in Page(s).links for url,label in c["refs"])
     assert "Điều cần nhớ" in s and "Tự kiểm tra" in s
 assert 12/40==.3 and 18/20==.9 and 9/12==.75
 assert sum([5,15,7,3])==30 and sum([2,7,4,2])==15
 assert sum([10,20])==30 and sum([5,15])==20 and 30+20==50
 assert len(outline["part2Comparison"])==5
-print("Parts I–VII: 32 chapters, 95 exercises, 160 review questions; data/page parity and numerical examples PASS")
+print("Parts I–VIII: 36 chapters, 111 exercises, 180 review questions; data/page parity and numerical examples PASS")
 
 import csv
 sample_dir=ROOT/"ai-giao-trinh"/"mau"
@@ -307,3 +322,24 @@ assert actual["export"]["source_unchanged"] and actual["export"]["source_columns
 assert len(outline["part7Review"]["reviewedExerciseRecords"])==12
 subprocess.check_call([sys.executable,str(sample_dir/"part7-kiem-hoi-quy.py")])
 print("Part VII deep review: recorded lab, 30 structured checks, 15 export variants, 5 invalid inputs and 10 gate cases across both implementations and 9 math cases PASS")
+
+# Part VIII: rerun the actual teaching functions, not merely check saved scores.
+part8=[c for c in outline["published"] if 33<=c["n"]<=36]
+assert len(part8)==4 and all(len(c["sections"])==8 and len(c["tasks"])==4 and len(c["review"])==5 for c in part8)
+lab=(sample_dir/"part8-phong-thuc-hanh.js").read_text(encoding="utf-8")
+core=lab.split("const $=id=>",1)[0]
+observed=json.loads(subprocess.check_output(["node","-e",core+"\nconsole.log(JSON.stringify(evaluate(docs)))"],text=True,encoding="utf-8"))
+record=json.loads((sample_dir/"part8-ket-qua-mau.json").read_text(encoding="utf-8"))
+assert len(observed)==55 and observed==record["cases"] and all(r["pass"] for r in observed)
+assert record["summary"]["total"]==record["summary"]["passed"]==55
+assert record["summary"]["groups"]=={"Số":{"total":15,"passed":15},"Truy xuất":{"total":11,"passed":11},"Toàn chuỗi":{"total":15,"passed":15},"Duyệt và mô phỏng":{"total":14,"passed":14}}
+html=(sample_dir/"part8-phong-thuc-hanh.html").read_text(encoding="utf-8")
+for ident in ("approveBtn","approvalState","testBody","testBtn","draft","simulation"):
+    assert f'id="{ident}"' in html
+assert (sample_dir/"part8-du-an-mau.html").is_file()
+assert outline["totalReview"]["lessons"]==36
+main=(ROOT/"ai-hoc.html").read_text(encoding="utf-8")
+assert len(set(re.findall(r'href="ai-giao-trinh/bai-(\d+)\.html"',main)))==36
+assert 'id="cach-tu-hoc-ai"' in main and 'max="36" aria-label="Tiến độ giáo trình"' in main
+assert "length:36" in (ROOT/"ai-giao-trinh.js").read_text(encoding="utf-8")
+print("Part VIII: 55 executed rule cases, links, progress and self-study structure PASS")
