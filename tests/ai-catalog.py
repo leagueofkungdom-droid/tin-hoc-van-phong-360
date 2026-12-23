@@ -1,0 +1,45 @@
+"""Validate every AI article and its generated page; not a claim of live model testing."""
+import json, xml.etree.ElementTree as ET
+from pathlib import Path
+from html.parser import HTMLParser
+ROOT = Path(__file__).resolve().parents[1]
+data = json.loads((ROOT/"data/ai-guides.json").read_text(encoding="utf-8"))
+index = json.loads((ROOT/"data/search-index.json").read_text(encoding="utf-8"))
+sitemap = {x.text for x in ET.parse(ROOT/"sitemap.xml").getroot().iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
+assert len(data) >= 53
+assert len({a["category"] for a in data}) == 14
+assert len({a["id"] for a in data}) == len(data)
+assert len({a["prompt"] for a in data}) == len(data)
+idx = {x["id"]:x for x in index if x["domain"]=="ai"}
+assert len(idx) == len(data)
+class Page(HTMLParser):
+    def __init__(self,text):
+        super().__init__(convert_charrefs=True)
+        self.values={};self.current=None;self.tag=None;self.buf=[];self.links=[];self.canonical=[]
+        self.feed(text)
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if a.get("id") in {"weakPrompt","promptText","explanation","example","caution"}:
+            self.current=a["id"];self.tag=tag;self.buf=[]
+        if tag=="a" and "href" in a:self.links.append(a["href"])
+        if tag=="link" and a.get("rel")=="canonical":self.canonical.append(a.get("href"))
+    def handle_data(self,text):
+        if self.current:self.buf.append(text)
+    def handle_endtag(self,tag):
+        if tag==self.tag:
+            self.values[self.current]="".join(self.buf);self.current=self.tag=None
+for a in data:
+    path="ai-bai/"+a["id"]+".html"
+    p=Page((ROOT/path).read_text(encoding="utf-8"))
+    for field, key in [("weakPrompt","bad"),("promptText","prompt"),("explanation","explanation"),("example","example")]:
+        assert p.values[field]==a[key], (a["id"],field)
+    assert p.values["caution"]=="Lưu ý: "+a["note"],a["id"]
+    assert a["source"] in p.links,a["id"]
+    assert p.canonical==["https://tracuu365.github.io/"+path],a["id"]
+    assert "https://tracuu365.github.io/"+path in sitemap,a["id"]
+    assert idx[a["id"]]["url"]==path and idx[a["id"]]["title"]==a["title"],a["id"]
+    for url in p.links:
+        if not url.startswith("https://") and not url.startswith("#"):
+            assert ((ROOT/path).parent/url.split("#")[0]).exists(),(a["id"],url)
+assert "https://tracuu365.github.io/ai-hoc.html" in sitemap
+print(json.dumps({"ai_guides":len(data),"categories":len({a["category"] for a in data}),"prompts":len(data),"page_content_parity":"PASS","source_links_present":len(data),"index_records":len(index)},ensure_ascii=False))
