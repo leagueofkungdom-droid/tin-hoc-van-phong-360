@@ -1,0 +1,96 @@
+{
+  "synthetic": true,
+  "groups": {
+    "A": {
+      "total": 4,
+      "valid": 3,
+      "missing": 1,
+      "invalid": 0,
+      "pass": 2,
+      "pass_pct": 66.6667,
+      "mean": 80,
+      "median": 80,
+      "sample_sd": 10
+    },
+    "B": {
+      "total": 4,
+      "valid": 3,
+      "missing": 0,
+      "invalid": 1,
+      "pass": 2,
+      "pass_pct": 66.6667,
+      "mean": 80,
+      "median": 80,
+      "sample_sd": 20
+    }
+  },
+  "overall": {
+    "total": 8,
+    "valid": 6,
+    "missing": 1,
+    "invalid": 1,
+    "pass": 4,
+    "pass_pct": 66.6667,
+    "mean": 80,
+    "median": 80,
+    "sample_sd": 14.1421
+  },
+  "rows": [
+    {
+      "Ma": "001",
+      "Nhom": "A",
+      "DiemGoc": "80",
+      "TrangThai": "HopLe",
+      "DiemHopLe": 80
+    },
+    {
+      "Ma": "002",
+      "Nhom": "A",
+      "DiemGoc": "90",
+      "TrangThai": "HopLe",
+      "DiemHopLe": 90
+    },
+    {
+      "Ma": "003",
+      "Nhom": "A",
+      "DiemGoc": "70",
+      "TrangThai": "HopLe",
+      "DiemHopLe": 70
+    },
+    {
+      "Ma": "004",
+      "Nhom": "A",
+      "DiemGoc": "",
+      "TrangThai": "Thieu",
+      "DiemHopLe": null
+    },
+    {
+      "Ma": "005",
+      "Nhom": "B",
+      "DiemGoc": "60",
+      "TrangThai": "HopLe",
+      "DiemHopLe": 60
+    },
+    {
+      "Ma": "006",
+      "Nhom": "B",
+      "DiemGoc": "80",
+      "TrangThai": "HopLe",
+      "DiemHopLe": 80
+    },
+    {
+      "Ma": "007",
+      "Nhom": "B",
+      "DiemGoc": "100",
+      "TrangThai": "HopLe",
+      "DiemHopLe": 100
+    },
+    {
+      "Ma": "008",
+      "Nhom": "B",
+      "DiemGoc": "110",
+      "TrangThai": "Loi",
+      "DiemHopLe": null
+    }
+  ]
+}

@@ -63,7 +63,7 @@
         "Hỗ trợ nghiên cứu và xử lý số liệu",
         "Viết báo cáo, trích dẫn và tự kiểm tra"
       ],
-      "status": "outline"
+      "status": "published"
     },
     {
       "roman": "VI",
@@ -2569,6 +2569,570 @@
           "Không gửi/đặt thật; ghi rõ thao tác chưa thực hiện."
         ]
       ]
+    },
+    {
+      "n": 22,
+      "lead": "AI có thể giúp bạn học một môn mới, luyện giải bài và phát hiện chỗ chưa hiểu. Nhưng đọc một lời giải trôi chảy không đồng nghĩa đã học được. Bài này giúp bạn tự học theo vòng lặp: xác định mục tiêu, học từ nguồn, tự trả lời, nhận phản hồi, ôn lại và thử bài mới.",
+      "goals": [
+        "Lập kế hoạch học phù hợp trình độ và thời gian.",
+        "Dùng AI để gợi ý, đặt câu hỏi và sửa hiểu sai thay vì làm hộ.",
+        "Tự đánh giá khả năng nhớ và vận dụng bằng bài mới."
+      ],
+      "sections": [
+        [
+          "1. Xác định mình cần học được gì",
+          "Đừng bắt đầu bằng yêu cầu “dạy tôi tất cả về thống kê”. Chọn một mục tiêu có thể kiểm: hiểu trung bình và trung vị, tính được từ năm số và giải thích vì sao hai chỉ số khác nhau. Nêu kiến thức đã có, thời gian học, nguồn học bắt buộc và cách đánh giá. Nếu chưa biết gì, yêu cầu AI giải thích từ ví dụ đời thường, dùng thuật ngữ sau khi đã giải nghĩa.\n\nTrước khi học, tự làm một câu ngắn để biết điểm xuất phát. Sau đó học theo từng phần liên quan. AI có thể đề xuất lộ trình nhưng bạn cần kiểm với giáo trình, yêu cầu môn học hoặc người hướng dẫn. Đừng coi lộ trình do AI tạo là chương trình chính thức."
+        ],
+        [
+          "2. Dùng AI như người hướng dẫn, không phải người làm bài hộ",
+          "Yêu cầu AI giải thích bằng một ví dụ, rồi đưa câu hỏi để bạn tự trả lời. Nếu gặp khó, xin một gợi ý nhỏ; chỉ xem lời giải sau khi đã thử. Ví dụ: “Hỏi tôi từng câu về trung bình. Chờ tôi trả lời, chỉ ra lỗi dựa trên nguồn, không nói đáp án ngay.” Bạn có thể yêu cầu một ví dụ khác khi cách giải thích đầu chưa phù hợp.\n\nVới bài tập được giao, tuân thủ quy định của môn học về AI. Không nộp bài do AI làm thay dưới tên mình. Nếu công cụ tạo lời giải sai, tự kiểm bằng sách hoặc phép tính. Học cách giải thích lại bằng lời của mình, không chỉ học thuộc câu trả lời."
+        ],
+        [
+          "3. Đọc tài liệu và tự giải thích",
+          "Chọn một đoạn nguồn ngắn, đánh mã S1. Đọc trước, gạch ra câu hỏi, rồi nhờ AI giải thích thuật ngữ và mối liên hệ. Yêu cầu chỉ rõ phần nào là nội dung nguồn, phần nào là ví dụ minh họa do AI tạo. Khi dùng NotebookLM, mở nguồn đang chọn và đọc đoạn dẫn chứng.\n\nSau đó đóng tài liệu, tự viết ba ý chính. Mở lại để tìm ý thiếu hoặc sai. Một bản tóm tắt tốt hỗ trợ ôn tập nhưng không thay việc tự nhớ và giải thích. Nếu tài liệu có nhiều quan điểm, giữ khác biệt, không ép tất cả vào một câu trả lời duy nhất."
+        ],
+        [
+          "4. Tự kiểm tra bằng cách nhớ lại và ôn cách quãng",
+          "Tự nhớ lại nghĩa là cố trả lời khi chưa nhìn đáp án. Ví dụ sau khi đọc về trung vị, tự sắp xếp dãy số mới và tìm giá trị giữa. Ôn cách quãng là quay lại nội dung qua nhiều thời điểm thay vì dồn hết vào một lần. Các tài liệu giáo dục tham khảo ủng hộ việc luyện nhớ lại và phân bố thời gian ôn; điều đó không bảo đảm cứ dùng AI là học tốt.\n\nCó thể thử lịch ngày 0, 1, 3, 7 rồi điều chỉnh theo kết quả và thời hạn thực tế. Đây là ví dụ lịch, không phải khoảng cách tối ưu chung. Nếu trả lời sai, ghi lỗi, đọc phần liên quan rồi thử một câu khác. Nếu trả lời đúng nhưng không giải thích được, tiếp tục luyện vận dụng."
+        ],
+        [
+          "5. Tạo câu hỏi, thẻ ôn tập và bài kiểm tra",
+          "Khi tạo thẻ ôn tập, mỗi thẻ nên hỏi một ý, câu hỏi đủ rõ và đáp án có nguồn hoặc cách kiểm. Tránh câu có nhiều đáp án đúng mà không nêu điều kiện. Với trắc nghiệm, kiểm phương án đúng duy nhất theo đề, lý do đúng/sai và độ khó. Nếu nguồn không đủ, không để AI tự tạo một quy định mới.\n\nTách câu luyện và câu kiểm cuối. Đừng gửi đáp án của câu kiểm vào cùng lời yêu cầu rồi lấy kết quả đó làm bằng chứng năng lực. Dùng câu hỏi mới có cùng quy tắc nhưng dữ liệu khác. Khi học ngoại ngữ, tự nói hoặc viết trước, xin phản hồi về lỗi cụ thể, rồi thử câu mới."
+        ],
+        [
+          "6. Ghi nhật ký và điều chỉnh kế hoạch",
+          "Nhật ký nhỏ gồm mục tiêu, ngày, câu hỏi, câu trả lời của mình, lỗi, nguồn đối chiếu và lần ôn sau. Phân biệt đúng có trợ giúp với đúng không trợ giúp. Một điểm số AI tự chấm không phải đánh giá độc lập; với nội dung có đáp án rõ, kiểm bằng quy tắc hoặc người có chuyên môn.\n\nNếu thời gian ít, ưu tiên nội dung sai nhiều hoặc điều kiện quan trọng. Chỉ đánh dấu hoàn thành khi có sản phẩm học tập: lời giải tự viết, bài kiểm tra mới và ghi nhận lỗi. Tệp nhật ký dưới đây để trống kết quả, không giả lập thành tích."
+        ],
+        [
+          "7. Chuyển từ học theo nguồn sang nghiên cứu",
+          "Khi đã biết tự hỏi, tự nhớ và kiểm nguồn, bạn có thể đặt câu hỏi rộng hơn: kỹ thuật học nào được nghiên cứu, áp dụng cho nhóm nào, kết quả đo thế nào? Đó là bước chuyển từ học một kiến thức đã có sang tìm bằng chứng. Bài 23 sẽ hướng dẫn xây truy vấn và bảng tổng quan; không dùng AI tạo danh mục bài báo từ trí nhớ rồi xem là đã tìm tài liệu."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "Thực hành 1: gia sư không đưa đáp án trước",
+          "input": "Chủ đề: trung bình và trung vị. Dãy luyện: 2, 4, 6, 8, 30. Người học mới biết cộng và chia.",
+          "prompt": "Giải thích hai khái niệm bằng ví dụ đơn giản, rồi hỏi tôi cách tính trên dãy đã cho. Chờ tôi trả lời trước khi chữa; nêu lỗi cụ thể và cho một câu mới.",
+          "answer": "Sau khi tự làm: tổng 50, trung bình 10, trung vị 6. Giá trị 30 kéo trung bình lên. Câu mới 1, 2, 3, 4, 20: trung bình 6, trung vị 3.",
+          "check": "Tự cộng và sắp xếp; lưu câu trả lời trước/sau. Không đánh dấu đúng không trợ giúp nếu đã xem đáp án."
+        },
+        {
+          "title": "Thực hành 2: kế hoạch ôn tập có kiểm",
+          "input": "Có 4 chủ đề A/B/C/D; tự kiểm lần đầu lần lượt đúng 2/5, 5/5, 3/5, 1/5. Có 30 phút mỗi ngày trong 4 ngày.",
+          "prompt": "Lập kế hoạch ôn 4 ngày, ưu tiên phần yếu, dành thời gian tự nhớ lại và câu mới. Không coi điểm ban đầu là kết quả sau học.",
+          "answer": "Một lịch mẫu mỗi ngày 30 phút: ngày 1 D 15, A 10, C 5; ngày 2 D 10, A 10, C 10; ngày 3 B 5, D 10, A 10, C 5; ngày 4 tự kiểm mới 20, sửa lỗi 10. Điều chỉnh theo kết quả thật.",
+          "check": "Tổng từng ngày 30 phút; không tự điền điểm sau học.",
+          "resources": [
+            [
+              "part5-nhat-ky-hoc.csv",
+              "Nhật ký tự học (CSV, chưa điền kết quả)"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 3: tự thiết kế một lần học",
+          "input": "Chọn một chủ đề chưa thành thạo, có nguồn được phép sử dụng. Không dùng dữ liệu cá nhân.",
+          "prompt": "Tự viết Prompt gia sư: mục tiêu, mức hiện tại, nguồn, một câu mỗi lượt, gợi ý trước đáp án. Tự làm 3 câu luyện và 2 câu mới không xem đáp án; ghi lỗi và kế hoạch ôn.",
+          "answer": "Sản phẩm: mục tiêu đo được, nguồn rõ, 3 câu luyện có phản hồi, 2 câu mới có câu trả lời tự viết, nhật ký lỗi; không có điểm điền sẵn.",
+          "check": "Kiểm có bằng chứng tự làm, nguồn và câu mới; không chấm đạt chỉ vì đã đọc lời giải.",
+          "independent": true
+        }
+      ],
+      "review": [
+        [
+          "Đọc lời giải có đồng nghĩa hiểu?",
+          "Không; cần tự giải thích và thử câu mới."
+        ],
+        [
+          "Ôn cách quãng là gì?",
+          "Phân bố lần ôn theo thời gian."
+        ],
+        [
+          "Có lịch ôn tối ưu cho mọi người?",
+          "Không, điều chỉnh theo mục tiêu và kết quả."
+        ],
+        [
+          "Tại sao tách câu luyện và câu kiểm?",
+          "Để đánh giá khả năng vận dụng, không chỉ nhớ đáp án."
+        ],
+        [
+          "AI chấm điểm có thay kiểm nguồn?",
+          "Không."
+        ]
+      ],
+      "takeaways": [
+        "Học theo mục tiêu, tự trả lời trước khi xem đáp án.",
+        "Ôn lại theo kết quả thật, dùng câu mới.",
+        "Giữ nguồn và nhật ký lỗi."
+      ],
+      "ready": [
+        "Tôi tự lập được mục tiêu học.",
+        "Tôi dùng được AI để nhận gợi ý và phản hồi.",
+        "Tôi có bài tự kiểm và nhật ký thực tế."
+      ],
+      "refs": [
+        "ai-lich-on-tap",
+        "ai-tao-flashcard-tu-khai-niem",
+        "ai-bang-doi-chieu-chuong"
+      ],
+      "sourceKeys": [
+        "learnPractice",
+        "learnReview",
+        "learnMeta",
+        "noteChat"
+      ],
+      "title": "Dùng AI làm trợ lý học tập",
+      "part": "V",
+      "learningBridge": [
+        "Học chủ động",
+        "Nhật ký và bài tự kiểm mới.",
+        "Chuyển câu hỏi học thành truy vấn tài liệu."
+      ]
+    },
+    {
+      "n": 23,
+      "lead": "Một tổng quan tài liệu tốt bắt đầu bằng câu hỏi rõ và quá trình tìm nguồn có thể kiểm lại. AI giúp gợi ý từ khóa, đọc và tổ chức thông tin; không được tự tạo danh mục tài liệu chưa kiểm. Bài này đi từ tìm bài thật đến bảng bằng chứng và đoạn tổng hợp có giới hạn.",
+      "goals": [
+        "Xây truy vấn, tìm và lưu nhật ký tài liệu thực tế.",
+        "Phân biệt tổng quan thông thường với tổng quan hệ thống.",
+        "Trích xuất thông tin và tổng hợp theo chủ đề, thiết kế và giới hạn."
+      ],
+      "sections": [
+        [
+          "1. Chuyển chủ đề thành câu hỏi tìm kiếm",
+          "Ví dụ chủ đề “AI hỗ trợ học” quá rộng. Có thể hỏi: ở sinh viên, việc luyện tự nhớ lại có liên quan đến kết quả học tập so với đọc lại không? Với câu hỏi về can thiệp, PICO giúp nêu nhóm nghiên cứu, can thiệp, đối chứng và kết quả. Với câu hỏi mô tả hoặc định tính, không cần ép theo PICO; xác định đối tượng, hiện tượng, phạm vi và thiết kế phù hợp.\n\nNêu tiêu chuẩn chọn trước khi xem kết quả: loại tài liệu, ngôn ngữ nếu có lý do, quần thể, kết quả và khoảng thời gian. Không tự loại bài chỉ vì kết luận trái mong đợi. Từ khóa là công cụ tìm bài, không tự thay tiêu chuẩn chọn."
+        ],
+        [
+          "2. Tìm kiếm khoa học bằng cơ sở dữ liệu thật",
+          "PubMed phù hợp tài liệu y sinh và lĩnh vực liên quan; Google Scholar tìm rộng nhưng cần đối chiếu tại nguồn xuất bản; thư viện hoặc cơ sở dữ liệu chuyên ngành giúp mở rộng phạm vi. Chọn theo câu hỏi, không mặc định một cơ sở dữ liệu đủ cho tổng quan hệ thống. Từ đồng nghĩa trong một khái niệm nối OR; các nhóm khái niệm nối AND; NOT có thể loại nhầm tài liệu.\n\nVí dụ truy vấn PubMed để luyện: (\"retrieval practice\"[tiab] OR \"practice testing\"[tiab] OR \"test-enhanced learning\"[tiab]) AND (learning[tiab] OR memory[tiab]). [tiab] tìm theo trường tiêu đề/tóm tắt và các trường liên quan theo hướng dẫn PubMed. Có thể thêm từ chủ đề MeSH phù hợp sau khi tra MeSH; không tự chế tên MeSH. Đây là truy vấn khởi đầu, chưa được xác nhận đủ độ bao phủ. Mở Advanced Search/Search Details, kiểm cách hệ thống hiểu và điều chỉnh."
+        ],
+        [
+          "3. Ghi nhật ký, sàng lọc và lấy toàn văn",
+          "Mỗi lần tìm, ghi cơ sở dữ liệu, ngày, truy vấn nguyên văn, bộ lọc, số bản ghi thật và nơi lưu kết quả. Xuất danh sách nếu có thể. Dò trùng theo DOI/PMID và thông tin thư mục; một nghiên cứu có thể có nhiều báo cáo, không gộp tùy tiện chỉ vì giống tiêu đề. Ghi lý do loại ở bước phù hợp.\n\nAI có thể gợi ý bài cần đọc nhưng người nghiên cứu quyết định theo tiêu chuẩn. Tách trạng thái: đã thấy tiêu đề; đã đọc tóm tắt; đã đọc toàn văn; chưa truy cập được. Không ghi đã đọc toàn văn chỉ vì có abstract. Nếu dùng tóm tắt, chỉ kết luận trong phạm vi tóm tắt."
+        ],
+        [
+          "4. Đọc có câu hỏi và trích xuất theo biểu mẫu",
+          "Đọc mục tiêu, thiết kế, đối tượng, phương pháp đo, kết quả và hạn chế. Bảng trích nên ghi mã bài, DOI/PMID, quần thể, cỡ mẫu, thiết kế, kết quả, đơn vị, thời điểm, vị trí và tình trạng xác minh. Với tổng quan hệ thống, cần quy trình trích và kiểm độc lập phù hợp; AI không thay người thứ hai nếu chưa có phương pháp được thẩm định.\n\nNếu nghiên cứu A đo điểm ngay sau học và B đo sau một tuần, không xem hai kết quả là cùng thời điểm. Nếu tác giả không báo mẫu số, ghi thiếu. Đừng lấy số trong biểu đồ mờ làm số chính xác. Khi trích nguyên văn, kiểm câu đầy đủ và quy định trích dẫn; không sao chép dài hoặc vi phạm quyền sử dụng."
+        ],
+        [
+          "5. Tổng hợp tài liệu thay vì xếp nối tóm tắt",
+          "Sau khi lập bảng, nhóm theo câu hỏi: kỹ thuật, kết quả, đối tượng hoặc thiết kế. So điểm giống, khác và lý do có thể khác. Một bài cắt ngang chỉ hỗ trợ liên hệ trong bối cảnh thiết kế, không tự chứng minh nhân quả. Một nghiên cứu nhỏ không đại diện mọi nhóm. Phân biệt hạn chế được tác giả nêu và nhận xét do bạn đưa ra.\n\nVí dụ giả lập S1 báo điểm ngay sau học; S2 báo điểm sau 7 ngày. Có thể viết “hai nguồn đánh giá ở thời điểm khác nhau, chưa thể so trực tiếp độ bền ghi nhớ”. Không lấy trung bình đơn giản hai tỷ lệ hoặc hai hiệu quả khác loại để tạo kết luận chung. Nếu cần phân tích gộp, phải xác định thước đo, tính tương đồng, sai lệch, mô hình và phương pháp thống kê phù hợp."
+        ],
+        [
+          "6. Tổng quan thông thường, tổng quan hệ thống và phạm vi",
+          "Tổng quan thông thường có thể giúp định hình vấn đề, nhưng phải minh bạch nguồn đã chọn. Tổng quan hệ thống đòi hỏi câu hỏi, quy trình định trước, tìm kiếm phù hợp, sàng lọc, trích xuất, đánh giá nguy cơ sai lệch và tổng hợp theo phương pháp. PRISMA 2020 là hướng dẫn báo cáo, không biến một danh sách do AI tìm thành tổng quan hệ thống. Tổng quan phạm vi cũng cần phương pháp và hướng dẫn báo cáo phù hợp, không chỉ là tổng quan thông thường đổi tên.\n\nĐánh giá nguy cơ sai lệch theo thiết kế và công cụ chuyên biệt. Chất lượng báo cáo khác với chất lượng phương pháp; bài trình bày đầy đủ chưa chắc không sai lệch. Với nghiên cứu nghiêm túc, phối hợp người có chuyên môn về phương pháp và tìm kiếm tài liệu."
+        ],
+        [
+          "7. Kiểm tài liệu có thật ngay từ đầu",
+          "Hai ví dụ bài thật có thể tra: Dunlosky và cộng sự, 2013, PMID 26173288, DOI 10.1177/1529100612453266; Donoghue và Hattie, 2021, DOI 10.3389/feduc.2021.581216. Mở liên kết trong nguồn tham khảo để kiểm tiêu đề, tác giả, năm và phạm vi. Một bản ghi có DOI đúng nhưng tiêu đề sai vẫn là trích dẫn sai.\n\nTrong nhật ký, không điền DOI do AI đoán. Kiểm bài trên PubMed, Crossref hoặc trang tạp chí; lưu trạng thái. Nếu không tìm được, đánh dấu chưa xác minh, thử truy vấn tiêu đề/tác giả hoặc cơ sở đăng ký phù hợp. Không có DOI không đồng nghĩa tài liệu giả. Bài 25 sẽ dùng các ví dụ sai có chủ ý để luyện kiểm."
+        ],
+        [
+          "8. Tạo bản tổng quan có thể kiểm lại",
+          "Bản tổng quan ngắn nên có câu hỏi, phạm vi tìm, nguồn đã đọc, bảng bằng chứng, tổng hợp theo chủ đề và khoảng trống. Mỗi nhận định quan trọng có mã bài hoặc trích dẫn đã đối chiếu. Không đưa tên bài chưa kiểm vào danh mục chính thức. Giữ tệp truy vấn, danh sách sàng lọc và ghi chú toàn văn để người khác có thể kiểm.\n\nBài tập sử dụng cả nguồn thật và hai nguồn giả lập được ghi rõ. Chúng không phải bằng chứng thực tế về hiệu quả AI. Khi dùng bài thật, tự đọc phần liên quan và không suy rộng ngoài dữ liệu."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "Thực hành 1: tìm bài thật và ghi nhật ký",
+          "input": "Câu hỏi luyện: kỹ thuật tự nhớ lại và ôn cách quãng trong học tập. Hai điểm kiểm có sẵn: PMID 26173288 và DOI 10.3389/feduc.2021.581216.",
+          "prompt": "Tự mở PubMed, chạy truy vấn khởi đầu ở mục 2, ghi ngày, truy vấn, số kết quả thật và bộ lọc. Tìm riêng PMID đã cho và mở DOI thứ hai. Kiểm tác giả/năm/tiêu đề; ghi mức đọc. Không yêu cầu AI đoán số kết quả.",
+          "answer": "Dunlosky et al., 2013, Psychol Sci Public Interest 14(1):4–58, DOI 10.1177/1529100612453266; Donoghue & Hattie, 2021, Frontiers in Education 6, DOI 10.3389/feduc.2021.581216. Số kết quả truy vấn phải ghi từ lần chạy thật, không có đáp án cố định.",
+          "check": "Mở từng bản ghi; chỉ đánh dấu toàn văn nếu đã đọc. Không khẳng định hai bài là toàn bộ bằng chứng.",
+          "independent": true,
+          "resources": [
+            [
+              "part5-nhat-ky-tim.csv",
+              "Nhật ký tìm kiếm"
+            ],
+            [
+              "part5-bang-bang-chung.csv",
+              "Biểu mẫu trích xuất"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 2: bảng bằng chứng từ nguồn giả lập",
+          "input": "S1 GIẢ LẬP: 30 người nhóm A, đo ngay sau học, 21 đạt. S2 GIẢ LẬP: 50 người nhóm B, đo sau 7 ngày, 30 đạt. Không có thông tin phân nhóm ngẫu nhiên, thang đo hoặc độ tương đồng.",
+          "prompt": "Lập bảng mã nguồn, số người, đạt, tỷ lệ, thời điểm, hạn chế. Viết nhận xét không so trực tiếp hiệu quả hai phương pháp.",
+          "answer": "S1: 21/30=70%, ngay sau học; S2: 30/50=60%, sau 7 ngày. Khác thời điểm; thiếu thiết kế và thang đo; không kết luận A tốt hơn B.",
+          "check": "Tự tính 70% và 60%; giữ nhãn giả lập, không gộp thành kết luận hiệu quả."
+        },
+        {
+          "title": "Thực hành 3: tổng quan ngắn có nguồn",
+          "input": "Dùng hai bài thật đã tìm ở thực hành 1 và bảng trích tự lập. Chỉ có quyền dùng phần nguồn đọc được.",
+          "prompt": "Tự viết Prompt để AI giúp tổ chức tổng quan 2–3 đoạn theo kỹ thuật học, kết quả và phạm vi bằng chứng. Chỉ dùng nhận định đã có vị trí nguồn. Tự kiểm lại từng câu, ghi phần chưa đọc.",
+          "answer": "Sản phẩm phải có câu hỏi, nguồn đã xác minh thư mục, nhận định bám nội dung đã đọc, khác biệt/hạn chế, danh mục khớp. Không có đoạn kết luận cố định nếu mức đọc khác nhau.",
+          "check": "Không tự ghi hiệu quả AI; không gọi đây là tổng quan hệ thống; đánh dấu nguồn chưa đọc toàn văn.",
+          "independent": true
+        }
+      ],
+      "review": [
+        [
+          "OR và AND khác gì?",
+          "OR mở rộng từ đồng nghĩa; AND giao các khái niệm."
+        ],
+        [
+          "Có DOI là chắc nội dung đúng?",
+          "Không, phải đối chiếu metadata và nội dung."
+        ],
+        [
+          "PRISMA có thay phương pháp tổng quan?",
+          "Không, là hướng dẫn báo cáo."
+        ],
+        [
+          "Tóm tắt có phải toàn văn?",
+          "Không."
+        ],
+        [
+          "Hai tỷ lệ khác thời điểm có so trực tiếp được không?",
+          "Chưa đủ căn cứ."
+        ]
+      ],
+      "takeaways": [
+        "Tìm bài thật, lưu truy vấn và tiêu chuẩn chọn.",
+        "Trích có vị trí, phân biệt thiết kế và phạm vi.",
+        "Tổng hợp bằng chứng, không xếp nối tóm tắt."
+      ],
+      "ready": [
+        "Tôi tự chạy được truy vấn và ghi số kết quả.",
+        "Tôi kiểm thư mục, mức đọc và trích xuất.",
+        "Tôi viết tổng quan ngắn có căn cứ."
+      ],
+      "refs": [
+        "ai-doc-tai-lieu",
+        "ai-doi-chieu-tltk",
+        "ai-phan-biet-trich-dan"
+      ],
+      "sourceKeys": [
+        "pubmed",
+        "cochraneSearch",
+        "cochraneExtract",
+        "prisma",
+        "learnReview",
+        "learnMeta",
+        "crossref"
+      ],
+      "title": "Tìm, đọc và đối chiếu tài liệu",
+      "part": "V",
+      "learningBridge": [
+        "Tìm và tổng hợp bằng chứng",
+        "Nhật ký tìm, bảng trích có nguồn.",
+        "Dùng câu hỏi và định nghĩa biến để thiết kế phân tích."
+      ]
+    },
+    {
+      "n": 24,
+      "lead": "AI có thể hỗ trợ từ xây câu hỏi nghiên cứu đến tạo bảng và mã phân tích. Giá trị chỉ có khi người nghiên cứu xác định thiết kế, biến số, mẫu số và cách kiểm trước khi tính. Bài này dùng dữ liệu giả lập nhỏ để bạn tự kiểm phép tính và nhận biết giới hạn suy luận.",
+      "goals": [
+        "Xây câu hỏi, thiết kế và từ điển biến phù hợp.",
+        "Kiểm dữ liệu, tính thống kê mô tả và diễn giải đúng mẫu số.",
+        "Biết chọn phân tích có điều kiện, kiểm tái lập và tránh kết luận quá mức."
+      ],
+      "sections": [
+        [
+          "1. Câu hỏi, thiết kế và mục tiêu nghiên cứu",
+          "Một câu hỏi mô tả hỏi mức độ hoặc phân bố; câu hỏi liên hệ hỏi mối liên quan; câu hỏi can thiệp hỏi tác động. Chọn thiết kế phù hợp, không chọn phép kiểm trước câu hỏi. Ví dụ khảo sát một thời điểm mô tả tỷ lệ đạt và có thể xem liên hệ giữa nhóm và điểm; không tự kết luận phương pháp học gây ra thay đổi nếu không có thiết kế và dữ liệu phù hợp.\n\nAI có thể giúp lập bảng mục tiêu–biến–phương pháp–kết quả. Nêu quần thể đích, đơn vị quan sát, thời điểm, tiêu chuẩn chọn/loại và kế hoạch phân tích. Cỡ mẫu phải dựa trên mục tiêu chính, giả định, sai số hoặc công suất thích hợp; không yêu cầu AI chọn một con số đẹp. Với nghiên cứu người tham gia, cần phê duyệt và quyền sử dụng dữ liệu theo quy định áp dụng."
+        ],
+        [
+          "2. Từ điển biến và cấu trúc dữ liệu",
+          "Từ điển biến gồm tên, ý nghĩa, kiểu, đơn vị, giá trị hợp lệ, cách mã hóa thiếu và nguồn. Mỗi dòng đại diện cho ai hoặc lần đo nào? Nếu một người có nhiều lần đo, các dòng không độc lập. Không đổi mã 001 thành 1. Không tự đặt giá trị 999 nếu không biết đó là mã thiếu hay số thật.\n\nBài này: Ma là chuỗi 3 ký tự, Nhom A/B là nhóm quan sát, Diem là số 0–100 hoặc thiếu. Đạt khi điểm hợp lệ ≥80. Điểm 110 là lỗi, không được tự sửa thành 100. Giữ dữ liệu thô, tạo cột trạng thái, ghi nguyên nhân loại khỏi phép tính và báo số thiếu/lỗi."
+        ],
+        [
+          "3. Kiểm dữ liệu trước khi phân tích",
+          "Đếm số dòng, mã trùng, giá trị thiếu, ngoài miền, sai kiểu, thời gian và đơn vị. Phân biệt dữ liệu thiếu với giá trị 0. Đừng xóa dòng bất thường khi chưa xác minh; lập danh sách để xử lý theo quy tắc đã định. Với dữ liệu thật, cơ chế thiếu có thể gây sai lệch, không mặc định loại mọi dòng thiếu là phù hợp.\n\nBảng mẫu có 8 người, 6 điểm hợp lệ, 1 thiếu, 1 lỗi. Phân tích điểm chỉ dùng 6 điểm hợp lệ theo quy tắc bài tập, đồng thời báo riêng mẫu số toàn bộ 8. Không dùng mẫu số 8 cho tỷ lệ đạt trong nhóm có điểm hợp lệ. Nếu báo tỷ lệ trên toàn bộ, phải nói rõ người thiếu/lỗi không được tự quy là không đạt."
+        ],
+        [
+          "4. Thống kê mô tả dễ kiểm",
+          "Biến phân loại báo số lượng và tỷ lệ có mẫu số. Biến số có thể dùng trung bình, độ lệch chuẩn hoặc trung vị, khoảng tứ phân vị tùy phân bố và mục đích. Không dùng quy tắc máy móc chỉ dựa vào một kiểm định phân bố. Với 80,90,70,60,80,100: trung bình 80; trung vị 80; khoảng quan sát 60–100. Độ lệch chuẩn mẫu dùng mẫu số n−1, khác sai số chuẩn của trung bình.\n\nNhóm A có 2/3 đạt, nhóm B cũng 2/3. Chung 4/6=66,7% trong số điểm hợp lệ. Hai nhóm nhỏ và không ngẫu nhiên; không có bằng chứng về hiệu quả nhân quả. Tỷ lệ bằng nhau trong mẫu không chứng minh tương đương trong quần thể."
+        ],
+        [
+          "5. Chọn phép phân tích và điều kiện áp dụng",
+          "Trước khi chọn kiểm định, hỏi: mục tiêu là ước lượng hay so sánh; biến kết quả là loại gì; các quan sát độc lập hay ghép cặp; phân bố, cỡ mẫu và số ô nhỏ ra sao? Ví dụ hai tỷ lệ độc lập có thể dùng kiểm định chi bình phương khi điều kiện phù hợp hoặc Fisher khi cần; dữ liệu ghép cặp cần phương pháp khác. Với dữ liệu số, lựa chọn phương pháp phải phù hợp mục tiêu và giả định, không tự dùng t-test cho mọi bảng.\n\nYêu cầu AI nêu điều kiện, biến, mẫu số, mã phân tích và cách kiểm, không chỉ trả tên phép kiểm. Nếu cần mô hình hồi quy, xác định biến phụ thuộc, biến giải thích, yếu tố gây nhiễu, dữ liệu thiếu và điều kiện mô hình. Bảng 8 người ở bài này chỉ dùng mô tả; không đủ để minh họa một mô hình nhiều biến đáng tin."
+        ],
+        [
+          "6. Diễn giải p-value, khoảng tin cậy và mức ảnh hưởng",
+          "p-value mô tả mức không tương thích của dữ liệu với mô hình giả thuyết đã định, theo cách tính xác suất kết quả ít nhất cực đoan như quan sát dưới các giả định đó. Không phải xác suất giả thuyết không đúng, cũng không đo độ lớn tác động. p>0,05 không chứng minh hai nhóm giống nhau; p<0,05 không tự chứng minh ý nghĩa thực tế hoặc nhân quả.\n\nKhoảng tin cậy 95% theo cách tiếp cận tần suất có ý nghĩa về tỷ lệ bao phủ của quy trình khi lặp nghiên cứu dưới giả định, không phải xác suất 95% tham số cố định nằm trong khoảng đã tính. Báo ước lượng, đơn vị, khoảng bất định và thiết kế. Ví dụ OR khác RR; không đổi OR thành tỷ số nguy cơ chỉ vì cùng là tỷ số. Tránh thử nhiều phân tích rồi chỉ báo p nhỏ."
+        ],
+        [
+          "7. Dùng AI viết công thức, mã và kiểm tái lập",
+          "Có thể yêu cầu AI tạo công thức Excel, mã R hoặc Python. Trước khi chạy, đọc mã và phạm vi tệp; dùng bản sao, dữ liệu mẫu và môi trường được phép. Không chạy mã không hiểu hoặc tải dữ liệu cá nhân lên dịch vụ chưa được phép. Ghi phiên bản dữ liệu, phần mềm, quy tắc, mã, kết quả chạy và lỗi.\n\nMã mẫu tải xuống dùng Python thư viện chuẩn để đọc CSV, phân loại và tính thống kê mô tả. Nó không phải một quy trình nghiên cứu đầy đủ. Bạn có thể tự tính hoặc dùng Excel thay vì lập trình. Kết quả phải đối chiếu từ dữ liệu và công thức, không dựa vào lời AI nói đã chạy. Nếu phân tích phức tạp, nhờ người có chuyên môn kiểm độc lập."
+        ],
+        [
+          "8. Bảo mật, đạo đức và tính toàn vẹn",
+          "Chỉ dùng dữ liệu người tham gia đã được cấp quyền, theo đề cương và quy định bảo mật. Thay tên bằng mã không tự bảo đảm đã ẩn danh; tổ hợp tuổi, nơi, ngày và biến hiếm có thể nhận diện lại. Dùng dữ liệu giả lập khi học. Không nhờ AI tạo thêm số để đủ cỡ mẫu, sửa kết quả theo mong muốn hoặc giả lập dữ liệu rồi báo là quan sát thật.\n\nNếu AI được dùng để hỗ trợ phân tích, ghi phạm vi và cách kiểm. Công cụ báo cáo như STROBE cho nghiên cứu quan sát hoặc CONSORT cho thử nghiệm có thể hỗ trợ viết đầy đủ theo thiết kế; không phải giấy chứng nhận thiết kế đúng. Bài 25 chuyển bảng đã kiểm thành báo cáo có trách nhiệm."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "Thực hành 1: từ điển và kiểm dữ liệu",
+          "input": "Dữ liệu giả lập: mỗi dòng là một người học, nhóm A/B là nhóm quan sát, không phân ngẫu nhiên. Điểm sau học 0–100, null nghĩa chưa đo; không tự đổi điểm. 001,A,80; 002,A,90; 003,A,70; 004,A,trống; 005,B,60; 006,B,80; 007,B,100; 008,B,110. Đạt nếu điểm hợp lệ ≥80.",
+          "prompt": "Lập từ điển biến, trạng thái từng mã và số dòng hợp lệ/thiếu/lỗi. Không tự sửa hoặc loại mất dấu vết. Chưa kết luận hiệu quả.",
+          "answer": "001–003,005–007 hợp lệ; 004 thiếu; 008 lỗi ngoài miền. Tổng 8, hợp lệ 6, thiếu 1, lỗi 1. Đạt được xét trong các điểm hợp lệ.",
+          "check": "Kiểm mã, 110 không sửa thành 100, mẫu số 6 và 8 phân biệt.",
+          "resources": [
+            [
+              "part5-du-lieu.csv",
+              "Dữ liệu nghiên cứu giả lập"
+            ],
+            [
+              "part5-tu-dien.csv",
+              "Từ điển biến"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 2: phân tích mô tả và tái lập",
+          "input": "Dữ liệu giả lập: mỗi dòng là một người học, nhóm A/B là nhóm quan sát, không phân ngẫu nhiên. Điểm sau học 0–100, null nghĩa chưa đo; không tự đổi điểm. 001,A,80; 002,A,90; 003,A,70; 004,A,trống; 005,B,60; 006,B,80; 007,B,100; 008,B,110. Đạt nếu điểm hợp lệ ≥80.",
+          "prompt": "Tính theo nhóm và chung số có điểm hợp lệ, số đạt, tỷ lệ, trung bình và trung vị chung. Báo số thiếu/lỗi. Tự đối chiếu hoặc chạy mã mẫu trên dữ liệu CSV; không nói đã chạy khi chưa chạy.",
+          "answer": "A: 3 hợp lệ, 2 đạt, 66,7%, trung bình 80. B: 3 hợp lệ, 2 đạt, 66,7%, trung bình 80. Chung 6 hợp lệ, 4 đạt, 66,7%, trung bình 80, trung vị 80, độ lệch chuẩn mẫu khoảng 14,14; 1 thiếu, 1 lỗi.",
+          "check": "Tự tính và kiểm mã chạy; nếu dùng mã mẫu, đọc trước khi chạy. Không kết luận tương đương hay nhân quả.",
+          "resources": [
+            [
+              "part5-du-lieu.csv",
+              "CSV giả lập"
+            ],
+            [
+              "part5-phan-tich.py",
+              "Mã Python thư viện chuẩn"
+            ],
+            [
+              "part5-ket-qua.json",
+              "Kết quả tham chiếu"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 3: tự lập kế hoạch phân tích",
+          "input": "Tình huống giả lập: muốn khảo sát mối liên hệ giữa thời gian tự học và điểm kiểm tra ở một lớp; một số người có hai lần đo. Chưa có dữ liệu thật hay thông tin cỡ mẫu.",
+          "prompt": "Tự viết yêu cầu xây bảng mục tiêu, biến, đơn vị quan sát, kế hoạch xử lý lặp/thiếu, thống kê mô tả và phân tích đề xuất có điều kiện. Chỉ lập kế hoạch, không tạo kết quả hoặc cỡ mẫu thiếu căn cứ.",
+          "answer": "Cần xác định người/lần đo, thời gian tự học, điểm và mốc, tiêu chuẩn chọn, dữ liệu thiếu, yếu tố nhiễu. Đo lặp cần phương pháp tính phụ thuộc; cỡ mẫu cần giả định theo mục tiêu. Chưa thể tính hoặc kết luận.",
+          "check": "Kiểm mục tiêu–biến–phân tích khớp, không tự bịa số, cần phê duyệt và kiểm chuyên môn.",
+          "independent": true
+        }
+      ],
+      "review": [
+        [
+          "Đơn vị quan sát quan trọng vì sao?",
+          "Giúp tránh coi lần đo lặp là người độc lập."
+        ],
+        [
+          "Điểm 110 xử lý thế nào?",
+          "Ghi lỗi theo quy tắc, không tự sửa."
+        ],
+        [
+          "Mẫu số tỷ lệ đạt ở bài này?",
+          "6 điểm hợp lệ, báo thêm 2 điểm thiếu/lỗi."
+        ],
+        [
+          "p>0,05 chứng minh tương đương?",
+          "Không."
+        ],
+        [
+          "Có thể tạo số liệu cho đủ cỡ mẫu?",
+          "Không được báo dữ liệu giả là quan sát thật."
+        ]
+      ],
+      "takeaways": [
+        "Chốt câu hỏi, thiết kế, biến và quy tắc trước tính.",
+        "Tính có mẫu số, báo thiếu/lỗi, kiểm tái lập.",
+        "Không tự suy nhân quả hoặc tạo dữ liệu."
+      ],
+      "ready": [
+        "Tôi có từ điển và bảng kiểm.",
+        "Tôi tự kiểm được thống kê mô tả.",
+        "Tôi nêu được điều kiện phân tích và giới hạn."
+      ],
+      "refs": [
+        "ai-kiem-tra-thong-ke",
+        "ai-thong-ke-mo-ta-chon-chi-so",
+        "ai-kiem-tra-pvalue",
+        "ai-doc-khoang-tin-cay",
+        "ai-du-lieu-thieu-nghien-cuu"
+      ],
+      "sourceKeys": [
+        "asaP",
+        "equator",
+        "icmjeAI",
+        "chatData"
+      ],
+      "title": "Hỗ trợ nghiên cứu và xử lý số liệu",
+      "part": "V",
+      "learningBridge": [
+        "Nghiên cứu và thống kê",
+        "Từ điển biến, bảng kiểm, kết quả mô tả.",
+        "Dùng dữ liệu đã kiểm để viết báo cáo."
+      ]
+    },
+    {
+      "n": 25,
+      "lead": "Báo cáo khoa học cần nhất quán từ câu hỏi, phương pháp, kết quả đến kết luận và tài liệu tham khảo. AI có thể giúp biên tập, nhưng người viết phải chịu trách nhiệm. Bài cuối tập trung vào kiểm từng nhận định và phát hiện trích dẫn sai, kể cả DOI có thật nhưng gắn nhầm bài.",
+      "goals": [
+        "Viết báo cáo từ dữ liệu và nguồn đã kiểm.",
+        "Kiểm chứng tài liệu tham khảo theo nhiều lớp, không đưa nguồn chưa xác minh vào bản nộp.",
+        "Tự hoàn thành hồ sơ nghiên cứu mẫu có nhật ký, bảng số liệu và khai báo sử dụng AI."
+      ],
+      "sections": [
+        [
+          "1. Từ câu hỏi đến cấu trúc báo cáo",
+          "Cấu trúc thường gặp gồm mở đầu, phương pháp, kết quả và bàn luận. Mở đầu nêu vấn đề, bằng chứng đã biết và khoảng trống; phương pháp mô tả cách làm; kết quả báo dữ liệu; bàn luận giải thích trong giới hạn thiết kế. Tên mục có thể khác tùy ngành và quy định. Không để AI viết kết quả dự kiến như kết quả đã thu.\n\nLập bảng đối chiếu từng mục tiêu với phương pháp, bảng kết quả và kết luận. Nếu chưa thu dữ liệu, viết đề cương hoặc dự kiến, không tạo con số. Với dữ liệu giả lập của Bài 24, ghi rõ đây là minh họa phương pháp, không phải nghiên cứu người học thật."
+        ],
+        [
+          "2. Viết phương pháp và kết quả có thể kiểm",
+          "Phương pháp cần nêu nguồn dữ liệu, đơn vị quan sát, tiêu chuẩn, định nghĩa biến, xử lý thiếu/lỗi và cách tính. Kết quả nêu mẫu số ở mỗi tỷ lệ; không lặp mọi ô bảng trong văn bản. Ví dụ “Trong 8 dòng giả lập, 6 điểm hợp lệ; 4/6 đạt ngưỡng 80 (66,7%)”. Báo riêng 1 thiếu và 1 ngoài miền.\n\nBàn luận không tự giải thích nguyên nhân khi dữ liệu không có. Nhóm A và B cùng 2/3 đạt không chứng minh hai phương pháp tương đương. Nếu có bằng chứng ngoài, ghi rõ khác biệt quần thể và thiết kế. Chọn hướng dẫn báo cáo theo loại nghiên cứu qua EQUATOR hoặc PRISMA nếu phù hợp; không dùng checklist thay thẩm định."
+        ],
+        [
+          "3. Kiểm trích dẫn theo bốn lớp",
+          "Lớp 1: tài liệu có bản ghi thật không? Tra tiêu đề, tác giả, DOI/PMID tại cơ sở dữ liệu hoặc trang xuất bản. Lớp 2: metadata khớp không? So tiêu đề, tác giả, năm, tạp chí, tập/số/trang hoặc mã bài, DOI. DOI dẫn đến bài khác là lỗi dù DOI có thật. Lớp 3: bài có hỗ trợ đúng nhận định không? Đọc đoạn, bảng hoặc kết quả liên quan, kiểm phạm vi, thiết kế và số. Lớp 4: kiểm phiên bản, đính chính/rút bài, quy định trích dẫn và thứ tự.\n\nMở DOI qua doi.org hoặc tra Crossref/đơn vị đăng ký phù hợp. Crossmark và trang nhà xuất bản có thể cho biết cập nhật; không thấy cảnh báo không bảo đảm bài chưa từng bị rút. Không tự kết luận nguồn giả vì một lần lỗi mạng hoặc không có DOI. Ghi chưa xác minh, loại khỏi bản nộp cho tới khi kiểm."
+        ],
+        [
+          "4. Thực hành phát hiện nguồn AI tạo sai",
+          "Ví dụ thật: Page MJ và cộng sự, The PRISMA 2020 statement: an updated guideline for reporting systematic reviews, BMJ 2021;372:n71, DOI 10.1136/bmj.n71. Nếu AI gắn DOI này cho bài có tiêu đề “AI improves exam scores” thì trích dẫn không khớp. Đây là ca sai có chủ ý, không phải tài liệu thật thứ hai.\n\nVí dụ thật khác: Dunlosky và cộng sự, 2013, DOI 10.1177/1529100612453266, bài tổng quan kỹ thuật học. Không dùng bài này để nói một chatbot cụ thể làm tăng điểm 20% nếu chưa có dữ liệu hỗ trợ. Bản ghi đúng thư mục nhưng nhận định không được bài hỗ trợ vẫn phải sửa. Tệp thực hành có trạng thái kiểm riêng cho metadata và nội dung."
+        ],
+        [
+          "5. Quản lý danh mục và số trích dẫn",
+          "Dùng bảng quản lý hoặc phần mềm như Zotero nếu phù hợp; nhập DOI/PMID rồi kiểm metadata trước khi chèn. Kiểu Vancouver/đánh số thường theo thứ tự xuất hiện; APA thường tác giả–năm. Làm theo quy định cụ thể của trường, tạp chí hoặc đơn vị. Không đổi thứ tự bằng tay mà quên cập nhật số trong bài. Một tài liệu xuất hiện nhiều lần phải có cùng nhận dạng theo kiểu dùng.\n\nKiểm hai chiều: mỗi trích dẫn trong văn bản có mục tương ứng; mỗi tài liệu trong danh mục được dùng đúng quy định. Kiểm tài liệu trùng, nhầm phiên bản, tiêu đề dịch sai, tác giả thiếu và định dạng. Không để AI tự điền trường trống; có thể để trạng thái cần xác minh trong bản làm việc."
+        ],
+        [
+          "6. Minh bạch sử dụng AI và bảo toàn nội dung",
+          "Theo nguyên tắc ICMJE, AI không đáp ứng trách nhiệm tác giả; con người chịu trách nhiệm về nội dung, trích dẫn và tính toàn vẹn. Quy định khai báo khác theo nơi nộp; kiểm chính sách hiện hành. Ghi công cụ, mục đích, phạm vi, cách kiểm và phần do người viết thực hiện. Không khai đã dùng AI cho phân tích nếu chỉ dùng sửa câu chữ; không che việc dùng nếu quy định yêu cầu khai báo.\n\nVí dụ khai báo trong bài luyện: AI hỗ trợ lập dàn ý và viết mã mẫu; dữ liệu tự tạo, kết quả được kiểm bằng phép tính và mã; người viết tự đối chiếu nguồn. Điều chỉnh theo công việc thật. Không đưa bản thảo mật, dữ liệu người tham gia hoặc bài phản biện chưa được phép vào công cụ công cộng."
+        ],
+        [
+          "7. Hậu kiểm báo cáo theo ma trận nhận định–nguồn",
+          "Tạo bảng gồm mã câu, nhận định, loại (số liệu/diễn giải/giả định), nguồn, vị trí, kết quả kiểm, hành động. Với số tự tính, ghi dữ liệu gốc và công thức. Với nhận định chuyên môn, mở bài thật và kiểm đoạn hỗ trợ. Nếu không đủ nguồn, sửa câu thành giới hạn hoặc bỏ; không tìm một DOI gần chủ đề để lấp chỗ trống.\n\nĐối chiếu bảng, hình, văn bản và phụ lục. Kiểm mẫu số, đơn vị, dấu phủ định, điều kiện, phạm vi quần thể, p và khoảng tin cậy nếu có. Lưu phiên bản trước/sau và nhật ký thay đổi. AI rà soát lần nữa chỉ là hỗ trợ; xác nhận cuối phải dựa trên nguồn, phép tính và người chịu trách nhiệm."
+        ],
+        [
+          "8. Bài tổng hợp và tiêu chuẩn hoàn thành",
+          "Dùng bộ dữ liệu giả lập của Bài 24, bảng nguồn của Bài 23 và phiếu kiểm trích dẫn. Tự viết báo cáo ngắn có mục tiêu, phương pháp, bảng kết quả, giới hạn và danh mục đã xác minh. Thử sửa một đoạn bằng AI nhưng giữ số liệu và phạm vi. Ghi công cụ đã thực sự dùng, không tự ghi đã thử công cụ chưa dùng.\n\nSản phẩm cần có nhật ký tìm, bảng trích, dữ liệu thô, mã/công thức hoặc phép tính, bản báo cáo và bảng kiểm nhận định. Không yêu cầu người học thực hiện nghiên cứu thật. Các tiêu chí cuối bài đều bắt buộc; nếu thiếu bằng chứng, ghi chưa đạt và sửa."
+        ]
+      ],
+      "tasks": [
+        {
+          "title": "Thực hành 1: kiểm DOI và nhận định",
+          "input": "R1: Dunlosky et al., Improving Students’ Learning With Effective Learning Techniques, 2013, DOI 10.1177/1529100612453266. R2 GIẢ LẬP SAI: AI improves exam scores, 2021, DOI 10.1136/bmj.n71. R3: Page et al., The PRISMA 2020 statement, BMJ 2021;372:n71, DOI 10.1136/bmj.n71. Nhận định X: R1 chứng minh ChatGPT tăng điểm 20%.",
+          "prompt": "Tra DOI/bản ghi tại nguồn thật. So metadata, ghi mức đọc, kiểm X theo nội dung. Không tự sửa R2 thành bài khác nếu chưa rõ bài định trích; không đưa R2 vào danh mục.",
+          "answer": "R1: metadata khớp nguồn thật; X chưa có căn cứ từ R1. R2: DOI thuộc bài PRISMA của R3, tiêu đề sai; loại khỏi danh mục đến khi xác minh. R3: metadata khớp bài PRISMA phiên bản BMJ; dùng cho hướng dẫn báo cáo tổng quan, không làm bằng chứng hiệu quả chatbot.",
+          "check": "Mở các trang nguồn, ghi ngày và đoạn đã đọc. Không chấm đạt chỉ vì DOI mở được.",
+          "resources": [
+            [
+              "part5-kiem-trich-dan.csv",
+              "Ca kiểm trích dẫn (có lỗi chủ ý)"
+            ],
+            [
+              "part5-ma-tran-nguon.csv",
+              "Ma trận nhận định–nguồn trống"
+            ]
+          ]
+        },
+        {
+          "title": "Thực hành 2: báo cáo từ số đã kiểm",
+          "input": "Dữ liệu giả lập: mỗi dòng là một người học, nhóm A/B là nhóm quan sát, không phân ngẫu nhiên. Điểm sau học 0–100, null nghĩa chưa đo; không tự đổi điểm. 001,A,80; 002,A,90; 003,A,70; 004,A,trống; 005,B,60; 006,B,80; 007,B,100; 008,B,110. Đạt nếu điểm hợp lệ ≥80.",
+          "prompt": "Viết phương pháp và kết quả ngắn, bảng nhóm, giới hạn. Dùng ngưỡng ≥80 và mẫu số điểm hợp lệ; không tự tính p hoặc kết luận tương đương.",
+          "answer": "Phương pháp: dữ liệu giả lập 8 người, kiểm điểm 0–100, thiếu/lỗi báo riêng; đạt ≥80. Kết quả: A 2/3, B 2/3, chung 4/6 (66,7%); 1 thiếu, 1 lỗi; trung bình và trung vị 80. Giới hạn: mẫu nhỏ, quan sát, không ngẫu nhiên; không suy tương đương hoặc nhân quả.",
+          "check": "Đối chiếu 8/6/4, hai mẫu số nhóm, không gọi số giả lập là nghiên cứu thật."
+        },
+        {
+          "title": "Thực hành tổng hợp cuối Phần V",
+          "input": "Dùng CSV giả lập, hai bài thật ở Bài 23, phiếu kiểm trích dẫn và nhật ký. Không sử dụng dữ liệu người tham gia thật.",
+          "prompt": "Tự xây Prompt và tạo báo cáo 1–2 trang, bảng số liệu, nhật ký tìm, bảng trích, ma trận nhận định–nguồn, khai báo AI phù hợp. Tự kiểm và sửa bản nháp. Không thêm tài liệu chưa xác minh.",
+          "answer": "Báo cáo ghi dữ liệu giả lập; 8 dòng, 6 hợp lệ, 4 đạt (66,7%), 1 thiếu, 1 lỗi; A/B 2/3; giới hạn. Nguồn thật chỉ dùng cho nhận định được kiểm; loại R2 và X chưa có căn cứ. Có bản trước/sau, dữ liệu/công thức và khai báo AI đúng thực tế.",
+          "check": "Chấm toàn bộ 6 tiêu chí bắt buộc; đọc đáp án không thay việc tự tạo báo cáo.",
+          "independent": true,
+          "resources": [
+            [
+              "part5-nghiem-thu.txt",
+              "Phiếu tự nghiệm thu"
+            ],
+            [
+              "part5-kiem-trich-dan.csv",
+              "Danh mục cần kiểm"
+            ],
+            [
+              "part5-ma-tran-nguon.csv",
+              "Ma trận nhận định–nguồn"
+            ]
+          ]
+        }
+      ],
+      "review": [
+        [
+          "DOI đúng nhưng tiêu đề sai có chấp nhận được không?",
+          "Không, metadata phải khớp."
+        ],
+        [
+          "Tài liệu không có DOI có chắc giả?",
+          "Không."
+        ],
+        [
+          "Bài thật có thể hỗ trợ một nhận định sai không?",
+          "Có; cần kiểm nội dung và phạm vi."
+        ],
+        [
+          "AI có đứng tên tác giả theo ICMJE không?",
+          "Không."
+        ],
+        [
+          "Kết quả giả lập được báo là quan sát thật không?",
+          "Không."
+        ]
+      ],
+      "takeaways": [
+        "Kiểm tồn tại, metadata, nội dung và tình trạng nguồn.",
+        "Giữ mẫu số, phạm vi và tính toàn vẹn.",
+        "Khai báo AI đúng thực tế; người viết chịu trách nhiệm."
+      ],
+      "ready": [
+        "Tôi kiểm được DOI và nhận định cụ thể.",
+        "Tôi tạo được báo cáo từ dữ liệu đã kiểm.",
+        "Tôi có hồ sơ và bản sửa đối chiếu được."
+      ],
+      "refs": [
+        "ai-doi-chieu-tltk",
+        "ai-ai-loi-trich-dan-thu-tu",
+        "ai-phan-biet-trich-dan",
+        "ai-bao-cao-tuan"
+      ],
+      "sourceKeys": [
+        "icmjeAI",
+        "equator",
+        "prismaRef",
+        "crossref",
+        "crossrefLookup",
+        "crossmark",
+        "learnReview"
+      ],
+      "title": "Viết báo cáo, trích dẫn và tự kiểm tra",
+      "part": "V",
+      "learningBridge": [
+        "Báo cáo có thể kiểm chứng",
+        "Báo cáo, danh mục thật, ma trận nhận định và khai báo AI.",
+        "Sang Phần VI sau khi tự tạo và kiểm sản phẩm."
+      ],
+      "rubric": [
+        [
+          "Tìm kiếm",
+          "Có truy vấn, ngày, số bản ghi thật, mức đọc và nhật ký."
+        ],
+        [
+          "Nguồn",
+          "Kiểm DOI/metadata/nội dung; loại R2 sai, không dùng X chưa có căn cứ."
+        ],
+        [
+          "Dữ liệu",
+          "Giữ 8 dòng, 6 hợp lệ, 4 đạt, 1 thiếu/1 lỗi; dữ liệu giả lập."
+        ],
+        [
+          "Phân tích",
+          "Mẫu số, 66,7%, A/B 2/3; phép tính hoặc mã kiểm được."
+        ],
+        [
+          "Báo cáo",
+          "Phương pháp, kết quả, giới hạn; không suy nhân quả/tương đương."
+        ],
+        [
+          "Trách nhiệm",
+          "Bản trước/sau, khai báo AI, không bịa nguồn/dữ liệu."
+        ]
+      ]
     }
   ],
   "sources": {
@@ -2851,6 +3415,76 @@
       "https://support.microsoft.com/en-us/powerpoint/create-and-print-notes-pages",
       "Microsoft – Create and print notes pages",
       "Ghi chú thuyết trình, kiểm chế độ Notes Page."
+    ],
+    "learnPractice": [
+      "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+      "IES – Organizing Instruction and Study to Improve Student Learning",
+      "Tự nhớ lại, ôn cách quãng, câu hỏi giải thích và tự đánh giá."
+    ],
+    "learnReview": [
+      "https://pubmed.ncbi.nlm.nih.gov/26173288/",
+      "Dunlosky et al. (2013) – Improving Students’ Learning With Effective Learning Techniques",
+      "Tổng quan 10 kỹ thuật học; nguồn thư mục, không phải thử nghiệm AI."
+    ],
+    "learnMeta": [
+      "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2021.581216/full",
+      "Donoghue & Hattie (2021) – A Meta-Analysis of Ten Learning Techniques",
+      "Tổng hợp bằng chứng kỹ thuật học, không chứng minh AI tự động cải thiện học tập."
+    ],
+    "pubmed": [
+      "https://pubmed.ncbi.nlm.nih.gov/help/",
+      "NLM – PubMed User Guide",
+      "Tìm theo trường, MeSH, Advanced Search và kiểm cách dịch truy vấn."
+    ],
+    "cochraneSearch": [
+      "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04",
+      "Cochrane Handbook – Searching for and selecting studies",
+      "Tìm kiếm có hệ thống, từ đồng nghĩa, tiêu chuẩn chọn và nhật ký."
+    ],
+    "cochraneExtract": [
+      "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+      "Cochrane Handbook – Collecting data",
+      "Trích xuất theo biểu mẫu, đối chiếu và kiểm độc lập."
+    ],
+    "prisma": [
+      "https://www.prisma-statement.org/prisma-2020-checklist",
+      "PRISMA 2020 checklist",
+      "Hướng dẫn báo cáo tổng quan hệ thống, không thay phương pháp thực hiện."
+    ],
+    "prismaRef": [
+      "https://www.prisma-statement.org/prisma-2020-statement",
+      "PRISMA – Statement paper",
+      "Thông tin thư mục bài PRISMA 2020, DOI phiên bản BMJ và các phiên bản khác."
+    ],
+    "crossref": [
+      "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "Crossref – REST API",
+      "Tra metadata DOI; sự tồn tại của metadata không chứng minh nội dung."
+    ],
+    "crossrefLookup": [
+      "https://support.crossref.org/hc/en-us/articles/213420286-Looking-up-metadata-and-identifiers",
+      "Crossref – Looking up metadata and identifiers",
+      "Đối chiếu tiêu đề, tác giả, DOI; kiểm kết quả khớp."
+    ],
+    "crossmark": [
+      "https://www.crossref.org/documentation/crossmark/",
+      "Crossref – Crossmark",
+      "Kiểm cập nhật, đính chính, rút bài; không có Crossmark không chứng minh chưa rút."
+    ],
+    "asaP": [
+      "https://www.tandfonline.com/doi/abs/10.1080/00031305.2016.1154108",
+      "Wasserstein & Lazar (2016) – ASA statement on p-values",
+      "Không dùng p đơn độc, tránh chọn kết quả theo ý muốn."
+    ],
+    "equator": [
+      "https://equator-network.org/library/",
+      "EQUATOR Network – Reporting guidelines",
+      "Chọn hướng dẫn báo cáo theo thiết kế; không thay phương pháp hoặc đánh giá chất lượng."
+    ],
+    "icmjeAI": [
+      "https://www.icmje.org/recommendations/browse/artificial-intelligence/",
+      "ICMJE – Artificial intelligence",
+      "Minh bạch sử dụng AI, trách nhiệm tác giả, trích dẫn và bảo mật."
     ]
   },
   "editorialReview": {
@@ -3357,5 +3991,13 @@
       "method": "AI-authored Python executed; reopen actual formats using libraries; spreadsheet formula strings plus independent arithmetic/cached values, not native Excel calculation; no external AI trial or human learner validation."
     },
     "visualInspection": false
+  },
+  "part5Review": {
+    "date": "2026-12-23",
+    "status": "first editorial edition",
+    "priorAcceptance": 51323441261,
+    "sourceScope": "Đối chiếu trang NLM, Cochrane, PRISMA, Crossref, EQUATOR, ICMJE, IES và tài liệu phương pháp có metadata thật qua web. Bài tập giả lập, chưa đánh giá người học hoặc thử độc lập AI.",
+    "externalLearnerValidation": false,
+    "independentModelTrials": false
   }
 }

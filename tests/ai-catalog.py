@@ -80,7 +80,7 @@ print("Learning path and distinct article formats: PASS")
 
 # Textbook is an independent learning layer, not extra entries in the 550-item reference catalog.
 textbook=sorted((ROOT/"ai-giao-trinh").glob("bai-*.html"))
-assert len(textbook)==21
+assert len(textbook)==25
 for p in textbook:
     s=p.read_text(encoding="utf-8")
     assert "data-textbook-id=" in s and "id=\"textbookDone\"" in s and "data-copy=" in s
@@ -95,11 +95,11 @@ print("Textbook pages and links: PASS")
 from html import escape
 outline=json.loads((ROOT/"data/ai-textbook-outline.json").read_text(encoding="utf-8"))
 assert len(outline["parts"])==8 and sum(len(p["titles"]) for p in outline["parts"])==36
-assert len(outline["published"])==21
-assert [c['n'] for c in outline['published']]==list(range(1,22))
-assert sum(len(c["tasks"]) for c in outline["published"])==59
+assert len(outline["published"])==25
+assert [c['n'] for c in outline['published']]==list(range(1,26))
+assert sum(len(c["tasks"]) for c in outline["published"])==71
 assert all(len(c["tasks"])==3 for c in outline["published"] if c["n"]>=5)
-assert sum(len(c["review"]) for c in outline["published"])==96
+assert sum(len(c["review"]) for c in outline["published"])==116
 for c in outline["published"]:
     p=ROOT/"ai-giao-trinh"/f'bai-{c["n"]:02d}.html'
     s=p.read_text(encoding="utf-8")
@@ -137,7 +137,7 @@ assert 12/40==.3 and 18/20==.9 and 9/12==.75
 assert sum([5,15,7,3])==30 and sum([2,7,4,2])==15
 assert sum([10,20])==30 and sum([5,15])==20 and 30+20==50
 assert len(outline["part2Comparison"])==5
-print("Parts I–IV: 21 chapters, 59 exercises, 96 review questions; data/page parity and numerical examples PASS")
+print("Parts I–V: 25 chapters, 71 exercises, 116 review questions; data/page parity and numerical examples PASS")
 
 import csv
 sample_dir=ROOT/"ai-giao-trinh"/"mau"
@@ -214,3 +214,21 @@ assert experiment["checks"]["word_table"] and experiment["checks"]["pptx_five_sl
 assert experiment["checks"]["xlsx_cached_values"]["ChiPhi"]["D5"]==180
 assert experiment["checks"]["xlsx_cached_values"]["KiemLich"]=={"B7":0,"B8":10,"B9":20}
 print("Part IV actual product files and experiment manifest PASS")
+
+# Part V: run the actual standard-library teaching analysis and compare with independent reference.
+import subprocess, sys
+part5=[c for c in outline["published"] if 22<=c["n"]<=25]
+assert len(part5)==4 and all(len(c["sections"])>=7 and len(c["tasks"])==3 and len(c["review"])==5 for c in part5)
+assert len(part5[-1]["rubric"])==6
+actual=json.loads(subprocess.check_output([sys.executable,str(sample_dir/"part5-phan-tich.py")],text=True,encoding="utf-8"))
+expected=json.loads((sample_dir/"part5-ket-qua.json").read_text(encoding="utf-8"))
+assert actual==expected
+assert actual["overall"]["total"]==8 and actual["overall"]["valid"]==6 and actual["overall"]["pass"]==4
+assert actual["overall"]["missing"]==actual["overall"]["invalid"]==1
+assert actual["overall"]["sample_sd"]==14.1421
+assert actual["groups"]["A"]["pass"]==actual["groups"]["B"]["pass"]==2
+with (sample_dir/"part5-kiem-trich-dan.csv").open(encoding="utf-8",newline="") as f:
+    r=list(csv.DictReader(f,delimiter=";"))
+assert len(r)==3 and r[1]["DOI"]==r[2]["DOI"]=="10.1136/bmj.n71" and r[1]["TieuDe"]!=r[2]["TieuDe"]
+assert all(not x["Metadata"] and not x["NoiDung"] for x in r)
+print("Part V: actual synthetic-data analysis, reference fixtures and blank learner checks PASS")

@@ -1,0 +1,5 @@
+Bien;Ynghia;Kieu;MienHopLe;Thieu
+Ma;Mã người học;Chuỗi;3 ký tự;Không tự tạo
+Nhom;Nhóm quan sát;Chuỗi;A hoặc B;Ghi thiếu
+Diem;Điểm sau học;Số;0–100;Ô trống
+Dat;Kết quả từ điểm;Suy ra;Điểm hợp lệ từ 80 trở lên;Không tính nếu thiếu/lỗi

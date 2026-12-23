@@ -1,0 +1,13 @@
+PHIẾU TỰ NGHIỆM THU – PHẦN V
+1. Tìm kiếm: Có truy vấn, ngày, số bản ghi thật, mức đọc và nhật ký.
+Trạng thái: ______ Bằng chứng: ______
+2. Nguồn: Kiểm DOI/metadata/nội dung; loại R2 sai, không dùng X chưa có căn cứ.
+Trạng thái: ______ Bằng chứng: ______
+3. Dữ liệu: Giữ 8 dòng, 6 hợp lệ, 4 đạt, 1 thiếu/1 lỗi; dữ liệu giả lập.
+Trạng thái: ______ Bằng chứng: ______
+4. Phân tích: Mẫu số, 66,7%, A/B 2/3; phép tính hoặc mã kiểm được.
+Trạng thái: ______ Bằng chứng: ______
+5. Báo cáo: Phương pháp, kết quả, giới hạn; không suy nhân quả/tương đương.
+Trạng thái: ______ Bằng chứng: ______
+6. Trách nhiệm: Bản trước/sau, khai báo AI, không bịa nguồn/dữ liệu.
+Trạng thái: ______ Bằng chứng: ______

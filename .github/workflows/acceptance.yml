@@ -134,7 +134,7 @@ jobs:
               assert.equal(await page.locator('#results article[data-kind="Prompt mẫu"]').count(),0);
               assert.equal(await page.locator('#courseModules li').count(),24);
               assert.equal(await page.locator('.textbook-part').count(),8);
-              assert.equal(await page.locator('.textbook-outline a').count(),21);
+              assert.equal(await page.locator('.textbook-outline a').count(),25);
               assert.equal(await page.locator('#results article').count(),0);
               await page.locator('#textbookContinue').click();
               assert.equal(await page.locator('[data-textbook-id]').getAttribute('data-textbook-id'),'bai-01');
@@ -230,6 +230,21 @@ jobs:
                 assert(file.ok()&&(await file.body()).length>1000);
               }
 
+              await page.goto(base+'ai-giao-trinh/bai-21.html');
+              await page.locator('a[href="bai-22.html"]').click();
+              for(let n=22;n<=25;n++){
+                await page.goto(base+'ai-giao-trinh/bai-'+n+'.html');
+                assert.equal(await page.locator('.textbook-practice').count(),3);
+                assert((await page.locator('.textbook-toc li').count())>=7);
+                assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+              }
+              assert.equal(await page.locator('#part5Rubric tbody tr').count(),6);
+              await page.locator('[data-copy="practice2"]').click();
+              await page.waitForFunction(()=>document.querySelector('[data-copy="practice2"]').nextElementSibling.textContent.includes('Đã sao chép'));
+              assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),await page.locator('#practice2').textContent());
+              for(const n of ['part5-du-lieu.csv','part5-phan-tich.py','part5-ket-qua.json','part5-kiem-trich-dan.csv']){
+                assert((await page.request.get(base+'ai-giao-trinh/mau/'+n)).ok());
+              }
               await page.goto(base+'ai-giao-trinh/bai-08.html');
               const sample=await page.request.get(base+'ai-giao-trinh/mau/copilot-excel-mau.csv');
               assert(sample.ok()&&(await sample.text()).includes('005;B;'));
@@ -237,7 +252,7 @@ jobs:
               assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
               await page.goto(base+'ai-hoc.html');
               await page.locator('#status').getByText(/Nhập từ khóa để tra cứu 550/).waitFor();
-              assert.equal(await page.locator('#textbookStatus').textContent(),'1/21 bài đã tự học');
+              assert.equal(await page.locator('#textbookStatus').textContent(),'1/25 bài đã tự học');
               assert((await page.locator('#textbookContinue').getAttribute('href')).endsWith('bai-02.html'));
               assert.equal(await page.locator('#courseStatus').textContent(),'0/24 bài đã tự học');
               await page.locator('#group').selectOption('Kỹ thuật Prompt');
