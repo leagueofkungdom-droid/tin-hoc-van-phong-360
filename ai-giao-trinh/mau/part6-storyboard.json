@@ -1,0 +1,36 @@
+[
+  {
+    "seconds": 5,
+    "title": "Ngày hội đọc sách",
+    "lines": [
+      "30/12",
+      "Báo cáo tiến độ • Dữ liệu giả lập"
+    ]
+  },
+  {
+    "seconds": 7,
+    "title": "Sách: 75%",
+    "lines": [
+      "12/16 cuốn đã có",
+      "Còn 4 • Mai phụ trách"
+    ],
+    "ratio": 0.75
+  },
+  {
+    "seconds": 7,
+    "title": "Tóm tắt: 60%",
+    "lines": [
+      "6/10 bản đã hoàn thành",
+      "Còn 4 • Chưa phân công"
+    ],
+    "ratio": 0.6
+  },
+  {
+    "seconds": 5,
+    "title": "Cần xác nhận",
+    "lines": [
+      "Giờ và địa điểm chưa chốt",
+      "Chỉ gửi chính thức sau xác nhận cả hai."
+    ]
+  }
+]

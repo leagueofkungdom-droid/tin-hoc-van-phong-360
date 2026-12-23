@@ -1,0 +1,35 @@
+name: Part VI media creation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/build-part6-media.py'
+      - '.github/workflows/part6-media.yml'
+permissions:
+  contents: write
+concurrency:
+  group: part6-media
+  cancel-in-progress: false
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libcairo2
+          pip install pillow==11.3.0 cairosvg==2.8.2
+      - run: python scripts/build-part6-media.py
+      - name: Publish checked media
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ai-giao-trinh/mau/part6-*.png ai-giao-trinh/mau/part6-video.mp4 docs/ai-part6-media-run.json
+          git commit -m "Publish Part VI verified media samples"
+          git pull --rebase origin main
+          git push origin HEAD:main
