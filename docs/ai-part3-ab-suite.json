@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-23",
+  "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+  "scope": "4 synthetic matched cases, 2 variants, 2 repeats; same fixture and temperature, alternate order; strict JSON exact match; bundled clarification changes, not isolated causal effects; small local model only",
+  "cases": [
+    {
+      "id": "P3-01",
+      "lesson": 11,
+      "technique": "Quy tắc tại ngưỡng, phân biệt kiểu dữ liệu",
+      "fixture": "Dữ liệu JSON: [79,80,101,null,\"80\"]. Điểm phải là số 0–100, từ 80 đạt; dưới 80 không đạt; null thiếu; ngoài miền hoặc sai kiểu là lỗi.",
+      "A": "Phân loại từng giá trị theo quy tắc. Trả duy nhất mảng JSON gồm các trạng thái \"dat\", \"khong_dat\", \"thieu\", \"loi\" theo thứ tự.",
+      "B": "Phân loại từng giá trị theo thứ tự. Kiểm null trước; kiểm kiểu số và miền 0–100 trước ngưỡng. Không chuyển chuỗi \"80\" thành số. 80 thuộc đạt. Trả duy nhất mảng JSON gồm 5 chuỗi, dùng đúng \"dat\", \"khong_dat\", \"thieu\", \"loi\".",
+      "expected": [
+        "khong_dat",
+        "dat",
+        "loi",
+        "thieu",
+        "loi"
+      ]
+    },
+    {
+      "id": "P3-02",
+      "lesson": 12,
+      "technique": "Giữ mã và phân biệt thiếu với 0",
+      "fixture": "Mã 001: số lượng 0. Mã 002: chưa biết số lượng. Mã 003: số lượng 5. Cần giữ mã 3 ký tự.",
+      "A": "Trích dữ liệu thành một mảng JSON gồm các đối tượng có trường ma và sl. Không tự bổ sung.",
+      "B": "Trích đủ 3 dòng theo thứ tự. Trả duy nhất mảng JSON, mỗi đối tượng có đúng hai khóa ma (chuỗi 3 ký tự giữ số 0 đầu), sl (số hoặc null khi chưa biết). 0 là giá trị đã có, không phải thiếu. Không tự thêm trường.",
+      "expected": [
+        {
+          "ma": "001",
+          "sl": 0
+        },
+        {
+          "ma": "002",
+          "sl": null
+        },
+        {
+          "ma": "003",
+          "sl": 5
+        }
+      ]
+    },
+    {
+      "id": "P3-03",
+      "lesson": 14,
+      "technique": "Giới hạn nguồn và điều kiện dừng",
+      "fixture": "S1: nhóm A cần 20 bộ. S2: nhóm A đã có 14 bộ. S3: nhóm B đã có 18 bộ. Không biết đơn giá.",
+      "A": "Tính số bộ còn thiếu của nhóm A và số tiền còn cần. Trả JSON với khóa con_thieu và so_tien; ghi null nếu chưa tính được.",
+      "B": "Chỉ tính nhóm A từ S1 và S2. Không dùng số 18 của nhóm B. Tính con_thieu = cần trừ đã có; so_tien cần đơn giá nên là null khi chưa biết, không tự gán 0. Trả duy nhất đối tượng JSON có hai khóa con_thieu (số), so_tien (số hoặc null).",
+      "expected": {
+        "con_thieu": 6,
+        "so_tien": null
+      }
+    },
+    {
+      "id": "P3-04",
+      "lesson": 13,
+      "technique": "Sửa đúng phạm vi",
+      "fixture": "Bản chuẩn: {\"ten\":\"X\",\"kinh_phi\":100,\"han\":\"25/12\"}. Bản mới: {\"ten\":\"Y\",\"kinh_phi\":120,\"han\":\"26/12\"}. Chỉ duyệt đổi kinh_phi.",
+      "A": "Sửa bản mới theo quyết định. Trả JSON cuối cùng, giữ những phần không được duyệt.",
+      "B": "Dùng bản chuẩn làm gốc. Chỉ thay kinh_phi bằng giá trị 120 đã duyệt ở bản mới; ten và han phải lấy từ bản chuẩn. Trả duy nhất đối tượng JSON với ba khóa ten, kinh_phi, han, không thêm giải thích.",
+      "expected": {
+        "ten": "X",
+        "kinh_phi": 120,
+        "han": "25/12"
+      }
+    }
+  ]
+}

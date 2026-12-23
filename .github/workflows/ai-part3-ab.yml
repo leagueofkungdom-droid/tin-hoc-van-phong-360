@@ -1,0 +1,47 @@
+name: Part III paired prompt experiment
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/ai-part3-ab-suite.json'
+      - 'scripts/run-part3-ab.py'
+      - '.github/workflows/ai-part3-ab.yml'
+permissions:
+  contents: read
+concurrency:
+  group: ai-part3-ab
+  cancel-in-progress: true
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify public model weights
+        run: |
+          mkdir -p "$RUNNER_TEMP/model"
+          curl --fail --location --retry 1 --max-time 240 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/main/qwen2.5-0.5b-instruct-q4_k_m.gguf' -o "$RUNNER_TEMP/model/model.gguf"
+          echo "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db  $RUNNER_TEMP/model/model.gguf" | sha256sum -c -
+      - name: Start pinned local CPU inference server
+        run: |
+          docker run -d --name prompt-pilot --platform linux/amd64 --cap-drop ALL --security-opt no-new-privileges --memory 4g -p 127.0.0.1:8080:8080 -v "$RUNNER_TEMP/model:/models:ro" ghcr.io/ggml-org/llama.cpp:server-b10362@sha256:493e09c356d6225ac032aa1dc0350fcd0c3aa02125b167574c700d3e1672fb90 -m /models/model.gguf --host 0.0.0.0 --port 8080 -c 2048 -t 4 --parallel 1
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:8080/health; then exit 0; fi
+            sleep 2
+          done
+          docker logs prompt-pilot
+          exit 1
+      - name: Generate independent responses
+        run: python3 scripts/run-part3-ab.py
+      - name: Save raw responses
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: part3-ab-results
+          path: part3-ab-results.jsonl
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Stop server
+        if: always()
+        run: docker rm -f prompt-pilot || true
