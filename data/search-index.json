@@ -7873,5 +7873,455 @@
     "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Code lỗi, sửa hết cho tôi. Tôi chạy [lệnh] trong [hệ điều hành, phiên bản ngôn ngữ, môi trường ảo] và nhận [lỗi nguyên văn]. Hãy phân biệt thiếu gói, sai môi trường và sai tên import; đề xuất cách kiểm tra phiên bản và tài liệu cài đặt chính thức trước khi sửa mã. AI prompt câu lệnh",
     "summary": "Chẩn đoán môi trường thay vì cài đặt tùy tiện.",
     "url": "ai-bai/ai-ma-khong-chay.html"
+  },
+  {
+    "id": "ai-token",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Token là gì?",
+    "keywords": "Bài học AI cơ bản Một token bằng một từ? Giải thích token bằng một câu tiếng Việt và một đoạn mã; phân biệt từ, ký tự và token, không tự khẳng định số token nếu chưa dùng tokenizer tương ứng. AI prompt câu lệnh",
+    "summary": "Hiểu đơn vị xử lý văn bản.",
+    "url": "ai-bai/ai-token.html"
+  },
+  {
+    "id": "ai-da-phuong-thuc",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "AI đa phương thức là gì?",
+    "keywords": "Bài học AI cơ bản AI nào cũng xem được video? Lập bảng nhiệm vụ đọc chữ trong ảnh, mô tả biểu đồ, chép âm thanh và phân tích văn bản; ghi đầu vào cần có và cách kiểm tra, không giả định công cụ hỗ trợ tất cả. AI prompt câu lệnh",
+    "summary": "Phân biệt các loại đầu vào.",
+    "url": "ai-bai/ai-da-phuong-thuc.html"
+  },
+  {
+    "id": "ai-fine-tuning",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Fine-tuning khác Prompt và RAG thế nào?",
+    "keywords": "Bài học AI cơ bản Muốn AI biết tài liệu mới thì phải huấn luyện lại? So sánh prompt, RAG và fine-tuning theo mục tiêu, dữ liệu, cách cập nhật và công sức vận hành. Áp dụng cho kho quy định nội bộ thay đổi hàng tháng. AI prompt câu lệnh",
+    "summary": "Chọn cách tùy biến AI.",
+    "url": "ai-bai/ai-fine-tuning.html"
+  },
+  {
+    "id": "ai-agent",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "AI agent khác chatbot ra sao?",
+    "keywords": "Bài học AI cơ bản Agent tự làm được mọi việc? Mô tả agent đọc file, lập báo cáo và gửi sau khi được phê duyệt. Phân biệt bước chỉ đọc và bước thay đổi dữ liệu, nêu quyền cần thiết và điều kiện dừng. AI prompt câu lệnh",
+    "summary": "Hiểu công cụ và kiểm soát hành động.",
+    "url": "ai-bai/ai-agent.html"
+  },
+  {
+    "id": "ai-temperature",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Temperature trong API sinh văn bản",
+    "keywords": "Bài học AI cơ bản Temperature bằng 0 thì luôn đúng? Giải thích temperature ảnh hưởng lựa chọn token; so sánh trích xuất dữ liệu với brainstorm, nêu giới hạn của tham số. AI prompt câu lệnh",
+    "summary": "Hiểu biến thiên đầu ra.",
+    "url": "ai-bai/ai-temperature.html"
+  },
+  {
+    "id": "ai-open-weight",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Mô hình mở trọng số và dịch vụ AI",
+    "keywords": "Bài học AI cơ bản Tải miễn phí nghĩa là dùng thương mại tự do? So sánh mô hình tải trọng số và dịch vụ API theo giấy phép, phần cứng, dữ liệu gửi đi, vận hành, cập nhật và bảo mật. AI prompt câu lệnh",
+    "summary": "Phân biệt tự triển khai với giấy phép.",
+    "url": "ai-bai/ai-open-weight.html"
+  },
+  {
+    "id": "ai-benchmark",
+    "domain": "ai",
+    "category": "AI cơ bản",
+    "title": "Đọc điểm benchmark mô hình AI",
+    "keywords": "Bài học AI cơ bản Điểm cao nhất chắc tốt nhất? Từ [bảng benchmark], ghi tập kiểm thử, phiên bản, phương pháp chấm và điều kiện chạy. Đề xuất ca thử đại diện công việc thực tế. AI prompt câu lệnh",
+    "summary": "Đánh giá điểm số đúng phạm vi.",
+    "url": "ai-bai/ai-benchmark.html"
+  },
+  {
+    "id": "ai-mat-khau-api",
+    "domain": "ai",
+    "category": "Bảo mật và kiểm chứng",
+    "title": "Bảo vệ API key khi lập trình với AI",
+    "keywords": "Bài học Bảo mật và kiểm chứng Nhúng API key vào JavaScript trang web. Đề xuất cấu trúc giữ khóa ở máy chủ, biến môi trường, file cấu hình mẫu và cách thu hồi khóa bị lộ. Không yêu cầu khóa thật. AI prompt câu lệnh",
+    "summary": "Không đưa bí mật vào mã công khai.",
+    "url": "ai-bai/ai-mat-khau-api.html"
+  },
+  {
+    "id": "ai-quyen-cong-cu",
+    "domain": "ai",
+    "category": "Bảo mật và kiểm chứng",
+    "title": "Quyền tối thiểu cho công cụ AI",
+    "keywords": "Bài học Bảo mật và kiểm chứng Cấp toàn bộ quyền cho nhanh. Lập bảng quyền cần thiết cho tổng hợp báo cáo: nguồn đọc, nơi lưu, quyền ghi, thời hạn và điểm cần phê duyệt. Loại quyền không phục vụ nhiệm vụ. AI prompt câu lệnh",
+    "summary": "Giới hạn quyền đọc và ghi.",
+    "url": "ai-bai/ai-quyen-cong-cu.html"
+  },
+  {
+    "id": "ai-kiem-tra-so-lieu",
+    "domain": "ai",
+    "category": "Bảo mật và kiểm chứng",
+    "title": "Kiểm chứng số liệu AI bằng nguồn gốc",
+    "keywords": "Bài học Bảo mật và kiểm chứng Con số này đúng không? Với [danh sách số liệu], lập bảng giá trị, đơn vị, mẫu số, thời kỳ, nguồn gốc và trạng thái xác minh. Ưu tiên nguồn sơ cấp nếu truy cập được. AI prompt câu lệnh",
+    "summary": "Truy vết mẫu số và thời kỳ.",
+    "url": "ai-bai/ai-kiem-tra-so-lieu.html"
+  },
+  {
+    "id": "ai-bang-quyet-dinh",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu ma trận quyết định có trọng số",
+    "keywords": "Bài học Kỹ thuật Prompt Phương án nào tốt nhất? So sánh A và B theo [tiêu chí, trọng số], thang 0–5 có định nghĩa. Hiển thị điểm gốc, điểm nhân trọng số, tổng và độ nhạy khi đổi trọng số. AI prompt câu lệnh",
+    "summary": "Minh bạch tiêu chí lựa chọn.",
+    "url": "ai-bai/ai-bang-quyet-dinh.html"
+  },
+  {
+    "id": "ai-ngoai-le",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Nêu ngoại lệ trong Prompt",
+    "keywords": "Bài học Kỹ thuật Prompt Chuẩn hóa mã thành số. Chuẩn hóa [cột mã] bằng bỏ khoảng trắng đầu cuối. Giữ số 0 đầu, mã rỗng thành null, mã không hợp lệ đưa vào bảng lỗi. AI prompt câu lệnh",
+    "summary": "Tránh mất dữ liệu khi xử lý hàng loạt.",
+    "url": "ai-bai/ai-ngoai-le.html"
+  },
+  {
+    "id": "ai-kiem-tra-tinh-nhat-quan",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Kiểm tra nhất quán thuật ngữ",
+    "keywords": "Bài học Kỹ thuật Prompt Sửa từ cho đồng đều. Lập bảng thuật ngữ từ [văn bản], các biến thể, vị trí và cách gọi đề xuất; đánh dấu thuật ngữ gần nghĩa nhưng không đồng nhất. AI prompt câu lệnh",
+    "summary": "Thống nhất cách gọi mà không đổi nghĩa.",
+    "url": "ai-bai/ai-kiem-tra-tinh-nhat-quan.html"
+  },
+  {
+    "id": "ai-phan-tach-gia-dinh",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Tách dữ kiện, giả định và suy luận",
+    "keywords": "Bài học Kỹ thuật Prompt Dự báo kết quả từ thông tin này. Trình bày dữ kiện có nguồn, giả định chưa xác minh và suy luận có điều kiện. Mỗi suy luận phải ghi căn cứ tương ứng. AI prompt câu lệnh",
+    "summary": "Nhận diện phần chưa có bằng chứng.",
+    "url": "ai-bai/ai-phan-tach-gia-dinh.html"
+  },
+  {
+    "id": "ai-phan-tich-do-nhay",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu phân tích độ nhạy",
+    "keywords": "Bài học Kỹ thuật Prompt Tính một số cuối cùng. Tính [chỉ số] theo [công thức] với ba mức giả định thấp, cơ sở, cao do tôi cung cấp. Giữ biến còn lại cố định, ghi thay đổi tuyệt đối và tương đối. AI prompt câu lệnh",
+    "summary": "Đo ảnh hưởng của giả định.",
+    "url": "ai-bai/ai-phan-tich-do-nhay.html"
+  },
+  {
+    "id": "ai-yeu-cau-ngon-ngu",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Điều khiển ngôn ngữ và thuật ngữ song ngữ",
+    "keywords": "Bài học Kỹ thuật Prompt Dịch mọi thứ sang tiếng Việt. Giải thích [chủ đề] bằng tiếng Việt; lần đầu dùng thuật ngữ ghi tiếng Anh trong ngoặc. Giữ nguyên tên hàm, mã lỗi, tên trường và lập bảng thuật ngữ. AI prompt câu lệnh",
+    "summary": "Giữ tên kỹ thuật để tra cứu.",
+    "url": "ai-bai/ai-yeu-cau-ngon-ngu.html"
+  },
+  {
+    "id": "ai-dau-vao-theo-mau",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Khai báo cấu trúc dữ liệu đầu vào",
+    "keywords": "Bài học Kỹ thuật Prompt Dữ liệu đây, tự hiểu. Mỗi dòng gồm mã, ngày YYYY-MM-DD, số lượng và ghi chú. Từ [bảng], tính tổng số lượng theo tháng; ghi dòng sai định dạng vào bảng lỗi. AI prompt câu lệnh",
+    "summary": "Giảm nhầm cột và định dạng.",
+    "url": "ai-bai/ai-dau-vao-theo-mau.html"
+  },
+  {
+    "id": "ai-tieu-chi-dung",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Đặt điều kiện dừng cho nhiệm vụ nhiều bước",
+    "keywords": "Bài học Kỹ thuật Prompt Cứ tự làm đến hết. Thực hiện kiểm tra, tính và đối chiếu. Nếu thiếu cột bắt buộc hoặc kiểm tra không khớp, dừng bước phụ thuộc và báo phần thiếu; hoàn thành phần độc lập. AI prompt câu lệnh",
+    "summary": "Ngăn lỗi lan truyền.",
+    "url": "ai-bai/ai-tieu-chi-dung.html"
+  },
+  {
+    "id": "ai-tao-cau-hoi-lam-ro",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "Yêu cầu câu hỏi làm rõ có trọng tâm",
+    "keywords": "Bài học Kỹ thuật Prompt Hỏi tôi tất cả thông tin thiếu. Đọc [yêu cầu], nêu tối đa ba câu hỏi mà đáp án sẽ thay đổi đáng kể sản phẩm. Với chi tiết nhỏ, nêu mặc định và tiếp tục. AI prompt câu lệnh",
+    "summary": "Chỉ hỏi điều thay đổi đầu ra.",
+    "url": "ai-bai/ai-tao-cau-hoi-lam-ro.html"
+  },
+  {
+    "id": "ai-so-sanh-phien-ban",
+    "domain": "ai",
+    "category": "Kỹ thuật Prompt",
+    "title": "So sánh văn bản theo thay đổi ý nghĩa",
+    "keywords": "Bài học Kỹ thuật Prompt Hai bản khác gì? So sánh A và B theo từng mục: thêm, bỏ, sửa; phân biệt hình thức và ý nghĩa, nêu ảnh hưởng với nghĩa vụ và số liệu. Không kết luận pháp lý. AI prompt câu lệnh",
+    "summary": "Phát hiện thay đổi cam kết.",
+    "url": "ai-bai/ai-so-sanh-phien-ban.html"
+  },
+  {
+    "id": "ai-thu-moi-hop",
+    "domain": "ai",
+    "category": "Thư viện Prompt",
+    "title": "Prompt soạn thư mời họp",
+    "keywords": "Prompt mẫu Thư viện Prompt Viết lời mời họp. Soạn thư từ [thông tin] gồm mục tiêu, thành phần, thời gian, địa điểm, tài liệu chuẩn bị và kết quả cần đạt. Đặt trường thiếu trong ngoặc vuông. AI prompt câu lệnh",
+    "summary": "Nêu rõ nội dung chuẩn bị.",
+    "url": "ai-bai/ai-thu-moi-hop.html"
+  },
+  {
+    "id": "ai-bai-kiem-tra",
+    "domain": "ai",
+    "category": "Thư viện Prompt",
+    "title": "Prompt tạo đề tự kiểm tra",
+    "keywords": "Prompt mẫu Thư viện Prompt Tạo 20 câu bất kỳ. Từ [tài liệu học], tạo 10 câu nhận biết, giải thích và vận dụng. Ghi đáp án, căn cứ nguồn và lý do phương án sai; không hỏi ngoài tài liệu. AI prompt câu lệnh",
+    "summary": "Đánh giá hiểu biết và vận dụng.",
+    "url": "ai-bai/ai-bai-kiem-tra.html"
+  },
+  {
+    "id": "ai-phan-hoi-lich-su",
+    "domain": "ai",
+    "category": "Thư viện Prompt",
+    "title": "Prompt trả lời phản hồi tiêu cực",
+    "keywords": "Prompt mẫu Thư viện Prompt Trả lời khách khó tính. Từ [phản hồi ẩn danh], viết lời ghi nhận vấn đề, thông tin đã xác minh, bước xử lý được phép cam kết và kênh liên hệ. Không hứa bồi thường chưa duyệt. AI prompt câu lệnh",
+    "summary": "Ghi nhận mà không hứa quá thẩm quyền.",
+    "url": "ai-bai/ai-phan-hoi-lich-su.html"
+  },
+  {
+    "id": "ai-giai-thich-cho-tre",
+    "domain": "ai",
+    "category": "Thư viện Prompt",
+    "title": "Prompt giải thích theo độ tuổi",
+    "keywords": "Prompt mẫu Thư viện Prompt Giải thích cho trẻ em. Giải thích [khái niệm] cho người học [độ tuổi], dùng ví dụ đời thường, nêu giới hạn phép ví von và hai câu hỏi kiểm tra. AI prompt câu lệnh",
+    "summary": "Chọn ví dụ phù hợp mức hiểu.",
+    "url": "ai-bai/ai-giai-thich-cho-tre.html"
+  },
+  {
+    "id": "ai-ghi-chu-doc-sach",
+    "domain": "ai",
+    "category": "Thư viện Prompt",
+    "title": "Prompt lập phiếu đọc sách",
+    "keywords": "Prompt mẫu Thư viện Prompt Tóm tắt cả cuốn sách. Từ [đoạn được phép sử dụng], lập phiếu luận điểm, dẫn chứng ngắn, thuật ngữ, câu hỏi mở và nhận xét. Ghi phạm vi trang đã cung cấp. AI prompt câu lệnh",
+    "summary": "Tách ý nguồn và nhận xét.",
+    "url": "ai-bai/ai-ghi-chu-doc-sach.html"
+  },
+  {
+    "id": "ai-bao-cao-tuan",
+    "domain": "ai",
+    "category": "AI trong công việc",
+    "title": "Prompt báo cáo tuần theo bằng chứng",
+    "keywords": "Prompt mẫu AI trong công việc Viết báo cáo thật ấn tượng. Từ [nhật ký], lập báo cáo đầu ra hoàn thành kèm bằng chứng, việc đang làm, vướng mắc và kế hoạch tuần tới. Không biến dự kiến thành kết quả. AI prompt câu lệnh",
+    "summary": "Phân biệt hoàn thành và dự kiến.",
+    "url": "ai-bai/ai-bao-cao-tuan.html"
+  },
+  {
+    "id": "ai-phan-tich-chi-phi",
+    "domain": "ai",
+    "category": "AI trong công việc",
+    "title": "Prompt lập bảng cơ cấu chi phí",
+    "keywords": "Prompt mẫu AI trong công việc Tính chi phí dự án. Từ [danh mục], lập bảng loại chi phí, số lượng, đơn giá, thành tiền, thuế nếu có căn cứ và tổng; đánh dấu khoản thiếu báo giá. AI prompt câu lệnh",
+    "summary": "Phân biệt cố định và biến đổi.",
+    "url": "ai-bai/ai-phan-tich-chi-phi.html"
+  },
+  {
+    "id": "ai-chuan-hoa-ten",
+    "domain": "ai",
+    "category": "AI trong công việc",
+    "title": "Prompt chuẩn hóa tên đơn vị",
+    "keywords": "Prompt mẫu AI trong công việc Gộp hết tên giống nhau. Từ [danh sách], đề xuất tên gốc, tên chuẩn, căn cứ ghép và trạng thái cần xác nhận. Không tự hợp nhất tên gần giống. AI prompt câu lệnh",
+    "summary": "Lập bảng ánh xạ có thể kiểm tra.",
+    "url": "ai-bai/ai-chuan-hoa-ten.html"
+  },
+  {
+    "id": "ai-kiem-ke",
+    "domain": "ai",
+    "category": "AI trong công việc",
+    "title": "Prompt đối chiếu tồn kho",
+    "keywords": "Prompt mẫu AI trong công việc Tính hàng bị mất. Đối chiếu [tồn sổ] với [kiểm kê] theo mã và đơn vị. Tính thực tế trừ sổ, ghi mã chưa ghép, trùng và khác đơn vị. AI prompt câu lệnh",
+    "summary": "Tìm thiếu thừa theo mã hàng.",
+    "url": "ai-bai/ai-kiem-ke.html"
+  },
+  {
+    "id": "ai-quy-trinh-ban-giao",
+    "domain": "ai",
+    "category": "AI trong công việc",
+    "title": "Prompt checklist bàn giao",
+    "keywords": "Prompt mẫu AI trong công việc Viết biên bản bàn giao. Lập checklist tài liệu, vị trí lưu, phiên bản, việc mở, đầu mối, hạn và người xác nhận từ [công việc]. Không ghi mật khẩu. AI prompt câu lệnh",
+    "summary": "Ghi trạng thái và quyền truy cập.",
+    "url": "ai-bai/ai-quy-trinh-ban-giao.html"
+  },
+  {
+    "id": "ai-kiem-tra-mau-so",
+    "domain": "ai",
+    "category": "AI trong nghiên cứu",
+    "title": "Prompt kiểm tra mẫu số tỷ lệ",
+    "keywords": "Prompt mẫu AI trong nghiên cứu Tính tỷ lệ dương tính. Từ [bảng], xác định đơn vị phân tích, số đủ tiêu chuẩn, số có kết quả, dương tính và thiếu. Tính n/N theo định nghĩa đã chốt. AI prompt câu lệnh",
+    "summary": "Phân biệt người và lần xét nghiệm.",
+    "url": "ai-bai/ai-kiem-tra-mau-so.html"
+  },
+  {
+    "id": "ai-ma-hoa-muc",
+    "domain": "ai",
+    "category": "AI trong nghiên cứu",
+    "title": "Prompt kiểm tra mã hóa biến phân loại",
+    "keywords": "Prompt mẫu AI trong nghiên cứu Đổi các nhóm thành số. Từ [từ điển biến], lập bảng mã gốc, nhãn, mã chuẩn, giá trị thiếu và xử lý mã sai. Không tạo nhóm mới ngoài đề cương. AI prompt câu lệnh",
+    "summary": "Phân biệt nhãn và dữ liệu thiếu.",
+    "url": "ai-bai/ai-ma-hoa-muc.html"
+  },
+  {
+    "id": "ai-kiem-tra-ty-le",
+    "domain": "ai",
+    "category": "AI trong nghiên cứu",
+    "title": "Prompt kiểm tra tỷ lệ và làm tròn",
+    "keywords": "Prompt mẫu AI trong nghiên cứu Bảng tỷ lệ hợp lý không? Tính lại tỷ lệ từ n và N, đối chiếu theo quy tắc làm tròn [số chữ số]. Ghi chênh lệch, trường hợp N=0; không tự sửa số đếm. AI prompt câu lệnh",
+    "summary": "Phát hiện sai số học.",
+    "url": "ai-bai/ai-kiem-tra-ty-le.html"
+  },
+  {
+    "id": "ai-doc-khoang-tin-cay",
+    "domain": "ai",
+    "category": "AI trong nghiên cứu",
+    "title": "Prompt giải thích khoảng tin cậy",
+    "keywords": "Prompt mẫu AI trong nghiên cứu CI 95% là xác suất 95% tham số nằm trong khoảng? Giải thích CI 95% theo cách hiểu tần suất từ [ước lượng và CI]; tách ý nghĩa thống kê và lâm sàng, nêu giả định. AI prompt câu lệnh",
+    "summary": "Diễn giải bất định thống kê.",
+    "url": "ai-bai/ai-doc-khoang-tin-cay.html"
+  },
+  {
+    "id": "ai-bang-kiem-strobe",
+    "domain": "ai",
+    "category": "AI trong nghiên cứu",
+    "title": "Prompt đối chiếu báo cáo với STROBE",
+    "keywords": "Prompt mẫu AI trong nghiên cứu Chấm điểm nghiên cứu theo STROBE. Dùng checklist STROBE đúng thiết kế [thiết kế] và [bản thảo]. Lập bảng mục, vị trí đáp ứng, phần thiếu và đề xuất bổ sung; không chấm điểm chất lượng. AI prompt câu lệnh",
+    "summary": "Rà soát tính đầy đủ báo cáo quan sát.",
+    "url": "ai-bai/ai-bang-kiem-strobe.html"
+  },
+  {
+    "id": "ai-phan-biet-tuong-quan",
+    "domain": "ai",
+    "category": "AI trong nghiên cứu",
+    "title": "Prompt kiểm tra suy luận nhân quả",
+    "keywords": "Prompt mẫu AI trong nghiên cứu X gây Y phải không? Từ [thiết kế và kết quả], phân biệt liên quan quan sát, thứ tự thời gian, nhiễu và giả định nhân quả. Đề xuất cách diễn đạt phù hợp. AI prompt câu lệnh",
+    "summary": "Không chuyển liên quan thành nguyên nhân.",
+    "url": "ai-bai/ai-phan-biet-tuong-quan.html"
+  },
+  {
+    "id": "ai-doc-stacktrace",
+    "domain": "ai",
+    "category": "AI lập trình",
+    "title": "Prompt phân tích stack trace",
+    "keywords": "Prompt mẫu AI lập trình Sửa lỗi chương trình. Đọc [stack trace] và [mã]. Nêu ngoại lệ, vị trí mã ứng dụng, dữ liệu gây lỗi, giả thuyết và cách tái hiện tối thiểu. AI prompt câu lệnh",
+    "summary": "Tìm lỗi gốc.",
+    "url": "ai-bai/ai-doc-stacktrace.html"
+  },
+  {
+    "id": "ai-viet-readme",
+    "domain": "ai",
+    "category": "AI lập trình",
+    "title": "Prompt viết README có thể làm theo",
+    "keywords": "Prompt mẫu AI lập trình Viết README chuyên nghiệp. Từ [cấu trúc và lệnh đã kiểm tra], soạn mục tiêu, môi trường, cài đặt, cấu hình mẫu, chạy, test và lỗi thường gặp. Đánh dấu lệnh chưa xác minh. AI prompt câu lệnh",
+    "summary": "Tài liệu hóa cách chạy dự án.",
+    "url": "ai-bai/ai-viet-readme.html"
+  },
+  {
+    "id": "ai-kiem-tra-sql",
+    "domain": "ai",
+    "category": "AI lập trình",
+    "title": "Prompt rà soát SQL trước khi chạy",
+    "keywords": "Prompt mẫu AI lập trình Viết SQL sửa toàn bộ dữ liệu. Từ [schema và mục tiêu], viết SELECT xem trước dòng ảnh hưởng, giải thích khóa ghép, WHERE, nguy cơ nhân bản và số dòng; chưa thực thi UPDATE hoặc DELETE. AI prompt câu lệnh",
+    "summary": "Kiểm tra phạm vi và phép ghép.",
+    "url": "ai-bai/ai-kiem-tra-sql.html"
+  },
+  {
+    "id": "ai-viet-unit-test",
+    "domain": "ai",
+    "category": "AI lập trình",
+    "title": "Prompt tạo unit test cho hàm",
+    "keywords": "Prompt mẫu AI lập trình Viết vài test cho hàm. Từ [hàm và hợp đồng], tạo unit test chuẩn, biên, dữ liệu sai và ngoại lệ. Ghi kết quả kỳ vọng độc lập với triển khai. AI prompt câu lệnh",
+    "summary": "Kiểm tra hành vi độc lập.",
+    "url": "ai-bai/ai-viet-unit-test.html"
+  },
+  {
+    "id": "ai-ti-le-khung",
+    "domain": "ai",
+    "category": "AI hình ảnh và video",
+    "title": "Prompt tạo hình theo tỷ lệ khung",
+    "keywords": "Prompt mẫu AI hình ảnh và video Tạo ảnh đẹp cho website. Mô tả ảnh [chủ đề] làm banner 16:9, chủ thể lệch phải, trái ít chi tiết để đặt chữ, không tạo chữ trong ảnh; nêu yếu tố giữ khi cắt mobile. AI prompt câu lệnh",
+    "summary": "Bố trí vùng an toàn cho thiết kế.",
+    "url": "ai-bai/ai-ti-le-khung.html"
+  },
+  {
+    "id": "ai-bo-cuc-infographic",
+    "domain": "ai",
+    "category": "AI hình ảnh và video",
+    "title": "Prompt lên nội dung infographic",
+    "keywords": "Prompt mẫu AI hình ảnh và video Tạo infographic từ số liệu này. Từ [số liệu đã kiểm chứng], đề xuất tiêu đề, tối đa bốn chỉ số, đơn vị, mẫu số, nguồn, chú thích; xuất chữ riêng để kiểm tra. AI prompt câu lệnh",
+    "summary": "Kiểm soát số liệu trước thiết kế.",
+    "url": "ai-bai/ai-bo-cuc-infographic.html"
+  },
+  {
+    "id": "ai-link-khong-mo",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI đưa link tài liệu không mở được",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Cho link khác bất kỳ. Kiểm tra [URL] theo tên tài liệu, tổ chức và phiên bản. Nếu không mở, ghi lỗi quan sát, tìm trang chính thức nếu có công cụ; không dựng URL. AI prompt câu lệnh",
+    "summary": "Phân biệt URL lỗi và quyền truy cập.",
+    "url": "ai-bai/ai-link-khong-mo.html"
+  },
+  {
+    "id": "ai-tong-khong-khop",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI tính tổng không khớp bảng nguồn",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Tính lại cho đúng. Xuất từng dòng giá trị gốc, sau chuyển kiểu, trạng thái hợp lệ và tổng. Đối chiếu số dòng, trùng, ô trống, giải thích dòng loại. AI prompt câu lệnh",
+    "summary": "Kiểm tra phép tính trung gian.",
+    "url": "ai-bai/ai-tong-khong-khop.html"
+  },
+  {
+    "id": "ai-anh-doc-sai",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI đọc sai chữ hoặc số trong ảnh",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Đọc lại thật chính xác. Trích chữ [ảnh] theo dòng; ký tự mờ ghi [không rõ], không tự hoàn thành mã hoặc số. Nêu vùng cần chụp lại. AI prompt câu lệnh",
+    "summary": "Cải thiện ảnh đầu vào.",
+    "url": "ai-bai/ai-anh-doc-sai.html"
+  },
+  {
+    "id": "ai-file-lon",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "File quá lớn hoặc vượt giới hạn",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Đọc toàn bộ bằng mọi cách. Chia [tài liệu] theo chương hoặc phạm vi dòng, ghi mã phần, tiêu đề, trang. Tóm tắt từng phần và ghi câu hỏi cần tổng hợp liên phần. AI prompt câu lệnh",
+    "summary": "Chia tài liệu có cấu trúc.",
+    "url": "ai-bai/ai-file-lon.html"
+  },
+  {
+    "id": "ai-mau-thuan-nguon",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Hai nguồn đưa thông tin khác nhau",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Chọn nguồn có vẻ đáng tin hơn. Lập bảng A và B theo tổ chức, ngày, phạm vi, định nghĩa, phương pháp, nội dung mâu thuẫn. Nêu phần giải thích được và cần xác minh. AI prompt câu lệnh",
+    "summary": "So sánh phạm vi và thời điểm.",
+    "url": "ai-bai/ai-mau-thuan-nguon.html"
+  },
+  {
+    "id": "ai-ket-qua-khac-nhau",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Cùng Prompt nhưng AI trả lời khác nhau",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Tại sao mỗi lần một đáp án? Thiết kế thử nghiệm [nhiệm vụ] trên dữ liệu cố định, ghi phiên bản và điều kiện, so đầu ra theo [tiêu chí]. Chỉ báo kết quả nếu thực sự chạy. AI prompt câu lệnh",
+    "summary": "Hiểu biến thiên và kiểm thử.",
+    "url": "ai-bai/ai-ket-qua-khac-nhau.html"
+  },
+  {
+    "id": "ai-bo-sot-trang",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "AI tóm tắt thiếu trang hoặc phụ lục",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Tóm tắt kỹ hơn. Lập danh mục trang hoặc mục đã đọc, đối chiếu mục lục, ghi phần chưa truy cập. Chỉ bổ sung khi nhận được nội dung còn thiếu. AI prompt câu lệnh",
+    "summary": "Kiểm tra độ bao phủ.",
+    "url": "ai-bai/ai-bo-sot-trang.html"
+  },
+  {
+    "id": "ai-loi-encoding",
+    "domain": "ai",
+    "category": "Hỏi đáp và xử lý lỗi",
+    "title": "Văn bản lỗi dấu tiếng Việt khi AI xử lý",
+    "keywords": "Hỏi đáp Hỏi đáp và xử lý lỗi Sửa hết ký tự lạ. Từ [mẫu lỗi] và định dạng, xác định khả năng sai encoding, đề xuất đọc lại file gốc bằng mã hóa phù hợp, lưu bản sao UTF-8 và đối chiếu mẫu. AI prompt câu lệnh",
+    "summary": "Kiểm tra mã hóa trước chuyển đổi.",
+    "url": "ai-bai/ai-loi-encoding.html"
   }
 ]
