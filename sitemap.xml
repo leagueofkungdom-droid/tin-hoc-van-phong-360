@@ -103,6 +103,9 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-ao-giac.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-api-pagination.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-bai-kiem-tra.html</loc>
   </url>
   <url>
@@ -110,6 +113,9 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-bang-chung-phan-bac.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-bang-dac-diem-ban-dau.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-bang-doi-chieu-chuong.html</loc>
@@ -179,6 +185,9 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-chunking.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-chuyen-bai-doc-thanh-trac-nghiem.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-chuyen-ghi-chu-thanh-viec.html</loc>
@@ -388,10 +397,22 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-thu.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-accessibility.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-bang-tinh-nguoc.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-bien-nhieu.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-bieu-mau.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-build-output.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-cache-web.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-cau-hoi-khao-sat.html</loc>
@@ -412,10 +433,22 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-don-vi.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-form-validation.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-http-status.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-index-search.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-ket-luan-de-cuong.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-ket-qua-web.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-luu-do-prisma.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-mau-so.html</loc>
@@ -430,13 +463,22 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-pvalue.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-responsive.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-so-lieu.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-so-sanh-nhieu.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-sql.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-thay-doi.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-thoi-diem-do.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-thong-ke.html</loc>
@@ -448,7 +490,13 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-tieu-chi-tuyen.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-timezone-code.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-tinh-nhat-quan.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-tinh-tai-lap.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-tong-hop-thang.html</loc>
@@ -460,10 +508,31 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-kiem-tra-van-ban-song-ngu.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-bao-hanh.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-chi-phi-don-vi.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-doi-chieu-tieu-chuan.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-doi-chieu.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-kiem-soat-thay-doi.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-kiem-thuc-hanh.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-kiem-tra-ngoai-lai.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-lich-giao-hang.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-phan-bo-ngan-sach.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-phan-cong.html</loc>
@@ -473,6 +542,18 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-so-sanh-mua.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-theo-doi-dao-tao.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-theo-doi-khieu-nai.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-bang-thoi-khoa-bieu.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-bao-cao-sai-lech.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-lap-bo-nguon.html</loc>
@@ -490,16 +571,34 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-lap-danh-muc-tai-san.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-danh-sach-mua-sam.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-danh-sach-nghiem-thu.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-ke-hoach-chuyen-nha.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-lap-ke-hoach-doc.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-lap-ke-hoach-hoc.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-kich-ban-su-kien.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-lap-lich-bao-tri.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-lap-ngan-sach-gia-dinh.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-quy-trinh-tiep-nhan.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-lap-so-sanh-phuong-tien.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-latency-throughput.html</loc>
@@ -625,6 +724,12 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-phan-tich-chi-phi.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-phan-tich-cong-no.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-phan-tich-cong-suat.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-phan-tich-csv.html</loc>
   </url>
   <url>
@@ -641,6 +746,15 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-phan-tich-lich.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-phan-tich-nguyen-nhan-loi.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-phan-tich-phan-bo-khoi-luong.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-phan-tich-phan-khuc-phan-hoi.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-phan-tich-theo-thoi-diem.html</loc>
@@ -685,6 +799,9 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-prompt-bang-mau-so.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-prompt-cat-anh-nhieu-nen-tang.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-prompt-cau-tra-loi-theo-cap.html</loc>
   </url>
   <url>
@@ -698,6 +815,9 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-prompt-chuan-hoa-tien-te.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-prompt-chuyen-storyboard-shotlist.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-prompt-cong-viec.html</loc>
@@ -733,10 +853,16 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-prompt-hai-luot-doc.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-prompt-hinh-minh-hoa-quy-trinh.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-prompt-injection.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-prompt-khong-bat-buoc-doi.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-prompt-kiem-tra-chu-tren-anh.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-prompt-kiem-tra-dieu-kien-thong-ke.html</loc>
@@ -772,7 +898,13 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-prompt-lap-ke-hoach-hoan-tac.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-prompt-mau-sac-nhat-quan.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-prompt-migration-du-lieu.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-prompt-mo-ta-am-thanh-video.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-prompt-pham-vi-dich.html</loc>
@@ -791,6 +923,9 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-prompt-tach-thao-tac-doc-ghi.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-prompt-tao-anh-nen-slide.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-prompt-tap-mau-phan-tang.html</loc>
@@ -886,6 +1021,9 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-soan-cv.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-soan-loi-cam-on.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-soan-quy-uoc-bien-tap.html</loc>
   </url>
   <url>
@@ -910,6 +1048,9 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-tao-bai-tap-theo-loi.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-tao-bang-thuat-ngu-chuyen-nganh.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-tao-bo-tu-vung.html</loc>
   </url>
   <url>
@@ -917,6 +1058,15 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-tao-dan-y-bai-giang.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-tao-de-cuong-thuyet-trinh.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-tao-flashcard-tu-khai-niem.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-tao-mau-nhat-ky-hoc.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-tao-so-do-kien-thuc.html</loc>
@@ -991,6 +1141,12 @@
     <loc>https://tracuu365.github.io/ai-bai/ai-trich-bang-yeu-cau.html</loc>
   </url>
   <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-trich-nguon-tai-tro.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-trich-thong-so-xet-nghiem.html</loc>
+  </url>
+  <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-trich-xuat.html</loc>
   </url>
   <url>
@@ -1007,6 +1163,12 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-video-subtitle.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-viet-bai-gioi-thieu-ban-than.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-viet-cau-hoi-cho-chuyen-gia.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-viet-kich-ban-hoc.html</loc>
@@ -1028,6 +1190,9 @@
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-viet-thu-phan-anh.html</loc>
+  </url>
+  <url>
+    <loc>https://tracuu365.github.io/ai-bai/ai-viet-thu-xin-doi-lich.html</loc>
   </url>
   <url>
     <loc>https://tracuu365.github.io/ai-bai/ai-viet-unit-test.html</loc>
