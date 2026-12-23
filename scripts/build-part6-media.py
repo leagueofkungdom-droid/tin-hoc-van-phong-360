@@ -2,7 +2,8 @@
 """Deterministic educational assets authored with AI. No image/video model calls."""
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
-import cairosvg,subprocess,json,hashlib,tempfile
+import cairosvg,subprocess,json,hashlib,tempfile,imageio_ffmpeg
+FFMPEG=imageio_ffmpeg.get_ffmpeg_exe()
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"ai-giao-trinh/mau"
 for n in ("part6-anh-goc","part6-anh-sua","part6-infographic"):
@@ -28,14 +29,16 @@ with tempfile.TemporaryDirectory() as td:
         frame=td/f"{i}.png";im.save(frame)
         if i==0:im.save(OUT/"part6-video-poster.png")
         v=td/f"{i}.mp4"
-        run(["ffmpeg","-hide_banner","-loglevel","error","-y","-loop","1","-i",str(frame),"-t",str(s["seconds"]),"-r","25","-c:v","libx264","-pix_fmt","yuv420p","-preset","fast",str(v)])
+        run([FFMPEG,"-hide_banner","-loglevel","error","-y","-loop","1","-i",str(frame),"-t",str(s["seconds"]),"-r","25","-c:v","libx264","-pix_fmt","yuv420p","-preset","fast",str(v)])
         videos.append(v)
     concat=td/"concat.txt";concat.write_text("".join("file '"+str(v)+"'\n" for v in videos))
-    run(["ffmpeg","-hide_banner","-loglevel","error","-y","-f","concat","-safe","0","-i",str(concat),"-c","copy","-movflags","+faststart",str(OUT/"part6-video.mp4")])
-video=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-show_format","-of","json",str(OUT/"part6-video.mp4")]))
-streams=video["streams"]; assert len(streams)==1 and streams[0]["codec_name"]=="h264" and streams[0]["width"]==1280 and streams[0]["height"]==720
-duration=float(video["format"]["duration"]);assert abs(duration-24)<.1
-run(["ffmpeg","-hide_banner","-loglevel","error","-i",str(OUT/"part6-video.mp4"),"-f","null","-"])
+    run([FFMPEG,"-hide_banner","-loglevel","error","-y","-f","concat","-safe","0","-i",str(concat),"-c","copy","-movflags","+faststart",str(OUT/"part6-video.mp4")])
+reader=imageio_ffmpeg.read_frames(str(OUT/"part6-video.mp4"))
+meta=next(reader);reader.close()
+assert meta["size"]==(1280,720) and meta["codec"]=="h264"
+duration=meta["duration"];assert abs(duration-24)<.1
+assert meta.get("audio_codec") is None
+run([FFMPEG,"-hide_banner","-loglevel","error","-i",str(OUT/"part6-video.mp4"),"-f","null","-"])
 names=["part6-anh-goc.png","part6-anh-sua.png","part6-infographic.png","part6-video-poster.png","part6-video.mp4"]
 for n in names[:-1]:
     with Image.open(OUT/n) as im:im.verify()

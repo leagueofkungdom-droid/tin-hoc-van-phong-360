@@ -21,10 +21,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: |
-          command -v ffmpeg
-          command -v ffprobe
           test -f /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf
-          pip install pillow==11.3.0 cairosvg==2.8.2
+          pip install pillow==11.3.0 cairosvg==2.8.2 imageio-ffmpeg==0.6.0
       - run: python scripts/build-part6-media.py
       - name: Publish checked media
         run: |
