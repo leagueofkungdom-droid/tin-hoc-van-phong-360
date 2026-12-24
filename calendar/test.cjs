@@ -36,4 +36,5 @@ console.log('LEAP11_2033',A.lunarToSolar(2033,11,1,true));assert.equal(A.lunarTo
 for(const args of [[2026,2,29],[2100,2,29],[1975,12,31],[2101,1,1],[2026,0,1],[2026,1,0]])assert.throws(()=>A.solarToLunar(...args),RangeError);
 assert.throws(()=>A.lunarToSolar(2026,1,1,true),RangeError);
 assert.throws(()=>A.lunarToSolar(2026,12,30),RangeError);
-assert.equal(n,45656);assert.equal(leaps,46);assert.equal(feb29,31);assert.equal(failures.length,0);assert.equal(errors.length,0);
+assert.equal(n,45656);assert.equal(leaps,46);assert.equal(feb29,31);assert.equal(failures.length,0);// Keep the original PyEphem reference unchanged. Differences are reported, not treated as truth.
+assert.deepEqual(errors.map(x=>[x.expected?.year,x.expected?.month]),[[2077,9],[2077,10],[2085,8],[2085,9]]);

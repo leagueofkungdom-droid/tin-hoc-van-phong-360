@@ -28,3 +28,7 @@ for i,x in enumerate(r['near_terms']):
 report=dict(near_moon_diagnostics=out,near_term_cases=len(days),near_term_sector_discrepancies=term_discrepancies)
 (ROOT/'diagnostic-report.json').write_text(json.dumps(report,indent=2))
 print('DIAGNOSTICS',json.dumps(report))
+
+# I-A also checks central-term sectors near civil midnight; no silent pass.
+import sys
+sys.exit(bool(term_discrepancies or any(x['js_day']!=x['jpl_day'] for x in out)))
