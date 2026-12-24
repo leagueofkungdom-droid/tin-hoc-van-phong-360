@@ -131,6 +131,14 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   await page.locator('#query').fill('chủ đề cũ');wikiDelay=true;await page.locator('#wikiFind').click();await page.waitForFunction(()=>document.getElementById('wikiStatus').textContent.includes('Đang tìm'));await page.locator('#query').fill('chủ đề mới');if(wikiHold)wikiHold();wikiDelay=false;
   assert.equal(await page.locator('.wiki-result').count(),0);await page.locator('#clear').click();assert(!(await page.locator('#wikiPanel').isVisible()));
   await page.unroute('https://vi.wikipedia.org/w/api.php?*');
+  // Discovery: stable daily article, actual catalog destinations, no worker or automatic install prompt.
+  await page.goto(base);await page.waitForFunction(()=>!document.getElementById('randomArticle').disabled);
+  const dailyHref=await page.locator('#dailyLink').getAttribute('href');assert(dailyHref&&fs.existsSync(dailyHref));
+  await page.reload();await page.waitForFunction(()=>!document.getElementById('randomArticle').disabled);assert.equal(await page.locator('#dailyLink').getAttribute('href'),dailyHref);
+  assert.equal(await page.evaluate(async()=>navigator.serviceWorker?(await navigator.serviceWorker.getRegistrations()).length:0),0);
+  assert.equal(await page.locator('link[rel="manifest"]').count(),1);assert(await page.locator('#recentList a').count()<=5);await overflow();
+  await page.locator('.install-help summary').click();assert(await page.locator('.install-help').evaluate(e=>e.open));await overflow();
+  await page.locator('#randomArticle').click();await page.waitForURL(url=>url.pathname!=='/');assert(fs.existsSync(new URL(page.url()).pathname.slice(1)));await overflow();
   // Reading history and local backup round trip.
   await page.goto(base+'ai-bai/ai-so-sanh.html');assert(await page.locator('.sample-block.result').isVisible());assert.equal(await page.locator('.comparison-grid tbody tr').count(),4);assert(await page.locator('.tc-crumbs').isVisible());assert(await page.locator('.tc-reading-summary').isVisible());assert((await page.locator('.tc-article-meta').textContent()).includes('Biên soạn:'));await overflow();await page.locator('.reading-progress').waitFor({state:'attached'});await page.evaluate(()=>window.scrollTo(0,document.documentElement.scrollHeight));await page.waitForFunction(()=>Number(document.querySelector('.reading-progress').style.transform.match(/scaleX\(([^)]+)\)/)?.[1])>.9);
   await page.locator('.article-feedback button').first().click();

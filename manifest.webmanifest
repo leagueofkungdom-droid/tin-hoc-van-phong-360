@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Tra Cứu 365",
+  "short_name": "Tra Cứu 365",
+  "lang": "vi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#1E4E5F",
+  "icons": [
+    {
+      "src": "tracuu360-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
