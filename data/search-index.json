@@ -7236,6 +7236,42 @@
     "url": "articles/le-tet-vu-lan.html"
   },
   {
+    "id": "lich-phap-12-truc",
+    "domain": "lich-phap",
+    "category": "Lịch pháp cổ truyền",
+    "title": "12 Trực là gì?",
+    "keywords": "thap nhi truc kien tru man binh dinh chap pha nguy thanh thu khai be",
+    "summary": "Mười hai tên Trực trong lịch cổ, thứ tự và nghĩa chữ; không phải thang điểm tốt xấu.",
+    "url": "articles/lich-phap-12-truc.html"
+  },
+  {
+    "id": "lich-phap-doc-lich-khoa-hoc",
+    "domain": "lich-phap",
+    "category": "Lịch pháp cổ truyền",
+    "title": "Đọc lịch: thiên văn, quy ước và tín ngưỡng",
+    "keywords": "lich phap khoa hoc tin nguong dan gian ngay tot xau hoang dao hac dao",
+    "summary": "Phân biệt ba lớp thông tin trong lịch truyền thống và cách kiểm chứng từng lớp.",
+    "url": "articles/lich-phap-doc-lich-khoa-hoc.html"
+  },
+  {
+    "id": "lich-phap-lich-co-viet-nam",
+    "domain": "lich-phap",
+    "category": "Lịch pháp cổ truyền",
+    "title": "Lịch cổ Việt Nam qua các thời kỳ",
+    "keywords": "lich su lich viet nam nien hieu lich trieu dai lich co han nom",
+    "summary": "Nhận biết lịch pháp, niên hiệu, lịch triều đại và giới hạn khi quy đổi ngày lịch sử.",
+    "url": "articles/lich-phap-lich-co-viet-nam.html"
+  },
+  {
+    "id": "lich-phap-thang-tiet-khi",
+    "domain": "lich-phap",
+    "category": "Lịch pháp cổ truyền",
+    "title": "Tháng tiết khí và cách tính 12 Trực",
+    "keywords": "cach tinh truc kien thang tiet khi nguyet kien lap xuan trung khi",
+    "summary": "Phân biệt chi tháng theo tiết khí với tháng âm; giải thích công thức và quy ước ngày chuyển tiết.",
+    "url": "articles/lich-phap-thang-tiet-khi.html"
+  },
+  {
     "id": "ai-ai-la-gi",
     "domain": "ai",
     "category": "AI cơ bản",
