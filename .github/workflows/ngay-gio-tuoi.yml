@@ -1,0 +1,19 @@
+name: Age and traditional date lookup acceptance
+on:
+  push:
+    branches: [main]
+    paths: ['ngay-gio-tuoi*','calendar/**','index.html','home-search.js','tests/ngay-gio-tuoi*','.github/workflows/ngay-gio-tuoi.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/ngay-gio-tuoi.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 >/tmp/age-http.log 2>&1 &
+          node tests/ngay-gio-tuoi-browser.cjs

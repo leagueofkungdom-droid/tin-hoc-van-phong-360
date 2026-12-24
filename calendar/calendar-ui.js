@@ -52,7 +52,7 @@ function renderHolidays(){
 $("hour").addEventListener("input",()=>{renderHours();renderTerms()});
 function choose(s,focus=false){
  if(s<min||s>max)throw new RangeError("Chỉ hỗ trợ từ 01/01/1976 đến 31/12/2100.");
- const l=A.solarToLunar(...parse(s));selected=s;$("truc-link").href="../lich-phap.html?date="+s;[year,month]=parse(s);$("solar").value=s;$("year").value=String(year);$("month").value=String(month);
+ const l=A.solarToLunar(...parse(s));selected=s;$("ngay-gio-link").href="../ngay-gio-tuoi.html?date="+s;$("truc-link").href="../lich-phap.html?date="+s;[year,month]=parse(s);$("solar").value=s;$("year").value=String(year);$("month").value=String(month);
  $("lunar-year").value=String(l.year);lunarOptions(l.year,l.month+":"+Number(l.leap),l.day);
  $("detail").textContent="Dương lịch: "+display(s)+"\nÂm lịch: "+lunarText(l)+"\nCan Chi ngày: "+l.canChiDay+" · tháng: "+l.canChiMonth+" · năm: "+l.canChiYear;
  const warn=+$("year").value>2050&&A.nearMidnightMonth(s);$("uncertain").hidden=!warn;$("uncertain").textContent=warn?"Lưu ý: Sóc ở ranh giới tháng này dự báo nằm trong 2 phút quanh nửa đêm. Ngày âm có thể thay đổi nếu mô hình thời gian tương lai được cập nhật.":"";
