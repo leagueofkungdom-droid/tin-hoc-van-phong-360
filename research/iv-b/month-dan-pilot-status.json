@@ -69,8 +69,8 @@
   "overlaps": [],
   "runtimeAllowed": false,
   "sameSourceSecondRead": {
-    "total": 27,
-    "unchanged": 22,
+    "total": 50,
+    "unchanged": 45,
     "corrected": 3,
     "unresolved": 2,
     "independentVerified": 0,
@@ -153,11 +153,39 @@
         "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
       },
       {
+        "id": "M01-D11",
+        "canChi": "Ất Hợi",
+        "figure": "SK1619_figure_00737",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D12",
+        "canChi": "Bính Tý",
+        "figure": "SK1619_figure_00738",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
         "id": "M01-D13",
         "canChi": "Đinh Sửu",
         "figure": "SK1619_figure_00739",
         "status": "same-source-rechecked-no-material-change",
         "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D15",
+        "canChi": "Kỷ Mão",
+        "figure": "SK1619_figure_00741",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D16",
+        "canChi": "Canh Thìn",
+        "figure": "SK1619_figure_00742",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
       },
       {
         "id": "M01-D17",
@@ -181,11 +209,46 @@
         "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
       },
       {
+        "id": "M01-D21",
+        "canChi": "Ất Dậu",
+        "figure": "SK1619_figure_00747",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D23",
+        "canChi": "Đinh Hợi",
+        "figure": "SK1619_figure_00749",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
         "id": "M01-D24",
         "canChi": "Mậu Tý",
         "figure": "SK1619_figure_00750",
         "status": "same-source-rechecked-unresolved",
         "notes": "Ảnh 25: có vết mực mờ bên trái 災煞 天火; không thể xác định có chữ bị mất hay vết mực. Giữ hai mục đọc rõ, không coi danh sách hung thần đã đầy đủ."
+      },
+      {
+        "id": "M01-D25",
+        "canChi": "Kỷ Sửu",
+        "figure": "SK1619_figure_00751",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D26",
+        "canChi": "Canh Dần",
+        "figure": "SK1619_figure_00752",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D27",
+        "canChi": "Tân Mão",
+        "figure": "SK1619_figure_00753",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
       },
       {
         "id": "M01-D28",
@@ -195,6 +258,20 @@
         "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
       },
       {
+        "id": "M01-D29",
+        "canChi": "Quý Tỵ",
+        "figure": "SK1619_figure_00755",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D30",
+        "canChi": "Giáp Ngọ",
+        "figure": "SK1619_figure_00756",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
         "id": "M01-D32",
         "canChi": "Bính Thân",
         "figure": "SK1619_figure_00758",
@@ -202,11 +279,25 @@
         "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
       },
       {
+        "id": "M01-D33",
+        "canChi": "Đinh Dậu",
+        "figure": "SK1619_figure_00759",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
         "id": "M01-D34",
         "canChi": "Mậu Tuất",
         "figure": "SK1619_figure_00760",
         "status": "same-source-rechecked-no-material-change",
         "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D36",
+        "canChi": "Canh Tý",
+        "figure": "SK1619_figure_00762",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
       },
       {
         "id": "M01-D37",
@@ -221,6 +312,13 @@
         "figure": "SK1619_figure_00764",
         "status": "same-source-rechecked-no-material-change",
         "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D40",
+        "canChi": "Giáp Thìn",
+        "figure": "SK1619_figure_00766",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
       },
       {
         "id": "M01-D41",
@@ -258,14 +356,112 @@
         "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
       },
       {
+        "id": "M01-D47",
+        "canChi": "Tân Hợi",
+        "figure": "SK1619_figure_00773",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D48",
+        "canChi": "Nhâm Tý",
+        "figure": "SK1619_figure_00774",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D49",
+        "canChi": "Quý Sửu",
+        "figure": "SK1619_figure_00775",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D50",
+        "canChi": "Giáp Dần",
+        "figure": "SK1619_figure_00776",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D51",
+        "canChi": "Ất Mão",
+        "figure": "SK1619_figure_00777",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
         "id": "M01-D52",
         "canChi": "Bính Thìn",
         "figure": "SK1619_figure_00778",
         "status": "same-source-rechecked-corrected",
         "notes": "Ảnh 53, cột Nghi: sau 嫁娶 ghi 進人口, không ghi 移徙."
+      },
+      {
+        "id": "M01-D53",
+        "canChi": "Đinh Tỵ",
+        "figure": "SK1619_figure_00779",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D54",
+        "canChi": "Mậu Ngọ",
+        "figure": "SK1619_figure_00780",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D55",
+        "canChi": "Kỷ Mùi",
+        "figure": "SK1619_figure_00781",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D56",
+        "canChi": "Canh Thân",
+        "figure": "SK1619_figure_00782",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "Đã mở lại ảnh đúng Can Chi và so lần hai cả bốn nhóm theo cột dọc; không thấy sai khác nội dung đáng kể sau chuẩn hóa chữ. Chưa đối chiếu chứng bản độc lập."
       }
     ]
   },
   "duplicates": [],
-  "structureValid": true
+  "structureValid": true,
+  "sourceAccessAttempt": {
+    "date": "2026-12-24",
+    "sameSourceMissingFigures": [
+      "SK1619_figure_00740",
+      "SK1619_figure_00745",
+      "SK1619_figure_00748",
+      "SK1619_figure_00757",
+      "SK1619_figure_00761",
+      "SK1619_figure_00765",
+      "SK1619_figure_00771",
+      "SK1619_figure_00783",
+      "SK1619_figure_00784",
+      "SK1619_figure_00785"
+    ],
+    "recovered": 0,
+    "alternatives": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:CADAL06056517_欽定協紀辨方書·卷十九~卷二十.djvu",
+        "result": "Danh mục xác nhận 117 trang, bìa mở được; tệp DJVU không mở được."
+      },
+      {
+        "source": "https://upload.wikimedia.org/wikipedia/commons/a/a9/SSID-12152600_協紀辨方書_卷20-26.pdf",
+        "result": "Văn bản trích xuất có lỗi ghép cột; các thử screenshot trang 5,8,9,10,11 đều thất bại, không có ảnh để xác minh."
+      },
+      {
+        "source": "https://sourcelibrary.org/zh/book/vol-16-27",
+        "result": "Danh mục xác nhận bản CADAL, trang đọc và bản đọc toàn sách không mở được; không phải chứng bản mới so với CADAL."
+      },
+      {
+        "source": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=755fd078e13348fba74ad4ef0b4347defDc3OTQx0.4FWN3d_CdtNOI4xlzx_sHF2K0OitFhWL4i2YqwGbWY4_",
+        "result": "Phát hiện danh mục bản lưu tại Thư viện bang Bayern; chưa có ảnh quyển 20 để đối chiếu."
+      }
+    ],
+    "blocker": "Thiếu tệp ảnh độc lập có thể đọc được. Không dùng OCR hoặc nội suy để hoàn thành."
+  }
 }
