@@ -113,3 +113,258 @@ const full=JSON.parse(fs.readFileSync('data/search-content.json','utf8'));assert
 const bodyQueries=[["Nhấn Ctrl + Y để làm lại thao tác vừa hoàn tác","word-hoan-tac-thao-tac-vua-lam"],["Tám quái gồm ba hào","kinh-dich-la-gi"],["An kiểm 10 hồ sơ trước 25","ai-ai-la-gi"],["Ngày họp 25/12 không phải hạn chuẩn bị","textbook-01"]];for(const [q,id] of bodyQueries){const r=s.search(q).slice(0,5).find(x=>x.x.id===id);assert(r?.snippet,q+' '+id)}console.log('Full-text evidence tests: '+bodyQueries.length+'; '+full.items.length+' indexed articles');
 
 const synonymCases=[["nối tệp PDF","pdf-merge"],["gop pdf","pdf-merge"],["đóng băng hàng đầu excel","excel-co-dinh-hang-va-cot-khi-cuon"],["dong bang hang dau excel","excel-co-dinh-hang-va-cot-khi-cuon"],["copy văn bản word","word-sao-chep-cat-va-dan-van-ban"],["viet cau lenh cho ai","ai-cau-truc"]];for(const [q,id] of synonymCases){assert(s.search(q).slice(0,3).some(r=>r.x.id===id),q)}console.log('Synonym cases: '+synonymCases.length);
+
+// Everyday queries: exact top result or an explicitly acceptable equivalent; no match must be empty.
+const everydayCases=[
+  [
+    "vlokup",
+    [
+      "excel-tra-cuu-du-lieu-bang-vlookup"
+    ]
+  ],
+  [
+    "ghep pfd",
+    [
+      "pdf-merge"
+    ]
+  ],
+  [
+    "wifi ko vao dc mang",
+    [
+      "windows-ket-noi-wi-fi-tren-may-tinh",
+      "windows-xu-ly-khi-may-tinh-mat-ket-noi-internet"
+    ]
+  ],
+  [
+    "may tinh cham qua",
+    [
+      "windows-kiem-tra-ung-dung-ngon-cpu-ram",
+      "windows-kiem-tra-va-han-che-ung-dung-chay-khi-khoi-dong"
+    ]
+  ],
+  [
+    "ai noi sai thi lam sao",
+    [
+      "ai-ao-giac",
+      "ai-kiem-chung"
+    ]
+  ],
+  [
+    "đổi mật khẩu Gmail",
+    []
+  ],
+  [
+    "Facebook bị hack",
+    []
+  ],
+  [
+    "điện thoại đầy bộ nhớ",
+    []
+  ],
+  [
+    "exel vlokup",
+    [
+      "excel-tra-cuu-du-lieu-bang-vlookup"
+    ]
+  ],
+  [
+    "xlokup",
+    [
+      "sheets-xlookup",
+      "excel-tra-cuu-xlookup"
+    ]
+  ],
+  [
+    "excel xlokup",
+    [
+      "excel-tra-cuu-xlookup"
+    ]
+  ],
+  [
+    "sumfi excel",
+    [
+      "excel-tinh-tong-theo-mot-dieu-kien-bang-sumif"
+    ]
+  ],
+  [
+    "counitf excel",
+    [
+      "excel-dem-theo-mot-dieu-kien-bang-countif",
+      "excel-xac-dinh-trung-bang-countif"
+    ]
+  ],
+  [
+    "nối 2 file pfd",
+    [
+      "pdf-merge"
+    ]
+  ],
+  [
+    "wifi mat ket noi",
+    [
+      "windows-xu-ly-khi-may-tinh-mat-ket-noi-internet",
+      "windows-ket-noi-wi-fi-tren-may-tinh"
+    ]
+  ],
+  [
+    "laptop lag",
+    [
+      "windows-kiem-tra-ung-dung-ngon-cpu-ram",
+      "windows-kiem-tra-va-han-che-ung-dung-chay-khi-khoi-dong"
+    ]
+  ],
+  [
+    "chatgpt tra loi sai",
+    [
+      "ai-ao-giac",
+      "ai-kiem-chung"
+    ]
+  ],
+  [
+    "word trang trắng thừa",
+    [
+      "word-xoa-trang-trang-thua"
+    ]
+  ],
+  [
+    "exel keo xuong mat hang dau",
+    [
+      "excel-co-dinh-hang-va-cot-khi-cuon"
+    ]
+  ],
+  [
+    "tat gach do trong word",
+    [
+      "word-tat-gach-chan-do-kiem-tra-chinh-ta"
+    ]
+  ],
+  [
+    "in excel vua 1 trang",
+    [
+      "excel-in-bang-excel-vua-mot-trang-giay"
+    ]
+  ],
+  [
+    "excel giu so 0 dau",
+    [
+      "excel-giu-so-0-dau-ma"
+    ]
+  ],
+  [
+    "ppt xoa nen hinh",
+    [
+      "powerpoint-xoa-nen-anh"
+    ]
+  ],
+  [
+    "doi word thanh pdf",
+    [
+      "word-xuat-tai-lieu-word-thanh-pdf"
+    ]
+  ],
+  [
+    "doi ppt thanh pdf",
+    [
+      "powerpoint-xuat-powerpoint-thanh-pdf"
+    ]
+  ],
+  [
+    "excel xoa dong trung lap",
+    [
+      "excel-xoa-du-lieu-trung-lap"
+    ]
+  ],
+  [
+    "excel tinh tong sum",
+    [
+      "excel-tinh-tong-bang-sum"
+    ]
+  ],
+  [
+    "word copy van ban",
+    [
+      "word-sao-chep-cat-va-dan-van-ban"
+    ]
+  ],
+  [
+    "word hoan tac thao tac",
+    [
+      "word-hoan-tac-thao-tac-vua-lam"
+    ]
+  ],
+  [
+    "windows chup vung man hinh",
+    [
+      "windows-chup-mot-vung-man-hinh"
+    ]
+  ],
+  [
+    "nen file zip windows",
+    [
+      "windows-nen-tep-hoac-thu-muc-thanh-zip"
+    ]
+  ],
+  [
+    "giai nen zip windows",
+    [
+      "windows-giai-nen-file-zip"
+    ]
+  ],
+  [
+    "ai khong doc dc file",
+    [
+      "ai-file-khong-doc"
+    ]
+  ],
+  [
+    "ai hua tao file ko co",
+    [
+      "ai-khong-tao-file"
+    ]
+  ],
+  [
+    "viet cau lenh cho ai",
+    [
+      "ai-cau-truc"
+    ]
+  ],
+  [
+    "ai tom tat tai lieu",
+    [
+      "ai-tom-tat"
+    ]
+  ],
+  [
+    "prompt soan email cong viec",
+    [
+      "ai-email"
+    ]
+  ],
+  [
+    "kinh dich 64 que",
+    [
+      "kinh-dich-la-gi"
+    ]
+  ],
+  [
+    "iphone het dung luong",
+    []
+  ],
+  [
+    "zalo bi danh cap tai khoan",
+    []
+  ],
+  [
+    "doi password facebook",
+    []
+  ],
+  [
+    "gmail quen mat khau",
+    []
+  ],
+  [
+    "tiktok bi hack",
+    []
+  ]
+];
+for(const [q,ids] of everydayCases){const hits=s.search(q);if(ids.length)assert(ids.includes(hits[0]?.x.id),q+' -> '+hits.slice(0,3).map(x=>x.x.id).join(', '));else assert.equal(hits.length,0,q)}console.log('Everyday cases: '+everydayCases.length+' / '+everydayCases.length+'; no-match: '+everydayCases.filter(x=>!x[1].length).length);

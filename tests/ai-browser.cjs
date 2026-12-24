@@ -105,6 +105,10 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   await page.locator('#hits .search-excerpt').first().waitFor();
   assert(await page.locator('#hits .search-excerpt').first().textContent().then(x=>x.includes('Tám quái gồm ba hào')));
   await page.locator('#clear').click();assert(await page.locator('#browseHome').isVisible());
+  // Everyday top-ranked results and honest no-match state, using the loaded full-text index.
+  const everyday=[["vlokup",["excel-tra-cuu-du-lieu-bang-vlookup"]],["ghep pfd",["pdf-merge"]],["wifi ko vao dc mang",["windows-ket-noi-wi-fi-tren-may-tinh","windows-xu-ly-khi-may-tinh-mat-ket-noi-internet"]],["may tinh cham qua",["windows-kiem-tra-ung-dung-ngon-cpu-ram","windows-kiem-tra-va-han-che-ung-dung-chay-khi-khoi-dong"]],["ai noi sai thi lam sao",["ai-ao-giac","ai-kiem-chung"]],["đổi mật khẩu Gmail",[]],["Facebook bị hack",[]],["điện thoại đầy bộ nhớ",[]]];
+  for(const [q,ids] of everyday){await page.locator('#query').fill(q);await page.locator('#search').click();if(ids.length){await page.waitForFunction(ids=>{const link=document.querySelector('#hits article a');return link&&ids.some(id=>link.getAttribute('href').endsWith(id+'.html'))},ids)}else{await page.waitForFunction(()=>document.getElementById('status').textContent.includes('chưa có bài phù hợp'));assert.equal(await page.locator('#hits article').count(),0)}}
+  await page.locator('#clear').click();
   // Wikipedia is opt-in only, never on input, submit, or opening the homepage.
   let wikiCalls=0, wikiFail=false, wikiDelay=false, wikiHold=null;
   await page.route('https://vi.wikipedia.org/w/api.php?*',async route=>{
