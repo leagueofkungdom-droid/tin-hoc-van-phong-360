@@ -159,6 +159,7 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   const exportedEvent=page.waitForEvent('download');await page.locator('#exportBackup').click();const exported=JSON.parse(fs.readFileSync(await (await exportedEvent).path(),'utf8'));
   assert.deepEqual(exported.data,legacy);
   async function importText(value,success){
+   await page.reload();assert.equal(await page.locator('#backupStatus').textContent(),'');
    await page.locator('#importBackup').setInputFiles({name:'restore.json',mimeType:'application/json',buffer:Buffer.from(value)});
    await page.locator('#mergeBackup').click();
    await page.waitForFunction(success=>{const s=document.getElementById('backupStatus').textContent;return success?s.includes('Đã gộp'):!!s&&!s.includes('Đã gộp')},success);
