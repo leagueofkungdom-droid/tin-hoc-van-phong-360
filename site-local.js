@@ -1,4 +1,5 @@
 "use strict";
+if(!window.__tcTheme&&document.currentScript){const s=document.createElement("script");s.src=new URL("theme.js",document.currentScript.src).href;document.head.append(s)}
 (()=>{const recentKey="tracuu365-recent-v1",feedbackKey="tracuu365-helpful-v1";function read(k,f){try{return JSON.parse(localStorage.getItem(k)||"null")??f}catch{return f}}function write(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}}
 const validPath=s=>typeof s==="string"&&/^(?:ai-bai\/|ai-giao-trinh\/|articles\/)?[a-z0-9-]+\.html$/.test(s);
 function history(){const h=read(recentKey,[]);return Array.isArray(h)?h.filter(x=>x&&validPath(x.path)&&typeof x.title==="string").slice(0,10):[]}
