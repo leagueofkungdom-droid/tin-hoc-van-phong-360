@@ -1,8 +1,8 @@
 name: Calendar I-A public preview browser
 on:
   push:
-    branches: [main]
-    paths: ['calendar/**','index.html','home.css','.github/workflows/lunar-preview.yml']
+    branches: [main, feature/calendar-ib]
+    paths: ['calendar/**','index.html','home.css','home-search.js','.github/workflows/lunar-preview.yml']
 permissions:
   contents: read
 jobs:
