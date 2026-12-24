@@ -7,6 +7,20 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
 (async()=>{
  const browser=await chromium.launch();
  try{
+ // The homepage's artwork must never push the primary input off a small screen.
+ {const context=await browser.newContext({viewport:{width:360,height:640},reducedMotion:'reduce'});const page=await context.newPage();await page.goto(base);
+  await page.waitForFunction(()=>!document.getElementById('randomArticle').disabled);
+  for(const font of ['normal','xl']){
+   await page.evaluate(font=>{localStorage.setItem('tracuu365-font-size-v1',font)},font);await page.reload();
+   await page.waitForFunction(font=>document.documentElement.dataset.font===font,font);
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'360px overflow at '+font);
+   assert(await page.evaluate(()=>{const r=document.getElementById('query').getBoundingClientRect(),b=document.getElementById('search').getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight&&b.width>=44&&b.height>=44}),'Search below first screen at '+font);
+   assert(!(await page.locator('.hero-art').isVisible()));assert.equal(await page.locator('.feature-art,.culture-art,.future-art').count(),6);
+   assert.equal(await page.locator('.future-card .tag').allTextContents().then(a=>a.filter(x=>x==='Sắp ra mắt').length),3);
+   assert(await page.evaluate(()=>[...document.querySelectorAll('svg use')].every(u=>document.querySelector(u.getAttribute('href')))));
+  }
+  await context.close();console.log('Homepage artwork mobile: 360px, normal and 20px font, search above fold');
+ }
  for(const width of [390,1280]){
   const context=await browser.newContext({viewport:{width,height:844},permissions:['clipboard-read','clipboard-write'],acceptDownloads:true});
   const page=await context.newPage();
@@ -133,7 +147,7 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   await page.unroute('https://vi.wikipedia.org/w/api.php?*');
   // Discovery: stable daily article, actual catalog destinations, no worker or automatic install prompt.
   await page.goto(base);await page.waitForFunction(()=>!document.getElementById('randomArticle').disabled);
-  const dailyHref=await page.locator('#dailyLink').getAttribute('href');assert(dailyHref&&fs.existsSync(dailyHref));
+  const dailyHref=await page.locator('#dailyLink').getAttribute('href');assert(dailyHref&&fs.existsSync(dailyHref));assert.equal(await page.locator('.hero-art').isVisible(),width>=960);assert.equal(await page.locator('.pick-art').count(),3);assert.equal(await page.locator('.daily-art').count(),1);
   await page.reload();await page.waitForFunction(()=>!document.getElementById('randomArticle').disabled);assert.equal(await page.locator('#dailyLink').getAttribute('href'),dailyHref);
   assert.equal(await page.evaluate(async()=>navigator.serviceWorker?(await navigator.serviceWorker.getRegistrations()).length:0),0);
   assert.equal(await page.locator('link[rel="manifest"]').count(),1);assert(await page.locator('#recentList a').count()<=5);await overflow();

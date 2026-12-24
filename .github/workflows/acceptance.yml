@@ -19,6 +19,7 @@ on:
       - 'ai-bai/**'
       - 'index.html'
       - 'home.css'
+      - 'hinh.css'
       - 'theme.css'
       - 'theme.js'
       - 'category.html'

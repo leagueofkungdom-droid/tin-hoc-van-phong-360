@@ -1,0 +1,27 @@
+/* Original editorial SVG artwork; decorative, lightweight, and never blocks search. */
+.art-defs{position:absolute;overflow:hidden;pointer-events:none}
+.hero-intro{display:block;max-width:930px;margin:0 auto 18px}
+.hero-copy{min-width:0}
+.hero-art{display:none}
+.hero-copy .lead{margin-bottom:0}
+.feature-heading,.future-heading{display:grid;grid-template-columns:minmax(0,1fr) 146px;align-items:center;gap:12px;margin-bottom:12px}
+.feature-heading .tag{color:var(--tc-brand);margin-bottom:6px}
+.feature-heading h3{margin:0}
+.feature-art,.culture-art,.future-art,.pick-art,.daily-art{display:block;width:100%;height:auto;aspect-ratio:10/7;pointer-events:none}
+.feature-art{max-width:146px}
+.culture-grid .culture{display:grid;grid-template-columns:minmax(0,1fr) 148px auto;align-items:center}
+.culture-art{max-width:148px}
+.future-heading{grid-template-columns:minmax(0,1fr) 100px;gap:8px;margin-bottom:0}
+.future-art{max-width:100px}
+.future-card .tag{margin-top:auto;padding-top:5px}
+.pick-grid>a{display:grid;grid-template-columns:90px minmax(0,1fr);align-items:center;gap:12px}
+.pick-copy{min-width:0;display:flex;flex-direction:column;gap:4px}
+.pick-art{max-width:90px}
+.daily-card{display:grid;grid-template-columns:156px minmax(0,1fr);gap:18px;align-items:center}
+.daily-art{max-width:156px}
+.daily-copy{min-width:0}
+.daily-copy #discoverStatus:empty{display:none}
+@media(min-width:960px){.hero-intro{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:24px;align-items:center;text-align:left;margin-bottom:20px}.hero-art{display:block;width:100%;height:auto;aspect-ratio:320/184;pointer-events:none}.hero-copy .lead{margin-inline:0}.hero-symbol{display:none}}
+@media(max-width:959px){.culture-grid .culture{grid-template-columns:minmax(0,1fr) 105px;gap:10px;align-items:start}.culture-grid .culture .outline-btn{grid-column:1/-1;justify-self:start}.future-heading{grid-template-columns:minmax(0,1fr) 86px}}
+@media(max-width:650px){.hero-intro{margin-bottom:16px}.hero-copy .lead{line-height:1.5}.feature-heading{grid-template-columns:minmax(0,1fr) 112px;gap:10px}.feature-art{max-width:112px}.culture-grid .culture{grid-template-columns:minmax(0,1fr) 92px}.future-heading{grid-template-columns:minmax(0,1fr) 92px}.daily-card{grid-template-columns:94px minmax(0,1fr);gap:12px;align-items:start}.daily-art{max-width:94px}.pick-grid>a{grid-template-columns:78px minmax(0,1fr);gap:10px}}
+@media(max-width:380px){.hero{padding-top:18px}.hero-copy .lead{font-size:1rem}.hero-intro{margin-bottom:12px}.feature-heading{grid-template-columns:minmax(0,1fr) 96px}.daily-card{grid-template-columns:78px minmax(0,1fr);gap:10px}.daily-card .outline-btn{padding:8px 10px;min-width:0;max-width:100%}}
