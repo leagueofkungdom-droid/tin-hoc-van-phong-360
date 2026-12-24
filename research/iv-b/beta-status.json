@@ -70,10 +70,28 @@
   "actualDateExceptionsImplemented": false,
   "stateCounts": {
     "Y": 1318,
-    "K": 2367,
+    "K": 2365,
     "G": 609,
     "B": 15,
-    "-": 731
+    "-": 733
   },
-  "firstReadingOnly": true
+  "firstReadingOnly": true,
+  "spotCorrections": [
+    {
+      "month": 9,
+      "index": 11,
+      "activity": "Khai trương",
+      "old": "K",
+      "new": "-",
+      "pdfPage": 544
+    },
+    {
+      "month": 9,
+      "index": 23,
+      "activity": "Khai trương",
+      "old": "K",
+      "new": "-",
+      "pdfPage": 549
+    }
+  ]
 }
