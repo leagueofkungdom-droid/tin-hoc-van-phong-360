@@ -53,7 +53,7 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   await page.waitForFunction(()=>document.getElementById('textbookStatus').textContent==='36/36 bài đã tự học');
   await other.close();
   // Direct anchors and mode controls.
-  await page.goto(base+'ai-hoc.html#library');await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Nhập từ khóa để tra cứu'));
+  await page.goto(base+'ai-hoc.html#library');await page.reload();await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Nhập từ khóa để tra cứu'));
   await page.waitForFunction(()=>Math.abs(document.getElementById('library').getBoundingClientRect().top-16)<50);
   assert.equal(await page.locator('.textbook-part[open]').count(),1);
   assert.equal(await page.locator('.quick-nav a').count(),4);
@@ -82,6 +82,31 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   assert((await page.locator('#output').inputValue()).includes('Nhiệm vụ:'));
   await page.locator('#task').fill('');await page.locator('#build').click();assert.equal(await page.locator('#output').inputValue(),'');
   await page.locator('#resetBuilder').click();await overflow();
+  // Homepage search stays inline; no native suggestion popup, full-text fetch on demand.
+  await page.goto(base);await page.waitForFunction(()=>document.getElementById('status').textContent.includes('nội dung bài viết'));
+  assert.equal(await page.locator('datalist').count(),0);
+  assert.equal(await page.locator('#browseHome').isVisible(),true);await overflow();
+  assert.equal(await page.locator('#domain option').count(),4);
+  assert.equal(await page.locator('#quickSearch button').count(),4);
+  await page.locator('#query').fill('Tám quái gồm ba hào');
+  await page.locator('#hits a[href="articles/kinh-dich-la-gi.html"]').waitFor();
+  await page.locator('#hits .search-excerpt').first().waitFor();
+  assert(await page.locator('#hits .search-excerpt').first().textContent().then(x=>x.includes('Tám quái gồm ba hào')));
+  await page.locator('#clear').click();assert(await page.locator('#browseHome').isVisible());
+  // Reading history and local backup round trip.
+  await page.goto(base+'ai-bai/ai-so-sanh.html');assert(await page.locator('.sample-block.result').isVisible());
+  await page.locator('.article-feedback button').first().click();
+  await page.goto(base);assert(await page.locator('#recentList a[href="ai-bai/ai-so-sanh.html"]').count());
+  await page.goto(base+'du-lieu-ca-nhan.html');await overflow();
+  const backupWait=page.waitForEvent('download');await page.locator('#exportBackup').click();const backup=await backupWait;
+  const savedBackup=JSON.parse(fs.readFileSync(await backup.path(),'utf8'));assert.equal(savedBackup.site,'tracuu365');assert.equal(savedBackup.data['tracuu365-ai-textbook-v1'].length,36);
+  await page.evaluate(()=>localStorage.setItem('tracuu365-ai-textbook-v1','["bai-01"]'));
+  await page.locator('#importBackup').setInputFiles({name:'backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(savedBackup))});
+  await page.locator('#mergeBackup').click();await page.waitForFunction(()=>document.getElementById('backupStatus').textContent.includes('Đã gộp'));
+  assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('tracuu365-ai-textbook-v1')).length),36);
+  await page.locator('#importBackup').setInputFiles({name:'bad.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({site:'tracuu365',version:1,data:{'tracuu365-ai-textbook-v1':['bai-99']}}))});
+  await page.locator('#mergeBackup').click();await page.waitForFunction(()=>document.getElementById('backupStatus').textContent.includes('không hợp lệ'));
+  assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('tracuu365-ai-textbook-v1')).length),36);
   // Part VIII runs against actual DOM, not mocks.
   await page.goto(base+'ai-giao-trinh/mau/part8-phong-thuc-hanh.html');await overflow();
   await page.locator('#query').fill('D5');await page.locator('#searchBtn').click();assert((await page.locator('#found').textContent()).includes('Không tìm thấy'));
