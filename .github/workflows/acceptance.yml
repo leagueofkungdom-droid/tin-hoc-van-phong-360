@@ -37,13 +37,18 @@ on:
       - 'tests/**'
       - 'huong-dan.css'
       - 'scripts/build-search-index.py'
+      - 'scripts/build-brand-assets.py'
+      - 'assets/**'
       - '.github/workflows/acceptance.yml'
 jobs:
   browser:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: python3 -m pip install pillow
+      - run: python3 scripts/build-brand-assets.py
       - run: python3 scripts/build-search-index.py
+      - run: python3 tests/seo.py
       - run: python3 tests/full-catalog.py
       - run: python3 tests/ai-catalog.py
       - run: node tests/ai-application-cases.cjs

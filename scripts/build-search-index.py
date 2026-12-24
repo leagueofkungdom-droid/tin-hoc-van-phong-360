@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://tracuu365.github.io/"
 def og(title, description, url):
     e = lambda v: escape(str(v), quote=True)
-    return '<meta property="og:title" content="'+e(title)+'"><meta property="og:description" content="'+e(description)+'"><meta property="og:type" content="article"><meta property="og:url" content="'+e(BASE+url)+'">'
+    return '<meta property="og:title" content="'+e(title)+'"><meta property="og:description" content="'+e(description)+'"><meta property="og:type" content="article"><meta property="og:url" content="'+e(BASE+url)+'"><meta property="og:image" content="https://tracuu365.github.io/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Tra Cứu 365 – Tra cứu nhanh, kiến thức dễ hiểu"><meta name="twitter:card" content="summary_large_image">'
 def reading_minutes(*values):
     return max(1, (sum(len(str(v).split()) for v in values if v) + 219)//220)
 
@@ -49,6 +49,8 @@ def static_page(a):
     return url
 
 def update_sitemap(urls):
+    # Only index standalone canonical pages, not query-driven duplicate views.
+    urls = [u for u in urls if "?" not in u]
     path = ROOT / "sitemap.xml"
     ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
     ET.register_namespace("", ns)
@@ -106,7 +108,7 @@ def sync_office(guides):
         nav = " ".join('<a href="'+cat_slug(k)+'.html"'+(' aria-current="page"' if k==cat else '')+'>'+k+'</a>' for k in categories)
         ai_portal = '<aside class="tc-reading-summary"><strong>Học AI có lộ trình</strong><p>Đây là nhóm hướng dẫn AI ứng dụng trong Tin học thực hành. Muốn học AI từ đầu hoặc tra cứu thư viện 550 mục, hãy đến <a href="ai-hoc.html">cổng học AI chính</a>.</p></aside>' if cat == "AI" else ""
         category_nav = '<details class="category-picker"><summary>Chọn chuyên mục Tin học ('+str(len(categories))+')</summary><nav class="category-links" aria-label="Danh mục">'+nav+'</nav></details>'
-        page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hướng dẫn {cat} | Tra Cứu 365</title><meta name="description" content="{len(items)} hướng dẫn {cat} bằng tiếng Việt."><link rel="canonical" href="{BASE}{cat_slug(cat)}.html"><link rel="stylesheet" href="huong-dan.css"><link rel="icon" href="tracuu360-icon.svg"><script src="theme.js" defer></script></head><body><header class="article-top"><div class="wrap"><a class="site-brand" href="./">TRA CỨU 365</a><a class="home-action" href="tin-hoc.html">Tìm hướng dẫn khác</a></div></header><main class="article-main"><nav class="crumbs"><a href="./">Trang chủ</a> › <a href="tin-hoc.html">Tin học</a> › {cat}</nav><div class="category-body"><h1>Hướng dẫn {cat}</h1><p>{len(items)} hướng dẫn từng bước bằng tiếng Việt.</p>{ai_portal}{category_nav}{''.join(sections)}</div></main></body></html>"""
+        page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hướng dẫn {cat} | Tra Cứu 365</title><meta name="description" content="{len(items)} hướng dẫn {cat} bằng tiếng Việt."><link rel="canonical" href="{BASE}{cat_slug(cat)}.html">{og("Hướng dẫn "+cat, str(len(items))+" hướng dẫn từng bước bằng tiếng Việt.", cat_slug(cat)+".html")}<link rel="stylesheet" href="huong-dan.css"><link rel="icon" href="tracuu360-icon.svg"><script src="theme.js" defer></script></head><body><header class="article-top"><div class="wrap"><a class="site-brand" href="./">TRA CỨU 365</a><a class="home-action" href="tin-hoc.html">Tìm hướng dẫn khác</a></div></header><main class="article-main"><nav class="crumbs"><a href="./">Trang chủ</a> › <a href="tin-hoc.html">Tin học</a> › {cat}</nav><div class="category-body"><h1>Hướng dẫn {cat}</h1><p>{len(items)} hướng dẫn từng bước bằng tiếng Việt.</p>{ai_portal}{category_nav}{''.join(sections)}</div></main></body></html>"""
         (ROOT / (cat_slug(cat)+".html")).write_text(page,encoding="utf-8")
     print(f"Synchronized {len(guides)} office pages and {len(categories)} category pages")
 
@@ -259,6 +261,25 @@ def build():
     target = ROOT / "data/search-index.json"
     target.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     build_content_index(guides)
+    # Keep textbook metadata and discovery catalog in sync with the actual published pages.
+    for path in sorted((ROOT/"ai-giao-trinh").glob("bai-*.html")):
+        text = path.read_text(encoding="utf-8")
+        if 'property="og:title"' not in text:
+            title = unescape(re.search(r"<title>(.*?)</title>",text,re.S)[1])
+            description = unescape(re.search(r'<meta name="description" content="([^"]*)"',text)[1])
+            rel = path.relative_to(ROOT).as_posix()
+            text = text.replace("</head>",og(title,description,rel)+"</head>",1)
+            path.write_text(text,encoding="utf-8")
+    discover_path = ROOT/"data/discover.json"
+    if discover_path.exists():
+        old = json.loads(discover_path.read_text(encoding="utf-8"))
+        extras = json.loads((ROOT/"data/search-content.json").read_text(encoding="utf-8"))["extra"]
+        def item(x):
+            return dict(id=x["id"],title=x["title"],category=x["category"],summary=x["summary"],url=x["id"]+".html" if x["domain"]=="tin-hoc" else x["url"])
+        catalog = {x["id"]:item(x) for x in rows+extras}
+        daily = [catalog[x["id"]] for x in old["daily"] if x["id"] in catalog]
+        assert daily and all((ROOT/x["url"]).is_file() for x in catalog.values())
+        discover_path.write_text(json.dumps({"daily":daily,"all":[{k:x[k] for k in ("id","title","url")} for x in catalog.values()]},ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
     update_sitemap(urls)
     print(f"Indexed {len(rows)} articles")
 
