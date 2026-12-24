@@ -17,3 +17,16 @@ jobs:
       - run: |
           python3 -m http.server 8765 >/tmp/age-http.log 2>&1 &
           node tests/ngay-gio-tuoi-browser.cjs
+
+      - name: Public website smoke test (after matching deployment)
+        env:
+          AGE_BASE_URL: https://tracuu365.github.io/
+        run: |
+          for i in $(seq 1 30); do
+            if curl -fsSL "$AGE_BASE_URL/ngay-gio-tuoi.js?iv-a=$GITHUB_SHA" -o /tmp/iv-a-public.js && cmp -s /tmp/iv-a-public.js ngay-gio-tuoi.js && curl -fsSL "$AGE_BASE_URL/ngay-gio-tuoi.html?iv-a=$GITHUB_SHA" -o /tmp/iv-a-public.html && cmp -s /tmp/iv-a-public.html ngay-gio-tuoi.html; then
+              node tests/ngay-gio-tuoi-browser.cjs
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Public deployment not yet matching source"; exit 1
