@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lịch Việt Nam – Tra Cứu 365 (bản thử nghiệm)</title><meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Tra cứu lịch âm dương Việt Nam, can chi và đếm ngược Tết, tính theo UTC+7.">
+<link rel="icon" href="../tracuu360-icon.svg"><link rel="stylesheet" href="calendar.css">
+<script src="am-lich.js" defer></script><script src="calendar-ui.js" defer></script></head>
+<body><header class="top"><a href="../index.html">← Tra Cứu 365</a><span>Văn hóa phương Đông</span></header>
+<main><h1>Lịch Việt Nam</h1><p class="lead">Tra ngày âm – dương, Can Chi và Tết Nguyên đán.</p>
+<p class="preview">Bản thử nghiệm • 1976–2100 • Giờ Việt Nam (UTC+7). Chưa đối chiếu bản lịch in gốc; ngày tương lai là dự báo.</p>
+<section class="card" aria-labelledby="calendar-heading"><h2 id="calendar-heading">Lịch tháng</h2>
+<div class="toolbar"><button id="prev" type="button" aria-label="Tháng trước">‹</button><label class="sr" for="month">Tháng dương</label><select id="month"></select><label class="sr" for="year">Năm dương</label><select id="year"></select><button id="next" type="button" aria-label="Tháng sau">›</button><button type="button" id="today">Hôm nay</button></div>
+<div class="legend">Số lớn: ngày dương · số nhỏ: ngày/tháng âm · N: tháng nhuận</div>
+<div class="week" aria-hidden="true"><span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span><span>CN</span></div>
+<div id="grid" class="grid" aria-label="Các ngày trong tháng"></div>
+<p class="selected" id="detail" aria-live="polite"></p><p id="uncertain" class="warning" hidden></p></section>
+<div class="columns"><section class="card" aria-labelledby="solar-heading"><h2 id="solar-heading">Dương → Âm</h2>
+<form id="solar-form"><label for="solar">Ngày dương lịch</label><input id="solar" type="date" min="1976-01-01" max="2100-12-31" required><button type="submit" class="primary">Đổi sang âm lịch</button></form><p id="solar-result" class="result" aria-live="polite"></p></section>
+<section class="card" aria-labelledby="lunar-heading"><h2 id="lunar-heading">Âm → Dương</h2>
+<form id="lunar-form"><label for="lunar-year">Năm âm lịch</label><select id="lunar-year"></select><label for="lunar-month">Tháng âm lịch</label><select id="lunar-month"></select><label for="lunar-day">Ngày âm lịch</label><select id="lunar-day"></select><button class="primary" type="submit">Đổi sang dương lịch</button></form><p class="result" id="lunar-result" aria-live="polite"></p></section></div>
+<section class="card"><h2>Đếm ngược Tết</h2><p id="tet" class="selected" aria-live="polite"></p><small>Tính từ ngày hiện tại ở Việt Nam, không phải ngày đang chọn.</small></section>
+<section class="card"><h2>Cách tính và giới hạn</h2><p>Ngày đổi lúc 00:00 UTC+7. Tháng âm bắt đầu vào ngày có sóc; tháng 11 chứa Đông chí. Can Chi tháng tính theo tháng âm, tháng nhuận dùng Can Chi của tháng thường cùng số.</p><p>Dùng thuật toán Meeus, VSOP87D, IAU 2000B và mô hình ΔT Skyfield 1.53. Dữ liệu thiên văn đối chiếu JPL DE440s và USNO. Dự báo xa có thể thay đổi vì chưa biết chính xác tốc độ tự quay của Trái Đất.</p><p>Không sử dụng để xác định lịch nghỉ pháp lý trong tương lai. Không có chức năng phán ngày tốt xấu. Phạm vi 01/01/1976–31/12/2100 dương lịch.</p><p><a href="SOURCES.md">Nguồn và giấy phép</a> · <a href="TEST-REPORT.md">Báo cáo kiểm thử</a></p></section>
+</main><footer>Tra Cứu 365 · Miễn phí, không tài khoản · Tính toán tại thiết bị</footer></body></html>

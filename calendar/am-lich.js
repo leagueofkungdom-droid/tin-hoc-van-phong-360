@@ -98,6 +98,7 @@ function deltaT(jd) {
 const TERMS = [[-.4072,0,0,1,0],[.17241,1,1,0,0],[.01608,0,0,2,0],[.01039,0,0,0,2],[.00739,1,-1,1,0],[-.00514,1,1,1,0],[.00208,2,2,0,0],[-.00111,0,0,1,-2],[-.00057,0,0,1,2],[.00056,1,1,2,0],[-.00042,0,0,3,0],[.00042,1,1,0,2],[.00038,1,1,0,-2],[-.00024,1,-1,2,0],[-.00007,0,2,1,0],[.00004,0,0,2,-2],[.00004,0,3,0,0],[.00003,0,1,1,-2],[.00003,0,0,2,2],[-.00003,0,1,1,2],[.00003,0,-1,1,2],[-.00002,0,-1,1,-2],[-.00002,0,1,3,0],[.00002,0,0,4,0]];
 const PLANET = [[299.77,.107408,325],[251.88,.016321,165],[251.83,26.651886,164],[349.42,36.412478,126],[84.66,18.206239,110],[141.74,53.303771,62],[207.14,2.453732,60],[154.84,7.30686,56],[34.52,27.261239,47],[207.19,.121824,42],[291.34,1.844379,40],[161.72,24.198154,37],[239.56,25.513099,35],[331.55,3.592518,23]];
 const cache = new Map();
+const moonMidnight = new Map();
 function newMoon(k) { // số ngày Julius (lịch Việt Nam) của ngày sóc
   if (cache.has(k)) return cache.get(k);
   const T = k / 1236.85, E = 1 - .002516*T - .0000074*T*T;
@@ -109,6 +110,8 @@ function newMoon(k) { // số ngày Julius (lịch Việt Nam) của ngày sóc
   for (const [c, e, a, b, f] of TERMS) jde += c * E**e * sin(a*M + b*P + f*F);
   PLANET.forEach(([a, b, c], i) => jde += c * 1e-6 * sin(a + b*k - (i ? 0 : .009173*T*T)));
   const day = Math.floor(jde - deltaT(jde)/86400 + 7/24 + .5);
+  const local=jde-deltaT(jde)/86400+7/24+.5;
+  moonMidnight.set(day,Math.abs(local-Math.round(local))*86400);
   cache.set(k, day); return day;
 }
 // Numerical VSOP87D Earth coefficients, Greg Miller 2021 (public domain declaration).
@@ -182,5 +185,11 @@ function lunarToSolar(y, m, d, leap = false) {
   const j = x.start + d - 1; inRange(j); return civil(j);
 }
 const api = { solarToLunar, lunarToSolar, lunarYear, civil };
+// Report prediction uncertainty near either boundary of the selected lunar month.
+api.nearMidnightMonth = s => {
+ const [y,m,d]=s.split("-").map(Number),j=jdn(y,m,d),l=solarToLunar(y,m,d);
+ const x=lunarYear(l.year).find(x=>j>=x.start&&j<x.start+x.days);
+ return [x.start,x.start+x.days].some(k=>(moonMidnight.get(k)??Infinity)<=120);
+};
 if (typeof module !== "undefined") module.exports = api; else g.AmLich = api;
 })(globalThis);

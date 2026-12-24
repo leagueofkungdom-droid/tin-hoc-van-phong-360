@@ -37,3 +37,12 @@ Không làm lệch nhãn tháng/tháng nhuận trong bộ đối chiếu này, n
 Cổng phát hành vẫn KHÔNG ĐẠT. Chưa sửa lõi theo yêu cầu giữ nguyên logic; không sửa bảng PyEphem. Bước kỹ thuật tiếp theo: thống nhất mô hình ΔT có nguồn và phiên bản, đánh giá độ nhạy các mốc tương lai, cải thiện phép tính kinh độ Mặt Trời rồi kiểm lại toàn bộ; không dùng ngoại lệ hard-code. Không dựng giao diện.
 
 Nguồn bản quyền: bản gốc amlich-aa98.js ở Leipzig không truy cập được khi kiểm tra; một số bản sao ghi quyền dùng cá nhân/phi thương mại. Không lấy mã từ đó; tuyên bố nguồn gốc bản Claude do người dùng cung cấp chưa phải xác minh pháp lý độc lập.
+
+## V2 — kiểm chứng thiên văn đạt (chưa phát hành)
+Commit c30847c8fdcb05a389ce8b4b239e79039aad2347; https://github.com/tracuu365/tracuu365.github.io/actions/runs/51554516720
+- DE440s 1558/1558 tháng, không sai ngày/độ dài/nhãn; 25/25 sóc sát nửa đêm; 129/129 ca trung khí sát nửa đêm (258/258 phép so cung).
+- USNO 286/286, không sai; roundtrip 45656/45656, bốn múi giờ đồng nhất, SHA256 e091aad3bc1058cf57635d27a4bb318608587e60b26d04e2d791cb723d3e068b.
+- PyEphem cũ 1554/1558, bốn khác biệt đã giải thích, không sửa bảng.
+- Xác định nguồn lịch in cần đối chiếu: Trần Tiến Bình, Lịch Việt Nam thế kỉ XX-XXI (1901-2100) & niên biểu lịch sử Việt Nam, NXB Khoa học Tự nhiên và Công nghệ, 2013, 782 trang. Thư mục https://phucvu.thuvientphcm.gov.vn/Item/ItemDetail/746128 ; chưa đọc được các bảng ngày bên trong sách.
+- Tết 1985 xác nhận qua bài Hoàng Xuân Hãn dẫn lịch in Hà Nội; Tết 2007 qua thông báo trên Cổng TTĐT Chính phủ và tin đương thời Tuổi Trẻ https://tuoitre.vn/sang-mai-20-2-2007-tuoi-tre-ra-so-tan-nien-187800.htm . Không coi các website lịch thương mại là nguồn độc lập.
+- Bản giao diện thử nghiệm trên nhánh riêng, noindex, không triển khai main. Chưa nghiệm thu lịch in gốc. Mô hình thời gian tương lai có bất định.
