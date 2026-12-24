@@ -67,5 +67,205 @@
   ],
   "independentVerified": 0,
   "overlaps": [],
-  "runtimeAllowed": false
+  "runtimeAllowed": false,
+  "sameSourceSecondRead": {
+    "total": 27,
+    "unchanged": 22,
+    "corrected": 3,
+    "unresolved": 2,
+    "independentVerified": 0,
+    "details": [
+      {
+        "id": "M01-D00",
+        "canChi": "Giáp Tý",
+        "figure": "SK1619_figure_00726",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D01",
+        "canChi": "Ất Sửu",
+        "figure": "SK1619_figure_00727",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D02",
+        "canChi": "Bính Dần",
+        "figure": "SK1619_figure_00728",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D03",
+        "canChi": "Đinh Mão",
+        "figure": "SK1619_figure_00729",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D04",
+        "canChi": "Mậu Thìn",
+        "figure": "SK1619_figure_00730",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D05",
+        "canChi": "Kỷ Tỵ",
+        "figure": "SK1619_figure_00731",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D06",
+        "canChi": "Canh Ngọ",
+        "figure": "SK1619_figure_00732",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D07",
+        "canChi": "Tân Mùi",
+        "figure": "SK1619_figure_00733",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D08",
+        "canChi": "Nhâm Thân",
+        "figure": "SK1619_figure_00734",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D09",
+        "canChi": "Quý Dậu",
+        "figure": "SK1619_figure_00735",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D10",
+        "canChi": "Giáp Tuất",
+        "figure": "SK1619_figure_00736",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D13",
+        "canChi": "Đinh Sửu",
+        "figure": "SK1619_figure_00739",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D17",
+        "canChi": "Tân Tỵ",
+        "figure": "SK1619_figure_00743",
+        "status": "same-source-rechecked-unresolved",
+        "notes": "Ảnh 18: chữ chi trong tiêu đề có hình gần 己; chưa đủ căn cứ xác nhận 巳, giữ khóa Tân Tỵ theo chu kỳ Can Chi và đánh dấu sai khác với tiêu đề; không sửa bản gốc."
+      },
+      {
+        "id": "M01-D18",
+        "canChi": "Nhâm Ngọ",
+        "figure": "SK1619_figure_00744",
+        "status": "same-source-rechecked-corrected",
+        "notes": "Ảnh 19, cột Nghi: sau 移徙 là 裁衣; không ghi 解除."
+      },
+      {
+        "id": "M01-D20",
+        "canChi": "Giáp Thân",
+        "figure": "SK1619_figure_00746",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D24",
+        "canChi": "Mậu Tý",
+        "figure": "SK1619_figure_00750",
+        "status": "same-source-rechecked-unresolved",
+        "notes": "Ảnh 25: có vết mực mờ bên trái 災煞 天火; không thể xác định có chữ bị mất hay vết mực. Giữ hai mục đọc rõ, không coi danh sách hung thần đã đầy đủ."
+      },
+      {
+        "id": "M01-D28",
+        "canChi": "Nhâm Thìn",
+        "figure": "SK1619_figure_00754",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D32",
+        "canChi": "Bính Thân",
+        "figure": "SK1619_figure_00758",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D34",
+        "canChi": "Mậu Tuất",
+        "figure": "SK1619_figure_00760",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D37",
+        "canChi": "Tân Sửu",
+        "figure": "SK1619_figure_00763",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D38",
+        "canChi": "Nhâm Dần",
+        "figure": "SK1619_figure_00764",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D41",
+        "canChi": "Ất Tỵ",
+        "figure": "SK1619_figure_00767",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D42",
+        "canChi": "Bính Ngọ",
+        "figure": "SK1619_figure_00768",
+        "status": "same-source-rechecked-corrected",
+        "notes": "Ảnh 43, cột Nghi: sau 嫁娶 là 解除, không ghi 進人口 hoặc 移徙."
+      },
+      {
+        "id": "M01-D43",
+        "canChi": "Đinh Mùi",
+        "figure": "SK1619_figure_00769",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D44",
+        "canChi": "Mậu Thân",
+        "figure": "SK1619_figure_00770",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D46",
+        "canChi": "Canh Tuất",
+        "figure": "SK1619_figure_00772",
+        "status": "same-source-rechecked-no-material-change",
+        "notes": "So lại bốn nhóm với ảnh nguồn lần hai; vẫn chưa đối chiếu chứng bản độc lập."
+      },
+      {
+        "id": "M01-D52",
+        "canChi": "Bính Thìn",
+        "figure": "SK1619_figure_00778",
+        "status": "same-source-rechecked-corrected",
+        "notes": "Ảnh 53, cột Nghi: sau 嫁娶 ghi 進人口, không ghi 移徙."
+      }
+    ]
+  },
+  "duplicates": [],
+  "structureValid": true
 }
