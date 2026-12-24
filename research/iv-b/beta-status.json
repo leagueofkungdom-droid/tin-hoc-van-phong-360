@@ -1,5 +1,5 @@
 {
-  "version": "beta-0.3",
+  "version": "beta-0.4",
   "coverage": 720,
   "total": 720,
   "activities": 7,
@@ -64,16 +64,16 @@
     ]
   },
   "source": "HK-VI-T2 (user supplied; PDF page numbers); month Dần uses source-specific comparison already in repository",
-  "disputedCells": 15,
+  "disputedCells": 0,
   "missing": 0,
   "independentFullVerification": false,
   "actualDateExceptionsImplemented": false,
   "stateCounts": {
-    "Y": 1318,
-    "K": 2365,
+    "Y": 1321,
+    "K": 2378,
     "G": 609,
-    "B": 15,
-    "-": 733
+    "B": 0,
+    "-": 732
   },
   "firstReadingOnly": true,
   "spotCorrections": [
@@ -93,5 +93,24 @@
       "new": "-",
       "pdfPage": 549
     }
-  ]
+  ],
+  "fullSourceRereadComplete": false,
+  "finalAudit": {
+    "previousDisputedCells": 15,
+    "resolvedByHanFacsimile": 14,
+    "resolvedByExplicitSourceRule": 1,
+    "changedCells": 20,
+    "rowsScreened": 720,
+    "headingTextMatched": 716,
+    "headingUnresolved": 4,
+    "ruleApplicableRows": 312,
+    "ruleCellChecks": 1182,
+    "ruleCellMatches": 1175,
+    "ruleFlags": 7,
+    "fullCellSourceVerification": false,
+    "latestKnownBrowserSuccess": "00eb72347bc497dc9114dcffb5ca3ddc9e8988f8",
+    "physicalIPhoneTested": false,
+    "releaseGate": "hold-final-acceptance",
+    "nextPhaseAllowed": false
+  }
 }
