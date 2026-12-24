@@ -110,7 +110,113 @@
     "fullCellSourceVerification": false,
     "latestKnownBrowserSuccess": "00eb72347bc497dc9114dcffb5ca3ddc9e8988f8",
     "physicalIPhoneTested": false,
-    "releaseGate": "hold-final-acceptance",
-    "nextPhaseAllowed": false
+    "releaseGate": "technical-beta-frozen; full source collation incomplete",
+    "nextPhaseAllowed": false,
+    "technicalAcceptance": {
+      "commit": "b4435710b8d5c4482d3e42910c9ffe9f384c0e6b",
+      "branch": "stable/iv-b-beta-0.4",
+      "workflowRuns": [
+        {
+          "name": "Calendar I-A public preview browser",
+          "id": 51623866610,
+          "conclusion": "success"
+        },
+        {
+          "name": "Traditional calendar acceptance",
+          "id": 51623866632,
+          "conclusion": "success"
+        },
+        {
+          "name": "Age and traditional date lookup acceptance",
+          "id": 51623866033,
+          "conclusion": "success"
+        },
+        {
+          "name": "Vietnam lunar calendar audit",
+          "id": 51623866017,
+          "conclusion": "success"
+        },
+        {
+          "name": "Festival library acceptance",
+          "id": 51623866603,
+          "conclusion": "success"
+        },
+        {
+          "name": "Choose day beta browser acceptance",
+          "id": 51623866597,
+          "conclusion": "success"
+        },
+        {
+          "name": "pages build and deployment",
+          "id": 51623863911,
+          "conclusion": "success"
+        }
+      ],
+      "localAndPublicBrowser": [
+        "Chromium desktop",
+        "iPhone 13 WebKit emulation",
+        "iPhone SE WebKit emulation"
+      ],
+      "physicalIPhoneTested": false
+    },
+    "flagSourceReview": [
+      {
+        "month": 2,
+        "index": 17,
+        "pdfPages": [
+          348,
+          349
+        ],
+        "result": "Bản Việt ghi Vãng vong nhưng không ghi xuất hành ở Nên hoặc Kiêng; ảnh Hán chưa mở được. Giữ không ghi, không chuyển sang Nghi."
+      },
+      {
+        "month": 6,
+        "index": 30,
+        "pdfPages": [
+          468
+        ],
+        "result": "Bản Việt ghi Vãng vong nhưng dòng Kiêng để trống; ảnh Hán chưa mở được. Giữ không ghi cho cả ba việc; không kết luận được phép."
+      },
+      {
+        "month": 9,
+        "index": 17,
+        "pdfPages": [
+          546
+        ],
+        "result": "Bản Việt ghi Thiên tặc, mục Nên/Kiêng không ghi xuất hành. Giữ không ghi, cần ảnh Hán trước khi đổi."
+      },
+      {
+        "month": 12,
+        "index": 0,
+        "source": "SK1619_figure_01389",
+        "result": "Ảnh Hán trực tiếp xác nhận không ghi bảy việc, không có danh sách Kỵ; giữ ô trống dù quy tắc riêng gợi ý kiêng."
+      }
+    ],
+    "headingSupplement": [
+      {
+        "month": 1,
+        "index": 17,
+        "pdfPage": 321,
+        "heading": "Tân Tị – Bình"
+      },
+      {
+        "month": 6,
+        "index": 11,
+        "pdfPage": 459,
+        "heading": "Ất Hợi – Định"
+      },
+      {
+        "month": 10,
+        "index": 30,
+        "pdfPage": 583,
+        "heading": "Giáp Ngọ – Nguy"
+      },
+      {
+        "month": 10,
+        "index": 31,
+        "pdfPage": 583,
+        "heading": "Ất Mùi – Thành"
+      }
+    ]
   }
 }
