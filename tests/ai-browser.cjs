@@ -62,7 +62,7 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   await page.locator('#library .library-mode[data-kind="Hỏi đáp"]').click();
   for(const chip of await page.locator('[data-faq-query]').all()){const id=await chip.getAttribute('data-faq-id');await chip.click();assert(await page.locator('[data-id='+JSON.stringify(id)+']').count(),id)}
   await page.locator('#clear').click();
-  await page.locator('.quick-nav a[href="#practice-library"]').click();assert(await page.locator('#practice-library').evaluate(e=>e.open));
+  await page.locator('.quick-nav a[href="#practice-library"]').click();await page.waitForFunction(()=>document.getElementById('practice-library').open);
   await page.goto(base+'ai-hoc.html#builder');await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Nhập từ khóa để tra cứu'));assert.equal(await page.locator('#role').evaluate(e=>e.tagName),'TEXTAREA');
   await page.locator('#clear').click();
   // Catalog search: exact title and accent-free title for representative types.
@@ -82,6 +82,12 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   assert((await page.locator('#output').inputValue()).includes('Nhiệm vụ:'));
   await page.locator('#task').fill('');await page.locator('#build').click();assert.equal(await page.locator('#output').inputValue(),'');
   await page.locator('#resetBuilder').click();await overflow();
+  // A deliberately static example; replay is optional and disabled in reduced-motion mode.
+  await page.goto(base+'ai-hoc.html');await page.locator('#replayDemo').click();assert(await page.locator('.ai-mini-demo.replay').count());
+  await page.emulateMedia({reducedMotion:'reduce'});await page.reload();await page.locator('#replayDemo').click();assert.equal(await page.locator('.ai-mini-demo.replay').count(),0);
+  await page.goto(base);assert.equal(await page.locator('.hero').evaluate(e=>getComputedStyle(e).animationName),'none');
+  await page.locator('#query').focus();const placeholder=await page.locator('#query').getAttribute('placeholder');assert(placeholder.includes('Excel'));
+  await page.emulateMedia({reducedMotion:'no-preference'});
   // Homepage search stays inline; no native suggestion popup, full-text fetch on demand.
   await page.goto(base);await page.waitForFunction(()=>document.getElementById('status').textContent.includes('nội dung bài viết'));
   assert.equal(await page.locator('datalist').count(),0);
@@ -94,7 +100,7 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   assert(await page.locator('#hits .search-excerpt').first().textContent().then(x=>x.includes('Tám quái gồm ba hào')));
   await page.locator('#clear').click();assert(await page.locator('#browseHome').isVisible());
   // Reading history and local backup round trip.
-  await page.goto(base+'ai-bai/ai-so-sanh.html');assert(await page.locator('.sample-block.result').isVisible());
+  await page.goto(base+'ai-bai/ai-so-sanh.html');assert(await page.locator('.sample-block.result').isVisible());await page.locator('.reading-progress').waitFor({state:'attached'});await page.evaluate(()=>window.scrollTo(0,document.documentElement.scrollHeight));await page.waitForFunction(()=>Number(document.querySelector('.reading-progress').style.transform.match(/scaleX\(([^)]+)\)/)?.[1])>.9);
   await page.locator('.article-feedback button').first().click();
   await page.goto(base);assert(await page.locator('#recentList a[href="ai-bai/ai-so-sanh.html"]').count());
   await page.goto(base+'du-lieu-ca-nhan.html');await overflow();
