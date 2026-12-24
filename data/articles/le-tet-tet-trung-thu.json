@@ -1,0 +1,42 @@
+{
+  "id": "le-tet-tet-trung-thu",
+  "domain": "le-tet",
+  "category": "Lễ Tết và phong tục",
+  "title": "Tết Trung thu",
+  "summary": "Rằm tháng Tám âm lịch, ngày hội của trẻ em và dịp sum họp gia đình.",
+  "keywords": [
+    "ram thang tam 15 thang 8 ruoc den mua lan banh trung thu chu cuoi",
+    "âm lịch 15/8"
+  ],
+  "sections": [
+    {
+      "heading": "Ngày và ý nghĩa",
+      "text": "Trung thu là lễ hội mùa thu ở nhiều nơi Đông Á. Tại Việt Nam, hoạt động dành cho trẻ em có vị trí nổi bật; gia đình cũng có dịp gặp mặt, ngắm trăng và thưởng thức bánh."
+    },
+    {
+      "heading": "Phong tục và địa phương",
+      "text": "Rước đèn, múa lân, phá cỗ, bánh nướng và bánh dẻo là những hình ảnh quen thuộc. Phố cổ Hà Nội, Hội An và khu vực Chợ Lớn có những không gian tổ chức khác nhau. Truyện chú Cuội và chị Hằng là các hình tượng dân gian, không phải sự kiện thiên văn."
+    },
+    {
+      "heading": "Lưu ý khi tổ chức",
+      "text": "Ưu tiên đèn an toàn, thực phẩm có nguồn gốc rõ ràng và hoạt động phù hợp trẻ em. Không nhất thiết mua quà đắt tiền. Ngày rằm theo lịch không đồng nghĩa trăng tròn chính xác lúc nửa đêm."
+    },
+    {
+      "heading": "Tra ngày",
+      "text": "Chọn năm trong thư viện để xem ngày dương dự kiến. Thời gian chương trình ở trường học hoặc địa phương có thể sớm hơn ngày 15/8 âm lịch."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vietnam Tourism – Tết Trung Thu kỳ diệu của Việt Nam",
+      "url": "https://vietnam.travel/vi/things-to-do/vietnams-magical-mid-autumn-festival/"
+    },
+    {
+      "title": "Vietnam Tourism – Tất cả về bánh trung thu của Việt Nam",
+      "url": "https://vietnam.travel/vi/things-to-do/all-about-vietnams-mooncakes/"
+    }
+  ],
+  "updated": "2026-12-24",
+  "calendarType": "âm",
+  "calendarDate": "15/8"
+}

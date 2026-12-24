@@ -1,0 +1,38 @@
+{
+  "id": "le-tet-tet-duong-lich",
+  "domain": "le-tet",
+  "category": "Lễ Tết và phong tục",
+  "title": "Tết Dương lịch",
+  "summary": "Ngày đầu tiên của năm dương lịch Gregorian, khác với Tết Nguyên đán.",
+  "keywords": [
+    "nam moi duong lich 1 thang 1 countdown giao thua duong lich",
+    "dương lịch 1/1"
+  ],
+  "sections": [
+    {
+      "heading": "Ngày và cách xác định",
+      "text": "Ngày 1/1 là mốc mở đầu năm dương lịch Gregorian, cố định theo lịch dân sự. Tết Nguyên đán lại được xác định theo lịch âm dương nên ngày dương thay đổi giữa các năm."
+    },
+    {
+      "heading": "Sinh hoạt",
+      "text": "Các hình thức đón năm mới có thể gồm gặp gỡ, chúc mừng, sự kiện đếm ngược và hoạt động cộng đồng. Đây không phải dịp bắt buộc áp dụng những tục lệ của Tết cổ truyền."
+    },
+    {
+      "heading": "Lưu ý",
+      "text": "Ngày 1/1 là ngày kỷ niệm cố định. Thời gian nghỉ và chương trình sự kiện có thể thay đổi theo năm và nơi làm việc. Thư viện không cung cấp lịch nghỉ pháp lý hiện hành."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vietnam Tourism – Các lễ hội và ngày lễ Việt Nam",
+      "url": "https://vietnam.travel/vi/things-to-do/top-festivals-vietnam/"
+    },
+    {
+      "title": "Báo Chính phủ – Ngày nghỉ có hưởng lương (giải thích năm 2022, không phải lịch nghỉ hiện hành)",
+      "url": "https://baochinhphu.vn/ngay-nghi-co-huong-luong-gom-nhung-ngay-nao-102220106153942439.htm"
+    }
+  ],
+  "updated": "2026-12-24",
+  "calendarType": "dương",
+  "calendarDate": "1/1"
+}

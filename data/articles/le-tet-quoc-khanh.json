@@ -1,0 +1,38 @@
+{
+  "id": "le-tet-quoc-khanh",
+  "domain": "le-tet",
+  "category": "Lễ Tết và phong tục",
+  "title": "Quốc khánh Việt Nam 2/9",
+  "summary": "Kỷ niệm ngày công bố Tuyên ngôn Độc lập tại Quảng trường Ba Đình năm 1945.",
+  "keywords": [
+    "quoc khanh 2 thang 9 tuyen ngon doc lap ba dinh 1945",
+    "dương lịch 2/9"
+  ],
+  "sections": [
+    {
+      "heading": "Sự kiện lịch sử",
+      "text": "Ngày 2/9/1945 tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, công bố thành lập nước Việt Nam Dân chủ Cộng hòa."
+    },
+    {
+      "heading": "Sinh hoạt kỷ niệm",
+      "text": "Treo cờ, lễ tưởng niệm, hoạt động văn hóa và triển lãm lịch sử là những hình thức thường gặp. Nội dung và quy mô chương trình khác nhau theo địa phương và năm tổ chức."
+    },
+    {
+      "heading": "Tra cứu",
+      "text": "Ngày Quốc khánh là ngày 2/9 dương lịch. Công cụ chỉ đánh dấu mốc kỷ niệm; ngày nghỉ liền kề hoặc nghỉ bù cần xem thông báo của cơ quan có thẩm quyền."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Báo Chính phủ – Hà Nội trong ngày Quốc khánh 2/9",
+      "url": "https://baochinhphu.vn/ha-noi-trong-ngay-quoc-khanh-2-9-102278472.htm"
+    },
+    {
+      "title": "Vietnam Tourism – Các lễ hội và ngày lễ Việt Nam",
+      "url": "https://vietnam.travel/vi/things-to-do/top-festivals-vietnam/"
+    }
+  ],
+  "updated": "2026-12-24",
+  "calendarType": "dương",
+  "calendarDate": "2/9"
+}

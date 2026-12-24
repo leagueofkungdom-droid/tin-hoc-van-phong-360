@@ -1,0 +1,46 @@
+{
+  "id": "le-tet-tet-nguyen-dan",
+  "domain": "le-tet",
+  "category": "Lễ Tết và phong tục",
+  "title": "Tết Nguyên đán",
+  "summary": "Tết cổ truyền bắt đầu vào mùng 1 tháng Giêng, là dịp đoàn tụ, tưởng nhớ tổ tiên và đón năm mới âm lịch.",
+  "keywords": [
+    "tet am lich tet co truyen mung mot mung hai mung ba banh chung banh tet li xi",
+    "âm lịch 1–3/1"
+  ],
+  "sections": [
+    {
+      "heading": "Ngày và nguồn gốc",
+      "text": "Tết mở đầu năm âm lịch, thường vào cuối tháng 1 hoặc tháng 2 dương lịch. Các tập tục hình thành qua nhiều thế hệ; truyện Lang Liêu giải thích bánh chưng, bánh giầy thuộc truyền thuyết, không phải chứng cứ định niên đại của lễ Tết."
+    },
+    {
+      "heading": "Phong tục thường gặp",
+      "text": "Dọn dẹp nhà cửa, chuẩn bị mâm cơm, sum họp, thăm hỏi, mừng tuổi và tưởng nhớ người đã khuất. Xông nhà là một tập tục gắn với niềm tin cầu may, không phải phương pháp dự đoán vận mệnh."
+    },
+    {
+      "heading": "Khác biệt vùng miền",
+      "text": "Bánh chưng, hoa đào thường gắn với miền Bắc; bánh tét, hoa mai rất quen thuộc ở miền Nam. Bánh tét cũng phổ biến ở nhiều nơi miền Trung. Món ăn và cách đón Tết phụ thuộc từng gia đình, không có một mâm cỗ bắt buộc."
+    },
+    {
+      "heading": "Tra cứu và lưu ý",
+      "text": "Mùng 1, 2, 3 được đánh dấu trong công cụ lịch. Đêm cuối tháng Chạp có thể là ngày 29 hoặc 30; lịch nghỉ thực tế phụ thuộc thông báo chính thức. Lời chúc và thăm hỏi quan trọng hơn giá trị vật chất."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cục Du lịch Quốc gia Việt Nam – Cẩm nang Tết",
+      "url": "https://vietnam.travel/vi/things-to-do/tet-vietnam-lunar-new-year/"
+    },
+    {
+      "title": "Báo Chính phủ – Tết cổ truyền xưa và nay",
+      "url": "https://thanglong.baochinhphu.vn/tet-co-truyen-xua-va-nay-van-duy-tri-nhung-phong-tuc-dac-sac-10322203.htm"
+    },
+    {
+      "title": "Vietnam Tourism – Tết: Truyền thống, đoàn tụ và hương vị",
+      "url": "https://vietnam.travel/vi/things-to-do/tet-tradition-reunion-taste/"
+    }
+  ],
+  "updated": "2026-12-24",
+  "calendarType": "âm",
+  "calendarDate": "1–3/1"
+}

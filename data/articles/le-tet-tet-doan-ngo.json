@@ -1,0 +1,46 @@
+{
+  "id": "le-tet-tet-doan-ngo",
+  "domain": "le-tet",
+  "category": "Lễ Tết và phong tục",
+  "title": "Tết Đoan ngọ",
+  "summary": "Mùng 5 tháng Năm âm lịch, còn gọi là Tết Đoan dương; gắn với mùa vụ và sinh hoạt gia đình.",
+  "keywords": [
+    "tet giet sau bo doan duong mung 5 thang 5 ruou nep banh tro",
+    "âm lịch 5/5"
+  ],
+  "sections": [
+    {
+      "heading": "Ngày và nguồn gốc",
+      "text": "Đoan ngọ hiện diện ở Việt Nam và một số nước Đông Á. Tư liệu về triều Lê cho thấy ngày này có nghi lễ cung đình; sinh hoạt dân gian lại có nhiều cách đón khác nhau. Không nên quy toàn bộ phong tục Việt Nam về một truyền thuyết duy nhất."
+    },
+    {
+      "heading": "Phong tục và vùng miền",
+      "text": "Ở miền Bắc, cơm rượu nếp, bánh gio và quả đầu mùa khá quen thuộc. Tư liệu về Huế ghi nhận thịt vịt, chè kê trong một số mâm lễ; bánh ú cũng gặp ở miền Nam. Đây là những ví dụ, không phải quy định cho mọi gia đình."
+    },
+    {
+      "heading": "Niềm tin và sức khỏe",
+      "text": "Tên dân gian 'giết sâu bọ' phản ánh mong muốn tránh bệnh tật và mùa màng thuận lợi. Ăn cơm rượu, quả chua hay bánh tro không thay thế thuốc điều trị ký sinh trùng hoặc chăm sóc y tế. Tránh biến kinh nghiệm dân gian thành chỉ định chữa bệnh."
+    },
+    {
+      "heading": "Tra ngày",
+      "text": "Lễ tính theo tháng Năm thường. Nếu có tháng Năm nhuận, công cụ không tự đánh dấu lần thứ hai. Từng cộng đồng có thể có cách tổ chức riêng."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bộ Văn hóa, Thể thao và Du lịch – Trưng bày Tết Đoan ngọ tại Hoàng thành Thăng Long",
+      "url": "https://bvhttdl.gov.vn/Pages/chi-tiet.aspx?url=%2Fkham-pha-net-dep-tet-doan-ngo-qua-trung-bay-chuyen-de-tai-hoang-thanh-thang-long.htm"
+    },
+    {
+      "title": "Đại học Sư phạm Hà Nội – Huế với lễ Tết Đoan ngọ",
+      "url": "https://nguvan.hnue.edu.vn/DesktopModules/News.Display/Print.aspx?bai-viet=hue-voi-le-tet-doan-ngo-1906"
+    },
+    {
+      "title": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài – Tết Đoan ngọ",
+      "url": "https://scov.gov.vn/cong-tac-doi-ngoai/ngoai-giao-van-hoa/tim-hieu-net-dep-cua-tet-doan-ngo-trong-van-hoa-nguoi-viet.html"
+    }
+  ],
+  "updated": "2026-12-24",
+  "calendarType": "âm",
+  "calendarDate": "5/5"
+}

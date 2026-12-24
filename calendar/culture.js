@@ -8,5 +8,7 @@ function observances(y,m,d,l){
  if(!l.leap&&lunar[l.day+"/"+l.month])out.push(lunar[l.day+"/"+l.month]);
  return out;
 }
-const api={observances};if(typeof module!=="undefined")module.exports=api;else g.CalendarCulture=api;
+const ARTICLE_IDS=Object.freeze({"Tết Dương lịch":"tet-duong-lich","Ngày 30/4":"ngay-30-4","Quốc tế Lao động":"quoc-te-lao-dong","Quốc khánh":"quoc-khanh","Ngày thành lập Quân đội nhân dân Việt Nam":"ngay-22-12","Tết Nguyên đán (mùng 1)":"tet-nguyen-dan","Tết Nguyên đán (mùng 2)":"tet-nguyen-dan","Tết Nguyên đán (mùng 3)":"tet-nguyen-dan","Rằm tháng Giêng":"ram-thang-gieng","Giỗ Tổ Hùng Vương":"gio-to-hung-vuong","Tết Đoan ngọ":"tet-doan-ngo","Vu Lan":"vu-lan","Tết Trung thu":"tet-trung-thu","Tết ông Công, ông Táo":"ong-cong-ong-tao"});
+function articleId(name){return Object.hasOwn(ARTICLE_IDS,name)?"le-tet-"+ARTICLE_IDS[name]:null}
+const api={observances,articleId};if(typeof module!=="undefined")module.exports=api;else g.CalendarCulture=api;
 })(globalThis);

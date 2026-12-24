@@ -46,7 +46,7 @@ function holidaysFor(s,l){return C.observances(...parse(s),l)}
 function renderHolidays(){
  const list=$("holiday-list");list.replaceChildren();
  for(let d=1;d<=monthLength(year,month);d++){const s=iso(year,month,d),l=A.solarToLunar(year,month,d);
- for(const name of holidaysFor(s,l)){const li=document.createElement("li");li.textContent=display(s)+" — "+name;list.append(li)}}
+ for(const name of holidaysFor(s,l)){const li=document.createElement("li");li.append(display(s)+" — ");const a=document.createElement("a");a.href="../articles/"+C.articleId(name)+".html";a.textContent=name;li.append(a);list.append(li)}}
  if(!list.children.length){const li=document.createElement("li");li.textContent="Không có ngày lễ trong danh mục tháng này.";list.append(li)}
 }
 $("hour").addEventListener("input",()=>{renderHours();renderTerms()});
@@ -56,7 +56,7 @@ function choose(s,focus=false){
  $("lunar-year").value=String(l.year);lunarOptions(l.year,l.month+":"+Number(l.leap),l.day);
  $("detail").textContent="Dương lịch: "+display(s)+"\nÂm lịch: "+lunarText(l)+"\nCan Chi ngày: "+l.canChiDay+" · tháng: "+l.canChiMonth+" · năm: "+l.canChiYear;
  const warn=+$("year").value>2050&&A.nearMidnightMonth(s);$("uncertain").hidden=!warn;$("uncertain").textContent=warn?"Lưu ý: Sóc ở ranh giới tháng này dự báo nằm trong 2 phút quanh nửa đêm. Ngày âm có thể thay đổi nếu mô hình thời gian tương lai được cập nhật.":"";
- const holidays=holidaysFor(s,l);if(holidays.length)$("detail").textContent+="\n"+holidays.join(" · ");
+ const holidays=holidaysFor(s,l);if(holidays.length){$("detail").append("\n");for(const name of holidays){const a=document.createElement("a");a.href="../articles/"+C.articleId(name)+".html";a.textContent=name;$("detail").append(a," · ")}}
  render(focus);renderTerms();renderHours();renderHolidays();
 }
 function render(focus){

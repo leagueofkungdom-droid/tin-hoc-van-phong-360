@@ -1,0 +1,34 @@
+{
+  "id": "le-tet-ram-thang-gieng",
+  "domain": "le-tet",
+  "category": "Lễ Tết và phong tục",
+  "title": "Rằm tháng Giêng (Tết Nguyên tiêu)",
+  "summary": "Ngày rằm đầu tiên của năm âm lịch, gắn với lễ đầu xuân, tưởng nhớ tổ tiên và sinh hoạt văn hóa.",
+  "keywords": [
+    "nguyen tieu thuong nguyen ram thang gieng 15 thang 1",
+    "âm lịch 15/1"
+  ],
+  "sections": [
+    {
+      "heading": "Ngày và ý nghĩa",
+      "text": "Ngày 15 tháng Giêng còn gọi là Nguyên tiêu. Trong nhiều cộng đồng Việt Nam, đây là dịp bày tỏ mong muốn bình an và nối tiếp không khí Tết. Lễ hội đèn và thưởng trăng cũng xuất hiện trong các truyền thống Đông Á."
+    },
+    {
+      "heading": "Thực hành tại Việt Nam",
+      "text": "Một số gia đình chuẩn bị cơm cúng tổ tiên; người theo Phật giáo có thể dự lễ tại chùa. Hoạt động thơ ca đầu xuân là một hình thức sinh hoạt văn hóa gắn với ngày rằm. Tập tục không giống nhau ở mọi gia đình."
+    },
+    {
+      "heading": "Điều cần phân biệt",
+      "text": "Rằm là ngày 15 theo lịch âm, không nhất thiết trùng chính xác thời điểm trăng tròn thiên văn. Việc cầu an là thực hành tín ngưỡng, không bảo đảm kết quả trong đời sống. Không cần coi lễ vật đắt tiền là điều kiện thực hành."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Báo Chính phủ – Mùa xuân và Tết Nguyên tiêu",
+      "url": "https://baochinhphu.vn/mua-xuan-va-tet-nguyen-tieu-102138919.htm"
+    }
+  ],
+  "updated": "2026-12-24",
+  "calendarType": "âm",
+  "calendarDate": "15/1"
+}

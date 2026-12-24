@@ -1,0 +1,34 @@
+{
+  "id": "le-tet-vu-lan",
+  "domain": "le-tet",
+  "category": "Lễ Tết và phong tục",
+  "title": "Vu Lan và rằm tháng Bảy",
+  "summary": "Rằm tháng Bảy gắn với lễ Vu Lan báo hiếu và những tập tục tưởng nhớ người đã khuất.",
+  "keywords": [
+    "vu lan bao hieu xa toi vong nhan cung chung sinh ram thang 7",
+    "âm lịch 15/7"
+  ],
+  "sections": [
+    {
+      "heading": "Hai truyền thống thường gặp",
+      "text": "Vu Lan trong truyền thống Phật giáo hướng đến lòng hiếu thảo, được kể qua tích Mục Kiền Liên cứu mẹ. Lễ xá tội vong nhân và cúng chúng sinh hướng sự tưởng nhớ, bố thí tới những người đã khuất không nơi nương tựa. Hai thực hành có thể cùng diễn ra nhưng không hoàn toàn đồng nhất."
+    },
+    {
+      "heading": "Phong tục",
+      "text": "Nhiều người dành thời gian thăm hỏi cha mẹ, làm việc thiện, tưởng niệm tổ tiên hoặc dự lễ tại chùa. Tùy hệ phái, địa phương và điều kiện gia đình, nghi thức có thể diễn ra trong tháng Bảy chứ không chỉ đúng một ngày."
+    },
+    {
+      "heading": "Điều cần phân biệt",
+      "text": "Các tích truyện và quan niệm về thế giới bên kia là nội dung tôn giáo, tín ngưỡng. Không có cơ sở khoa học để coi tháng Bảy là thời kỳ chắc chắn gây tai họa hoặc kiêng quyết định quan trọng. Có thể thực hành lòng hiếu thảo và sự sẻ chia quanh năm."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cổng thông tin du lịch Bắc Ninh – Sự tích ngày rằm tháng Bảy",
+      "url": "https://dulichbacninh.gov.vn/kham-pha/vung-dat-con-nguoi-bac-giang/su-tich-ngay-ram-thang-bay-130.html"
+    }
+  ],
+  "updated": "2026-12-24",
+  "calendarType": "âm",
+  "calendarDate": "15/7"
+}
