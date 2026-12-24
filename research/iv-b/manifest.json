@@ -1,0 +1,223 @@
+{
+  "version": "0.1-research",
+  "runtimeAllowed": false,
+  "sourceEdition": "WYG (Văn Uyên Các, Tứ khố toàn thư), digital transcription Kanripo KR3g0051",
+  "method": "Read 12 source files, extract actual headings with folio, compare against independent cycle keys, 12 Truc rule and volume 9 list; no table cell text inferred.",
+  "scope": "12 solar months x 60 day pillars",
+  "totalRows": 720,
+  "sourceHeadingCount": 717,
+  "matchedHeadings": 716,
+  "facsimileVerified": 0,
+  "yiJiComplete": 0,
+  "volumes": [
+    {
+      "volume": 20,
+      "month": 1,
+      "monthBranch": "Dần",
+      "source": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_019.txt",
+      "wikisource": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷20",
+      "sourceHeadingCount": 60,
+      "matched": 59,
+      "unresolved": 1,
+      "facsimileVerified": 0,
+      "yiJiComplete": 0,
+      "unusedSourceHeadings": []
+    },
+    {
+      "volume": 21,
+      "month": 2,
+      "monthBranch": "Mão",
+      "source": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_020.txt",
+      "wikisource": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷21",
+      "sourceHeadingCount": 60,
+      "matched": 60,
+      "unresolved": 0,
+      "facsimileVerified": 0,
+      "yiJiComplete": 0,
+      "unusedSourceHeadings": []
+    },
+    {
+      "volume": 22,
+      "month": 3,
+      "monthBranch": "Thìn",
+      "source": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_021.txt",
+      "wikisource": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷22",
+      "sourceHeadingCount": 60,
+      "matched": 60,
+      "unresolved": 0,
+      "facsimileVerified": 0,
+      "yiJiComplete": 0,
+      "unusedSourceHeadings": []
+    },
+    {
+      "volume": 23,
+      "month": 4,
+      "monthBranch": "Tỵ",
+      "source": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_022.txt",
+      "wikisource": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷23",
+      "sourceHeadingCount": 60,
+      "matched": 60,
+      "unresolved": 0,
+      "facsimileVerified": 0,
+      "yiJiComplete": 0,
+      "unusedSourceHeadings": []
+    },
+    {
+      "volume": 24,
+      "month": 5,
+      "monthBranch": "Ngọ",
+      "source": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_023.txt",
+      "wikisource": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷24",
+      "sourceHeadingCount": 60,
+      "matched": 60,
+      "unresolved": 0,
+      "facsimileVerified": 0,
+      "yiJiComplete": 0,
+      "unusedSourceHeadings": []
+    },
+    {
+      "volume": 25,
+      "month": 6,
+      "monthBranch": "Mùi",
+      "source": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_024.txt",
+      "wikisource": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷25",
+      "sourceHeadingCount": 59,
+      "matched": 59,
+      "unresolved": 1,
+      "facsimileVerified": 0,
+      "yiJiComplete": 0,
+      "unusedSourceHeadings": []
+    },
+    {
+      "volume": 26,
+      "month": 7,
+      "monthBranch": "Thân",
+      "source": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_025.txt",
+      "wikisource": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷26",
+      "sourceHeadingCount": 60,
+      "matched": 60,
+      "unresolved": 0,
+      "facsimileVerified": 0,
+      "yiJiComplete": 0,
+      "unusedSourceHeadings": []
+    },
+    {
+      "volume": 27,
+      "month": 8,
+      "monthBranch": "Dậu",
+      "source": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_026.txt",
+      "wikisource": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷27",
+      "sourceHeadingCount": 60,
+      "matched": 60,
+      "unresolved": 0,
+      "facsimileVerified": 0,
+      "yiJiComplete": 0,
+      "unusedSourceHeadings": []
+    },
+    {
+      "volume": 28,
+      "month": 9,
+      "monthBranch": "Tuất",
+      "source": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_027.txt",
+      "wikisource": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷28",
+      "sourceHeadingCount": 60,
+      "matched": 60,
+      "unresolved": 0,
+      "facsimileVerified": 0,
+      "yiJiComplete": 0,
+      "unusedSourceHeadings": []
+    },
+    {
+      "volume": 29,
+      "month": 10,
+      "monthBranch": "Hợi",
+      "source": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_028.txt",
+      "wikisource": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷29",
+      "sourceHeadingCount": 58,
+      "matched": 58,
+      "unresolved": 2,
+      "facsimileVerified": 0,
+      "yiJiComplete": 0,
+      "unusedSourceHeadings": []
+    },
+    {
+      "volume": 30,
+      "month": 11,
+      "monthBranch": "Tý",
+      "source": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_029.txt",
+      "wikisource": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷30",
+      "sourceHeadingCount": 60,
+      "matched": 60,
+      "unresolved": 0,
+      "facsimileVerified": 0,
+      "yiJiComplete": 0,
+      "unusedSourceHeadings": []
+    },
+    {
+      "volume": 31,
+      "month": 12,
+      "monthBranch": "Sửu",
+      "source": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_030.txt",
+      "wikisource": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷31",
+      "sourceHeadingCount": 60,
+      "matched": 60,
+      "unresolved": 0,
+      "facsimileVerified": 0,
+      "yiJiComplete": 0,
+      "unusedSourceHeadings": []
+    }
+  ],
+  "issues": [
+    {
+      "volume": 20,
+      "day": "辛巳",
+      "expectedPage": "KR3g0051_WYG_019-11b",
+      "raw": "辛己白鑞金伐平日",
+      "actualPage": "KR3g0051_WYG_019-11b",
+      "mismatches": [
+        "day"
+      ]
+    },
+    {
+      "volume": 25,
+      "day": "乙亥",
+      "expectedPage": "KR3g0051_WYG_024-8b",
+      "raw": null,
+      "actualPage": null,
+      "mismatches": [
+        "missing_heading"
+      ]
+    },
+    {
+      "volume": 29,
+      "day": "甲午",
+      "expectedPage": "KR3g0051_WYG_028-18a",
+      "raw": null,
+      "actualPage": null,
+      "mismatches": [
+        "missing_heading"
+      ]
+    },
+    {
+      "volume": 29,
+      "day": "乙未",
+      "expectedPage": "KR3g0051_WYG_028-18b",
+      "raw": null,
+      "actualPage": null,
+      "mismatches": [
+        "missing_heading"
+      ]
+    }
+  ],
+  "groupReference": {
+    "source": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷09",
+    "location": "日神取一定干支者",
+    "lists": {
+      "寶": "丁丑 丙戌 甲午 庚子 壬寅 癸卯 乙巳 丁未 戊申 己酉 辛亥 丙辰",
+      "義": "甲子 丙寅 丁卯 己巳 辛未 壬申 癸酉 乙亥 庚辰 辛丑 庚戌 戊午",
+      "制": "乙丑 甲戌 壬午 戊子 庚寅 辛卯 癸巳 乙未 丙申 丁酉 己亥 甲辰",
+      "專": "戊辰 己丑 戊戌 丙午 壬子 甲寅 乙卯 丁巳 己未 庚申 辛酉 癸亥",
+      "伐": "庚午 丙子 戊寅 己卯 辛巳 癸未 甲申 乙酉 丁亥 壬辰 癸丑 壬戌"
+    }
+  }
+}
