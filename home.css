@@ -14,3 +14,5 @@
 
 .topbar nav{min-width:0;max-width:100%}.topbar .tc-font-controls{flex:0 0 auto}.topbar .brand{white-space:normal;min-width:0}.search-panel .searchbox{min-width:0}.feature,.future-card,.culture{overflow-wrap:anywhere}
 @media(max-width:400px){.topbar nav{width:100%;gap:4px 10px}.topbar nav a{min-height:44px}.topbar .tc-font-controls{margin-left:0}.filter-row button,.filter-row select{min-height:44px}.search-panel{padding:12px}}
+
+.hero .lead{text-wrap:balance;max-width:44rem}.culture h3{font-size:1.35rem;margin:0}.office .sub-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 8px}.office .sub-links a{overflow-wrap:anywhere;min-width:0}.office .sub-links .all-office{grid-column:1/-1;border-top:1px solid var(--tc-border);margin-top:4px;color:var(--tc-brand);font-weight:700}.office .sub-links .all-office::after{content:" →";margin-left:5px}@media(max-width:360px){.office .sub-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
