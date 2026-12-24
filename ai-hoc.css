@@ -27,3 +27,5 @@
 @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.choice:hover,#results .card:hover,.starter-grid a:hover{transform:translateY(-2px);border-color:#a8c4dd;box-shadow:0 5px 14px #15365b10}}
 @media(max-width:440px){.mini-answer{grid-template-columns:1fr}.ai-mini-demo{padding:12px}.mini-heading strong{font-size:15px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.copy-confirmed::before{content:"✓ ";}
