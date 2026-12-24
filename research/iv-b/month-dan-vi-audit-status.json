@@ -1,0 +1,180 @@
+{
+  "summary": {
+    "viSourceCoverage": 60,
+    "hanSourceCoverage": 50,
+    "viFourGroupSupplement": 10,
+    "activityRowsCompared": 50,
+    "activityTermComparisons": 350,
+    "activityExactAgreement": 338,
+    "activityDifferences": 12,
+    "rowsWithDifferences": 8,
+    "directStatusDifferences": 0,
+    "fullIndependentFourGroupVerified": 0,
+    "hanFacsimileMissing": 10,
+    "sourceCoverageAll60": true,
+    "runtimeAllowed": false
+  },
+  "diffs": [
+    {
+      "key": "TRAVEL",
+      "term": "出行",
+      "viTerm": "xuất hành",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D02",
+      "canChi": "Bính Dần",
+      "pdfPages": [
+        314,
+        315
+      ]
+    },
+    {
+      "key": "OPEN_BUSINESS",
+      "term": "開市",
+      "viTerm": "khai trương",
+      "vi": "-",
+      "han": "Y",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D11",
+      "canChi": "Ất Hợi",
+      "pdfPages": [
+        318,
+        319
+      ]
+    },
+    {
+      "key": "ENGAGEMENT_ASK",
+      "term": "納采問名",
+      "viTerm": "ăn hỏi",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D16",
+      "canChi": "Canh Thìn",
+      "pdfPages": [
+        321
+      ]
+    },
+    {
+      "key": "ENGAGEMENT_ASK",
+      "term": "納采問名",
+      "viTerm": "ăn hỏi",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D20",
+      "canChi": "Giáp Thân",
+      "pdfPages": [
+        322,
+        323
+      ]
+    },
+    {
+      "key": "TRAVEL",
+      "term": "出行",
+      "viTerm": "xuất hành",
+      "vi": "-",
+      "han": "Y",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D28",
+      "canChi": "Nhâm Thìn",
+      "pdfPages": [
+        325,
+        326
+      ]
+    },
+    {
+      "key": "ENGAGEMENT_FORMAL",
+      "term": "結婚姻",
+      "viTerm": "đính hôn",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D29",
+      "canChi": "Quý Tỵ",
+      "pdfPages": [
+        326
+      ]
+    },
+    {
+      "key": "ENGAGEMENT_ASK",
+      "term": "納采問名",
+      "viTerm": "ăn hỏi",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D29",
+      "canChi": "Quý Tỵ",
+      "pdfPages": [
+        326
+      ]
+    },
+    {
+      "key": "WEDDING",
+      "term": "嫁娶",
+      "viTerm": "cưới gả/cưới xin",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D29",
+      "canChi": "Quý Tỵ",
+      "pdfPages": [
+        326
+      ]
+    },
+    {
+      "key": "MOVE_HOME",
+      "term": "移徙",
+      "viTerm": "di chuyển",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D29",
+      "canChi": "Quý Tỵ",
+      "pdfPages": [
+        326
+      ]
+    },
+    {
+      "key": "TRAVEL",
+      "term": "出行",
+      "viTerm": "xuất hành",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D29",
+      "canChi": "Quý Tỵ",
+      "pdfPages": [
+        326
+      ]
+    },
+    {
+      "key": "MOVE_HOME",
+      "term": "移徙",
+      "viTerm": "di chuyển",
+      "vi": "Y",
+      "han": "-",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D42",
+      "canChi": "Bính Ngọ",
+      "pdfPages": [
+        332
+      ]
+    },
+    {
+      "key": "MOVE_HOME",
+      "term": "移徙",
+      "viTerm": "di chuyển",
+      "vi": "Y",
+      "han": "-",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D52",
+      "canChi": "Bính Thìn",
+      "pdfPages": [
+        336,
+        337
+      ]
+    }
+  ]
+}

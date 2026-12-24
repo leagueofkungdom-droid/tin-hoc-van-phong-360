@@ -463,5 +463,27 @@
       }
     ],
     "blocker": "Thiếu tệp ảnh độc lập có thể đọc được. Không dùng OCR hoặc nội suy để hoàn thành."
+  },
+  "viSupplement": {
+    "sourceId": "HK-VI-T2",
+    "viSourceCoverage": 60,
+    "hanSourceCoverage": 50,
+    "viFourGroupSupplement": 10,
+    "activityRowsCompared": 50,
+    "activityTermComparisons": 350,
+    "activityExactAgreement": 338,
+    "activityDifferences": 12,
+    "rowsWithDifferences": 8,
+    "directStatusDifferences": 0,
+    "fullIndependentFourGroupVerified": 0,
+    "hanFacsimileMissing": 10,
+    "sourceCoverageAll60": true,
+    "runtimeAllowed": false,
+    "sourceFiles": [
+      "month-dan-vi-source.json",
+      "month-dan-vi-missing10.jsonl",
+      "month-dan-vi-activity-audit.jsonl",
+      "month-dan-vi-audit-status.json"
+    ]
   }
 }

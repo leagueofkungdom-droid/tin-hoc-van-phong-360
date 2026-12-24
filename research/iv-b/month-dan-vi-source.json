@@ -1,0 +1,84 @@
+{
+  "source": {
+    "id": "HK-VI-T2",
+    "title": "Hiệp kỷ biện phương thư, tập II",
+    "editor": "Mai Cốc Thành",
+    "translators": [
+      "Vũ Hoàng",
+      "Lân Bình"
+    ],
+    "publisher": "NXB Mũi Cà Mau",
+    "sourceEditionNote": "Trang bản quyền: dịch từ bản NXB Cổ tịch Thượng Hải 1995, tham khảo bản NXB Nhân dân Quảng Tây 1994. Bản dịch tiếng Việt, không phải ảnh nguyên bản Hán; không mặc nhiên coi khác chứng bản độc lập.",
+    "sha256": "2bd06dc981e8146c7de68243ebcf58d063ed7a9961c66dc66c3d5f173772672c",
+    "pdfPages": 1001,
+    "volume": 20,
+    "pdfRange": [
+      312,
+      339
+    ],
+    "printedRange": [
+      311,
+      338
+    ],
+    "dataPdfRange": [
+      314,
+      339
+    ],
+    "dataPrintedRange": [
+      313,
+      338
+    ],
+    "distribution": "Không lưu hay phát hành PDF bản dịch; chỉ lưu dữ liệu nghiên cứu dẫn vị trí nguồn."
+  },
+  "otherVolume": {
+    "title": "Hiệp kỷ biện phương thư, tập I",
+    "pdfPages": 979,
+    "sha256": "60908370f63cbb0e7c8d14a3a977053198e0aa8d0d732ef7f553e0df56d9829d",
+    "volume10Bookmark": 771,
+    "volume11Bookmark": 846
+  },
+  "fields": [
+    {
+      "key": "ENGAGEMENT_FORMAL",
+      "han": "結婚姻",
+      "vi": "đính hôn"
+    },
+    {
+      "key": "ENGAGEMENT_ASK",
+      "han": "納采問名",
+      "vi": "ăn hỏi"
+    },
+    {
+      "key": "WEDDING",
+      "han": "嫁娶",
+      "vi": "cưới gả/cưới xin"
+    },
+    {
+      "key": "OPEN_BUSINESS",
+      "han": "開市",
+      "vi": "khai trương"
+    },
+    {
+      "key": "BREAK_GROUND",
+      "han": "修造動土",
+      "vi": "tu tạo động thổ"
+    },
+    {
+      "key": "MOVE_HOME",
+      "han": "移徙",
+      "vi": "di chuyển"
+    },
+    {
+      "key": "TRAVEL",
+      "han": "出行",
+      "vi": "xuất hành"
+    }
+  ],
+  "codes": {
+    "Y": "explicitly in Yi/Nên",
+    "K": "explicitly in Ji/Kiêng",
+    "G": "general no-activity recommendation",
+    "B": "both",
+    "-": "not explicitly present, not permission"
+  }
+}
