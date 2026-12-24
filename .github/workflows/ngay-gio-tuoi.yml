@@ -23,7 +23,13 @@ jobs:
           AGE_BASE_URL: https://tracuu365.github.io/
         run: |
           for i in $(seq 1 30); do
-            if curl -fsSL "$AGE_BASE_URL/ngay-gio-tuoi.js?iv-a=$GITHUB_SHA" -o /tmp/iv-a-public.js && cmp -s /tmp/iv-a-public.js ngay-gio-tuoi.js && curl -fsSL "$AGE_BASE_URL/ngay-gio-tuoi.html?iv-a=$GITHUB_SHA" -o /tmp/iv-a-public.html && cmp -s /tmp/iv-a-public.html ngay-gio-tuoi.html; then
+            match=1
+            for file in ngay-gio-tuoi.js ngay-gio-tuoi.html ngay-gio-tuoi.css calendar/am-lich.js calendar/truc.js calendar/ngay-gio-tuoi.js calendar/calendar-ui.js; do
+              if ! curl -fsSL --max-time 20 "$AGE_BASE_URL/$file?iv-a=$GITHUB_SHA" -o /tmp/iv-a-public-file || ! cmp -s /tmp/iv-a-public-file "$file"; then
+                echo "Pending deployment asset: $file"; match=0; break
+              fi
+            done
+            if [ "$match" = 1 ]; then
               node tests/ngay-gio-tuoi-browser.cjs
               exit 0
             fi
