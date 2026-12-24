@@ -1,0 +1,8795 @@
+{
+  "status": "draft",
+  "runtimeAllowed": false,
+  "entries": [
+    {
+      "id": "auspiciousStars-4e09-5408",
+      "kind": "auspiciousStars",
+      "han": "三合",
+      "vi": "Tam hợp",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D06",
+        "M01-D10",
+        "M01-D18",
+        "M01-D30",
+        "M01-D34",
+        "M01-D42",
+        "M01-D46",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "2a",
+        "8b",
+        "12a",
+        "14b",
+        "15a",
+        "15b",
+        "19a",
+        "22b",
+        "31a",
+        "32b",
+        "33a",
+        "36a",
+        "37a",
+        "39b",
+        "40a",
+        "41a",
+        "42b",
+        "49b",
+        "53a",
+        "53b",
+        "54b",
+        "55a",
+        "55b",
+        "57a",
+        "57b",
+        "59b",
+        "60a",
+        "61a",
+        "61b",
+        "63b",
+        "64b",
+        "65a",
+        "65b",
+        "68b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-4e0d-5c07",
+      "kind": "auspiciousStars",
+      "han": "不將",
+      "vi": "Bất tương",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D12",
+        "M01-D13",
+        "M01-D15",
+        "M01-D23",
+        "M01-D25",
+        "M01-D26",
+        "M01-D27",
+        "M01-D36",
+        "M01-D37",
+        "M01-D47"
+      ],
+      "vol10TextOccurrences": [
+        "3b",
+        "23b",
+        "30b",
+        "64b",
+        "75a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-4e94-5408",
+      "kind": "auspiciousStars",
+      "han": "五合",
+      "vi": "Ngũ hợp",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D15",
+        "M01-D26",
+        "M01-D27",
+        "M01-D38",
+        "M01-D50",
+        "M01-D51"
+      ],
+      "vol10TextOccurrences": [
+        "4a",
+        "8b",
+        "25a",
+        "65b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-4e94-5bcc",
+      "kind": "auspiciousStars",
+      "han": "五富",
+      "vi": "Ngũ phú",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D11",
+        "M01-D23",
+        "M01-D47"
+      ],
+      "vol10TextOccurrences": [
+        "3a",
+        "23a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-516d-5100",
+      "kind": "auspiciousStars",
+      "han": "六儀",
+      "vi": "Lục nghi",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D16",
+        "M01-D28",
+        "M01-D40",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "3a",
+        "23a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-516d-5408",
+      "kind": "auspiciousStars",
+      "han": "六合",
+      "vi": "Lục hợp",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D11",
+        "M01-D23",
+        "M01-D47"
+      ],
+      "vol10TextOccurrences": [
+        "3a",
+        "22b",
+        "32a",
+        "32b",
+        "33a",
+        "35b",
+        "39a",
+        "40a",
+        "41b",
+        "42a",
+        "42b",
+        "44a",
+        "44b",
+        "46a",
+        "52b",
+        "53a",
+        "59b",
+        "60a",
+        "64a",
+        "64b",
+        "65a",
+        "65b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-53f8-547d",
+      "kind": "auspiciousStars",
+      "han": "司命",
+      "vi": "Tư mệnh",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D10",
+        "M01-D34",
+        "M01-D46"
+      ],
+      "vol10TextOccurrences": [
+        "4a",
+        "25b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-5409-671f",
+      "kind": "auspiciousStars",
+      "han": "吉期",
+      "vi": "Cát kỳ",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D15",
+        "M01-D27",
+        "M01-D51"
+      ],
+      "vol10TextOccurrences": [
+        "2b",
+        "17b",
+        "18a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-56db-76f8",
+      "kind": "auspiciousStars",
+      "han": "四相",
+      "vi": "Tứ tướng",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D12",
+        "M01-D13",
+        "M01-D23",
+        "M01-D32",
+        "M01-D33",
+        "M01-D42",
+        "M01-D43",
+        "M01-D52",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "1b",
+        "10b",
+        "12b",
+        "13a",
+        "16a",
+        "16b",
+        "21a",
+        "22b",
+        "23a",
+        "23b",
+        "27b",
+        "28a",
+        "36b",
+        "37a",
+        "38a",
+        "74a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-5929-5009",
+      "kind": "auspiciousStars",
+      "han": "天倉",
+      "vi": "Thiên thương",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D26",
+        "M01-D38",
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [
+        "3b",
+        "23b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-5929-540e",
+      "kind": "auspiciousStars",
+      "han": "天后",
+      "vi": "Thiên hậu",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D08",
+        "M01-D20",
+        "M01-D32",
+        "M01-D44",
+        "M01-D56"
+      ],
+      "vol10TextOccurrences": [
+        "2a",
+        "16a",
+        "16b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-5929-559c",
+      "kind": "auspiciousStars",
+      "han": "天喜",
+      "vi": "Thiên hỷ",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D10",
+        "M01-D34",
+        "M01-D46"
+      ],
+      "vol10TextOccurrences": [
+        "3a",
+        "20a",
+        "20b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-5929-5deb",
+      "kind": "auspiciousStars",
+      "han": "天巫",
+      "vi": "Thiên vu",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D16",
+        "M01-D28",
+        "M01-D40",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "2b",
+        "18a",
+        "18b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-5929-5fb7",
+      "kind": "auspiciousStars",
+      "han": "天德",
+      "vi": "Thiên đức",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D13",
+        "M01-D23",
+        "M01-D33",
+        "M01-D43",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "1b",
+        "8a",
+        "8b",
+        "9b",
+        "27b",
+        "29a",
+        "29b",
+        "30b",
+        "32a",
+        "36b",
+        "37b",
+        "39a",
+        "39b",
+        "41a",
+        "42a",
+        "44a",
+        "45b",
+        "47b",
+        "51b",
+        "54a",
+        "55b",
+        "56a",
+        "57a",
+        "59a",
+        "59b",
+        "60a",
+        "61a",
+        "64a",
+        "65a",
+        "67a",
+        "68a",
+        "68b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-5929-5fb7-5408",
+      "kind": "auspiciousStars",
+      "han": "天德合",
+      "vi": "Thiên đức hợp",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D08",
+        "M01-D18",
+        "M01-D28",
+        "M01-D38",
+        "M01-D48"
+      ],
+      "vol10TextOccurrences": [
+        "1b",
+        "8a",
+        "8b",
+        "9b",
+        "27b",
+        "29a",
+        "29b",
+        "30b",
+        "36b",
+        "37b",
+        "39a",
+        "39b",
+        "41a",
+        "42a",
+        "44a",
+        "45b",
+        "47b",
+        "51b",
+        "54a",
+        "55b",
+        "56a",
+        "57a",
+        "59a",
+        "59b",
+        "60a",
+        "61a",
+        "64a",
+        "65a",
+        "68a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-5929-6069",
+      "kind": "auspiciousStars",
+      "han": "天恩",
+      "vi": "Thiên ân",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D01",
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D15",
+        "M01-D16",
+        "M01-D17",
+        "M01-D18",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D49"
+      ],
+      "vol10TextOccurrences": [
+        "1b",
+        "9a",
+        "9b",
+        "10a",
+        "11a",
+        "14b",
+        "16a",
+        "16b",
+        "17a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-5929-91ab",
+      "kind": "auspiciousStars",
+      "han": "天醫",
+      "vi": "Thiên y",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D10",
+        "M01-D34",
+        "M01-D46"
+      ],
+      "vol10TextOccurrences": [
+        "3a",
+        "20a",
+        "20b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-5929-9858",
+      "kind": "auspiciousStars",
+      "han": "天願",
+      "vi": "Thiên nguyện",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D11"
+      ],
+      "vol10TextOccurrences": [
+        "1b",
+        "11a",
+        "11b",
+        "12a",
+        "22b",
+        "27b",
+        "29a",
+        "36b",
+        "37b",
+        "41b",
+        "44a",
+        "51b",
+        "53b",
+        "55b",
+        "56a",
+        "56b",
+        "57a",
+        "59a",
+        "59b",
+        "64a",
+        "66a",
+        "66b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-5929-99ac",
+      "kind": "auspiciousStars",
+      "han": "天馬",
+      "vi": "Thiên mã",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D06",
+        "M01-D18",
+        "M01-D30",
+        "M01-D42",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "2a",
+        "9b",
+        "12b",
+        "16a",
+        "16b",
+        "17b",
+        "20b",
+        "25b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-5b88-65e5",
+      "kind": "auspiciousStars",
+      "han": "守日",
+      "vi": "Thủ nhật",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D16",
+        "M01-D28",
+        "M01-D40",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "2a",
+        "14a",
+        "14b",
+        "36b",
+        "45b",
+        "46a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-5b98-65e5",
+      "kind": "auspiciousStars",
+      "han": "官日",
+      "vi": "Quan nhật",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D15",
+        "M01-D27",
+        "M01-D51"
+      ],
+      "vol10TextOccurrences": [
+        "2a",
+        "14a",
+        "14b",
+        "37b",
+        "45b",
+        "52b",
+        "53a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-5bf6-5149",
+      "kind": "auspiciousStars",
+      "han": "寶光",
+      "vi": "Bảo quang",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D05",
+        "M01-D17",
+        "M01-D29",
+        "M01-D41",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "4a",
+        "25b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-656c-5b89",
+      "kind": "auspiciousStars",
+      "han": "敬安",
+      "vi": "Kính an",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D07",
+        "M01-D43",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "3b",
+        "24a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-660e-5802",
+      "kind": "auspiciousStars",
+      "han": "明堂",
+      "vi": "Minh đường",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D01",
+        "M01-D13",
+        "M01-D25",
+        "M01-D37",
+        "M01-D49"
+      ],
+      "vol10TextOccurrences": [
+        "4a",
+        "25b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-6642-5fb7",
+      "kind": "auspiciousStars",
+      "han": "時德",
+      "vi": "Thời đức",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D06",
+        "M01-D18",
+        "M01-D30",
+        "M01-D42",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "1b",
+        "12b",
+        "13a",
+        "14b",
+        "16a",
+        "16b",
+        "18b",
+        "21a",
+        "22b",
+        "23a",
+        "23b",
+        "32a",
+        "32b",
+        "74a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-6642-9670",
+      "kind": "auspiciousStars",
+      "han": "時陰",
+      "vi": "Thời âm",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D06",
+        "M01-D18",
+        "M01-D30",
+        "M01-D42",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "2b",
+        "19a",
+        "56a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-6642-967d",
+      "kind": "auspiciousStars",
+      "han": "時陽",
+      "vi": "Thời dương",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D12",
+        "M01-D24",
+        "M01-D36",
+        "M01-D48"
+      ],
+      "vol10TextOccurrences": [
+        "3a",
+        "21b",
+        "22a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-666e-8b77",
+      "kind": "auspiciousStars",
+      "han": "普護",
+      "vi": "Phổ hộ",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D08",
+        "M01-D20",
+        "M01-D32",
+        "M01-D44",
+        "M01-D56"
+      ],
+      "vol10TextOccurrences": [
+        "3b",
+        "24a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-6708-5fb7",
+      "kind": "auspiciousStars",
+      "han": "月德",
+      "vi": "Nguyệt đức",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D12",
+        "M01-D32",
+        "M01-D42",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "1b",
+        "8a",
+        "8b",
+        "9b",
+        "27b",
+        "29a",
+        "29b",
+        "30b",
+        "32a",
+        "35a",
+        "36b",
+        "37b",
+        "39a",
+        "39b",
+        "41a",
+        "41b",
+        "42a",
+        "44a",
+        "45b",
+        "47b",
+        "48a",
+        "49b",
+        "50a",
+        "51b",
+        "53a",
+        "54a",
+        "55b",
+        "56a",
+        "57a",
+        "59a",
+        "59b",
+        "60a",
+        "60b",
+        "61a",
+        "61b",
+        "64a",
+        "65a",
+        "67a",
+        "67b",
+        "68b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-6708-5fb7-5408",
+      "kind": "auspiciousStars",
+      "han": "月德合",
+      "vi": "Nguyệt đức hợp",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D07",
+        "M01-D17",
+        "M01-D27",
+        "M01-D37",
+        "M01-D47"
+      ],
+      "vol10TextOccurrences": [
+        "1b",
+        "8a",
+        "8b",
+        "9b",
+        "27b",
+        "29a",
+        "29b",
+        "30b",
+        "32a",
+        "35a",
+        "36b",
+        "37b",
+        "39b",
+        "41a",
+        "42a",
+        "44a",
+        "45b",
+        "47b",
+        "51b",
+        "53a",
+        "54a",
+        "55b",
+        "56a",
+        "57a",
+        "59a",
+        "59b",
+        "60a",
+        "61b",
+        "64a",
+        "65a",
+        "67b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-6708-6069",
+      "kind": "auspiciousStars",
+      "han": "月恩",
+      "vi": "Nguyệt ân",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D12",
+        "M01-D32",
+        "M01-D42",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "1b",
+        "10b",
+        "12b",
+        "16a",
+        "16b",
+        "21a",
+        "22b",
+        "23a",
+        "23b",
+        "27b",
+        "28a",
+        "36b",
+        "37a",
+        "38a",
+        "74a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-6708-7a7a",
+      "kind": "auspiciousStars",
+      "han": "月空",
+      "vi": "Nguyệt không",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D08",
+        "M01-D18",
+        "M01-D28",
+        "M01-D38",
+        "M01-D48"
+      ],
+      "vol10TextOccurrences": [
+        "1b",
+        "9a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-6bcd-5009",
+      "kind": "auspiciousStars",
+      "han": "母倉",
+      "vi": "Mẫu thương",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D11",
+        "M01-D12",
+        "M01-D23",
+        "M01-D24",
+        "M01-D36",
+        "M01-D47",
+        "M01-D48"
+      ],
+      "vol10TextOccurrences": [
+        "1b",
+        "9b",
+        "10b",
+        "11a",
+        "13a",
+        "15a",
+        "21a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-6c11-65e5",
+      "kind": "auspiciousStars",
+      "han": "民日",
+      "vi": "Dân nhật",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D06",
+        "M01-D18",
+        "M01-D30",
+        "M01-D42",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "2a",
+        "14a",
+        "14b",
+        "37a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-7389-5802",
+      "kind": "auspiciousStars",
+      "han": "玉堂",
+      "vi": "Ngọc đường",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D07",
+        "M01-D43",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "4a",
+        "25b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-7389-5b87",
+      "kind": "auspiciousStars",
+      "han": "玉宇",
+      "vi": "Ngọc vũ",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D15",
+        "M01-D27",
+        "M01-D51"
+      ],
+      "vol10TextOccurrences": [
+        "3b",
+        "24a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-738b-65e5",
+      "kind": "auspiciousStars",
+      "han": "王日",
+      "vi": "Vương nhật",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D26",
+        "M01-D38",
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [
+        "2a",
+        "13b",
+        "14b",
+        "15a",
+        "37b",
+        "38a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-751f-6c23",
+      "kind": "auspiciousStars",
+      "han": "生氣",
+      "vi": "Sinh khí",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D12",
+        "M01-D24",
+        "M01-D36",
+        "M01-D48"
+      ],
+      "vol10TextOccurrences": [
+        "3a",
+        "8b",
+        "20b",
+        "21b",
+        "22a",
+        "35b",
+        "49b",
+        "64b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-76ca-5f8c",
+      "kind": "auspiciousStars",
+      "han": "益後",
+      "vi": "Ích hậu",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D12",
+        "M01-D24",
+        "M01-D36",
+        "M01-D48"
+      ],
+      "vol10TextOccurrences": [
+        "3b",
+        "24a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-76f8-65e5",
+      "kind": "auspiciousStars",
+      "han": "相日",
+      "vi": "Tướng nhật",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D05",
+        "M01-D17",
+        "M01-D29",
+        "M01-D41",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "2a",
+        "14a",
+        "14b",
+        "32a",
+        "32b",
+        "33a",
+        "36b",
+        "39b",
+        "40a",
+        "44a",
+        "44b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-798f-5fb7",
+      "kind": "auspiciousStars",
+      "han": "福德",
+      "vi": "Phúc đức",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D16",
+        "M01-D28",
+        "M01-D40",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "2b",
+        "13a",
+        "18a",
+        "18b",
+        "37a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-798f-751f",
+      "kind": "auspiciousStars",
+      "han": "福生",
+      "vi": "Phúc sinh",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D09",
+        "M01-D21",
+        "M01-D33"
+      ],
+      "vol10TextOccurrences": [
+        "3b",
+        "24a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-7e8c-4e16",
+      "kind": "auspiciousStars",
+      "han": "續世",
+      "vi": "Tục thế",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D01",
+        "M01-D13",
+        "M01-D25",
+        "M01-D37",
+        "M01-D49"
+      ],
+      "vol10TextOccurrences": [
+        "3b",
+        "24a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-8056-5fc3",
+      "kind": "auspiciousStars",
+      "han": "聖心",
+      "vi": "Thánh tâm",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D11",
+        "M01-D23",
+        "M01-D47"
+      ],
+      "vol10TextOccurrences": [
+        "3b",
+        "24a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-81e8-65e5",
+      "kind": "auspiciousStars",
+      "han": "臨日",
+      "vi": "Lâm nhật",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D06",
+        "M01-D18",
+        "M01-D30",
+        "M01-D42",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "2a",
+        "15b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-8981-5b89",
+      "kind": "auspiciousStars",
+      "han": "要安",
+      "vi": "Yếu an",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D26",
+        "M01-D38",
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [
+        "3b",
+        "24a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-89e3-795e",
+      "kind": "auspiciousStars",
+      "han": "解神",
+      "vi": "Giải thần",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D08",
+        "M01-D20",
+        "M01-D32",
+        "M01-D44",
+        "M01-D56"
+      ],
+      "vol10TextOccurrences": [
+        "3b",
+        "24b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-91d1-5331",
+      "kind": "auspiciousStars",
+      "han": "金匱",
+      "vi": "Kim quỹ",
+      "aliases": [
+        "Kim qui"
+      ],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D16",
+        "M01-D28",
+        "M01-D40",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "4a",
+        "25b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-91d1-5802",
+      "kind": "auspiciousStars",
+      "han": "金堂",
+      "vi": "Kim đường",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D16",
+        "M01-D28",
+        "M01-D40",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "3b",
+        "24a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-9664-795e",
+      "kind": "auspiciousStars",
+      "han": "除神",
+      "vi": "Trừ thần",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D08",
+        "M01-D09",
+        "M01-D20",
+        "M01-D21",
+        "M01-D32",
+        "M01-D33",
+        "M01-D44",
+        "M01-D56"
+      ],
+      "vol10TextOccurrences": [
+        "3b",
+        "25a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-9670-5fb7",
+      "kind": "auspiciousStars",
+      "han": "陰德",
+      "vi": "Âm đức",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D09",
+        "M01-D21",
+        "M01-D33"
+      ],
+      "vol10TextOccurrences": [
+        "2a",
+        "13a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-967d-5fb7",
+      "kind": "auspiciousStars",
+      "han": "陽德",
+      "vi": "Dương đức",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D10",
+        "M01-D34",
+        "M01-D46"
+      ],
+      "vol10TextOccurrences": [
+        "2a",
+        "13a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-9752-9f8d",
+      "kind": "auspiciousStars",
+      "han": "青龍",
+      "vi": "Thanh long",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D12",
+        "M01-D24",
+        "M01-D36",
+        "M01-D48"
+      ],
+      "vol10TextOccurrences": [
+        "4a",
+        "25b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-9a5b-99ac",
+      "kind": "auspiciousStars",
+      "han": "驛馬",
+      "vi": "Dịch mã",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D08",
+        "M01-D20",
+        "M01-D32",
+        "M01-D44",
+        "M01-D56"
+      ],
+      "vol10TextOccurrences": [
+        "2a",
+        "9b",
+        "12b",
+        "16a",
+        "17a",
+        "17b",
+        "20b",
+        "25b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-9cf4-5420",
+      "kind": "auspiciousStars",
+      "han": "鳴吠",
+      "vi": "Minh phệ",
+      "aliases": [
+        "Ô phệ (bản Việt; cần so chữ gốc)"
+      ],
+      "sourceOccurrence": [
+        "M01-D06",
+        "M01-D08",
+        "M01-D09",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D42",
+        "M01-D56"
+      ],
+      "vol10TextOccurrences": [
+        "4a",
+        "26a",
+        "64b",
+        "65a",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "auspiciousStars-9cf4-5420-5c0d",
+      "kind": "auspiciousStars",
+      "han": "鳴吠對",
+      "vi": "Minh phệ đối",
+      "aliases": [
+        "Ô phệ đối (bản Việt; cần so chữ gốc)"
+      ],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D12",
+        "M01-D26",
+        "M01-D27",
+        "M01-D36",
+        "M01-D38",
+        "M01-D48",
+        "M01-D50",
+        "M01-D51"
+      ],
+      "vol10TextOccurrences": [
+        "4a",
+        "26a",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-4e5d-574e",
+      "kind": "inauspiciousStars",
+      "han": "九坎",
+      "vi": "Cửu khảm",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D16",
+        "M01-D28",
+        "M01-D40",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "6a",
+        "61b",
+        "62a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-4e5d-7126",
+      "kind": "inauspiciousStars",
+      "han": "九焦",
+      "vi": "Cửu tiêu",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D16",
+        "M01-D28",
+        "M01-D40",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "6a",
+        "61b",
+        "62a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-4e5d-7a7a",
+      "kind": "inauspiciousStars",
+      "han": "九空",
+      "vi": "Cửu không",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D16",
+        "M01-D28",
+        "M01-D40",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "6a",
+        "61a",
+        "61b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-4e94-865b",
+      "kind": "inauspiciousStars",
+      "han": "五虛",
+      "vi": "Ngũ hư",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D01",
+        "M01-D05",
+        "M01-D09",
+        "M01-D13",
+        "M01-D17",
+        "M01-D21",
+        "M01-D25",
+        "M01-D29",
+        "M01-D33",
+        "M01-D37",
+        "M01-D41",
+        "M01-D49",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "5b",
+        "59b",
+        "60a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-4e94-96e2",
+      "kind": "inauspiciousStars",
+      "han": "五離",
+      "vi": "Ngũ ly",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D08",
+        "M01-D09",
+        "M01-D20",
+        "M01-D21",
+        "M01-D32",
+        "M01-D33",
+        "M01-D44",
+        "M01-D56"
+      ],
+      "vol10TextOccurrences": [
+        "6b",
+        "65a",
+        "65b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5143-6b66",
+      "kind": "inauspiciousStars",
+      "han": "元武",
+      "vi": "Nguyên vũ",
+      "aliases": [
+        "玄武",
+        "Huyền vũ"
+      ],
+      "sourceOccurrence": [
+        "M01-D09",
+        "M01-D21",
+        "M01-D33"
+      ],
+      "vol10TextOccurrences": [
+        "6b",
+        "67a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-516b-5c08",
+      "kind": "inauspiciousStars",
+      "han": "八專",
+      "vi": "Bát chuyên",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D43",
+        "M01-D49",
+        "M01-D50",
+        "M01-D55",
+        "M01-D56"
+      ],
+      "vol10TextOccurrences": [
+        "6b",
+        "65b",
+        "66a",
+        "75a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-516b-98a8",
+      "kind": "inauspiciousStars",
+      "han": "八風",
+      "vi": "Bát phong",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D13",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "5b",
+        "60a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-516b-9f8d",
+      "kind": "inauspiciousStars",
+      "han": "八龍",
+      "vi": "Bát long",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D11"
+      ],
+      "vol10TextOccurrences": [
+        "5b",
+        "58b",
+        "59a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-52ab-715e",
+      "kind": "inauspiciousStars",
+      "han": "劫煞",
+      "vi": "Kiếp sát",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D11",
+        "M01-D23",
+        "M01-D47"
+      ],
+      "vol10TextOccurrences": [
+        "4b",
+        "35a",
+        "35b",
+        "38b",
+        "39b",
+        "40b",
+        "41a",
+        "41b",
+        "42a",
+        "42b",
+        "43a",
+        "46a",
+        "46b",
+        "56a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-52fe-9673",
+      "kind": "inauspiciousStars",
+      "han": "勾陳",
+      "vi": "Câu trần",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D11",
+        "M01-D23",
+        "M01-D47"
+      ],
+      "vol10TextOccurrences": [
+        "6b",
+        "67a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-53ad-5c0d",
+      "kind": "inauspiciousStars",
+      "han": "厭對",
+      "vi": "Yếm đối",
+      "aliases": [
+        "Yểm đối"
+      ],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D16",
+        "M01-D28",
+        "M01-D40",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "5a",
+        "51b",
+        "52a",
+        "75a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-54b8-6c60",
+      "kind": "inauspiciousStars",
+      "han": "咸池",
+      "vi": "Hàm trì",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D15",
+        "M01-D27",
+        "M01-D51"
+      ],
+      "vol10TextOccurrences": [
+        "5a",
+        "52a",
+        "52b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-56db-5ee2",
+      "kind": "inauspiciousStars",
+      "han": "四廢",
+      "vi": "Tứ phế",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D56"
+      ],
+      "vol10TextOccurrences": [
+        "5b",
+        "57b",
+        "58b",
+        "64b",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-56db-5fcc",
+      "kind": "inauspiciousStars",
+      "han": "四忌",
+      "vi": "Tứ kỵ",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00"
+      ],
+      "vol10TextOccurrences": [
+        "5b",
+        "58b",
+        "59a",
+        "59b",
+        "75a",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-56db-64ca",
+      "kind": "inauspiciousStars",
+      "han": "四擊",
+      "vi": "Tứ kích",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D10",
+        "M01-D34",
+        "M01-D46"
+      ],
+      "vol10TextOccurrences": [
+        "5b",
+        "56b",
+        "57a",
+        "57b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-56db-7aae",
+      "kind": "inauspiciousStars",
+      "han": "四窮",
+      "vi": "Tứ cùng",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D11"
+      ],
+      "vol10TextOccurrences": [
+        "5b",
+        "58b",
+        "59a",
+        "75a",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-56db-8017",
+      "kind": "inauspiciousStars",
+      "han": "四耗",
+      "vi": "Tứ hao",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D48"
+      ],
+      "vol10TextOccurrences": [
+        "5b",
+        "57a",
+        "57b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-571f-5e9c",
+      "kind": "inauspiciousStars",
+      "han": "土府",
+      "vi": "Thổ phủ",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D26",
+        "M01-D38",
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [
+        "4a",
+        "26b",
+        "27a",
+        "70b",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-571f-7b26",
+      "kind": "inauspiciousStars",
+      "han": "土符",
+      "vi": "Thổ phù",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D01",
+        "M01-D13",
+        "M01-D25",
+        "M01-D37",
+        "M01-D49"
+      ],
+      "vol10TextOccurrences": [
+        "6a",
+        "62a",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5730-56ca",
+      "kind": "inauspiciousStars",
+      "han": "地囊",
+      "vi": "Địa nang",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D06",
+        "M01-D36"
+      ],
+      "vol10TextOccurrences": [
+        "6a",
+        "62a",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5730-706b",
+      "kind": "inauspiciousStars",
+      "han": "地火",
+      "vi": "Địa hỏa",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D10",
+        "M01-D34",
+        "M01-D46"
+      ],
+      "vol10TextOccurrences": [
+        "5a",
+        "46b",
+        "47b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5927-6557",
+      "kind": "inauspiciousStars",
+      "han": "大敗",
+      "vi": "Đại bại",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D15",
+        "M01-D27",
+        "M01-D51"
+      ],
+      "vol10TextOccurrences": [
+        "5a",
+        "52a",
+        "53a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5927-6642",
+      "kind": "inauspiciousStars",
+      "han": "大時",
+      "vi": "Đại thời",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D15",
+        "M01-D27",
+        "M01-D51"
+      ],
+      "vol10TextOccurrences": [
+        "5a",
+        "35a",
+        "36a",
+        "44b",
+        "45a",
+        "45b",
+        "46a",
+        "46b",
+        "52a",
+        "53a",
+        "53b",
+        "55a",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5927-6703",
+      "kind": "inauspiciousStars",
+      "han": "大會",
+      "vi": "Đại hội",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D10"
+      ],
+      "vol10TextOccurrences": [
+        "48a",
+        "49a",
+        "50a",
+        "50b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5927-715e",
+      "kind": "inauspiciousStars",
+      "han": "大煞",
+      "vi": "Đại sát",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D10",
+        "M01-D34",
+        "M01-D46"
+      ],
+      "vol10TextOccurrences": [
+        "6a",
+        "62b",
+        "63a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5927-8017",
+      "kind": "inauspiciousStars",
+      "han": "大耗",
+      "vi": "Đại hao",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D08",
+        "M01-D20",
+        "M01-D32",
+        "M01-D44",
+        "M01-D56"
+      ],
+      "vol10TextOccurrences": [
+        "4b",
+        "28b",
+        "29a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5929-5211",
+      "kind": "inauspiciousStars",
+      "han": "天刑",
+      "vi": "Thiên hình",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D26",
+        "M01-D38",
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [
+        "6b",
+        "67a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5929-540f",
+      "kind": "inauspiciousStars",
+      "han": "天吏",
+      "vi": "Thiên lại",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D09",
+        "M01-D21",
+        "M01-D33"
+      ],
+      "vol10TextOccurrences": [
+        "5a",
+        "32a",
+        "33a",
+        "36a",
+        "37b",
+        "38a",
+        "42b",
+        "44b",
+        "45a",
+        "45b",
+        "46a",
+        "46b",
+        "54a",
+        "54b",
+        "55a",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5929-706b",
+      "kind": "inauspiciousStars",
+      "han": "天火",
+      "vi": "Thiên hỏa",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D12",
+        "M01-D24",
+        "M01-D36",
+        "M01-D48"
+      ],
+      "vol10TextOccurrences": [
+        "4b",
+        "40b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5929-7262",
+      "kind": "inauspiciousStars",
+      "han": "天牢",
+      "vi": "Thiên lao",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D08",
+        "M01-D20",
+        "M01-D32",
+        "M01-D44",
+        "M01-D56"
+      ],
+      "vol10TextOccurrences": [
+        "6b",
+        "67a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5929-7f61",
+      "kind": "inauspiciousStars",
+      "han": "天罡",
+      "vi": "Thiên cương",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D05",
+        "M01-D17",
+        "M01-D29",
+        "M01-D41",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5929-8cca",
+      "kind": "inauspiciousStars",
+      "han": "天賊",
+      "vi": "Thiên tặc",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D01",
+        "M01-D13",
+        "M01-D25",
+        "M01-D37",
+        "M01-D49"
+      ],
+      "vol10TextOccurrences": [
+        "5b",
+        "56b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5c0f-6642",
+      "kind": "inauspiciousStars",
+      "han": "小時",
+      "vi": "Tiểu thời",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D26",
+        "M01-D38",
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [
+        "4a",
+        "26b",
+        "28a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5c0f-8017",
+      "kind": "inauspiciousStars",
+      "han": "小耗",
+      "vi": "Tiểu hao",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D07",
+        "M01-D43",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "5b",
+        "56a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5f80-4ea1",
+      "kind": "inauspiciousStars",
+      "han": "往亡",
+      "vi": "Vãng vong",
+      "aliases": [
+        "徃亡",
+        "Vãng vong"
+      ],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D26",
+        "M01-D38",
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [
+        "6b",
+        "63b",
+        "64a",
+        "74b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-5fa9-65e5",
+      "kind": "inauspiciousStars",
+      "han": "復日",
+      "vi": "Phục nhật",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D10",
+        "M01-D20",
+        "M01-D30",
+        "M01-D40",
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [
+        "6b",
+        "64a",
+        "64b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-62db-6416",
+      "kind": "inauspiciousStars",
+      "han": "招搖",
+      "vi": "Chiêu dao",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D16",
+        "M01-D28",
+        "M01-D40",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "5a",
+        "51b",
+        "52a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-6708-5211",
+      "kind": "inauspiciousStars",
+      "han": "月刑",
+      "vi": "Nguyệt hình",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D05",
+        "M01-D17",
+        "M01-D29",
+        "M01-D41",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "5a",
+        "27b",
+        "29b",
+        "30a",
+        "32a",
+        "33a",
+        "35a",
+        "36a",
+        "43a",
+        "44b",
+        "46a",
+        "46b",
+        "53a",
+        "53b",
+        "54b",
+        "55a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-6708-53ad",
+      "kind": "inauspiciousStars",
+      "han": "月厭",
+      "vi": "Nguyệt yếm",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D10",
+        "M01-D34",
+        "M01-D46"
+      ],
+      "vol10TextOccurrences": [
+        "5a",
+        "27b",
+        "28b",
+        "29b",
+        "30a",
+        "36b",
+        "37a",
+        "44b",
+        "45a",
+        "46b",
+        "48a",
+        "48b",
+        "49b",
+        "50a",
+        "50b",
+        "51a",
+        "52a",
+        "55b",
+        "56b",
+        "61b",
+        "75a",
+        "77a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-6708-5bb3",
+      "kind": "inauspiciousStars",
+      "han": "月害",
+      "vi": "Nguyệt hại",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D05",
+        "M01-D17",
+        "M01-D29",
+        "M01-D41",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "5a",
+        "32a",
+        "33a",
+        "39a",
+        "42a",
+        "42b",
+        "45a",
+        "46a",
+        "46b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-6708-5efa",
+      "kind": "inauspiciousStars",
+      "han": "月建",
+      "vi": "Nguyệt kiến",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D26",
+        "M01-D38",
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [
+        "4a",
+        "8b",
+        "12b",
+        "13a",
+        "14b",
+        "26b",
+        "27a",
+        "28a",
+        "30a",
+        "32b",
+        "35b",
+        "40a",
+        "42b",
+        "44b",
+        "45a",
+        "52a",
+        "53a",
+        "55b",
+        "59b",
+        "68b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-6708-715e",
+      "kind": "inauspiciousStars",
+      "han": "月煞",
+      "vi": "Nguyệt sát",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D01",
+        "M01-D13",
+        "M01-D25",
+        "M01-D37",
+        "M01-D49"
+      ],
+      "vol10TextOccurrences": [
+        "4b",
+        "32a",
+        "33a",
+        "37b",
+        "38a",
+        "39b",
+        "41b",
+        "42a",
+        "42b",
+        "43a",
+        "45b",
+        "46b",
+        "51a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-6708-7834",
+      "kind": "inauspiciousStars",
+      "han": "月破",
+      "vi": "Nguyệt phá",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D08",
+        "M01-D20",
+        "M01-D32",
+        "M01-D44",
+        "M01-D56"
+      ],
+      "vol10TextOccurrences": [
+        "4b",
+        "24b",
+        "28b",
+        "29a",
+        "30a",
+        "30b",
+        "32b",
+        "39b",
+        "40a",
+        "41a",
+        "41b",
+        "43a",
+        "44b",
+        "45a",
+        "48a",
+        "49a",
+        "49b",
+        "52a",
+        "56a",
+        "58a",
+        "58b",
+        "61b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-6708-865b",
+      "kind": "inauspiciousStars",
+      "han": "月虛",
+      "vi": "Nguyệt hư",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D01",
+        "M01-D13",
+        "M01-D25",
+        "M01-D37",
+        "M01-D49"
+      ],
+      "vol10TextOccurrences": [
+        "4b",
+        "41b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-6731-96c0",
+      "kind": "inauspiciousStars",
+      "han": "朱雀",
+      "vi": "Chu tước",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D15",
+        "M01-D27",
+        "M01-D51"
+      ],
+      "vol10TextOccurrences": [
+        "6b",
+        "67a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-6b78-5fcc",
+      "kind": "inauspiciousStars",
+      "han": "歸忌",
+      "vi": "Quy kỵ",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D01",
+        "M01-D13",
+        "M01-D25",
+        "M01-D37",
+        "M01-D49"
+      ],
+      "vol10TextOccurrences": [
+        "6a",
+        "30b",
+        "62a",
+        "63a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-6b7b-6c23",
+      "kind": "inauspiciousStars",
+      "han": "死氣",
+      "vi": "Tử khí",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D06",
+        "M01-D18",
+        "M01-D30",
+        "M01-D42",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "5a",
+        "35b",
+        "55a",
+        "55b",
+        "58b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-6b7b-795e",
+      "kind": "inauspiciousStars",
+      "han": "死神",
+      "vi": "Tử thần",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D05",
+        "M01-D17",
+        "M01-D29",
+        "M01-D41",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "4b",
+        "31a",
+        "31b",
+        "33a",
+        "35b",
+        "55b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-6cb3-9b41",
+      "kind": "inauspiciousStars",
+      "han": "河魁",
+      "vi": "Hà khôi",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D11",
+        "M01-D23",
+        "M01-D47"
+      ],
+      "vol10TextOccurrences": [],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-707d-715e",
+      "kind": "inauspiciousStars",
+      "han": "災煞",
+      "vi": "Tai sát",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D12",
+        "M01-D24",
+        "M01-D36",
+        "M01-D48"
+      ],
+      "vol10TextOccurrences": [
+        "4b",
+        "29b",
+        "30a",
+        "36b",
+        "37a",
+        "39b",
+        "40b",
+        "41a",
+        "41b",
+        "43a",
+        "48a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-767d-864e",
+      "kind": "inauspiciousStars",
+      "han": "白虎",
+      "vi": "Bạch hổ",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D06",
+        "M01-D18",
+        "M01-D30",
+        "M01-D42",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "6b",
+        "67a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-81f4-6b7b",
+      "kind": "inauspiciousStars",
+      "han": "致死",
+      "vi": "Chí tử",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D09",
+        "M01-D21",
+        "M01-D33"
+      ],
+      "vol10TextOccurrences": [
+        "5a",
+        "54a",
+        "54b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-8840-5fcc",
+      "kind": "inauspiciousStars",
+      "han": "血忌",
+      "vi": "Huyết kỵ",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D01",
+        "M01-D13",
+        "M01-D25",
+        "M01-D37",
+        "M01-D49"
+      ],
+      "vol10TextOccurrences": [
+        "6a",
+        "62a",
+        "63a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-8840-652f",
+      "kind": "inauspiciousStars",
+      "han": "血支",
+      "vi": "Huyết chi",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D01",
+        "M01-D13",
+        "M01-D25",
+        "M01-D37",
+        "M01-D49"
+      ],
+      "vol10TextOccurrences": [
+        "4b",
+        "37a",
+        "37b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-89f8-6c34-9f8d",
+      "kind": "inauspiciousStars",
+      "han": "觸水龍",
+      "vi": "Xúc thủy long",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D12",
+        "M01-D49"
+      ],
+      "vol10TextOccurrences": [
+        "6b",
+        "66a",
+        "66b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-904a-798d",
+      "kind": "inauspiciousStars",
+      "han": "遊禍",
+      "vi": "Du họa",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D05",
+        "M01-D17",
+        "M01-D29",
+        "M01-D41",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "5a",
+        "53b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-91cd-65e5",
+      "kind": "inauspiciousStars",
+      "han": "重日",
+      "vi": "Trùng nhật",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D05",
+        "M01-D11",
+        "M01-D17",
+        "M01-D23",
+        "M01-D29",
+        "M01-D41",
+        "M01-D47",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "6b",
+        "64a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-9670-932f",
+      "kind": "inauspiciousStars",
+      "han": "陰錯",
+      "vi": "Âm thác",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D46"
+      ],
+      "vol10TextOccurrences": [
+        "49a",
+        "51a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "inauspiciousStars-967d-932f",
+      "kind": "inauspiciousStars",
+      "han": "陽錯",
+      "vi": "Dương thác",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [
+        "27b",
+        "28b",
+        "49a",
+        "51a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-4e0a-518a-53d7-5c01",
+      "kind": "activity",
+      "han": "上冊受封",
+      "vi": "Nhận sách phong",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "8a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-4e0a-5b98-8d74-4efb",
+      "kind": "activity",
+      "han": "上官赴任",
+      "vi": "Nhậm chức",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D15",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D51",
+        "M01-D52",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "10a",
+        "11b",
+        "12b",
+        "13b",
+        "14a",
+        "16a",
+        "17a",
+        "17b",
+        "20b",
+        "21b",
+        "28b",
+        "31a",
+        "34b",
+        "36b",
+        "37a",
+        "38b",
+        "43b",
+        "47a",
+        "47b",
+        "52a",
+        "54a",
+        "57b",
+        "60b",
+        "63b",
+        "70a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-4e0a-8868-7ae0",
+      "kind": "activity",
+      "han": "上表章",
+      "vi": "Dâng biểu sớ",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "9a",
+        "24b",
+        "43a",
+        "55a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-4e58-8239-6e21-6c34",
+      "kind": "activity",
+      "han": "乘船渡水",
+      "vi": "Đi thuyền qua nước",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D12",
+        "M01-D16",
+        "M01-D28",
+        "M01-D40",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "51b",
+        "52b",
+        "60a",
+        "61b",
+        "66b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-4f10-6728",
+      "kind": "activity",
+      "han": "伐木",
+      "vi": "Chặt cây",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D02",
+        "M01-D08",
+        "M01-D12",
+        "M01-D20",
+        "M01-D24",
+        "M01-D26",
+        "M01-D32",
+        "M01-D34",
+        "M01-D36",
+        "M01-D38",
+        "M01-D44",
+        "M01-D46",
+        "M01-D48",
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [
+        "20a",
+        "21b",
+        "22a",
+        "26b",
+        "27a",
+        "27b",
+        "28a",
+        "29a",
+        "31b",
+        "32b",
+        "35a",
+        "39a",
+        "43a",
+        "44a",
+        "47a",
+        "58a",
+        "67a",
+        "69a",
+        "70a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-4fee-5009-5eab",
+      "kind": "activity",
+      "han": "修倉庫",
+      "vi": "Sửa kho",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D54",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "10b",
+        "11b",
+        "15a",
+        "18a",
+        "21a",
+        "22b",
+        "23a",
+        "23b",
+        "27a",
+        "27b",
+        "29a",
+        "31b",
+        "35a",
+        "35b",
+        "38b",
+        "41b",
+        "43b",
+        "45b",
+        "47a",
+        "52b",
+        "54a",
+        "56a",
+        "56b",
+        "57a",
+        "58a",
+        "58b",
+        "59b",
+        "61a",
+        "62a",
+        "75b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-4fee-7f6e-7522-5ba4",
+      "kind": "activity",
+      "han": "修置產室",
+      "vi": "Sửa hoặc bố trí buồng sinh",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D09",
+        "M01-D12",
+        "M01-D13",
+        "M01-D20",
+        "M01-D21",
+        "M01-D26",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D41",
+        "M01-D44",
+        "M01-D46",
+        "M01-D48",
+        "M01-D50",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "21b",
+        "27a",
+        "27b",
+        "29a",
+        "31b",
+        "34b",
+        "37b",
+        "38b",
+        "43b",
+        "47a",
+        "52b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-4fee-9020-52d5-571f",
+      "kind": "activity",
+      "han": "修造動土",
+      "vi": "Tu tạo động thổ",
+      "aliases": [
+        "興造動土",
+        "修造"
+      ],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "12b",
+        "13a",
+        "75b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": "Không gộp phá thổ, cất nóc, sửa kho.",
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-4fee-98fe-57a3-7246",
+      "kind": "activity",
+      "han": "修飾垣牆",
+      "vi": "Sửa sang tường",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D13",
+        "M01-D20",
+        "M01-D26",
+        "M01-D29",
+        "M01-D32",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D41",
+        "M01-D44",
+        "M01-D46",
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [
+        "69a",
+        "71a",
+        "75b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-5165-5b78",
+      "kind": "activity",
+      "han": "入學",
+      "vi": "Nhập học",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D12",
+        "M01-D24",
+        "M01-D34",
+        "M01-D36",
+        "M01-D46",
+        "M01-D48"
+      ],
+      "vol10TextOccurrences": [
+        "20a",
+        "20b",
+        "21b",
+        "29b",
+        "31b",
+        "34b",
+        "39a",
+        "44a",
+        "47b",
+        "58a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-51a0-5e36",
+      "kind": "activity",
+      "han": "冠帶",
+      "vi": "Đội mũ mặc đai",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D09",
+        "M01-D13",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D24",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D41",
+        "M01-D42",
+        "M01-D44",
+        "M01-D46",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "19a",
+        "28b",
+        "31a",
+        "34b",
+        "38b",
+        "43b",
+        "46b",
+        "54a",
+        "57b",
+        "60b",
+        "61a",
+        "72a",
+        "75a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-51fa-884c",
+      "kind": "activity",
+      "han": "出行",
+      "vi": "Xuất hành",
+      "aliases": [
+        "行幸遣使 (quyển 11 quy định đồng mục)"
+      ],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D15",
+        "M01-D17",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D51",
+        "M01-D52",
+        "M01-D53",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "16b",
+        "17a",
+        "28a",
+        "38a",
+        "50a",
+        "58b",
+        "64a",
+        "72a",
+        "74a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-51fa-8ca8-8ca1",
+      "kind": "activity",
+      "han": "出貨財",
+      "vi": "Xuất hàng và tài vật",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D50",
+        "M01-D52",
+        "M01-D54",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "12b",
+        "18a",
+        "23a",
+        "27a",
+        "29a",
+        "31b",
+        "34b",
+        "37b",
+        "38b",
+        "41b",
+        "43b",
+        "45b",
+        "47a",
+        "52b",
+        "54a",
+        "56a",
+        "56b",
+        "57a",
+        "58a",
+        "59a",
+        "59b",
+        "61a",
+        "72a",
+        "74a",
+        "76a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-5243-982d",
+      "kind": "activity",
+      "han": "剃頭",
+      "vi": "Cắt tóc",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D05",
+        "M01-D08",
+        "M01-D09",
+        "M01-D13",
+        "M01-D15",
+        "M01-D17",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D29",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D41",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D50",
+        "M01-D51",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "17b",
+        "24b",
+        "25a",
+        "27a",
+        "28b",
+        "31b",
+        "32b",
+        "35a",
+        "38b",
+        "43b",
+        "47a",
+        "58a",
+        "67a",
+        "69a",
+        "71a",
+        "71b",
+        "72a",
+        "74b",
+        "75b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-53d6-9b5a",
+      "kind": "activity",
+      "han": "取魚",
+      "vi": "Đánh bắt cá",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D16",
+        "M01-D17",
+        "M01-D18",
+        "M01-D21",
+        "M01-D23",
+        "M01-D24",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D32",
+        "M01-D33",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D42",
+        "M01-D43",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D53",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "8b",
+        "10b",
+        "19b",
+        "20a",
+        "21a",
+        "21b",
+        "29b",
+        "31b",
+        "35a",
+        "39a",
+        "44a",
+        "47b",
+        "51b",
+        "52b",
+        "58a",
+        "60a",
+        "61b",
+        "63b",
+        "66b",
+        "70a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-555f-6522",
+      "kind": "activity",
+      "han": "啓攢",
+      "vi": "Cải táng",
+      "aliases": [
+        "啟攢"
+      ],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D02",
+        "M01-D03",
+        "M01-D05",
+        "M01-D08",
+        "M01-D13",
+        "M01-D20",
+        "M01-D24",
+        "M01-D26",
+        "M01-D27",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D44",
+        "M01-D46",
+        "M01-D50",
+        "M01-D51"
+      ],
+      "vol10TextOccurrences": [
+        "21b",
+        "26a",
+        "27a",
+        "29a",
+        "31b",
+        "34b",
+        "39a",
+        "44a",
+        "45b",
+        "47a",
+        "58a",
+        "60b",
+        "64a",
+        "64b",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-585e-7a74",
+      "kind": "activity",
+      "han": "塞穴",
+      "vi": "Lấp hang hốc",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D05",
+        "M01-D08",
+        "M01-D13",
+        "M01-D16",
+        "M01-D20",
+        "M01-D28",
+        "M01-D29",
+        "M01-D32",
+        "M01-D34",
+        "M01-D37",
+        "M01-D40",
+        "M01-D41",
+        "M01-D44",
+        "M01-D46",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "18a",
+        "22a",
+        "29a",
+        "31b",
+        "32b",
+        "35a",
+        "39a",
+        "43b",
+        "47a",
+        "58a",
+        "61b",
+        "69a",
+        "75b",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-5ac1-5a36",
+      "kind": "activity",
+      "han": "嫁娶",
+      "vi": "Cưới gả",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D15",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D24",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D54",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "10a",
+        "11b",
+        "15a",
+        "20b",
+        "22b",
+        "23b",
+        "28b",
+        "30b",
+        "31a",
+        "34b",
+        "37b",
+        "38b",
+        "43b",
+        "45b",
+        "47a",
+        "47b",
+        "50a",
+        "51b",
+        "52a",
+        "54a",
+        "57b",
+        "58b",
+        "60b",
+        "63b",
+        "64b",
+        "65b",
+        "66a",
+        "70a",
+        "72a",
+        "75a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": "Cưới gả; riêng với lễ đính hôn.",
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-5b89-5e8a",
+      "kind": "activity",
+      "han": "安牀",
+      "vi": "Đặt giường",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D05",
+        "M01-D08",
+        "M01-D09",
+        "M01-D13",
+        "M01-D20",
+        "M01-D21",
+        "M01-D29",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D41",
+        "M01-D44",
+        "M01-D46"
+      ],
+      "vol10TextOccurrences": [
+        "20a",
+        "28b",
+        "31a",
+        "34b",
+        "37b",
+        "38b",
+        "43b",
+        "47a",
+        "52b",
+        "54a",
+        "57b",
+        "60b",
+        "72a",
+        "74a",
+        "75a",
+        "75b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-5b89-7893-78d1",
+      "kind": "activity",
+      "han": "安碓磑",
+      "vi": "Đặt cối giã hoặc cối xay",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D12",
+        "M01-D13",
+        "M01-D18",
+        "M01-D20",
+        "M01-D26",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D41",
+        "M01-D42",
+        "M01-D44",
+        "M01-D46",
+        "M01-D48",
+        "M01-D50",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "15a",
+        "21b",
+        "27a",
+        "27b",
+        "29a",
+        "31b",
+        "32b",
+        "35a",
+        "39a",
+        "43b",
+        "47a",
+        "58a",
+        "62a",
+        "70b",
+        "75b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-5b89-846c",
+      "kind": "activity",
+      "han": "安葬",
+      "vi": "An táng",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D02",
+        "M01-D03",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D13",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D24",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D50",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "10b",
+        "11b",
+        "21b",
+        "22b",
+        "26a",
+        "27a",
+        "29a",
+        "31b",
+        "34b",
+        "39a",
+        "44a",
+        "45b",
+        "47a",
+        "58a",
+        "58b",
+        "60b",
+        "61a",
+        "64a",
+        "64b",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-5e73-6cbb-9053-5857",
+      "kind": "activity",
+      "han": "平治道塗",
+      "vi": "Sửa đường",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D05",
+        "M01-D06",
+        "M01-D13",
+        "M01-D17",
+        "M01-D26",
+        "M01-D29",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D41",
+        "M01-D46",
+        "M01-D50",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "19a",
+        "27a",
+        "27b",
+        "29b",
+        "31b",
+        "35a",
+        "39a",
+        "44a",
+        "47a",
+        "58a",
+        "62a",
+        "67a",
+        "69a",
+        "70b",
+        "71a",
+        "75b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-6355-6349",
+      "kind": "activity",
+      "han": "捕捉",
+      "vi": "Đuổi bắt",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D07",
+        "M01-D11",
+        "M01-D23",
+        "M01-D26",
+        "M01-D38",
+        "M01-D43",
+        "M01-D47",
+        "M01-D50",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "19b",
+        "21a",
+        "23b",
+        "29b",
+        "31b",
+        "39a",
+        "44a",
+        "47b",
+        "58a",
+        "63b",
+        "70a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-6383-820d-5b87",
+      "kind": "activity",
+      "han": "掃舍宇",
+      "vi": "Quét dọn nhà",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D08",
+        "M01-D09",
+        "M01-D15",
+        "M01-D20",
+        "M01-D21",
+        "M01-D27",
+        "M01-D32",
+        "M01-D33",
+        "M01-D44",
+        "M01-D51"
+      ],
+      "vol10TextOccurrences": [
+        "17b",
+        "18a",
+        "25a",
+        "29b",
+        "31b",
+        "35a",
+        "39a",
+        "44a",
+        "47b",
+        "58a",
+        "67a",
+        "69a",
+        "71a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-6574-624b-8db3-7532",
+      "kind": "activity",
+      "han": "整手足甲",
+      "vi": "Sửa móng tay chân",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D05",
+        "M01-D08",
+        "M01-D09",
+        "M01-D13",
+        "M01-D15",
+        "M01-D17",
+        "M01-D20",
+        "M01-D21",
+        "M01-D26",
+        "M01-D27",
+        "M01-D29",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D41",
+        "M01-D44",
+        "M01-D46",
+        "M01-D50",
+        "M01-D51",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "17b",
+        "24b",
+        "25a",
+        "27a",
+        "31b",
+        "32b",
+        "35a",
+        "38b",
+        "43b",
+        "47a",
+        "58a",
+        "67a",
+        "69a",
+        "71a",
+        "71b",
+        "75b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-6703-89aa-53cb",
+      "kind": "activity",
+      "han": "會親友",
+      "vi": "Họp thân hữu",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D15",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D51",
+        "M01-D52",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "19a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-683d-7a2e",
+      "kind": "activity",
+      "han": "栽種",
+      "vi": "Gieo trồng",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D51",
+        "M01-D52",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "10b",
+        "11a",
+        "11b",
+        "12b",
+        "13a",
+        "14a",
+        "21b",
+        "23a",
+        "27a",
+        "27b",
+        "29a",
+        "31b",
+        "35a",
+        "35b",
+        "39a",
+        "43a",
+        "43b",
+        "47a",
+        "47b",
+        "52b",
+        "54a",
+        "55b",
+        "58a",
+        "60b",
+        "61b",
+        "62a",
+        "70b",
+        "72a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-6c42-55e3",
+      "kind": "activity",
+      "han": "求嗣",
+      "vi": "Cầu tự",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D17",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D34",
+        "M01-D37",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D53",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "10a",
+        "11b",
+        "12b",
+        "21b",
+        "22a",
+        "24b",
+        "27a",
+        "28b",
+        "31a",
+        "34b",
+        "38b",
+        "43b",
+        "45a",
+        "46b",
+        "52a",
+        "53b",
+        "54a",
+        "57b",
+        "74b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-6c42-91ab-7642-75c5",
+      "kind": "activity",
+      "han": "求醫療病",
+      "vi": "Tìm thầy chữa bệnh",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D15",
+        "M01-D16",
+        "M01-D17",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D24",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D51",
+        "M01-D52",
+        "M01-D53",
+        "M01-D54",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "10a",
+        "12b",
+        "16a",
+        "17b",
+        "18a",
+        "19b",
+        "20b",
+        "21b",
+        "24b",
+        "25a",
+        "27a",
+        "29b",
+        "31a",
+        "31b",
+        "32a",
+        "32b",
+        "34b",
+        "35a",
+        "36b",
+        "38b",
+        "39a",
+        "39b",
+        "41a",
+        "42a",
+        "43b",
+        "44a",
+        "45b",
+        "47a",
+        "47b",
+        "52b",
+        "53b",
+        "54a",
+        "54b",
+        "55a",
+        "55b",
+        "60b",
+        "63b",
+        "71a",
+        "71b",
+        "72a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": "Nhãn lịch sử, tuyệt đối không dùng để quyết định chăm sóc y tế.",
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-6c90-6d74",
+      "kind": "activity",
+      "han": "沐浴",
+      "vi": "Tắm gội",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D03",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D15",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D24",
+        "M01-D27",
+        "M01-D32",
+        "M01-D33",
+        "M01-D36",
+        "M01-D44",
+        "M01-D47",
+        "M01-D48",
+        "M01-D51"
+      ],
+      "vol10TextOccurrences": [
+        "17b",
+        "18a",
+        "24b",
+        "25a",
+        "26b",
+        "29b",
+        "30b",
+        "31a",
+        "31b",
+        "35a",
+        "39a",
+        "44a",
+        "47b",
+        "58a",
+        "67a",
+        "69a",
+        "70b",
+        "71a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-7267-990a",
+      "kind": "activity",
+      "han": "牧養",
+      "vi": "Chăn nuôi",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D52",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "10b",
+        "11a",
+        "11b",
+        "12b",
+        "13a",
+        "14a",
+        "21b",
+        "23a",
+        "29a",
+        "31b",
+        "35a",
+        "35b",
+        "39a",
+        "43a",
+        "44a",
+        "45a",
+        "45b",
+        "46a",
+        "47a",
+        "52b",
+        "54a",
+        "55b",
+        "58a",
+        "60b",
+        "76a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-754b-7375",
+      "kind": "activity",
+      "han": "畋獵",
+      "vi": "Săn bắn",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D02",
+        "M01-D03",
+        "M01-D07",
+        "M01-D08",
+        "M01-D12",
+        "M01-D13",
+        "M01-D17",
+        "M01-D18",
+        "M01-D23",
+        "M01-D24",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D32",
+        "M01-D33",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D42",
+        "M01-D43",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D53"
+      ],
+      "vol10TextOccurrences": [
+        "8b",
+        "10b",
+        "19b",
+        "20a",
+        "21a",
+        "21b",
+        "29b",
+        "31b",
+        "35a",
+        "39a",
+        "44a",
+        "47b",
+        "58a",
+        "63b",
+        "70a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-7642-76ee",
+      "kind": "activity",
+      "han": "療目",
+      "vi": "Chữa mắt",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D13",
+        "M01-D37"
+      ],
+      "vol10TextOccurrences": [
+        "37b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": "Nhãn lịch sử, không đưa vào công cụ chọn ngày y khoa.",
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-7834-571f",
+      "kind": "activity",
+      "han": "破土",
+      "vi": "Phá thổ",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D02",
+        "M01-D03",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D09",
+        "M01-D13",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D24",
+        "M01-D26",
+        "M01-D27",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D44",
+        "M01-D46",
+        "M01-D50",
+        "M01-D51"
+      ],
+      "vol10TextOccurrences": [
+        "21b",
+        "26a",
+        "27a",
+        "27b",
+        "29a",
+        "31b",
+        "34b",
+        "39a",
+        "44a",
+        "45b",
+        "47a",
+        "58a",
+        "60b",
+        "62a",
+        "64a",
+        "64b",
+        "70b",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": "Giữ riêng động thổ; trong sách liên quan việc mộ táng.",
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-7834-5c4b-58de-57a3",
+      "kind": "activity",
+      "han": "破屋壞垣",
+      "vi": "Dỡ nhà phá tường",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D13",
+        "M01-D20",
+        "M01-D26",
+        "M01-D29",
+        "M01-D32",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D41",
+        "M01-D44",
+        "M01-D46",
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [
+        "19b",
+        "27a",
+        "27b",
+        "29b",
+        "31b",
+        "35a",
+        "39a",
+        "39b",
+        "43b",
+        "47a",
+        "58a",
+        "62a",
+        "67a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-7948-798f",
+      "kind": "activity",
+      "han": "祈福",
+      "vi": "Cầu phúc",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D16",
+        "M01-D17",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D53",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "8b",
+        "10a",
+        "11b",
+        "12b",
+        "18b",
+        "21b",
+        "22a",
+        "24a",
+        "24b",
+        "27a",
+        "28b",
+        "31a",
+        "34b",
+        "38b",
+        "43b",
+        "45a",
+        "46a",
+        "46b",
+        "52a",
+        "53b",
+        "54a",
+        "57b",
+        "74b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": "Không đồng nhất 求嗣; bản Việt có cụm gộp.",
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-796d-7940",
+      "kind": "activity",
+      "han": "祭祀",
+      "vi": "Cúng tế",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D16",
+        "M01-D17",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D24",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D53",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "8b",
+        "10a",
+        "11b",
+        "12b",
+        "18b",
+        "21b",
+        "22a",
+        "24a",
+        "24b",
+        "29b",
+        "30a",
+        "31b",
+        "34b",
+        "36b",
+        "39a",
+        "44a",
+        "47a",
+        "58a",
+        "67a",
+        "68b",
+        "69a",
+        "69b",
+        "71a",
+        "72a",
+        "74a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-79fb-5f99",
+      "kind": "activity",
+      "han": "移徙",
+      "vi": "Di chuyển chỗ ở",
+      "aliases": [
+        "般移"
+      ],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D41",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "16b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": "Không tự đồng nhất nhập trạch nghi lễ; quyển 11 ghi 般移 (移徙同).",
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-7a7f-4e95",
+      "kind": "activity",
+      "han": "穿井",
+      "vi": "Đào giếng",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D15",
+        "M01-D27",
+        "M01-D51"
+      ],
+      "vol10TextOccurrences": [
+        "21b",
+        "27a",
+        "27b",
+        "29a",
+        "31b",
+        "34b",
+        "37b",
+        "39a",
+        "43b",
+        "47a",
+        "58a",
+        "62a",
+        "70b",
+        "72a",
+        "74a",
+        "75b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-7acb-5238-4ea4-6613",
+      "kind": "activity",
+      "han": "立券交易",
+      "vi": "Lập ước giao dịch",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D13",
+        "M01-D15",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D50",
+        "M01-D51",
+        "M01-D52",
+        "M01-D54",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "11b",
+        "14a",
+        "15a",
+        "18a",
+        "22b",
+        "23a",
+        "25a",
+        "29a",
+        "31b",
+        "34b",
+        "38b",
+        "43b",
+        "45b",
+        "47a",
+        "52b",
+        "54a",
+        "56a",
+        "57a",
+        "58a",
+        "58b",
+        "60b",
+        "61a",
+        "65a",
+        "70a",
+        "71b",
+        "74a",
+        "76a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-7bc9-5824-9632",
+      "kind": "activity",
+      "han": "築堤防",
+      "vi": "Đắp đê",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D09",
+        "M01-D13",
+        "M01-D20",
+        "M01-D21",
+        "M01-D26",
+        "M01-D29",
+        "M01-D32",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D41",
+        "M01-D44",
+        "M01-D46",
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-7d0d-755c",
+      "kind": "activity",
+      "han": "納畜",
+      "vi": "Nạp gia súc",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "10b",
+        "11a",
+        "11b",
+        "14a",
+        "15a",
+        "21a",
+        "22b",
+        "23a",
+        "23b",
+        "29a",
+        "31b",
+        "35a",
+        "35b",
+        "39a",
+        "44a",
+        "45b",
+        "47a",
+        "52b",
+        "54a",
+        "55b",
+        "58a",
+        "60b",
+        "71b",
+        "76a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-7d0d-8ca1",
+      "kind": "activity",
+      "han": "納財",
+      "vi": "Nạp tài",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D54",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "10b",
+        "11a",
+        "11b",
+        "12a",
+        "12b",
+        "14a",
+        "15a",
+        "18a",
+        "21a",
+        "22b",
+        "23a",
+        "23b",
+        "29a",
+        "31b",
+        "35a",
+        "35b",
+        "38b",
+        "43b",
+        "45b",
+        "47a",
+        "52b",
+        "54a",
+        "56a",
+        "57a",
+        "58a",
+        "58b",
+        "61a",
+        "63a",
+        "71b",
+        "74a",
+        "76a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-7d0d-91c7-554f-540d",
+      "kind": "activity",
+      "han": "納采問名",
+      "vi": "Nạp thái vấn danh (ăn hỏi)",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D24",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D54",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "10a",
+        "11b",
+        "12b",
+        "14a",
+        "15a",
+        "20b",
+        "27a",
+        "28b",
+        "31a",
+        "34b",
+        "36b",
+        "37b",
+        "38b",
+        "43b",
+        "45b",
+        "46a",
+        "47a",
+        "47b",
+        "52a",
+        "54a",
+        "57b",
+        "58b",
+        "60b",
+        "65a",
+        "65b",
+        "66a",
+        "70a",
+        "75a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": "Hai nghi thức cổ cùng mục; không đồng nhất mọi nghi lễ ăn hỏi hiện đại.",
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-7d50-5a5a-59fb",
+      "kind": "activity",
+      "han": "結婚姻",
+      "vi": "Kết hôn nhân (đính hôn)",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D15",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D24",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D51",
+        "M01-D52",
+        "M01-D54",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "10a",
+        "11b",
+        "12b",
+        "13a",
+        "14a",
+        "15a",
+        "18a",
+        "20b",
+        "22b",
+        "25a",
+        "26a",
+        "27a",
+        "28b",
+        "31a",
+        "34b",
+        "36b",
+        "37b",
+        "38b",
+        "43a",
+        "43b",
+        "45a",
+        "45b",
+        "46a",
+        "47a",
+        "47b",
+        "52a",
+        "54a",
+        "57b",
+        "58b",
+        "60b",
+        "65a",
+        "65b",
+        "66a",
+        "70a",
+        "75a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": "Giữ riêng với 納采問名 và 嫁娶; không gộp kết hôn pháp lý.",
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-7d93-7d61",
+      "kind": "activity",
+      "han": "經絡",
+      "vi": "Đan dệt",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D11",
+        "M01-D13",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D23",
+        "M01-D24",
+        "M01-D26",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D52",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "11b",
+        "15a",
+        "18a",
+        "22b",
+        "23a",
+        "29a",
+        "30b",
+        "31a",
+        "31b",
+        "34b",
+        "38b",
+        "43b",
+        "45b",
+        "47a",
+        "58a",
+        "71b",
+        "72a",
+        "74a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-81e8-653f-89aa-6c11",
+      "kind": "activity",
+      "han": "臨政親民",
+      "vi": "Trị chính gần dân",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D15",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D51",
+        "M01-D52",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "10a",
+        "11b",
+        "12b",
+        "13b",
+        "14a",
+        "16a",
+        "17a",
+        "17b",
+        "20b",
+        "21b",
+        "23a",
+        "28b",
+        "31a",
+        "34b",
+        "36b",
+        "37b",
+        "38b",
+        "43b",
+        "47a",
+        "47b",
+        "52a",
+        "54a",
+        "57b",
+        "60b",
+        "63b",
+        "70a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-82eb-84cb",
+      "kind": "activity",
+      "han": "苫蓋",
+      "vi": "Lợp mái",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D06",
+        "M01-D18",
+        "M01-D30",
+        "M01-D42",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-88c1-8863",
+      "kind": "activity",
+      "han": "裁衣",
+      "vi": "Cắt may",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-88dc-57a3",
+      "kind": "activity",
+      "han": "補垣",
+      "vi": "Vá tường",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D13",
+        "M01-D16",
+        "M01-D20",
+        "M01-D26",
+        "M01-D28",
+        "M01-D29",
+        "M01-D32",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D44",
+        "M01-D46",
+        "M01-D50",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "18a",
+        "22a",
+        "27a",
+        "27b",
+        "29a",
+        "31b",
+        "32b",
+        "35a",
+        "39a",
+        "43b",
+        "47a",
+        "58a",
+        "61b",
+        "62a",
+        "69a",
+        "70b",
+        "71a",
+        "75b",
+        "76b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-8972-7235-53d7-5c01",
+      "kind": "activity",
+      "han": "襲爵受封",
+      "vi": "Nhận phong tước",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D15",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D51",
+        "M01-D52",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "14a",
+        "14b",
+        "74b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-89e3-9664",
+      "kind": "activity",
+      "han": "解除",
+      "vi": "Giải trừ",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D12",
+        "M01-D13",
+        "M01-D15",
+        "M01-D17",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D51",
+        "M01-D52",
+        "M01-D53",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "10a",
+        "12a",
+        "12b",
+        "17b",
+        "18a",
+        "21b",
+        "24b",
+        "25a",
+        "27a",
+        "29b",
+        "31a",
+        "31b",
+        "32b",
+        "34b",
+        "38b",
+        "39b",
+        "43b",
+        "47a",
+        "52b",
+        "53b",
+        "54a",
+        "55a",
+        "57b",
+        "60b",
+        "67a",
+        "68b",
+        "69a",
+        "69b",
+        "75b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-8c4e-67f1-4e0a-6881",
+      "kind": "activity",
+      "han": "豎柱上梁",
+      "vi": "Dựng cột gác xà",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D03",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D27",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D38",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D50",
+        "M01-D52",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "8a",
+        "10b",
+        "11b",
+        "12b",
+        "15a",
+        "21b",
+        "27a",
+        "29a",
+        "31b",
+        "34b",
+        "37b",
+        "38b",
+        "43b",
+        "47a",
+        "52b",
+        "54a",
+        "58a",
+        "60b",
+        "63a",
+        "75b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-9032-4eba-53e3",
+      "kind": "activity",
+      "han": "進人口",
+      "vi": "Thu nạp người",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D02",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D13",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D24",
+        "M01-D26",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D40",
+        "M01-D41",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D50",
+        "M01-D52",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "11b",
+        "14a",
+        "15a",
+        "18a",
+        "21a",
+        "22b",
+        "23b",
+        "26a",
+        "28b",
+        "31a",
+        "31b",
+        "35a",
+        "35b",
+        "37b",
+        "38b",
+        "43b",
+        "45b",
+        "47a",
+        "52a",
+        "54a",
+        "55b",
+        "57b",
+        "58b",
+        "59a",
+        "60b",
+        "61a",
+        "63a",
+        "63b",
+        "70a",
+        "71b",
+        "74a",
+        "75a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-9060-56de",
+      "kind": "activity",
+      "han": "遠回",
+      "vi": "Đi xa trở về",
+      "aliases": [
+        "遠迴"
+      ],
+      "sourceOccurrence": [
+        "M01-D13",
+        "M01-D34",
+        "M01-D37",
+        "M01-D46"
+      ],
+      "vol10TextOccurrences": [],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-919e-91c0",
+      "kind": "activity",
+      "han": "醞釀",
+      "vi": "Nấu rượu",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D05",
+        "M01-D06",
+        "M01-D07",
+        "M01-D08",
+        "M01-D11",
+        "M01-D13",
+        "M01-D17",
+        "M01-D18",
+        "M01-D20",
+        "M01-D23",
+        "M01-D24",
+        "M01-D27",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D41",
+        "M01-D42",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D54"
+      ],
+      "vol10TextOccurrences": [
+        "11b",
+        "15a",
+        "22b",
+        "23a",
+        "29a",
+        "31b",
+        "34b",
+        "38b",
+        "43b",
+        "45b",
+        "47a",
+        "58a",
+        "72a",
+        "74a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-91dd-523a",
+      "kind": "activity",
+      "han": "針刺",
+      "vi": "Châm kim",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D13",
+        "M01-D37"
+      ],
+      "vol10TextOccurrences": [
+        "37b",
+        "63a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": "Nhãn lịch sử, không đưa vào công cụ chọn ngày y khoa.",
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-958b-5009-5eab",
+      "kind": "activity",
+      "han": "開倉庫",
+      "vi": "Mở kho",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D00",
+        "M01-D02",
+        "M01-D03",
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D26",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D33",
+        "M01-D34",
+        "M01-D37",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D43",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D50",
+        "M01-D52",
+        "M01-D54",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "12b",
+        "18a",
+        "23a",
+        "23b",
+        "27a",
+        "29a",
+        "31b",
+        "34b",
+        "37b",
+        "38b",
+        "41b",
+        "43b",
+        "45b",
+        "47a",
+        "52b",
+        "54a",
+        "56a",
+        "56b",
+        "57a",
+        "58a",
+        "59b",
+        "61a",
+        "72a",
+        "74a",
+        "76a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": "Giữ riêng 出貨財; bản Việt thường gộp.",
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-958b-5e02",
+      "kind": "activity",
+      "han": "開市",
+      "vi": "Khai thị (khai trương)",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D09",
+        "M01-D11",
+        "M01-D12",
+        "M01-D13",
+        "M01-D16",
+        "M01-D18",
+        "M01-D20",
+        "M01-D21",
+        "M01-D23",
+        "M01-D28",
+        "M01-D29",
+        "M01-D30",
+        "M01-D32",
+        "M01-D34",
+        "M01-D37",
+        "M01-D40",
+        "M01-D41",
+        "M01-D42",
+        "M01-D44",
+        "M01-D46",
+        "M01-D47",
+        "M01-D48",
+        "M01-D52",
+        "M01-D54",
+        "M01-D55"
+      ],
+      "vol10TextOccurrences": [
+        "11b",
+        "13a",
+        "14a",
+        "18a",
+        "20a",
+        "20b",
+        "21b",
+        "23a",
+        "23b",
+        "29a",
+        "31b",
+        "34b",
+        "37b",
+        "38b",
+        "43b",
+        "45b",
+        "47a",
+        "52b",
+        "54a",
+        "56a",
+        "57a",
+        "58a",
+        "58b",
+        "60b",
+        "61a",
+        "70a",
+        "71b",
+        "74a",
+        "76a"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": "Không đồng nhất ký hợp đồng, nạp tài hay giao dịch tài chính.",
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-958b-6e20",
+      "kind": "activity",
+      "han": "開渠",
+      "vi": "Khơi mương",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D18",
+        "M01-D28",
+        "M01-D42",
+        "M01-D48"
+      ],
+      "vol10TextOccurrences": [
+        "21b",
+        "27a",
+        "27b",
+        "29a",
+        "31b",
+        "34b",
+        "37b",
+        "43b",
+        "47a",
+        "58a",
+        "62a",
+        "70b",
+        "72a",
+        "74a",
+        "75b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-958b-6e20-7a7f-4e95",
+      "kind": "activity",
+      "han": "開渠穿井",
+      "vi": "Khơi mương đào giếng",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D02",
+        "M01-D05",
+        "M01-D06",
+        "M01-D08",
+        "M01-D12",
+        "M01-D13",
+        "M01-D20",
+        "M01-D26",
+        "M01-D29",
+        "M01-D32",
+        "M01-D34",
+        "M01-D36",
+        "M01-D37",
+        "M01-D38",
+        "M01-D41",
+        "M01-D44",
+        "M01-D46",
+        "M01-D50"
+      ],
+      "vol10TextOccurrences": [
+        "21b",
+        "27a",
+        "27b",
+        "29a",
+        "31b",
+        "34b",
+        "37b",
+        "43b",
+        "47a",
+        "58a",
+        "62a",
+        "70b",
+        "75b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": "Cụm ghép; giữ riêng 開渠 và 穿井 vì có ngoại lệ từng việc.",
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    },
+    {
+      "id": "activity-9f13-9444",
+      "kind": "activity",
+      "han": "鼓鑄",
+      "vi": "Rèn đúc",
+      "aliases": [],
+      "sourceOccurrence": [
+        "M01-D04",
+        "M01-D05",
+        "M01-D08",
+        "M01-D13",
+        "M01-D16",
+        "M01-D20",
+        "M01-D28",
+        "M01-D29",
+        "M01-D32",
+        "M01-D34",
+        "M01-D37",
+        "M01-D40",
+        "M01-D41",
+        "M01-D44",
+        "M01-D46",
+        "M01-D52"
+      ],
+      "vol10TextOccurrences": [
+        "29a",
+        "31b",
+        "34b",
+        "38b",
+        "43b",
+        "47a",
+        "58a",
+        "61b",
+        "75b"
+      ],
+      "sourceLocatorType": "text-match only; not a verified full rule",
+      "meaningNote": null,
+      "status": "draft-lexical-mapping",
+      "releaseAllowed": false
+    }
+  ],
+  "viInventory": [
+    {
+      "term": "an táng",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [
+        "安葬"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "ăn hỏi",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Âm đức",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D57"
+        }
+      ],
+      "candidateHan": [
+        "陰德"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Bất tương",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D35"
+        }
+      ],
+      "candidateHan": [
+        "不將"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "cải táng",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D39"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [
+        "啓攢"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Cát kì",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D39"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "cắt may",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "裁衣"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "cắt tóc sửa móng",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D39"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D45"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "cầu phúc",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        }
+      ],
+      "candidateHan": [
+        "祈福"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "cầu phúc cầu tự",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Câu trần",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [
+        "勾陳"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "chăn nuôi",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "牧養"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "chặt cây",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        }
+      ],
+      "candidateHan": [
+        "伐木"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Chí tử",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D57"
+        }
+      ],
+      "candidateHan": [
+        "致死"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Chu tước",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D39"
+        }
+      ],
+      "candidateHan": [
+        "朱雀"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "cúng tế",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [
+        "祭祀"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "cưới gả",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D58"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [
+        "嫁娶"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "dâng biểu sớ",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "上表章"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "di chuyển",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "dỡ nhà phá tường",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        }
+      ],
+      "candidateHan": [
+        "破屋壞垣"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "dựng cột gác xà",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "豎柱上梁"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Dương đức",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "陽德"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Đại bại",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D39"
+        }
+      ],
+      "candidateHan": [
+        "大敗"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Đại sát",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "大煞"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Đại thời",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D39"
+        }
+      ],
+      "candidateHan": [
+        "大時"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "đan dệt",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "經絡"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "đánh cá",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D19"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "đào giếng",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D39"
+        }
+      ],
+      "candidateHan": [
+        "穿井"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "đắp đê",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "築堤防"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "đặt cối đá",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "đi thuyền",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D19"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "đi xa trở về",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "遠回"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Địa hỏa",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "地火"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "đính hôn",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D39"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "đội mũ cài trâm",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "đuổi bắt",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D19"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        }
+      ],
+      "candidateHan": [
+        "捕捉"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "gặp dân",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D39"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "giải trừ",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D39"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "解除"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "giao dịch",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D19"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D39"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "gieo trồng",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "栽種"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Hà khôi",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [
+        "河魁"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Hàm trì",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D39"
+        }
+      ],
+      "candidateHan": [
+        "咸池"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "họp thân hữu",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D19"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D39"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "會親友"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Huyền vũ",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D57"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "kê giường",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "khai trương",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D19"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "khơi mương",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "開渠"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "khơi mương đào giếng",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        }
+      ],
+      "candidateHan": [
+        "開渠穿井"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Kiếp sát",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [
+        "劫煞"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Kính an",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D19"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D31"
+        }
+      ],
+      "candidateHan": [
+        "敬安"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Lục hợp",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [
+        "六合"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Mẫu thương",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [
+        "母倉"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "mở kho xuất tiền hàng",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D19"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "mời thầy chữa bệnh",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D19"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D39"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D58"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "nạp gia súc",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "納畜"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "nạp tài",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D19"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "納財"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "nấu rượu",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "醞釀"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Ngọc đường",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D19"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D31"
+        }
+      ],
+      "candidateHan": [
+        "玉堂"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Ngọc vũ",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D39"
+        }
+      ],
+      "candidateHan": [
+        "玉宇"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Ngũ hợp",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D39"
+        }
+      ],
+      "candidateHan": [
+        "五合"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Ngũ hư",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D57"
+        }
+      ],
+      "candidateHan": [
+        "五虛"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Ngũ li",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D57"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Ngũ mộ",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D31"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Ngũ phú",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [
+        "五富"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Nguyệt ân",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D22"
+        }
+      ],
+      "candidateHan": [
+        "月恩"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Nguyệt đức",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D22"
+        }
+      ],
+      "candidateHan": [
+        "月德"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Nguyệt đức hợp",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D57"
+        }
+      ],
+      "candidateHan": [
+        "月德合"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Nguyệt không",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "月空"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Nguyệt kiến",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D14"
+        }
+      ],
+      "candidateHan": [
+        "月建"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Nguyệt yểm",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "nhậm chức",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D39"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "上官赴任"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "nhận phong tước",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "襲爵受封"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "nhập học",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "入學"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Ô phệ",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D57"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Ô phệ đối",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D39"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "phá thổ",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D39"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [
+        "破土"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Phúc sinh",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D57"
+        }
+      ],
+      "candidateHan": [
+        "福生"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Quan nhật",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D39"
+        }
+      ],
+      "candidateHan": [
+        "官日"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "quét dọn",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D39"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D45"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "rửa tường",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "săn bắn",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "畋獵"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "sửa đường",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        }
+      ],
+      "candidateHan": [
+        "平治道塗"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "sửa kho",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D19"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "修倉庫"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Tam âm",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D57"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Tam hợp",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "三合"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "tắm gội",
+      "occurrences": [
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D39"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [
+        "沐浴"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Thánh tâm",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [
+        "聖心"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Thiên ân",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D19"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D45"
+        }
+      ],
+      "candidateHan": [
+        "天恩"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Thiên đức hợp",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "天德合"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Thiên hỉ",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Thiên hình",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D14"
+        }
+      ],
+      "candidateHan": [
+        "天刑"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Thiên lại",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D57"
+        }
+      ],
+      "candidateHan": [
+        "天吏"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Thiên thương",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D14"
+        }
+      ],
+      "candidateHan": [
+        "天倉"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Thiên xá",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D14"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Thiên y",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "天醫"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Thổ phù",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D14"
+        }
+      ],
+      "candidateHan": [
+        "土符"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "thu nạp người",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "進人口"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Tiểu hao",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D19"
+        },
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D31"
+        }
+      ],
+      "candidateHan": [
+        "小耗"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Tiểu thời",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D14"
+        }
+      ],
+      "candidateHan": [
+        "小時"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Trùng nhật",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D35"
+        },
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D59"
+        }
+      ],
+      "candidateHan": [
+        "重日"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Trừ thần",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D57"
+        }
+      ],
+      "candidateHan": [
+        "除神"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "tu tạo động thổ",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "修造動土"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Tứ kích",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "四擊"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Tư mệnh",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "司命"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Tứ phế",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D57"
+        }
+      ],
+      "candidateHan": [
+        "四廢"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Tứ tướng",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D22"
+        }
+      ],
+      "candidateHan": [
+        "四相"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Vãng vong",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D14"
+        }
+      ],
+      "candidateHan": [
+        "往亡"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Vương nhật",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D14"
+        }
+      ],
+      "candidateHan": [
+        "王日"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "xếp đặt buồng đẻ",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        }
+      ],
+      "candidateHan": [],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "xuất hành",
+      "occurrences": [
+        {
+          "field": "jiVi",
+          "id": "M01-D14"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D22"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D31"
+        },
+        {
+          "field": "yiVi",
+          "id": "M01-D39"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D45"
+        },
+        {
+          "field": "jiVi",
+          "id": "M01-D58"
+        }
+      ],
+      "candidateHan": [
+        "出行"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Xúc thủy long",
+      "occurrences": [
+        {
+          "field": "inauspiciousStarsVi",
+          "id": "M01-D19"
+        }
+      ],
+      "candidateHan": [
+        "觸水龍"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    },
+    {
+      "term": "Yếu an",
+      "occurrences": [
+        {
+          "field": "auspiciousStarsVi",
+          "id": "M01-D14"
+        }
+      ],
+      "candidateHan": [
+        "要安"
+      ],
+      "status": "source-token-preserved; no automatic merge"
+    }
+  ]
+}

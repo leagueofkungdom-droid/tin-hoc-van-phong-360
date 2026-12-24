@@ -1,0 +1,402 @@
+{
+  "runtimeAllowed": false,
+  "activities": [
+    {
+      "activityId": "ENGAGEMENT_FORMAL",
+      "han": "結婚姻",
+      "source": {
+        "volume": 11,
+        "folio": "13a–13b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_011.txt"
+      },
+      "yi": [
+        "天德",
+        "月德",
+        "天德合",
+        "月德合",
+        "天赦",
+        "天願",
+        "月恩",
+        "四相",
+        "時德",
+        "民日",
+        "三合",
+        "天喜",
+        "六合",
+        "五合"
+      ],
+      "ji": [
+        "月建",
+        "月破",
+        "平日",
+        "收日",
+        "滿日",
+        "閉日",
+        "劫煞",
+        "災煞",
+        "月煞",
+        "月刑",
+        "月害",
+        "月厭",
+        "大時",
+        "天吏",
+        "四廢",
+        "四忌",
+        "四窮",
+        "五墓",
+        "五離",
+        "八專"
+      ],
+      "status": "transcribed-base-lists-not-final-prescriptions",
+      "releaseAllowed": false
+    },
+    {
+      "activityId": "ENGAGEMENT_ASK",
+      "han": "納采問名",
+      "source": {
+        "volume": 11,
+        "folio": "13b–14a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_011.txt"
+      },
+      "yi": [
+        "天德",
+        "月德",
+        "天德合",
+        "月德合",
+        "天赦",
+        "天願",
+        "月恩",
+        "四相",
+        "時德",
+        "民日",
+        "三合",
+        "天喜"
+      ],
+      "ji": [
+        "月建",
+        "月破",
+        "平日",
+        "收日",
+        "滿日",
+        "閉日",
+        "劫煞",
+        "災煞",
+        "月煞",
+        "月刑",
+        "月害",
+        "月厭",
+        "大時",
+        "天吏",
+        "四廢",
+        "四忌",
+        "四窮",
+        "五墓",
+        "五離",
+        "八專"
+      ],
+      "status": "transcribed-base-lists-not-final-prescriptions",
+      "releaseAllowed": false
+    },
+    {
+      "activityId": "WEDDING",
+      "han": "嫁娶",
+      "source": {
+        "volume": 11,
+        "folio": "14a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_011.txt"
+      },
+      "yi": [
+        "天德",
+        "月德",
+        "天德合",
+        "月德合",
+        "天赦",
+        "天願",
+        "三合",
+        "天喜",
+        "六合",
+        "不將"
+      ],
+      "ji": [
+        "月破",
+        "平日",
+        "收日",
+        "閉日",
+        "劫煞",
+        "災煞",
+        "月煞",
+        "月刑",
+        "月害",
+        "月厭",
+        "厭對",
+        "大時",
+        "天吏",
+        "四廢",
+        "四忌",
+        "四窮",
+        "五墓",
+        "往亡",
+        "八專",
+        "亥日"
+      ],
+      "status": "transcribed-base-lists-not-final-prescriptions",
+      "releaseAllowed": false
+    },
+    {
+      "activityId": "MOVE_HOME",
+      "han": "般移",
+      "source": {
+        "volume": 11,
+        "folio": "14b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_011.txt"
+      },
+      "yi": [
+        "天德",
+        "月德",
+        "天德合",
+        "月德合",
+        "天赦",
+        "天願",
+        "月恩",
+        "四相",
+        "時德",
+        "民日",
+        "驛馬",
+        "天馬",
+        "成日",
+        "開日"
+      ],
+      "ji": [
+        "月破",
+        "平日",
+        "收日",
+        "閉日",
+        "劫煞",
+        "災煞",
+        "月煞",
+        "月刑",
+        "月厭",
+        "大時",
+        "天吏",
+        "四廢",
+        "五墓",
+        "歸忌",
+        "往亡"
+      ],
+      "status": "transcribed-base-lists-not-final-prescriptions",
+      "releaseAllowed": false
+    },
+    {
+      "activityId": "BREAK_GROUND",
+      "han": "興造動土",
+      "source": {
+        "volume": 11,
+        "folio": "18a–18b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_011.txt"
+      },
+      "yi": [
+        "天德",
+        "月德",
+        "天德合",
+        "月德合",
+        "天赦",
+        "天願",
+        "月恩",
+        "四相",
+        "時德",
+        "三合",
+        "開日"
+      ],
+      "ji": [
+        "月建",
+        "土府",
+        "月破",
+        "平日",
+        "收日",
+        "閉日",
+        "劫煞",
+        "災煞",
+        "月煞",
+        "月刑",
+        "月厭",
+        "大時",
+        "天吏",
+        "四廢",
+        "五墓",
+        "土符",
+        "地囊",
+        "土王用事後"
+      ],
+      "status": "transcribed-base-lists-not-final-prescriptions",
+      "releaseAllowed": false
+    },
+    {
+      "activityId": "OPEN_BUSINESS",
+      "han": "開市",
+      "source": {
+        "volume": 11,
+        "folio": "20a–20b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_011.txt"
+      },
+      "yi": [
+        "天願",
+        "民日",
+        "滿日",
+        "成日",
+        "開日",
+        "五富"
+      ],
+      "ji": [
+        "月破",
+        "大耗",
+        "平日",
+        "收日",
+        "閉日",
+        "劫煞",
+        "災煞",
+        "月煞",
+        "月刑",
+        "月害",
+        "月厭",
+        "大時",
+        "天吏",
+        "小耗",
+        "四耗",
+        "四廢",
+        "四窮",
+        "五墓",
+        "九空"
+      ],
+      "status": "transcribed-base-lists-not-final-prescriptions",
+      "releaseAllowed": false
+    },
+    {
+      "activityId": "TRAVEL",
+      "han": "行幸遣使",
+      "source": {
+        "volume": 11,
+        "folio": "11a–11b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_011.txt"
+      },
+      "yi": [
+        "天德",
+        "月德",
+        "天德合",
+        "月德合",
+        "天赦",
+        "天願",
+        "月恩",
+        "四相",
+        "時德",
+        "王日",
+        "驛馬",
+        "天馬",
+        "建日",
+        "吉期",
+        "天喜",
+        "開日"
+      ],
+      "ji": [
+        "月破",
+        "平日",
+        "收日",
+        "閉日",
+        "劫煞",
+        "災煞",
+        "月煞",
+        "月刑",
+        "月厭",
+        "大時",
+        "天吏",
+        "四廢",
+        "五墓",
+        "天賊",
+        "往亡",
+        "巳日"
+      ],
+      "status": "transcribed-base-lists-not-final-prescriptions",
+      "releaseAllowed": false
+    }
+  ],
+  "conflict": {
+    "source": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_010.txt",
+    "folio": "33b–34a",
+    "meaning": "Sáu mức quan hệ cát-hung; không phải điểm số. Phân loại tổ hợp phải lấy điều kiện từ từng mục và bảng đẳng thứ (ảnh còn thiếu).",
+    "classes": [
+      {
+        "level": 1,
+        "withDe": "follow-yi",
+        "withoutDe": "follow-yi"
+      },
+      {
+        "level": 2,
+        "withDe": "follow-yi",
+        "withoutDe": "retain-yi-ji-then-resolve-overlap"
+      },
+      {
+        "level": 3,
+        "withDe": "follow-yi",
+        "withoutDe": "follow-ji"
+      },
+      {
+        "level": 4,
+        "withDe": "retain-yi-ji-then-resolve-overlap",
+        "withoutDe": "follow-ji"
+      },
+      {
+        "level": 5,
+        "withDe": "follow-ji",
+        "withoutDe": "general-not-recommended"
+      },
+      {
+        "level": 6,
+        "withDe": "general-not-recommended",
+        "withoutDe": "general-not-recommended"
+      }
+    ],
+    "exceptions": [
+      {
+        "id": "EX-01",
+        "folio": "25b–26a",
+        "description": "Sáu Hoàng đạo không tự tạo mục Nghi; đi cùng yếu tố thuận/kiêng thì theo mục tương ứng."
+      },
+      {
+        "id": "EX-02",
+        "folio": "27a–28b",
+        "description": "Nguyệt kiến/Thổ phủ: dù có một số Đức và yếu tố phối hợp, nhóm xây dựng động thổ vẫn có thể phải kiêng. Có điều kiện theo tháng, ngày."
+      },
+      {
+        "id": "EX-03",
+        "folio": "28b–30b",
+        "description": "Nguyệt phá: nhiều điều kỵ vẫn giữ dù gặp Đức; có điều kiện phối hợp khác nhau theo tháng. Không dùng nhãn Đức như nút xóa kỵ."
+      },
+      {
+        "id": "EX-04",
+        "folio": "73b–74a",
+        "description": "Chuyên kỵ/điều gặp Đức vẫn kỵ phải giữ; khi cát hung tương địch, không ghi cả Nghi và Kỵ cho việc tương địch."
+      },
+      {
+        "id": "EX-05",
+        "folio": "72a,74a",
+        "description": "Ngày Tỵ có kỵ xuất hành; không ghi nghi xuất sư/phái sứ trong trường hợp này. Cần phân biệt khâu phô chú với danh sách gốc."
+      },
+      {
+        "id": "EX-06",
+        "folio": "75a–75b",
+        "description": "Các mục hôn nhân và chuyển nhà liên quan trong phép bỏ ghi kỵ, có điều kiện ngoại lệ; không đồng nhất mục."
+      },
+      {
+        "id": "EX-07",
+        "folio": "75b–76a",
+        "description": "Quy tắc bỏ ghi kỵ nhóm xây dựng và khai thị/giao dịch/nạp tài; giữ chuyên kỵ."
+      },
+      {
+        "id": "EX-08",
+        "folio": "68b–69b",
+        "description": "Một số ngày phụ thuộc năm thật, sóc và tiết khí không được đưa đầy đủ vào nguyệt biểu; phải tính riêng."
+      }
+    ],
+    "status": "research-only-incomplete-classification-and-exceptions",
+    "runtimeAllowed": false
+  }
+}

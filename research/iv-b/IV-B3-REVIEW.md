@@ -1,0 +1,9 @@
+# IV-B.3 — Từ điển và ma trận nguồn, bản nghiên cứu 0.1
+Ngày 24/12/2026. Không triển khai chức năng.
+
+- Đã kiểm kê toàn bộ thuật ngữ Hán đang xuất hiện trong 50 hàng tháng Dần: 178 mã (56 cát thần, 60 hung thần, 62 dụng sự). Gắn nhãn Hán–Việt dự thảo, mã từ Unicode, bản ghi xuất hiện, vị trí tìm thấy chuỗi trong quyển 10. Vị trí khớp chữ không đồng nghĩa đã xác minh nghĩa lệ hoặc công thức. Giữ nguyên các từ nguồn; không tự gộp. Kiểm kê 112 thuật ngữ Việt trong 10 hàng bổ sung, chỉ gợi ý ánh xạ trùng nhãn, chưa xác nhận đồng nghĩa.
+- Ma trận quyển 11: đọc các mục ở tờ 11a–11b, 13a–14b, 18a–18b, 20a–20b; nhập riêng danh sách nghi/kỵ gốc cho 7 mã (tách đính hôn, ăn hỏi, cưới gả). Đọc quyển 10 tờ 33b–34a, 73b–76a: mô hình 6 mức tương tác và 8 nhóm ngoại lệ dự thảo, không xếp điểm. Chưa số hóa bảng đẳng thứ đầy đủ, chưa xác minh công thức định thần từng mục.
+- Hậu kiểm lại các trang bản Việt 314,315,319,321,322,326,332,336,337; đã ghi nhận lại 11/12 khác biệt bề mặt (mục 12 cần đọc lại phần đầu, mục 29 chưa mở lại). Không kết luận nguồn nào sai, không chỉnh dữ liệu Hán. Toàn bộ 12 sai khác chưa hòa giải. Tập II bản Việt không phải chứng bản ảnh Hán độc lập; còn thiếu 10 ảnh Hán và chưa đối chiếu độc lập đầy đủ bốn nhóm của 60 tổ hợp. Không chốt bảng.
+- Mục cần chú ý: hai thuật ngữ phô chú 般移/移徙, 興造動土/修造 được quyển 11 nêu rõ; không mở rộng thành nhập trạch hay phá thổ. Sáu Hoàng đạo không có danh mục nghi riêng. Những ngày có cả cát/hung cần xét điều kiện, kể cả chuyên kỵ vẫn giữ. Không triển khai ngày giờ y khoa.
+- Tệp PDF bản dịch không đưa lên repo. Dữ liệu trích yếu chỉ nghiên cứu. Tất cả releaseAllowed=false.
+- Cổng kế tiếp: tìm ảnh Hán còn thiếu; đọc đối chiếu bốn danh sách từng hàng; hoàn thiện nghĩa lệ/công thức và bảng đẳng thứ. Chưa mở rộng 660 tổ hợp, không đổi IV-A.

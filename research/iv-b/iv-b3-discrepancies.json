@@ -1,0 +1,220 @@
+{
+  "runtimeAllowed": false,
+  "stats": {
+    "dictionaryTotal": 178,
+    "cats": {
+      "auspiciousStars": 56,
+      "inauspiciousStars": 60,
+      "activity": 62
+    },
+    "viInventory": 112,
+    "baseActivityLists": 7,
+    "conflictClasses": 6,
+    "exceptionDrafts": 8,
+    "differences": 12,
+    "viPagesRecheckedDifferences": 11,
+    "unresolvedDifferences": 12,
+    "missingHanFacsimiles": 10,
+    "fullFourGroupIndependentVerified": 0,
+    "runtimeAllowed": false
+  },
+  "differences": [
+    {
+      "key": "TRAVEL",
+      "term": "出行",
+      "viTerm": "xuất hành",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D02",
+      "canChi": "Bính Dần",
+      "pdfPages": [
+        314,
+        315
+      ],
+      "viRecheck": "PDF 314–315, in 313–314: không ghi xuất hành ở Kiêng; xác nhận khác biệt bề mặt.",
+      "resolution": "unresolved; retain source-specific states",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "OPEN_BUSINESS",
+      "term": "開市",
+      "viTerm": "khai trương",
+      "vi": "-",
+      "han": "Y",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D11",
+      "canChi": "Ất Hợi",
+      "pdfPages": [
+        318,
+        319
+      ],
+      "viRecheck": "PDF 319, in 318: dòng Nên sau tu tạo động thổ chuyển sang lập ước giao dịch, không có khai trương. Cần kiểm tra phần đầu PDF 318 để xác nhận toàn mục.",
+      "resolution": "unresolved; retain source-specific states",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "ENGAGEMENT_ASK",
+      "term": "納采問名",
+      "viTerm": "ăn hỏi",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D16",
+      "canChi": "Canh Thìn",
+      "pdfPages": [
+        321
+      ],
+      "viRecheck": "PDF 321, in 320: Kiêng đính hôn, cưới gả; không có ăn hỏi. Bản Việt cũng thiếu dòng Hung thần ở mục 17.",
+      "resolution": "unresolved; retain source-specific states",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "ENGAGEMENT_ASK",
+      "term": "納采問名",
+      "viTerm": "ăn hỏi",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D20",
+      "canChi": "Giáp Thân",
+      "pdfPages": [
+        322,
+        323
+      ],
+      "viRecheck": "PDF 322, in 321: mục 21 tiêu đề GIÁP THÌN, Kiêng đính hôn, cưới gả; không có ăn hỏi.",
+      "resolution": "unresolved; retain source-specific states",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "TRAVEL",
+      "term": "出行",
+      "viTerm": "xuất hành",
+      "vi": "-",
+      "han": "Y",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D28",
+      "canChi": "Nhâm Thìn",
+      "pdfPages": [
+        325,
+        326
+      ],
+      "viRecheck": null,
+      "resolution": "unresolved; retain source-specific states",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "ENGAGEMENT_FORMAL",
+      "term": "結婚姻",
+      "viTerm": "đính hôn",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D29",
+      "canChi": "Quý Tỵ",
+      "pdfPages": [
+        326
+      ],
+      "viRecheck": "PDF 326, in 325: mục 30, Kiêng không ghi năm việc khác biệt; xác nhận thiếu mục bề mặt.",
+      "resolution": "unresolved; retain source-specific states",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "ENGAGEMENT_ASK",
+      "term": "納采問名",
+      "viTerm": "ăn hỏi",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D29",
+      "canChi": "Quý Tỵ",
+      "pdfPages": [
+        326
+      ],
+      "viRecheck": "PDF 326, in 325: mục 30, Kiêng không ghi năm việc khác biệt; xác nhận thiếu mục bề mặt.",
+      "resolution": "unresolved; retain source-specific states",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "WEDDING",
+      "term": "嫁娶",
+      "viTerm": "cưới gả/cưới xin",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D29",
+      "canChi": "Quý Tỵ",
+      "pdfPages": [
+        326
+      ],
+      "viRecheck": "PDF 326, in 325: mục 30, Kiêng không ghi năm việc khác biệt; xác nhận thiếu mục bề mặt.",
+      "resolution": "unresolved; retain source-specific states",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "MOVE_HOME",
+      "term": "移徙",
+      "viTerm": "di chuyển",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D29",
+      "canChi": "Quý Tỵ",
+      "pdfPages": [
+        326
+      ],
+      "viRecheck": "PDF 326, in 325: mục 30, Kiêng không ghi năm việc khác biệt; xác nhận thiếu mục bề mặt.",
+      "resolution": "unresolved; retain source-specific states",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "TRAVEL",
+      "term": "出行",
+      "viTerm": "xuất hành",
+      "vi": "-",
+      "han": "K",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D29",
+      "canChi": "Quý Tỵ",
+      "pdfPages": [
+        326
+      ],
+      "viRecheck": "PDF 326, in 325: mục 30, Kiêng không ghi năm việc khác biệt; xác nhận thiếu mục bề mặt.",
+      "resolution": "unresolved; retain source-specific states",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "MOVE_HOME",
+      "term": "移徙",
+      "viTerm": "di chuyển",
+      "vi": "Y",
+      "han": "-",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D42",
+      "canChi": "Bính Ngọ",
+      "pdfPages": [
+        332
+      ],
+      "viRecheck": "PDF 332, in 331: ghi di chuyển và thu nạp người ở Nên.",
+      "resolution": "unresolved; retain source-specific states",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "MOVE_HOME",
+      "term": "移徙",
+      "viTerm": "di chuyển",
+      "vi": "Y",
+      "han": "-",
+      "type": "omission-or-scope-difference",
+      "id": "M01-D52",
+      "canChi": "Bính Thìn",
+      "pdfPages": [
+        336,
+        337
+      ],
+      "viRecheck": "PDF 336–337, in 335–336: ghi di chuyển và thu nạp người ở Nên.",
+      "resolution": "unresolved; retain source-specific states",
+      "runtimeAllowed": false
+    }
+  ]
+}
