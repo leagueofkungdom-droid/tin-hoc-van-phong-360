@@ -1,8 +1,8 @@
 {
   "rows": 60,
-  "firstVisualTranscription": 49,
+  "firstVisualTranscription": 50,
   "explicitGeneralPrescription": 5,
-  "explicitLists": 44,
+  "explicitLists": 45,
   "missing": [
     {
       "id": "M01-D14",
@@ -39,12 +39,6 @@
       "canChi": "Quý Mão",
       "figure": "SK1619_figure_00765",
       "folioExpected": "22b"
-    },
-    {
-      "id": "M01-D43",
-      "canChi": "Đinh Mùi",
-      "figure": "SK1619_figure_00769",
-      "folioExpected": "24b"
     },
     {
       "id": "M01-D45",
