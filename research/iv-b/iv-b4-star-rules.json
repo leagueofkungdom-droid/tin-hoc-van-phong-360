@@ -1,0 +1,2616 @@
+{
+  "status": "research-only",
+  "runtimeAllowed": false,
+  "rules": [
+    {
+      "name": "月建",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "9b–10a, 3b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 0
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "小時",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "9b–10a, 3b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 0
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "土府",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "9b–10a, 3b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 0
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "吉期",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "12b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 1
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "福德",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "13b–14b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 2
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天巫",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "13b–14b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 2
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "死神",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "17b–18a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 3
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天罡",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "17b–19a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "parity-offset",
+        "odd": 3,
+        "even": 9
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "河魁",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "17b–19a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "parity-offset",
+        "odd": 9,
+        "even": 3
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "時陰",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "21b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 4
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "死氣",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "22a–22b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 4
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "小耗",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "24b–25b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 5
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "月破",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "26b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 6
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "大耗",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "26b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 6
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天醫",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "28b–29b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 8
+      },
+      "note": "Theo lựa chọn cuối của biên soạn: Thiên hỷ cùng Trực Thành, không dùng bảng mùa cũ.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天喜",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "28b–29b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 8
+      },
+      "note": "Theo lựa chọn cuối của biên soạn: Thiên hỷ cùng Trực Thành, không dùng bảng mùa cũ.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "時陽",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "31b–33a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 10
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "生氣",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "31b–33a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 10
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "血支",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "34b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "branch-offset-from-solar-month",
+        "offset": 11
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "月厭",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "47a–49b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "戌",
+          "酉",
+          "申",
+          "未",
+          "午",
+          "巳",
+          "辰",
+          "卯",
+          "寅",
+          "丑",
+          "子",
+          "亥"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "地火",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "47a–49b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "戌",
+          "酉",
+          "申",
+          "未",
+          "午",
+          "巳",
+          "辰",
+          "卯",
+          "寅",
+          "丑",
+          "子",
+          "亥"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "厭對",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "50b–51a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "辰",
+          "卯",
+          "寅",
+          "丑",
+          "子",
+          "亥",
+          "戌",
+          "酉",
+          "申",
+          "未",
+          "午",
+          "巳"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "招搖",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "50b–51a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "辰",
+          "卯",
+          "寅",
+          "丑",
+          "子",
+          "亥",
+          "戌",
+          "酉",
+          "申",
+          "未",
+          "午",
+          "巳"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "六儀",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "50b–51a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "辰",
+          "卯",
+          "寅",
+          "丑",
+          "子",
+          "亥",
+          "戌",
+          "酉",
+          "申",
+          "未",
+          "午",
+          "巳"
+        ]
+      },
+      "note": "Cùng vị trí Yếm đối và Chiêu dao, không gộp ý nghĩa.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "月德",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "10b–11b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-stem",
+        "values": [
+          "丙",
+          "甲",
+          "壬",
+          "庚",
+          "丙",
+          "甲",
+          "壬",
+          "庚",
+          "丙",
+          "甲",
+          "壬",
+          "庚"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "月德合",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "14b–15a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-stem",
+        "values": [
+          "辛",
+          "己",
+          "丁",
+          "乙",
+          "辛",
+          "己",
+          "丁",
+          "乙",
+          "辛",
+          "己",
+          "丁",
+          "乙"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "月空",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "16b–17a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-stem",
+        "values": [
+          "壬",
+          "庚",
+          "丙",
+          "甲",
+          "壬",
+          "庚",
+          "丙",
+          "甲",
+          "壬",
+          "庚",
+          "丙",
+          "甲"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天德",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "4b–9b, 12b–13a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-stem",
+        "values": [
+          "丁",
+          "-",
+          "壬",
+          "辛",
+          "-",
+          "甲",
+          "癸",
+          "-",
+          "丙",
+          "乙",
+          "-",
+          "庚"
+        ]
+      },
+      "note": "Bốn tháng trọng chỉ ghi phương quái, không tự chuyển thành ngày chi.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天德合",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "12b–13a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-stem",
+        "values": [
+          "壬",
+          "-",
+          "丁",
+          "丙",
+          "-",
+          "己",
+          "戊",
+          "-",
+          "辛",
+          "庚",
+          "-",
+          "乙"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天恩",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "18b–19b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "cycle-index-ranges",
+        "ranges": [
+          [
+            0,
+            4
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            45,
+            49
+          ]
+        ]
+      },
+      "note": "Đọc theo khoảng 5 ngày liên tiếp; dị thể 巳/己 không sửa nguồn.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天願",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "25a–25b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-pillar",
+        "values": [
+          "乙亥",
+          "甲戌",
+          "乙酉",
+          "丙申",
+          "丁未",
+          "戊午",
+          "己巳",
+          "庚辰",
+          "辛卯",
+          "壬寅",
+          "癸丑",
+          "甲子"
+        ]
+      },
+      "note": "Dùng danh sách đính chính của tác giả, không dùng danh sách cũ ở 23b.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "母倉",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "26b–27a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-branch",
+        "values": [
+          "亥子",
+          "寅卯",
+          "辰戌丑未",
+          "申酉"
+        ]
+      },
+      "note": "Mô hình cơ sở mùa; sau thổ vượng có điều kiện riêng, chưa tính ngày thực.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "月恩",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "28b–29a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-stem",
+        "values": [
+          "丙",
+          "丁",
+          "庚",
+          "己",
+          "戊",
+          "辛",
+          "壬",
+          "癸",
+          "庚",
+          "乙",
+          "甲",
+          "辛"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "四相",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "30b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-stem",
+        "values": [
+          "丙丁",
+          "戊己",
+          "壬癸",
+          "甲乙"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "時德",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "32b–33a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-branch",
+        "values": [
+          "午",
+          "辰",
+          "子",
+          "寅"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "王日",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "35b–36a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-branch",
+        "values": [
+          "寅",
+          "巳",
+          "申",
+          "亥"
+        ]
+      },
+      "note": "Theo lựa chọn cuối tác giả.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "官日",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "35b–36a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-branch",
+        "values": [
+          "卯",
+          "午",
+          "酉",
+          "子"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "守日",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "36a,37b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-branch",
+        "values": [
+          "辰",
+          "未",
+          "戌",
+          "丑"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "相日",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "36a–36b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-branch",
+        "values": [
+          "巳",
+          "申",
+          "亥",
+          "寅"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "民日",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "36b–37a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-branch",
+        "values": [
+          "午",
+          "酉",
+          "子",
+          "卯"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "四擊",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "38b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-branch",
+        "values": [
+          "戌",
+          "丑",
+          "辰",
+          "未"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "九空",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "39b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "辰",
+          "丑",
+          "戌",
+          "未",
+          "辰",
+          "丑",
+          "戌",
+          "未",
+          "辰",
+          "丑",
+          "戌",
+          "未"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "四耗",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "41b–42a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-pillar",
+        "values": [
+          "壬子",
+          "乙卯",
+          "戊午",
+          "辛酉"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "四廢",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "42a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-pillar",
+        "values": [
+          "庚申辛酉",
+          "壬子癸亥",
+          "甲寅乙卯",
+          "丙午丁巳"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "四忌",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "42a–43b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-pillar",
+        "values": [
+          "甲子",
+          "丙子",
+          "庚子",
+          "壬子"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "四窮",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "42b–43b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-pillar",
+        "values": [
+          "乙亥",
+          "丁亥",
+          "辛亥",
+          "癸亥"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "八龍",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "42b–43b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "month-limited-day-set",
+        "months": [
+          1,
+          2,
+          3
+        ],
+        "values": [
+          "甲子",
+          "乙亥"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "九坎",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "45b–46b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "辰",
+          "丑",
+          "戌",
+          "未",
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "寅",
+          "亥",
+          "申",
+          "巳"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "九焦",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "45b–46b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "辰",
+          "丑",
+          "戌",
+          "未",
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "寅",
+          "亥",
+          "申",
+          "巳"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "五虛",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "47b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-branch",
+        "values": [
+          "巳酉丑",
+          "申子辰",
+          "亥卯未",
+          "寅午戌"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "觸水龍",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 9,
+        "folio": "33a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_009.txt"
+      },
+      "formula": {
+        "type": "day-pillar-set",
+        "values": [
+          "丙子",
+          "癸未",
+          "癸丑"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "八專",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 9,
+        "folio": "32b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_009.txt"
+      },
+      "formula": {
+        "type": "day-pillar-set",
+        "values": [
+          "甲寅",
+          "丁未",
+          "己未",
+          "庚申",
+          "癸丑"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "重日",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "56b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "day-branch-set",
+        "values": "巳亥"
+      },
+      "note": "Dựa theo văn giải thích chi Tỵ/Hợi; chữ 己 trong bản chép cần so ảnh.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "復日",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "61b–62a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-stem",
+        "values": [
+          "甲",
+          "乙",
+          "戊",
+          "丙",
+          "丁",
+          "己",
+          "庚",
+          "辛",
+          "戊",
+          "壬",
+          "癸",
+          "己"
+        ]
+      },
+      "note": "Theo bảng 12 tháng được diễn giải rõ ở cuối 61b, không nhầm danh sách gộp các tháng.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "五合",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 9,
+        "folio": "32a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_009.txt"
+      },
+      "formula": {
+        "type": "day-branch-set",
+        "values": "寅卯"
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "五離",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 9,
+        "folio": "32a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_009.txt"
+      },
+      "formula": {
+        "type": "day-branch-set",
+        "values": "申酉"
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "除神",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 9,
+        "folio": "32a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_009.txt"
+      },
+      "formula": {
+        "type": "day-branch-set",
+        "values": "申酉"
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "解神",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "59b–60a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "申",
+          "申",
+          "戌",
+          "戌",
+          "子",
+          "子",
+          "寅",
+          "寅",
+          "辰",
+          "辰",
+          "午",
+          "午"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "鳴吠",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "68b–69a; q9 32a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "day-pillar-set",
+        "values": [
+          "甲午",
+          "丙午",
+          "庚午",
+          "壬午",
+          "甲申",
+          "丙申",
+          "庚申",
+          "壬申",
+          "乙酉",
+          "丁酉",
+          "己酉",
+          "辛酉",
+          "癸酉"
+        ]
+      },
+      "note": "Danh sách 13 ngày sau đính chính.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "鳴吠對",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "68b–69a; q9 32a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "day-pillar-set",
+        "values": [
+          "丙子",
+          "庚子",
+          "壬子",
+          "甲寅",
+          "丙寅",
+          "庚寅",
+          "壬寅",
+          "乙卯",
+          "丁卯",
+          "辛卯",
+          "癸卯"
+        ]
+      },
+      "note": "Danh sách 11 ngày sau đính chính.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "三合",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "4b–5a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "branch-offset-set",
+        "offsets": [
+          4,
+          8
+        ]
+      },
+      "note": "Không lấy chính Nguyệt kiến làm ngày Tam hợp.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "臨日",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "6b–7a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "parity-offset",
+        "odd": 4,
+        "even": 8
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "驛馬",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "8b–10b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "申",
+          "巳",
+          "寅",
+          "亥",
+          "申",
+          "巳",
+          "寅",
+          "亥",
+          "申",
+          "巳",
+          "寅",
+          "亥"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天后",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "8b–10b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "申",
+          "巳",
+          "寅",
+          "亥",
+          "申",
+          "巳",
+          "寅",
+          "亥",
+          "申",
+          "巳",
+          "寅",
+          "亥"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "劫煞",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "11b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "亥",
+          "申",
+          "巳",
+          "寅",
+          "亥",
+          "申",
+          "巳",
+          "寅",
+          "亥",
+          "申",
+          "巳",
+          "寅"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "災煞",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "12b–15a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "子",
+          "酉",
+          "午",
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "卯"
+        ]
+      },
+      "note": "Theo đính chính cuối 15a: Thiên hỏa cũng nghịch hành.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天火",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "12b–15a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "子",
+          "酉",
+          "午",
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "卯"
+        ]
+      },
+      "note": "Theo đính chính cuối 15a: Thiên hỏa cũng nghịch hành.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "月煞",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "16b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "丑",
+          "戌",
+          "未",
+          "辰",
+          "丑",
+          "戌",
+          "未",
+          "辰",
+          "丑",
+          "戌",
+          "未",
+          "辰"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "月虛",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "16b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "丑",
+          "戌",
+          "未",
+          "辰",
+          "丑",
+          "戌",
+          "未",
+          "辰",
+          "丑",
+          "戌",
+          "未",
+          "辰"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "月害",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "18b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "巳",
+          "辰",
+          "卯",
+          "寅",
+          "丑",
+          "子",
+          "亥",
+          "戌",
+          "酉",
+          "申",
+          "未",
+          "午"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "大時",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "20b–21b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "卯",
+          "子",
+          "酉",
+          "午"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "大敗",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "20b–21b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "卯",
+          "子",
+          "酉",
+          "午"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "咸池",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "20b–21b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "卯",
+          "子",
+          "酉",
+          "午"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "遊禍",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "22b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "巳",
+          "寅",
+          "亥",
+          "申",
+          "巳",
+          "寅",
+          "亥",
+          "申",
+          "巳",
+          "寅",
+          "亥",
+          "申"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天吏",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "24b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "酉",
+          "午",
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "卯",
+          "子"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "致死",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "24b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "酉",
+          "午",
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "卯",
+          "子",
+          "酉",
+          "午",
+          "卯",
+          "子"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "六合",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "26b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "亥",
+          "戌",
+          "酉",
+          "申",
+          "未",
+          "午",
+          "巳",
+          "辰",
+          "卯",
+          "寅",
+          "丑",
+          "子"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "五富",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "30b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "亥",
+          "寅",
+          "巳",
+          "申",
+          "亥",
+          "寅",
+          "巳",
+          "申",
+          "亥",
+          "寅",
+          "巳",
+          "申"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天倉",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "32b–33a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "寅",
+          "丑",
+          "子",
+          "亥",
+          "戌",
+          "酉",
+          "申",
+          "未",
+          "午",
+          "巳",
+          "辰",
+          "卯"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天賊",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "34b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "丑",
+          "子",
+          "亥",
+          "戌",
+          "酉",
+          "申",
+          "未",
+          "午",
+          "巳",
+          "辰",
+          "卯",
+          "寅"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "要安",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "35b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "寅",
+          "申",
+          "卯",
+          "酉",
+          "辰",
+          "戌",
+          "巳",
+          "亥",
+          "午",
+          "子",
+          "未",
+          "丑"
+        ]
+      },
+      "note": "Giữ tên theo bảng; nguyên bản 45a–47a cũng thảo luận giới hạn nguồn gốc nhóm chín thần.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "玉宇",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "36b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "卯",
+          "酉",
+          "辰",
+          "戌",
+          "巳",
+          "亥",
+          "午",
+          "子",
+          "未",
+          "丑",
+          "申",
+          "寅"
+        ]
+      },
+      "note": "Giữ tên theo bảng; nguyên bản 45a–47a cũng thảo luận giới hạn nguồn gốc nhóm chín thần.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "金堂",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "37b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "辰",
+          "戌",
+          "巳",
+          "亥",
+          "午",
+          "子",
+          "未",
+          "丑",
+          "申",
+          "寅",
+          "酉",
+          "卯"
+        ]
+      },
+      "note": "Giữ tên theo bảng; nguyên bản 45a–47a cũng thảo luận giới hạn nguồn gốc nhóm chín thần.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "敬安",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "38b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "未",
+          "丑",
+          "申",
+          "寅",
+          "酉",
+          "卯",
+          "戌",
+          "辰",
+          "亥",
+          "巳",
+          "子",
+          "午"
+        ]
+      },
+      "note": "Giữ tên theo bảng; nguyên bản 45a–47a cũng thảo luận giới hạn nguồn gốc nhóm chín thần.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "普護",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "39b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "申",
+          "寅",
+          "酉",
+          "卯",
+          "戌",
+          "辰",
+          "亥",
+          "巳",
+          "子",
+          "午",
+          "丑",
+          "未"
+        ]
+      },
+      "note": "Giữ tên theo bảng; nguyên bản 45a–47a cũng thảo luận giới hạn nguồn gốc nhóm chín thần.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "福生",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "40b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "酉",
+          "卯",
+          "戌",
+          "辰",
+          "亥",
+          "巳",
+          "子",
+          "午",
+          "丑",
+          "未",
+          "寅",
+          "申"
+        ]
+      },
+      "note": "Giữ tên theo bảng; nguyên bản 45a–47a cũng thảo luận giới hạn nguồn gốc nhóm chín thần.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "聖心",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "41b–42a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "亥",
+          "巳",
+          "子",
+          "午",
+          "丑",
+          "未",
+          "寅",
+          "申",
+          "卯",
+          "酉",
+          "辰",
+          "戌"
+        ]
+      },
+      "note": "Giữ tên theo bảng; nguyên bản 45a–47a cũng thảo luận giới hạn nguồn gốc nhóm chín thần.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "益後",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "43b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "子",
+          "午",
+          "丑",
+          "未",
+          "寅",
+          "申",
+          "卯",
+          "酉",
+          "辰",
+          "戌",
+          "巳",
+          "亥"
+        ]
+      },
+      "note": "Giữ tên theo bảng; nguyên bản 45a–47a cũng thảo luận giới hạn nguồn gốc nhóm chín thần.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "續世",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "44b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "丑",
+          "未",
+          "寅",
+          "申",
+          "卯",
+          "酉",
+          "辰",
+          "戌",
+          "巳",
+          "亥",
+          "午",
+          "子"
+        ]
+      },
+      "note": "Giữ tên theo bảng; nguyên bản 45a–47a cũng thảo luận giới hạn nguồn gốc nhóm chín thần.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "陽德",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "48b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "戌",
+          "子",
+          "寅",
+          "辰",
+          "午",
+          "申",
+          "戌",
+          "子",
+          "寅",
+          "辰",
+          "午",
+          "申"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "陰德",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "49b–50a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "酉",
+          "未",
+          "巳",
+          "卯",
+          "丑",
+          "亥",
+          "酉",
+          "未",
+          "巳",
+          "卯",
+          "丑",
+          "亥"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天馬",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "51b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "午",
+          "申",
+          "戌",
+          "子",
+          "寅",
+          "辰",
+          "午",
+          "申",
+          "戌",
+          "子",
+          "寅",
+          "辰"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "地囊",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "57a–58a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-pillar",
+        "values": [
+          "庚子庚午",
+          "乙未癸丑",
+          "甲子壬午",
+          "己卯己酉",
+          "壬戌甲辰",
+          "丙辰丙戌",
+          "丁巳丁亥",
+          "丙寅丙申",
+          "辛丑辛未",
+          "戊寅戊申",
+          "辛卯辛酉",
+          "癸酉乙卯"
+        ]
+      },
+      "note": "Theo bảng tác giả đính chính 23/48 chữ, không dùng danh sách cũ.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "土符",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "59b–60b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "丑",
+          "巳",
+          "酉",
+          "寅",
+          "午",
+          "戌",
+          "卯",
+          "未",
+          "亥",
+          "辰",
+          "申",
+          "子"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "大煞",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "61b–62a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "戌",
+          "巳",
+          "午",
+          "未",
+          "寅",
+          "卯",
+          "辰",
+          "亥",
+          "子",
+          "丑",
+          "申",
+          "酉"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "歸忌",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "63b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "丑",
+          "寅",
+          "子",
+          "丑",
+          "寅",
+          "子",
+          "丑",
+          "寅",
+          "子",
+          "丑",
+          "寅",
+          "子"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "往亡",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "65b–66a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "寅",
+          "巳",
+          "申",
+          "亥",
+          "卯",
+          "午",
+          "酉",
+          "子",
+          "辰",
+          "未",
+          "戌",
+          "丑"
+        ]
+      },
+      "note": "",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "青龍",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 7,
+        "folio": "7b–8a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_007.txt"
+      },
+      "formula": {
+        "type": "huangdao",
+        "index": 0
+      },
+      "note": "Bảo quang là tên đang dùng trong nguyệt biểu; quyển 7 dùng Thiên đức ở vị trí này, không nhầm Thiên đức theo tháng.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "明堂",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 7,
+        "folio": "7b–8a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_007.txt"
+      },
+      "formula": {
+        "type": "huangdao",
+        "index": 1
+      },
+      "note": "Bảo quang là tên đang dùng trong nguyệt biểu; quyển 7 dùng Thiên đức ở vị trí này, không nhầm Thiên đức theo tháng.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天刑",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 7,
+        "folio": "7b–8a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_007.txt"
+      },
+      "formula": {
+        "type": "huangdao",
+        "index": 2
+      },
+      "note": "Bảo quang là tên đang dùng trong nguyệt biểu; quyển 7 dùng Thiên đức ở vị trí này, không nhầm Thiên đức theo tháng.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "朱雀",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 7,
+        "folio": "7b–8a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_007.txt"
+      },
+      "formula": {
+        "type": "huangdao",
+        "index": 3
+      },
+      "note": "Bảo quang là tên đang dùng trong nguyệt biểu; quyển 7 dùng Thiên đức ở vị trí này, không nhầm Thiên đức theo tháng.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "金匱",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 7,
+        "folio": "7b–8a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_007.txt"
+      },
+      "formula": {
+        "type": "huangdao",
+        "index": 4
+      },
+      "note": "Bảo quang là tên đang dùng trong nguyệt biểu; quyển 7 dùng Thiên đức ở vị trí này, không nhầm Thiên đức theo tháng.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "寶光",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 7,
+        "folio": "7b–8a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_007.txt"
+      },
+      "formula": {
+        "type": "huangdao",
+        "index": 5
+      },
+      "note": "Bảo quang là tên đang dùng trong nguyệt biểu; quyển 7 dùng Thiên đức ở vị trí này, không nhầm Thiên đức theo tháng.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "白虎",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 7,
+        "folio": "7b–8a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_007.txt"
+      },
+      "formula": {
+        "type": "huangdao",
+        "index": 6
+      },
+      "note": "Bảo quang là tên đang dùng trong nguyệt biểu; quyển 7 dùng Thiên đức ở vị trí này, không nhầm Thiên đức theo tháng.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "玉堂",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 7,
+        "folio": "7b–8a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_007.txt"
+      },
+      "formula": {
+        "type": "huangdao",
+        "index": 7
+      },
+      "note": "Bảo quang là tên đang dùng trong nguyệt biểu; quyển 7 dùng Thiên đức ở vị trí này, không nhầm Thiên đức theo tháng.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天牢",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 7,
+        "folio": "7b–8a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_007.txt"
+      },
+      "formula": {
+        "type": "huangdao",
+        "index": 8
+      },
+      "note": "Bảo quang là tên đang dùng trong nguyệt biểu; quyển 7 dùng Thiên đức ở vị trí này, không nhầm Thiên đức theo tháng.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "元武",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 7,
+        "folio": "7b–8a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_007.txt"
+      },
+      "formula": {
+        "type": "huangdao",
+        "index": 9
+      },
+      "note": "Bảo quang là tên đang dùng trong nguyệt biểu; quyển 7 dùng Thiên đức ở vị trí này, không nhầm Thiên đức theo tháng.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "司命",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 7,
+        "folio": "7b–8a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_007.txt"
+      },
+      "formula": {
+        "type": "huangdao",
+        "index": 10
+      },
+      "note": "Bảo quang là tên đang dùng trong nguyệt biểu; quyển 7 dùng Thiên đức ở vị trí này, không nhầm Thiên đức theo tháng.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "勾陳",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 7,
+        "folio": "7b–8a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_007.txt"
+      },
+      "formula": {
+        "type": "huangdao",
+        "index": 11
+      },
+      "note": "Bảo quang là tên đang dùng trong nguyệt biểu; quyển 7 dùng Thiên đức ở vị trí này, không nhầm Thiên đức theo tháng.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "不將",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "52b–54a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "month-specific-pilot-set",
+        "month": 1,
+        "values": [
+          "辛亥",
+          "辛丑",
+          "辛卯",
+          "庚子",
+          "庚寅",
+          "己亥",
+          "己丑",
+          "己卯",
+          "丁亥",
+          "丁丑",
+          "丁卯",
+          "丙子",
+          "丙寅"
+        ]
+      },
+      "note": "Chỉ nhập danh sách tháng Dần; không mở rộng các tháng khác khi chưa đối chiếu.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "大會",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 4,
+        "folio": "54b–55a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_004.txt"
+      },
+      "formula": {
+        "type": "month-specific-pilot-set",
+        "month": 1,
+        "values": [
+          "甲戌"
+        ]
+      },
+      "note": "Nhãn ngày Đại hội, không suy ra kỵ mọi việc.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    }
+  ],
+  "unmodeledObservedTerms": [
+    "八風",
+    "月刑",
+    "血忌",
+    "陰錯",
+    "陽錯"
+  ]
+}

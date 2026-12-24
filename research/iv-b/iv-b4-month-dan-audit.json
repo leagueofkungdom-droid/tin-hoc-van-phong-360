@@ -1,0 +1,851 @@
+{
+  "summary": {
+    "rules": 111,
+    "observedTermsCovered": 111,
+    "observedTermsTotal": 116,
+    "unmodeled": [
+      "八風",
+      "月刑",
+      "血忌",
+      "陰錯",
+      "陽錯"
+    ],
+    "hanComparisons": 5550,
+    "hanMatches": 5550,
+    "hanMismatches": 0,
+    "viComparisons": 1110,
+    "viMatches": 1105,
+    "viMismatches": 5,
+    "rulesExactHan": 111,
+    "rowsHan": 50,
+    "rowsVi": 10,
+    "rowsComputed": 60,
+    "runtimeAllowed": false
+  },
+  "byRule": [
+    {
+      "term": "月建",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "小時",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "土府",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 9,
+      "viMismatch": 1
+    },
+    {
+      "term": "吉期",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 9,
+      "viMismatch": 1
+    },
+    {
+      "term": "福德",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天巫",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "死神",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天罡",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "河魁",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "時陰",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "死氣",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "小耗",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "月破",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "大耗",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天醫",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天喜",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "時陽",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "生氣",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "血支",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "月厭",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 8,
+      "viMismatch": 2
+    },
+    {
+      "term": "地火",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "厭對",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "招搖",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "六儀",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "月德",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "月德合",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "月空",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天德",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天德合",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天恩",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天願",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "母倉",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "月恩",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "四相",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "時德",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "王日",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "官日",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "守日",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "相日",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "民日",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "四擊",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "九空",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "四耗",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "四廢",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "四忌",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "四窮",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "八龍",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "九坎",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "九焦",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "五虛",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "觸水龍",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "八專",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "重日",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "復日",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "五合",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "五離",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "除神",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "解神",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "鳴吠",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "鳴吠對",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "三合",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "臨日",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "驛馬",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天后",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "劫煞",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "災煞",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天火",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "月煞",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "月虛",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "月害",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "大時",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "大敗",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "咸池",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "遊禍",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天吏",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "致死",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "六合",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "五富",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天倉",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天賊",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "要安",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "玉宇",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "金堂",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "敬安",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "普護",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "福生",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "聖心",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "益後",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "續世",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "陽德",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "陰德",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天馬",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "地囊",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "土符",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 9,
+      "viMismatch": 1
+    },
+    {
+      "term": "大煞",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "歸忌",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "往亡",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "青龍",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "明堂",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天刑",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "朱雀",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "金匱",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "寶光",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "白虎",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "玉堂",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "天牢",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "元武",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "司命",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "勾陳",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "不將",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    },
+    {
+      "term": "大會",
+      "hanMatched": 50,
+      "hanMismatch": 0,
+      "viMatched": 10,
+      "viMismatch": 0
+    }
+  ],
+  "differences": [
+    {
+      "id": "M01-D14",
+      "canChi": "Mậu Dần",
+      "term": "土府",
+      "source": "vi-supplement-lexical",
+      "predicted": true,
+      "recorded": false,
+      "kind": "inauspiciousStars"
+    },
+    {
+      "id": "M01-D39",
+      "canChi": "Quý Mão",
+      "term": "吉期",
+      "source": "vi-supplement-lexical",
+      "predicted": true,
+      "recorded": false,
+      "kind": "auspiciousStars"
+    },
+    {
+      "id": "M01-D22",
+      "canChi": "Bính Tuất",
+      "term": "月厭",
+      "source": "vi-supplement-lexical",
+      "predicted": true,
+      "recorded": false,
+      "kind": "inauspiciousStars"
+    },
+    {
+      "id": "M01-D58",
+      "canChi": "Nhâm Tuất",
+      "term": "月厭",
+      "source": "vi-supplement-lexical",
+      "predicted": true,
+      "recorded": false,
+      "kind": "inauspiciousStars"
+    },
+    {
+      "id": "M01-D14",
+      "canChi": "Mậu Dần",
+      "term": "土符",
+      "source": "vi-supplement-lexical",
+      "predicted": false,
+      "recorded": true,
+      "kind": "inauspiciousStars"
+    }
+  ]
+}
