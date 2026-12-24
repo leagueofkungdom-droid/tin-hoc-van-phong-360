@@ -50,6 +50,9 @@ assert len([x for x in index if x["domain"]=="tin-hoc"])==len(guides)
 steps=0
 for g in guides:
     path=g["id"]+".html";p=page(path)
+    html=(ROOT/path).read_text(encoding="utf-8")
+    assert "Tóm tắt 30 giây" in html and "Đọc khoảng" in html, path
+    if not g.get("updated"): assert "Cập nhật:" not in html, path
     assert p.h1==[g["title"]],path
     assert p.steps==g["steps"],path
     assert g["when"] in p.text,path

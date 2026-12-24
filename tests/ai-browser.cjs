@@ -132,7 +132,7 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   assert.equal(await page.locator('.wiki-result').count(),0);await page.locator('#clear').click();assert(!(await page.locator('#wikiPanel').isVisible()));
   await page.unroute('https://vi.wikipedia.org/w/api.php?*');
   // Reading history and local backup round trip.
-  await page.goto(base+'ai-bai/ai-so-sanh.html');assert(await page.locator('.sample-block.result').isVisible());await page.locator('.reading-progress').waitFor({state:'attached'});await page.evaluate(()=>window.scrollTo(0,document.documentElement.scrollHeight));await page.waitForFunction(()=>Number(document.querySelector('.reading-progress').style.transform.match(/scaleX\(([^)]+)\)/)?.[1])>.9);
+  await page.goto(base+'ai-bai/ai-so-sanh.html');assert(await page.locator('.sample-block.result').isVisible());assert.equal(await page.locator('.comparison-grid tbody tr').count(),4);assert(await page.locator('.tc-crumbs').isVisible());assert(await page.locator('.tc-reading-summary').isVisible());assert((await page.locator('.tc-article-meta').textContent()).includes('Biên soạn:'));await overflow();await page.locator('.reading-progress').waitFor({state:'attached'});await page.evaluate(()=>window.scrollTo(0,document.documentElement.scrollHeight));await page.waitForFunction(()=>Number(document.querySelector('.reading-progress').style.transform.match(/scaleX\(([^)]+)\)/)?.[1])>.9);
   await page.locator('.article-feedback button').first().click();
   await page.goto(base);assert(await page.locator('#recentList a[href="ai-bai/ai-so-sanh.html"]').count());
   await page.goto(base+'du-lieu-ca-nhan.html');await overflow();
@@ -145,8 +145,13 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   await page.locator('#importBackup').setInputFiles({name:'bad.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({site:'tracuu365',version:1,data:{'tracuu365-ai-textbook-v1':['bai-99']}}))});
   await page.locator('#mergeBackup').click();await page.waitForFunction(()=>document.getElementById('backupStatus').textContent.includes('không hợp lệ'));
   assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('tracuu365-ai-textbook-v1')).length),36);
+  // Common reading frame: textbook, office, and cultural article.
+  await page.goto(base+'ai-giao-trinh/bai-01.html');await page.locator('.tc-reading-summary').waitFor();assert(await page.locator('.tc-crumbs').isVisible());assert.equal(await page.locator('.textbook-toc').count(),1);await overflow();
+  await page.goto(base+'word-hoan-tac-thao-tac-vua-lam.html');assert(await page.locator('.tc-reading-summary').isVisible());assert(!(await page.locator('.tc-article-meta').textContent()).includes('Cập nhật:'));await overflow();
+  await page.goto(base+'articles/kinh-dich-la-gi.html');assert(await page.locator('.tc-reading-summary').isVisible());assert.equal(await page.locator('a[href="https://www.britannica.com/topic/Yijing"]').getAttribute('target'),'_blank');await page.locator('.article-feedback').waitFor();await overflow();
+  await page.goto(base+'ai.html');assert.equal(await page.locator('.category-picker .category-links a').count(),35);assert(!(await page.locator('.category-picker').evaluate(e=>e.open)));await page.locator('.category-picker summary').click();assert(await page.locator('.category-picker').evaluate(e=>e.open));await overflow();
   // Part VIII runs against actual DOM, not mocks.
-  await page.goto(base+'ai-giao-trinh/mau/part8-phong-thuc-hanh.html');await overflow();
+  await page.goto(base+'ai-giao-trinh/mau/part8-phong-thuc-hanh.html');await overflow();assert.equal(await page.locator('.lab-steps li').count(),5);assert(!(await page.locator('#simulation').isVisible()));
   await page.locator('#query').fill('D5');await page.locator('#searchBtn').click();assert((await page.locator('#found').textContent()).includes('Không tìm thấy'));
   await page.locator('#simBtn').click();assert((await page.locator('#simulation').textContent()).startsWith('REVIEW'));
   await page.locator('#permission').selectOption('yes');await page.locator('#approveBtn').click();await page.locator('#simBtn').click();

@@ -42,7 +42,10 @@ class Page(HTMLParser):
             self.values[self.current]="".join(self.buf);self.current=self.tag=None
 for a in data:
     path="ai-bai/"+a["id"]+".html"
-    p=Page((ROOT/path).read_text(encoding="utf-8"))
+    html=(ROOT/path).read_text(encoding="utf-8")
+    assert 'class="tc-article-meta"' in html and 'class="tc-crumbs"' in html and "Tóm tắt 30 giây" in html, path
+    assert "Biên soạn: "+a["updated"] in html, path
+    p=Page(html)
     for field, key in [("weakPrompt","bad"),("promptText","prompt"),("explanation","explanation"),("example","example")]:
         assert p.values[field]==a[key], (a["id"],field)
     assert p.values["caution"]=="Lưu ý: "+a["note"],a["id"]

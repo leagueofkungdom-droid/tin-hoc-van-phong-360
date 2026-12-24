@@ -11,6 +11,12 @@ BASE = "https://tracuu365.github.io/"
 def og(title, description, url):
     e = lambda v: escape(str(v), quote=True)
     return '<meta property="og:title" content="'+e(title)+'"><meta property="og:description" content="'+e(description)+'"><meta property="og:type" content="article"><meta property="og:url" content="'+e(BASE+url)+'">'
+def reading_minutes(*values):
+    return max(1, (sum(len(str(v).split()) for v in values if v) + 219)//220)
+
+def reading_summary(text):
+    return '<section class="tc-reading-summary"><h2>Tóm tắt 30 giây</h2><p>'+escape(text, quote=True)+'</p></section>'
+
 def prompt_example(a):
     e = lambda v: escape(str(v), quote=True)
     text = a["example"]
@@ -20,7 +26,10 @@ def prompt_example(a):
         return ""
     intro, tail = text.split(marker, 1)
     inputs, result = tail.split(result_marker, 1)
-    return '<div class="sample-block"><h3>Dữ liệu thử (giả lập)</h3><p>'+e(inputs.strip())+'</p></div><div class="sample-block result"><h3>Kết quả đối chiếu mẫu</h3><p>'+e(result.strip())+'</p><p class="small">Đáp án minh họa, không phải kết quả chạy AI trực tiếp.</p></div>'
+    table = ""
+    if a["id"] == "ai-so-sanh" and inputs.strip() == "A giá 2 triệu, 2 giờ; B 3 triệu, 1 giờ; độ an toàn chưa biết." and result.strip() == "A rẻ 1 triệu, B nhanh 1 giờ; an toàn chưa xác minh.":
+        table = '<div class="comparison-grid"><table><thead><tr><th>Tiêu chí kiểm</th><th>Đối chiếu từ dữ liệu thử</th></tr></thead><tbody><tr><th scope="row">Dữ kiện</th><td>A: 2 triệu, 2 giờ. B: 3 triệu, 1 giờ.</td></tr><tr><th scope="row">Giả định</th><td>Chỉ đang so sánh chi phí và thời gian; chưa có trọng số.</td></tr><tr><th scope="row">Chưa xác minh</th><td>Độ an toàn của cả hai phương án.</td></tr><tr><th scope="row">Nên chọn khi nào</th><td>A nếu ưu tiên chi phí; B nếu ưu tiên thời gian. Nếu an toàn là điều kiện bắt buộc, cần thêm bằng chứng trước khi chọn.</td></tr></tbody></table></div>'
+    return '<div class="sample-block"><h3>Dữ liệu thử (giả lập)</h3><p>'+e(inputs.strip())+'</p></div><div class="sample-block result"><h3>Kết quả đối chiếu mẫu</h3><p>'+e(result.strip())+'</p>'+table+'<p class="small">Đáp án minh họa, không phải kết quả chạy AI trực tiếp.</p></div>'
 
 def cat_slug(cat):
     return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD",cat.lower().replace("đ","d")).encode("ascii","ignore").decode()).strip("-")
@@ -29,8 +38,11 @@ def static_page(a):
     e = lambda v: escape(str(v), quote=True)
     url = "articles/" + a["id"] + ".html"
     body = "".join("<h2>"+e(s["heading"])+"</h2><p>"+e(s["text"])+"</p>" for s in a["sections"])
-    sources = "".join("<li>"+e(s["title"])+"</li>" for s in a.get("sources", []))
-    page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(a['title'])} – Tra Cứu 365</title><meta name="description" content="{e(a['summary'])}"><link rel="canonical" href="{BASE+url}">{og(a["title"],a["summary"],url)}<link rel="icon" href="../tracuu360-icon.svg"><link rel="stylesheet" href="../theme.css"><script src="../theme.js" defer></script><style>body{{font:1rem/1.65 var(--tc-font-sans);color:var(--tc-text);background:var(--tc-bg);margin:0}}main{{max-width:800px;margin:auto;padding:24px;background:white}}p{{white-space:pre-line}}a{{color:#1769aa}}</style></head><body><main><a href="../">← Tra Cứu 365</a><p>{e(a['category'])}</p><h1>{e(a['title'])}</h1><p><strong>{e(a['summary'])}</strong></p>{body}<h2>Nguồn tham khảo</h2><ul>{sources}</ul><p>Cập nhật: {e(a['updated'])}</p><a href="../article.html?id={e(a['id'])}">Xem bản đầy đủ và liên kết nguồn</a></main></body></html>"""
+    sources = "".join('<li><a href="'+e(s["url"])+'" target="_blank" rel="noopener noreferrer">'+e(s["title"])+'</a></li>' if s.get("url","").startswith("https://") else "<li>"+e(s["title"])+"</li>" for s in a.get("sources", []))
+    meta = e(a["category"])+" · Đọc khoảng "+str(reading_minutes(a["summary"], *[s["text"] for s in a["sections"]]))+" phút (ước tính)"
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", a.get("updated","")):
+        meta += " · Cập nhật: "+e(a["updated"])
+    page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(a['title'])} – Tra Cứu 365</title><meta name="description" content="{e(a['summary'])}"><link rel="canonical" href="{BASE+url}">{og(a["title"],a["summary"],url)}<link rel="icon" href="../tracuu360-icon.svg"><link rel="stylesheet" href="../theme.css"><script src="../theme.js" defer></script><script src="../site-local.js" defer></script><style>body{{font:1rem/1.65 var(--tc-font-sans);color:var(--tc-text);background:var(--tc-bg);margin:0}}main{{max-width:800px;margin:auto;padding:20px;overflow-wrap:anywhere}}article{{background:white;border:1px solid var(--tc-border);border-radius:12px;padding:clamp(14px,3vw,24px)}}p{{white-space:pre-line}}a{{color:var(--tc-brand)}}</style></head><body><main><nav class="tc-crumbs" aria-label="Đường dẫn"><a href="../">Trang chủ</a> › <a href="../category.html?domain={e(a['domain'])}">{e(a['category'])}</a> › <span aria-current="page">{e(a['title'])}</span></nav><article data-knowledge-id="{e(a['id'])}"><p class="tc-article-meta">{meta}</p><h1>{e(a['title'])}</h1>{reading_summary(a["summary"])}{body}<h2>Nguồn tham khảo</h2><ul>{sources}</ul><p><a href="../category.html?domain={e(a['domain'])}">Xem thêm kiến thức cùng lĩnh vực</a></p><a href="../article.html?id={e(a['id'])}">Xem bản đầy đủ và liên kết nguồn</a></article></main></body></html>"""
     target = ROOT / url
     target.parent.mkdir(exist_ok=True)
     target.write_text(page, encoding="utf-8")
@@ -60,16 +72,20 @@ def guide_page(g, guides):
     links = "".join('<li><a href="'+e(x["id"])+'.html">'+e(x["title"])+"</a></li>" for x in related)
     source = g.get("source", "")
     label = "Tài liệu tổng quan chính thức" if g.get("sourceKind") == "general" else "Tài liệu tham khảo"
-    src = '<p>Nguồn: <a href="'+e(source)+'" rel="noopener noreferrer">'+e(label)+'</a></p>' if isinstance(source,str) and source.startswith("https://") else ""
+    src = '<p>Nguồn: <a href="'+e(source)+'" target="_blank" rel="noopener noreferrer">'+e(label)+'</a></p>' if isinstance(source,str) and source.startswith("https://") else ""
     if g.get("relatedSource", "").startswith("https://"):
-        src += '<p><a href="'+e(g["relatedSource"])+'" rel="noopener noreferrer">Thông báo thay đổi sản phẩm</a></p>'
+        src += '<p><a href="'+e(g["relatedSource"])+'" target="_blank" rel="noopener noreferrer">Thông báo thay đổi sản phẩm</a></p>'
     scope = " · ".join(g.get("platform", []) + g.get("versions", []))
     scope_row = "<p><strong>Nền tảng / phiên bản đã nêu:</strong> "+e(scope)+". "+e(g.get("compatibility","Kiểm tra phiên bản thực tế trước khi áp dụng."))+"</p>" if scope else ""
+    meta = e(cat)+" · "+e(g["type"])+" · Đọc khoảng "+str(reading_minutes(g.get("when"), *g["steps"], g["example"], g["note"]))+" phút (ước tính)"
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", g.get("updated","")):
+        meta += " · Cập nhật: "+e(g["updated"])
+    summary = reading_summary(" ".join(g["steps"][:2]))
     keyrow = '<div class="key-row"><code id="guideKey">'+key+'</code><button id="copyKey" type="button" hidden>Sao chép</button></div>' if key else ""
     return f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} – {e(cat)} | Tra Cứu 365</title><meta name="description" content="{e(g.get('when') or g['title'])}"><link rel="canonical" href="{BASE}{gid}.html">{og(g["title"],g.get("when") or g["title"],gid+".html")}<link rel="icon" href="tracuu360-icon.svg"><link rel="stylesheet" href="huong-dan.css"></head><body>
 <header class="article-top"><div class="wrap"><a class="site-brand" href="./">TRA CỨU 365</a><a class="home-action" href="tin-hoc.html">Tìm hướng dẫn khác</a></div></header>
 <main class="article-main"><nav class="crumbs" aria-label="Đường dẫn"><a href="./">Trang chủ</a> › <a href="tin-hoc.html">Tin học</a> › <a href="{cat_url}">{e(cat)}</a> › <span aria-current="page">{title}</span></nav>
-<article class="article-body" data-guide-id="{gid}"><div class="tag">{e(cat)} · {e(g['type'])}</div><h1>{title}</h1><p>{e(g.get('when',''))}</p>{scope_row}{keyrow}<h2>Các bước thực hiện</h2><ol>{steps}</ol><p class="quality-example"><strong>Ví dụ:</strong> {e(g['example'])}</p><div class="note"><strong>Lưu ý:</strong> {e(g['note'])}</div>{src}
+<article class="article-body" data-guide-id="{gid}"><div class="tag tc-article-meta">{meta}</div><h1>{title}</h1><p>{e(g.get('when',''))}</p>{summary}{scope_row}{keyrow}<h2>Các bước thực hiện</h2><ol>{steps}</ol><p class="quality-example"><strong>Ví dụ:</strong> {e(g['example'])}</p><div class="note"><strong>Lưu ý:</strong> {e(g['note'])}</div>{src}
 <div class="article-actions"><button type="button" id="saveGuide" aria-pressed="false" hidden>♡ Lưu yêu thích</button><a class="article-btn" href="tin-hoc.html">Tra cứu vấn đề khác</a></div><section><h2>Hướng dẫn liên quan</h2><ul class="related-list">{links}</ul></section><p><a href="{cat_url}">Xem tất cả hướng dẫn {e(cat)}</a></p></article><footer class="article-foot"><b>Tra Cứu 365</b><p>Hướng dẫn miễn phí bằng tiếng Việt. Menu và tính năng có thể khác tùy phiên bản phần mềm. Bài yêu thích lưu trên trình duyệt này.</p></footer></main>
 <script src="guide-actions.js" defer></script><script src="site-local.js" defer></script></body></html>"""
 
@@ -88,8 +104,9 @@ def sync_office(guides):
             links = "".join('<li><a href="'+e(g["id"])+'.html">'+e(g["title"])+'<span class="listing-type">'+e(g["type"])+'</span></a></li>' for g in rows)
             sections.append('<section><h2>'+e(name)+' ('+str(len(rows))+')</h2><ul class="listing">'+links+'</ul></section>')
         nav = " ".join('<a href="'+cat_slug(k)+'.html"'+(' aria-current="page"' if k==cat else '')+'>'+k+'</a>' for k in categories)
-        ai_portal = '<p>Đây là nhóm hướng dẫn AI ứng dụng trong Tin học thực hành. Muốn học AI từ đầu hoặc tra cứu thư viện 550 mục, hãy đến <a href="ai-hoc.html">cổng học AI chính</a>.</p>' if cat == "AI" else ""
-        page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hướng dẫn {cat} | Tra Cứu 365</title><meta name="description" content="{len(items)} hướng dẫn {cat} bằng tiếng Việt."><link rel="canonical" href="{BASE}{cat_slug(cat)}.html"><link rel="stylesheet" href="huong-dan.css"><link rel="icon" href="tracuu360-icon.svg"><script src="theme.js" defer></script></head><body><header class="article-top"><div class="wrap"><a class="site-brand" href="./">TRA CỨU 365</a><a class="home-action" href="tin-hoc.html">Tìm hướng dẫn khác</a></div></header><main class="article-main"><nav class="crumbs"><a href="./">Trang chủ</a> › <a href="tin-hoc.html">Tin học</a> › {cat}</nav><div class="category-body"><h1>Hướng dẫn {cat}</h1><p>{len(items)} hướng dẫn từng bước bằng tiếng Việt.</p>{ai_portal}<nav class="category-links" aria-label="Danh mục">{nav}</nav>{''.join(sections)}</div></main></body></html>"""
+        ai_portal = '<aside class="tc-reading-summary"><strong>Học AI có lộ trình</strong><p>Đây là nhóm hướng dẫn AI ứng dụng trong Tin học thực hành. Muốn học AI từ đầu hoặc tra cứu thư viện 550 mục, hãy đến <a href="ai-hoc.html">cổng học AI chính</a>.</p></aside>' if cat == "AI" else ""
+        category_nav = '<details class="category-picker"><summary>Chọn chuyên mục Tin học ('+str(len(categories))+')</summary><nav class="category-links" aria-label="Danh mục">'+nav+'</nav></details>'
+        page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hướng dẫn {cat} | Tra Cứu 365</title><meta name="description" content="{len(items)} hướng dẫn {cat} bằng tiếng Việt."><link rel="canonical" href="{BASE}{cat_slug(cat)}.html"><link rel="stylesheet" href="huong-dan.css"><link rel="icon" href="tracuu360-icon.svg"><script src="theme.js" defer></script></head><body><header class="article-top"><div class="wrap"><a class="site-brand" href="./">TRA CỨU 365</a><a class="home-action" href="tin-hoc.html">Tìm hướng dẫn khác</a></div></header><main class="article-main"><nav class="crumbs"><a href="./">Trang chủ</a> › <a href="tin-hoc.html">Tin học</a> › {cat}</nav><div class="category-body"><h1>Hướng dẫn {cat}</h1><p>{len(items)} hướng dẫn từng bước bằng tiếng Việt.</p>{ai_portal}{category_nav}{''.join(sections)}</div></main></body></html>"""
         (ROOT / (cat_slug(cat)+".html")).write_text(page,encoding="utf-8")
     print(f"Synchronized {len(guides)} office pages and {len(categories)} category pages")
 
@@ -137,18 +154,23 @@ def sync_ai():
             heading = "TRẢ LỜI NHANH · "+e(a["category"])
             save_button = '<button id="savePrompt" aria-pressed="false">♡ Lưu bài</button>'
             faq_prompt = prompt.replace(save_button, "")
-            content = f'<section class="quick-answer"><h2>Trả lời nhanh</h2>{explanation}</section><div class="actions">{save_button}</div>{example}{caution}<details class="quick-details"><summary>Prompt hỗ trợ xử lý (nếu cần)</summary>{weak}{faq_prompt}</details>'
+            content = f'<section class="quick-answer tc-reading-summary"><h2>Tóm tắt 30 giây – Trả lời nhanh</h2>{explanation}</section><div class="actions">{save_button}</div>{example}{caution}<details class="quick-details"><summary>Prompt hỗ trợ xử lý (nếu cần)</summary>{weak}{faq_prompt}</details>'
         elif a["type"]=="Prompt mẫu":
             title = a["title"]
             heading = "PROMPT MẪU · "+e(a["category"])
             sample = prompt_example(a)
             shown_example = '<details class="quick-details"><summary>Xem ví dụ đầy đủ</summary>'+example+'</details>' if sample else example
-            content = f'{prompt}<h2>Cách dùng và điều kiện</h2>{explanation}{sample}{shown_example}{caution}<details class="quick-details"><summary>So sánh với yêu cầu chưa rõ</summary>{weak}</details>'
+            risk = '<p>Yêu cầu này thiếu tiêu chí và dữ liệu để so sánh; AI có thể tự suy diễn hoặc chọn theo giả định chưa được xác nhận.</p>' if a["id"]=="ai-so-sanh" else ""
+            content = f'{prompt}<h2>Cách dùng và điều kiện</h2>{explanation}{sample}{shown_example}<details class="quick-details"><summary>So sánh với yêu cầu chưa rõ</summary>{weak}{risk}</details>{caution}'
         else:
             title = a["title"]
             heading = kind.upper()+" · "+e(a["category"])
             content = f'<h2>Kiến thức cần nhớ</h2>{explanation}{example}{caution}<h2>Áp dụng với AI</h2>{weak}{prompt}<p class="small">Đây là hướng dẫn ngắn để tra cứu; xem lộ trình nếu muốn học từ căn bản.</p>'
-        page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(a['title'])} – Tra Cứu 365</title><meta name="description" content="{e(a['summary'])}"><link rel="canonical" href="{BASE+url}">{og(a["title"],a["summary"],url)}<link rel="icon" href="../tracuu360-icon.svg"><link rel="stylesheet" href="../ai-hoc.css"><script src="../site-local.js" defer></script><script src="../ai-bai.js" defer></script></head><body><header><div class="wrap"><nav><a href="../">← Tra Cứu 365</a><a href="../ai-hoc.html#course">Lộ trình học</a><a href="../ai-hoc.html#library">Thư viện AI</a></nav><p>{heading}</p><h1>{e(title)}</h1><p class="lead">{e(a['summary'])}</p></div></header><main class="wrap"><article class="panel {'lesson-body' if lesson else ''}" data-ai-id="{e(a['id'])}" data-format="{e(kind)}">{content}<h2>Nguồn tham khảo</h2><p><a href="{e(a['source'])}" rel="noopener noreferrer">{'Nguồn về phương pháp Prompt' if a.get('sourceScope')=='method' else 'Nguồn theo chủ đề'}</a> · {e(a.get('sourceLabel',''))}</p><p class="small">Biên soạn: {e(a['updated'])}. Ví dụ và bài tập là minh họa; kiểm chứng kết quả AI trước khi áp dụng. Thay nội dung trong dấu [ ] bằng dữ liệu được phép (nếu có).</p>{lesson_nav}<h2>Bài liên quan</h2><ul>{links}</ul><a class="button" href="../ai-hoc.html#builder">Tạo Prompt theo nhu cầu</a></article></main><footer>Tra Cứu 365 · Học AI có kiểm chứng</footer></body></html>"""
+        if a["type"] != "Hỏi đáp":
+            content = reading_summary(a["explanation"] if len(a["explanation"].split()) <= 110 else a["summary"]) + content
+        minutes = reading_minutes(a["summary"], a["prompt"], a["explanation"], a["example"], a["note"], *[x["text"] for x in (lesson or {}).get("sections",[])])
+        meta = heading + ("" if lesson else f" · Đọc khoảng {minutes} phút (ước tính)") + " · Biên soạn: " + e(a["updated"])
+        page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(a['title'])} – Tra Cứu 365</title><meta name="description" content="{e(a['summary'])}"><link rel="canonical" href="{BASE+url}">{og(a["title"],a["summary"],url)}<link rel="icon" href="../tracuu360-icon.svg"><link rel="stylesheet" href="../ai-hoc.css"><script src="../site-local.js" defer></script><script src="../ai-bai.js" defer></script></head><body><header><div class="wrap"><nav><a href="../">← Tra Cứu 365</a><a href="../ai-hoc.html#course">Lộ trình học</a><a href="../ai-hoc.html#library">Thư viện AI</a></nav><p class="tc-article-meta">{meta}</p><h1>{e(title)}</h1><p class="lead">{e(a['summary'])}</p></div></header><main class="wrap"><nav class="tc-crumbs" aria-label="Đường dẫn"><a href="../">Trang chủ</a> › <a href="../ai-hoc.html">AI</a> › <a href="../ai-hoc.html#library">Thư viện</a> › <span aria-current="page">{e(a['category'])}</span></nav><article class="panel lesson-body" data-ai-id="{e(a['id'])}" data-format="{e(kind)}">{content}<h2>Nguồn tham khảo</h2><p><a href="{e(a['source'])}" target="_blank" rel="noopener noreferrer">{'Nguồn về phương pháp Prompt' if a.get('sourceScope')=='method' else 'Nguồn theo chủ đề'}</a> · {e(a.get('sourceLabel',''))}</p><p class="small">Biên soạn: {e(a['updated'])}. Ví dụ và bài tập là minh họa; kiểm chứng kết quả AI trước khi áp dụng. Thay nội dung trong dấu [ ] bằng dữ liệu được phép (nếu có).</p>{lesson_nav}<h2>Bài liên quan</h2><ul>{links}</ul><a class="button" href="../ai-hoc.html#builder">Tạo Prompt theo nhu cầu</a></article></main><footer>Tra Cứu 365 · Học AI có kiểm chứng</footer></body></html>"""
         (ROOT / url).write_text(page,encoding="utf-8")
         urls.append(url)
         rows.append({"id":a["id"],"domain":"ai","category":a["category"],"title":a["title"],"keywords":" ".join([a["type"],a["category"],a["bad"],a["prompt"],"AI prompt câu lệnh"]),"summary":a["summary"],"url":url})
