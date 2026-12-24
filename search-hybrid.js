@@ -16,6 +16,8 @@ function cleanQuery(s,known){return raw(s).map(w=>{if(Object.hasOwn(short,w))ret
 // Specific security/storage requests need BOTH the problem and the named service/device
 // in article metadata, not just incidental terms within an unrelated body paragraph.
 const topics=[
+[/\b(?:tin nhan|message|chat)\b.*\b(?:mat|xoa|khoi phuc|lay lai)\b|\b(?:mat|xoa|khoi phuc|lay lai)\b.*\b(?:tin nhan|message|chat)\b/,/\b(?:tin nhan|message|chat)\b/],
+[/\b(?:man hinh|display|screen)\b.*\b(?:xoay|lat|nguoc|rotation|orientation)\b|\b(?:xoay|lat|nguoc|rotation|orientation)\b.*\b(?:man hinh|display|screen)\b/,/\b(?:man hinh|display|screen)\b.*\b(?:xoay|lat|nguoc|rotation|orientation)\b|\b(?:xoay|lat|nguoc|rotation|orientation)\b.*\b(?:man hinh|display|screen)\b/],
 [/\b(?:mat khau|password|passcode)\b/,/\b(?:mat khau|password|passcode)\b/],
 [/\b(?:hack|bi chiem|bi danh cap|xam nhap|bi dot nhap)\b/,/\b(?:hack|bi chiem|bi danh cap|xam nhap|bi dot nhap|tai khoan.*bi lo|tai khoan.*bi mat)\b/],
 [/\b(?:bo nho|dung luong|storage|o dia)\b/,/\b(?:bo nho|dung luong|storage|o dia|nen anh|nen tep|tep qua lon)\b/]
@@ -23,6 +25,7 @@ const topics=[
 const devices=[[/\b(?:dien thoai|smartphone)\b/,/\b(?:dien thoai|smartphone|iphone|android|ios)\b/],[/\biphone\b/,/\b(?:iphone|ios)\b/],[/\bandroid\b/,/\bandroid\b/],[/\b(?:may tinh|laptop|pc)\b/,/\b(?:may tinh|laptop|pc|windows|macos)\b/]];
 const services=new Set("gmail facebook instagram tiktok zalo youtube outlook google chrome firefox word excel powerpoint windows macos onedrive chatgpt gemini claude copilot notebooklm pdf".split(" "));
 const intents=[
+[/^(?!.*\b(?:dieu kien|sumif|sumifs|loc|subtotal|phan tram)\b)(?=.*\b(?:excel|sheets)\b)(?=.*\b(?:cong|tinh tong|tong cong|add up)\b)(?=.*\b(?:tien|so|gia tri|cot|hang|tong)\b).*/,"excel tinh tong bang sum"],
 [/\b(?:wi fi|wifi|internet|ket noi mang)\b.*\b(?:khong|mat|loi|dut|rot|chap chon)\b|\b(?:khong|mat|loi|dut|rot)\b.*\b(?:wi fi|wifi|internet|ket noi mang)\b/,"windows xu ly khi may tinh mat ket noi internet"],
 [/^(?!.*\bkhoi dong\b).*\b(?:may tinh|laptop|windows|pc)\b.*\b(?:cham|lag|giat|i ach)\b|^(?!.*\bkhoi dong\b).*\b(?:cham|lag|giat|i ach)\b.*\b(?:may tinh|laptop|windows|pc)\b/,"windows kiem tra ung dung chiem cpu hoac ram"],
 [/\bai\b.*\b(?:noi|tra loi|thong tin|ket qua)\b.*\b(?:sai|nham|bia|khong dung|khong tin)\b|\bai\b.*\b(?:sai|nham|bia)\b.*\b(?:thong tin|tra loi|noi|ket qua)\b/,"ai nhan biet hien tuong ai bia thong tin"],

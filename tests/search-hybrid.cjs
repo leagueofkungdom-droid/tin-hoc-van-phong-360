@@ -368,3 +368,5 @@ const everydayCases=[
   ]
 ];
 for(const [q,ids] of everydayCases){const hits=s.search(q);if(ids.length)assert(ids.includes(hits[0]?.x.id),q+' -> '+hits.slice(0,3).map(x=>x.x.id).join(', '));else assert.equal(hits.length,0,q)}console.log('Everyday cases: '+everydayCases.length+' / '+everydayCases.length+'; no-match: '+everydayCases.filter(x=>!x[1].length).length);
+
+const additionalCases=[["cach cong tien trong excel",["excel-tinh-tong-bang-sum"]],["excel cộng các số",["excel-tinh-tong-bang-sum"]],["cộng tổng cột excel",["excel-tinh-tong-bang-sum"]],["zalo bi mat tin nhan",[]],["lay lai tin nhan zalo",[]],["man hinh may tinh bi xoay ngang",[]],["xoay màn hình laptop",[]],["word xoay trang ngang",["word-xoay-rieng-mot-trang-sang-ngang","word-xoay-tat-ca-trang-sang-ngang-hoac-doc"]]];for(const [q,ids] of additionalCases){const hits=s.search(q);if(ids.length)assert(ids.includes(hits[0]?.x.id),q);else assert.equal(hits.length,0,q)}console.log('Additional everyday cases: '+additionalCases.length);
