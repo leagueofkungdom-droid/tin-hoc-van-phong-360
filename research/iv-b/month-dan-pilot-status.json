@@ -1,0 +1,77 @@
+{
+  "rows": 60,
+  "firstVisualTranscription": 49,
+  "explicitGeneralPrescription": 5,
+  "explicitLists": 44,
+  "missing": [
+    {
+      "id": "M01-D14",
+      "canChi": "Mậu Dần",
+      "figure": "SK1619_figure_00740",
+      "folioExpected": "10a"
+    },
+    {
+      "id": "M01-D19",
+      "canChi": "Quý Mùi",
+      "figure": "SK1619_figure_00745",
+      "folioExpected": "12b"
+    },
+    {
+      "id": "M01-D22",
+      "canChi": "Bính Tuất",
+      "figure": "SK1619_figure_00748",
+      "folioExpected": "14a"
+    },
+    {
+      "id": "M01-D31",
+      "canChi": "Ất Mùi",
+      "figure": "SK1619_figure_00757",
+      "folioExpected": "18b"
+    },
+    {
+      "id": "M01-D35",
+      "canChi": "Kỷ Hợi",
+      "figure": "SK1619_figure_00761",
+      "folioExpected": "20b"
+    },
+    {
+      "id": "M01-D39",
+      "canChi": "Quý Mão",
+      "figure": "SK1619_figure_00765",
+      "folioExpected": "22b"
+    },
+    {
+      "id": "M01-D43",
+      "canChi": "Đinh Mùi",
+      "figure": "SK1619_figure_00769",
+      "folioExpected": "24b"
+    },
+    {
+      "id": "M01-D45",
+      "canChi": "Kỷ Dậu",
+      "figure": "SK1619_figure_00771",
+      "folioExpected": "25b"
+    },
+    {
+      "id": "M01-D57",
+      "canChi": "Tân Dậu",
+      "figure": "SK1619_figure_00783",
+      "folioExpected": "31b"
+    },
+    {
+      "id": "M01-D58",
+      "canChi": "Nhâm Tuất",
+      "figure": "SK1619_figure_00784",
+      "folioExpected": "32a"
+    },
+    {
+      "id": "M01-D59",
+      "canChi": "Quý Hợi",
+      "figure": "SK1619_figure_00785",
+      "folioExpected": "32b"
+    }
+  ],
+  "independentVerified": 0,
+  "overlaps": [],
+  "runtimeAllowed": false
+}
