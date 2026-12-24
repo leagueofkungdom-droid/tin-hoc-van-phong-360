@@ -49,3 +49,12 @@ Commit c30847c8fdcb05a389ce8b4b239e79039aad2347; https://github.com/tracuu365/tr
 
 ## Giao diện I-A — bản thử nghiệm công khai
 Nhánh phát triển commit e08680585dedabb27d1be9f4fc5d286edd4a37bb: browser https://github.com/tracuu365/tracuu365.github.io/actions/runs/51556314697 (Chromium, Playwright 1.66.1, 360px và 1280px đều đạt). Audit https://github.com/tracuu365/tracuu365.github.io/actions/runs/51556314671 tất cả job success. Công bố bản thử nghiệm theo yêu cầu người dùng, chưa đủ lịch in gốc để nghiệm thu học thuật cuối cùng. Không index SEO bản thử nghiệm; không mở rộng tiết khí/Can Chi giờ. Không sửa bảng PyEphem.
+
+## I-B — kiểm chứng trước phát hành
+Commit b21bfdf81572bee1baed471750a1f3762efad6a9.
+- Audit https://github.com/tracuu365/tracuu365.github.io/actions/runs/51560942375 : cả ba job thành công; 45.656 ngày hồi quy, 1.558 tháng DE440s, 286 sóc USNO vẫn đạt.
+- 3.000/3.000 tiết khí (125 năm × 24) cùng ngày dự báo UT1+7 và kinh độ với JPL DE440s. Sai số TT lớn nhất 11,657 giây; P95 7,767 giây; không ca >60 giây; 10 mốc ±120 giây quanh nửa đêm.
+- Kiểm thử can chi giờ tại 23:59/00:00, ngày lễ cố định và âm lịch, loại trừ lặp lễ trong tháng nhuận.
+- Browser https://github.com/tracuu365/tracuu365.github.io/actions/runs/51560942322 : thành công 360 và 1280 px; tra cứu công cụ từ ô tìm kiếm, ngày âm ở trang chủ, danh sách lễ Tết, giờ Tý và 24 tiết khí.
+- Lần CI đầu phát hiện ba lỗi bộ kiểm thử (kiểu numpy khi ghi JSON, xuất hàm chẩn đoán sau khi đổi API, kỳ vọng sai ngày 22/12); đã sửa, không điều chỉnh đáp án thiên văn.
+- Giữ nhãn thử nghiệm công khai, chưa kiểm đủ bản lịch in gốc. Ngày lễ không phải lịch nghỉ pháp lý; không đánh giá giờ tốt xấu; mô hình thời gian dự báo xa có bất định.
