@@ -106,7 +106,7 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   await page.goto(base);await page.waitForFunction(()=>document.getElementById('status').textContent.includes('nội dung bài viết'));
   assert.equal(await page.locator('datalist').count(),0);
   assert.equal(await page.locator('#browseHome').isVisible(),true);await overflow();
-  assert.equal(await page.locator('#domain option').count(),4);
+  assert.deepEqual(await page.locator('#domain option').evaluateAll(e=>e.map(x=>x.value)),['','tin-hoc','ai','kinh-dich','le-tet','lich-phap']);
   assert.equal(await page.locator('.feature-grid .feature').count(),2);assert.equal(await page.locator('.culture-grid article').count(),4);assert.equal(await page.locator('.culture-grid article h3').count(),4);assert.equal(await page.locator('.office .all-office').count(),1);
   const normal=await page.locator('html').evaluate(e=>parseFloat(getComputedStyle(e).fontSize));assert.equal(normal,width>=960?17:16);
   await page.getByRole('button',{name:'Tăng cỡ chữ'}).click();assert.equal(await page.locator('html').getAttribute('data-font'),'lg');await overflow();

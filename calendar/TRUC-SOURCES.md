@@ -1,0 +1,5 @@
+# Lịch pháp cổ truyền (III)
+Nguồn chính: Khâm định Hiệp kỷ biện phương thư (欽定協紀辨方書), quyển 4, mục Kiến trừ thập nhị thần – bản Tứ khố toàn thư
+https://zh.wikisource.org/zh-hant/%E6%AC%BD%E5%AE%9A%E5%8D%94%E7%B4%80%E8%BE%A8%E6%96%B9%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B704
+Quyển 4 mô tả vòng 12 tên theo chi tháng và ngày, lặp khi giao tiết. Bản chữ Hán cổ thuộc phạm vi công cộng; chỉ dùng tên thuật ngữ và quy tắc, tự diễn giải bằng tiếng Việt, không sao chép bản dịch hiện đại. Nghiên cứu https://m.bsm.org.cn/?hanjian%2F5550.html= ghi nhận các truyền thống Nhật thư khác nhau. UNESCO ghi danh tiết khí của Trung Quốc, không phải chứng thực cát hung hoặc di sản riêng của Việt Nam.
+Quy ước của công cụ: ngày dân sự UTC+7 có tiết mở tháng dùng chi tháng mới ngay từ 00:00. Công thức modulo 12; 12 tháng tiết khí độc lập tháng âm nhuận. Dùng kết quả thiên văn I-B đã đối chiếu 3000/3000 ngày tiết khí DE440s, không xác nhận lịch in hay lịch cổ. Không đánh giá ngày tốt/xấu, không kết hợp thần sát, không xếp hạng, không khuyến nghị quyết định. Không mở rộng trước 1976. Các ca gần nửa đêm có bất định.

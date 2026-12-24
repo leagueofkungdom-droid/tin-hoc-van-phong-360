@@ -1,0 +1,39 @@
+{
+  "id": "lich-phap-12-truc",
+  "domain": "lich-phap",
+  "category": "Lịch pháp cổ truyền",
+  "title": "12 Trực là gì?",
+  "summary": "Mười hai tên Trực trong lịch cổ, thứ tự và nghĩa chữ; không phải thang điểm tốt xấu.",
+  "keywords": [
+    "thap nhi truc kien tru man binh dinh chap pha nguy thanh thu khai be"
+  ],
+  "sections": [
+    {
+      "heading": "Bối cảnh văn bản",
+      "text": "Kiến trừ là một hệ thống phân loại ngày trong lịch pháp truyền thống Đông Á. Quyển 4 của Khâm định Hiệp kỷ biện phương thư, bộ sách biên soạn dưới triều Thanh, tập hợp quy tắc và nhiều quan điểm cổ về hệ thống này. Văn bản cổ có các lớp diễn giải về cát hung; công cụ chỉ phục dựng phần thứ tự và phép gán tên ngày."
+    },
+    {
+      "heading": "Mười hai tên và nghĩa chữ",
+      "text": "Kiến (建): Dựng lập, khởi đầu; Trừ (除): Loại bỏ, dọn bỏ; Mãn (滿): Đầy; Bình (平): Bằng, cân bằng; Định (定): Ổn định; Chấp (執): Nắm giữ, duy trì; Phá (破): Phá vỡ; Nguy (危): Chênh vênh, nguy; Thành (成): Hoàn thành; Thu (收): Thu về, thu nhận; Khai (開): Mở; Bế (閉): Đóng. Các cụm này là giải nghĩa từ ngắn gọn, không phải lời khuyên nên làm hoặc kiêng việc gì."
+    },
+    {
+      "heading": "Vì sao có các cách hiểu khác nhau?",
+      "text": "Chính bộ sách quyển 4 ghi nhận bất đồng giữa các quan điểm khi gán cát hung. Nghiên cứu Nhật thư cổ cũng cho thấy nhiều truyền thống phân loại ngày. Không có cơ sở để coi một bảng chấm ngày là quy tắc duy nhất của tất cả lịch cổ Việt Nam."
+    },
+    {
+      "heading": "Ứng dụng đọc lịch",
+      "text": "Tra tên Trực cùng chi ngày và tháng tiết khí tại công cụ. Dùng để hiểu thuật ngữ, đối chiếu văn bản văn hóa. Không dùng tên Trực để quyết định điều trị, giao dịch, kết hôn, đi lại hay việc hệ trọng."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Khâm định Hiệp kỷ biện phương thư (欽定協紀辨方書), quyển 4, mục Kiến trừ thập nhị thần – bản Tứ khố toàn thư",
+      "url": "https://zh.wikisource.org/zh-hant/%E6%AC%BD%E5%AE%9A%E5%8D%94%E7%B4%80%E8%BE%A8%E6%96%B9%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B704"
+    },
+    {
+      "title": "Trung tâm nghiên cứu giản bạch, Đại học Vũ Hán – nghiên cứu các mảnh Nhật thư thời Hán",
+      "url": "https://m.bsm.org.cn/?hanjian%2F5550.html="
+    }
+  ],
+  "updated": "2026-12-24"
+}

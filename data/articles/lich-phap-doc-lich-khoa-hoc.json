@@ -1,0 +1,47 @@
+{
+  "id": "lich-phap-doc-lich-khoa-hoc",
+  "domain": "lich-phap",
+  "category": "Lịch pháp cổ truyền",
+  "title": "Đọc lịch: thiên văn, quy ước và tín ngưỡng",
+  "summary": "Phân biệt ba lớp thông tin trong lịch truyền thống và cách kiểm chứng từng lớp.",
+  "keywords": [
+    "lich phap khoa hoc tin nguong dan gian ngay tot xau hoang dao hac dao"
+  ],
+  "sections": [
+    {
+      "heading": "Lớp thiên văn",
+      "text": "Sóc và kinh độ Mặt Trời là các đại lượng thiên văn có thể tính toán, đối chiếu với dữ liệu độc lập. Mô hình thời gian trong tương lai có bất định, nhất là khi sự kiện sát nửa đêm."
+    },
+    {
+      "heading": "Lớp quy ước",
+      "text": "Múi giờ, ngày bắt đầu tháng, cách đặt tháng nhuận và chu kỳ Can Chi là quy tắc dùng để đặt tên, sắp xếp thời gian. 12 Trực là một phép gán nhãn truyền thống dựa trên chi ngày và chi tháng tiết khí. Một phép tính đúng quy ước không chứng minh nhãn đó gây ra sự kiện trong đời sống."
+    },
+    {
+      "heading": "Lớp tín ngưỡng",
+      "text": "Trong lịch sử, một số hệ thống gán ý nghĩa cát hung hoặc điều kiêng kỵ cho ngày. Quyển 4 của Hiệp kỷ biện phương thư ghi nhận các cách diễn giải khác nhau. Nên đọc chúng trong bối cảnh văn bản, thời đại và cộng đồng, không xem như dự đoán có độ chính xác đã được chứng minh."
+    },
+    {
+      "heading": "Cách sử dụng công cụ",
+      "text": "Công cụ công bố tên Trực và phép tính để học văn hóa; không chấm điểm, không xếp hạng ngày, không tư vấn chọn ngày tốt xấu. Quyết định thực tế cần căn cứ dữ liệu và điều kiện cụ thể."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Khâm định Hiệp kỷ biện phương thư (欽定協紀辨方書), quyển 4, mục Kiến trừ thập nhị thần – bản Tứ khố toàn thư",
+      "url": "https://zh.wikisource.org/zh-hant/%E6%AC%BD%E5%AE%9A%E5%8D%94%E7%B4%80%E8%BE%A8%E6%96%B9%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B704"
+    },
+    {
+      "title": "UNESCO – The Twenty-Four Solar Terms (di sản được ghi danh của Trung Quốc, 2016)",
+      "url": "https://ich.unesco.org/en/RL/the-twenty-four-solar-terms-knowledge-of-time-and-practices-developed-in-china-through-observation-of-the-suns-annual-motion-00647"
+    },
+    {
+      "title": "Hồ Ngọc Đức – Quy tắc lịch âm dương (tham khảo quy tắc, không lấy mã)",
+      "url": "https://honguyenviet.com/amlich/calrules.html"
+    },
+    {
+      "title": "Lê Thành Lân – nghiên cứu lịch 2000 năm của Việt Nam, Tạp chí Hán Nôm 2/1990",
+      "url": "https://hannom.vass.gov.vn/web/tchn/DATA1/9002v.htm"
+    }
+  ],
+  "updated": "2026-12-24"
+}

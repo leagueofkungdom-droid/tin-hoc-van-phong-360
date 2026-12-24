@@ -45,6 +45,8 @@ def static_page(a):
     page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(a['title'])} – Tra Cứu 365</title><meta name="description" content="{e(a['summary'])}"><link rel="canonical" href="{BASE+url}">{og(a["title"],a["summary"],url)}<link rel="icon" href="../tracuu360-icon.svg"><link rel="stylesheet" href="../theme.css"><script src="../theme.js" defer></script><script src="../site-local.js" defer></script><style>body{{font:1rem/1.65 var(--tc-font-sans);color:var(--tc-text);background:var(--tc-bg);margin:0}}main{{max-width:800px;margin:auto;padding:20px;overflow-wrap:anywhere}}article{{background:white;border:1px solid var(--tc-border);border-radius:12px;padding:clamp(14px,3vw,24px)}}p{{white-space:pre-line}}a{{color:var(--tc-brand)}}</style></head><body><main><nav class="tc-crumbs" aria-label="Đường dẫn"><a href="../">Trang chủ</a> › <a href="../category.html?domain={e(a['domain'])}">{e(a['category'])}</a> › <span aria-current="page">{e(a['title'])}</span></nav><article data-knowledge-id="{e(a['id'])}"><p class="tc-article-meta">{meta}</p><h1>{e(a['title'])}</h1>{reading_summary(a["summary"])}{body}<h2>Nguồn tham khảo</h2><ul>{sources}</ul><p><a href="../category.html?domain={e(a['domain'])}">Xem thêm kiến thức cùng lĩnh vực</a></p><a href="../article.html?id={e(a['id'])}">Xem bản đầy đủ và liên kết nguồn</a></article></main></body></html>"""
     if a["domain"] == "le-tet":
         page = page.replace("../category.html?domain=le-tet", "../le-tet.html").replace("<h2>Nguồn tham khảo</h2>", '<p><a href="../le-tet.html">Tra ngày lễ theo năm</a> · <a href="../calendar/">Mở Lịch Việt Nam</a></p><h2>Nguồn tham khảo</h2>')
+    if a["domain"] == "lich-phap":
+        page = page.replace("../category.html?domain=lich-phap", "../lich-phap.html").replace("<h2>Nguồn tham khảo</h2>", '<p><a href="../lich-phap.html">Tra 12 Trực (tham khảo văn hóa)</a></p><h2>Nguồn tham khảo</h2>')
     target = ROOT / url
     target.parent.mkdir(exist_ok=True)
     target.write_text(page, encoding="utf-8")
@@ -242,7 +244,7 @@ def build():
     rows = [{"id": g["id"], "domain": "tin-hoc", "category": g["cat"],
              "title": g["title"], "keywords": " ".join(str(g.get(k, "")) for k in ("aliases", "key", "group")),
              "summary": g.get("when", ""), "url": "tin-hoc.html?q=" + quote(g["title"], safe="")} for g in guides]
-    urls = ["", "tin-hoc.html", "gioi-thieu.html", "du-lieu-ca-nhan.html", "le-tet.html"] + [g["id"]+".html" for g in guides] + [cat_slug(cat)+".html" for cat in {g["cat"] for g in guides}]
+    urls = ["", "tin-hoc.html", "gioi-thieu.html", "du-lieu-ca-nhan.html", "le-tet.html", "lich-phap.html"] + [g["id"]+".html" for g in guides] + [cat_slug(cat)+".html" for cat in {g["cat"] for g in guides}]
     for path in sorted((ROOT / "data/articles").glob("*.json")):
         a = json.loads(path.read_text(encoding="utf-8"))
         if a["id"] != path.stem or not re.fullmatch(r"[a-z0-9-]+", a["id"]):

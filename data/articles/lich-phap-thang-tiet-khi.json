@@ -1,0 +1,47 @@
+{
+  "id": "lich-phap-thang-tiet-khi",
+  "domain": "lich-phap",
+  "category": "Lịch pháp cổ truyền",
+  "title": "Tháng tiết khí và cách tính 12 Trực",
+  "summary": "Phân biệt chi tháng theo tiết khí với tháng âm; giải thích công thức và quy ước ngày chuyển tiết.",
+  "keywords": [
+    "cach tinh truc kien thang tiet khi nguyet kien lap xuan trung khi"
+  ],
+  "sections": [
+    {
+      "heading": "Hai cách chia tháng",
+      "text": "Tháng âm bắt đầu vào ngày có sóc. Tháng tiết khí của hệ Kiến trừ lại được xác định qua 12 tiết mở tháng, cách nhau 30 độ kinh độ Mặt Trời. Hai mốc không nhất thiết trùng nhau; tháng âm nhuận không làm lặp tháng tiết khí."
+    },
+    {
+      "heading": "Bảng mốc mở tháng",
+      "text": "Dần: Lập xuân (315°); Mão: Kinh trập (345°); Thìn: Thanh minh (15°); Tỵ: Lập hạ (45°); Ngọ: Mang chủng (75°); Mùi: Tiểu thử (105°); Thân: Lập thu (135°); Dậu: Bạch lộ (165°); Tuất: Hàn lộ (195°); Hợi: Lập đông (225°); Tý: Đại tuyết (255°); Sửu: Tiểu hàn (285°). Trong cách tính này, Lập xuân mở tháng Dần, không phải mùng 1 Tết."
+    },
+    {
+      "heading": "Công thức và ví dụ",
+      "text": "Dùng số thứ tự địa chi Tý = 0, Sửu = 1, Dần = 2, …, Hợi = 11. Chỉ số Trực bằng (chi ngày − chi tháng tiết khí + 12) chia lấy dư 12. Kết quả 0 là Kiến, 1 là Trừ, tiếp tục đến 11 là Bế. Ví dụ trong tháng tiết Dần, ngày Dần là Kiến, ngày Mão là Trừ, ngày Sửu là Bế."
+    },
+    {
+      "heading": "Ngày chuyển tiết",
+      "text": "Nguồn cổ mô tả việc lặp tên Trực vào lúc giao tiết. Công cụ lựa chọn quy ước dân sự: từ 00:00 của ngày có tiết mở tháng theo giờ Việt Nam, dùng chi tháng mới cho cả ngày. Đây là quy ước triển khai được công bố rõ, không khẳng định mọi lịch lịch sử dùng đúng mốc giờ này."
+    },
+    {
+      "heading": "Giới hạn",
+      "text": "Ngày tiết được tính bằng mô hình thiên văn đã kiểm thử cho 1976–2100. Nếu thời điểm dự báo gần nửa đêm, ngày chuyển tiết và tên Trực có thể thay đổi theo mô hình thời gian."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Khâm định Hiệp kỷ biện phương thư (欽定協紀辨方書), quyển 4, mục Kiến trừ thập nhị thần – bản Tứ khố toàn thư",
+      "url": "https://zh.wikisource.org/zh-hant/%E6%AC%BD%E5%AE%9A%E5%8D%94%E7%B4%80%E8%BE%A8%E6%96%B9%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B704"
+    },
+    {
+      "title": "UNESCO – The Twenty-Four Solar Terms (di sản được ghi danh của Trung Quốc, 2016)",
+      "url": "https://ich.unesco.org/en/RL/the-twenty-four-solar-terms-knowledge-of-time-and-practices-developed-in-china-through-observation-of-the-suns-annual-motion-00647"
+    },
+    {
+      "title": "Hồ Ngọc Đức – Quy tắc lịch âm dương (tham khảo quy tắc, không lấy mã)",
+      "url": "https://honguyenviet.com/amlich/calrules.html"
+    }
+  ],
+  "updated": "2026-12-24"
+}
