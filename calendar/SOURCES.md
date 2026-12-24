@@ -5,3 +5,8 @@
 - PyEphem baseline giữ nguyên. Chênh lệch dự kiến 4 tháng do hai ngày sóc đã được JPL/USNO xác định, không dùng ngoại lệ trong thư viện.
 - Chưa cấp MIT cho toàn bộ dự án khi chưa xác nhận quyền; các giấy phép thành phần ở LICENSES.
 - Bản I-A thử nghiệm công khai; chưa nghiệm thu học thuật cuối cùng. Ca tương lai sát 120 giây cần cảnh báo khi công bố. Chưa có bản lịch in gốc.
+
+## I-B (thử nghiệm)
+- Tiết khí: chia vòng kinh độ biểu kiến địa tâm của Mặt Trời thành 24 cung 15°, nghiệm số bằng chia đôi, dùng cùng VSOP87D/IAU2000B. Kiểm riêng 3.000 thời điểm TT và ngày UT1+7 với DE440s. Thời điểm hiển thị xấp xỉ, không phải dự báo UTC tuyệt đối.
+- Can Chi giờ: giờ Tý 23:00–00:59, nhưng can ngày đổi lúc 00:00. Vì vậy 23:00–23:59 dùng can của ngày đang tra, 00:00–00:59 dùng can của ngày kế tiếp. Không đánh giá tốt/xấu. Công thức Ngũ thử độn, quy ước dân sự hiện đại được lựa chọn cho công cụ.
+- Ngày lễ: chỉ ngày kỷ niệm/phong tục; không suy diễn số ngày nghỉ, nghỉ bù, lịch nghỉ lịch sử hoặc tương lai. Nguồn: Điều 112 BLLĐ 45/2019/QH14 (https://luatonline.vn/van-ban/bo-luat-lao-dong-2019/dieu-112/), Cục Du lịch Quốc gia Việt Nam https://vietnamtourism.vn/en/index.php/about/items/2849 ; VNA/Đại sứ quán https://en.vietnamembassy-usa.org/vi/node/665 . Không tự lặp lễ vào tháng nhuận; phong tục địa phương có thể khác.

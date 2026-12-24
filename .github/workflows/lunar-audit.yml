@@ -1,7 +1,7 @@
 name: Vietnam lunar calendar audit
 on:
   push:
-    branches: [main]
+    branches: [main, feature/calendar-ib]
     paths: ['calendar/**','.github/workflows/lunar-audit.yml']
   workflow_dispatch:
 permissions:
@@ -19,6 +19,7 @@ jobs:
           diff /tmp/lunar-UTC.log /tmp/lunar-Asia_Ho_Chi_Minh.log
           diff /tmp/lunar-UTC.log /tmp/lunar-America_Los_Angeles.log
           diff /tmp/lunar-UTC.log /tmp/lunar-Pacific_Kiritimati.log
+      - run: node calendar/test-ib.cjs
   de440s:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -29,6 +30,7 @@ jobs:
           python-version: '3.12'
       - run: pip install skyfield==1.53
       - run: python calendar/verify-de440s.py
+      - run: python calendar/verify-ib.py
       - run: python calendar/diagnose-de440s.py
         if: always()
       - uses: actions/upload-artifact@v4
@@ -38,6 +40,7 @@ jobs:
           path: |
             calendar/de440s-report.json
             calendar/diagnostic-report.json
+            calendar/ib-report.json
   usno:
     runs-on: ubuntu-latest
     timeout-minutes: 15

@@ -184,7 +184,37 @@ function lunarToSolar(y, m, d, leap = false) {
   if (!x || d < 1 || d > x.days) throw new RangeError("Ngày âm không tồn tại");
   const j = x.start + d - 1; inRange(j); return civil(j);
 }
-const api = { solarToLunar, lunarToSolar, lunarYear, civil };
+// I-B: 24 solar terms at 15-degree apparent geocentric longitude increments.
+const TERM_NAMES="Xuân phân|Thanh minh|Cốc vũ|Lập hạ|Tiểu mãn|Mang chủng|Hạ chí|Tiểu thử|Đại thử|Lập thu|Xử thử|Bạch lộ|Thu phân|Hàn lộ|Sương giáng|Lập đông|Tiểu tuyết|Đại tuyết|Đông chí|Tiểu hàn|Đại hàn|Lập xuân|Vũ thủy|Kinh trập".split("|");
+const norm360=x=>(x%360+360)%360;
+const sector15=tt=>Math.floor(norm360(solarLongitude(tt))/15);
+const termCache=new Map();
+function solarTerms(y){
+ if(!Number.isInteger(y)||y<1975||y>2101)throw new RangeError("Năm tiết khí ngoài phạm vi");
+ if(termCache.has(y))return termCache.get(y);
+ const start=jdn(y,1,1)-.5-7/24,end=jdn(y+1,1,1)-.5-7/24;
+ const a=start+deltaT(start)/86400,b=end+deltaT(end)/86400,terms=[];
+ for(let l=a;l<b;){
+  const r=Math.min(l+5,b),s=sector15(l),t=sector15(r);
+  if(s!==t){let lo=l,hi=r;for(let i=0;i<32;i++){const mid=(lo+hi)/2;if(sector15(mid)===s)lo=mid;else hi=mid}
+   const tt=(lo+hi)/2,ut=tt-deltaT(tt)/86400,local=ut+7/24;
+   if(local<end&&local>=start){
+    const date=new Date((local-2440587.5)*864e5).toISOString();
+    terms.push(Object.freeze({name:TERM_NAMES[t],longitude:t*15,central:t%2===0,tt,local:date.slice(0,19),nearMidnight:Math.abs(local+.5-Math.round(local+.5))*86400<=120}));
+   }
+  }
+  l=r;
+ }
+ if(terms.length!==24)throw Error("Thiếu tiết khí "+y);
+ const result=Object.freeze(terms);termCache.set(y,result);return result;
+}
+function canChiHour(y,m,d,h,min=0){
+ solarToLunar(y,m,d);
+ if(!Number.isInteger(h)||h<0||h>23||!Number.isInteger(min)||min<0||min>59)throw new RangeError("Giờ không hợp lệ");
+ const branch=Math.floor((h+1)/2)%12,stem=(jdn(y,m,d)+9)%10;
+ return CAN[(stem%5*2+branch)%10]+" "+CHI[branch];
+}
+const api = { solarToLunar, lunarToSolar, lunarYear, civil, solarTerms, canChiHour };
 // Report prediction uncertainty near either boundary of the selected lunar month.
 api.nearMidnightMonth = s => {
  const [y,m,d]=s.split("-").map(Number),j=jdn(y,m,d),l=solarToLunar(y,m,d);
