@@ -46,3 +46,6 @@ Commit c30847c8fdcb05a389ce8b4b239e79039aad2347; https://github.com/tracuu365/tr
 - Xác định nguồn lịch in cần đối chiếu: Trần Tiến Bình, Lịch Việt Nam thế kỉ XX-XXI (1901-2100) & niên biểu lịch sử Việt Nam, NXB Khoa học Tự nhiên và Công nghệ, 2013, 782 trang. Thư mục https://phucvu.thuvientphcm.gov.vn/Item/ItemDetail/746128 ; chưa đọc được các bảng ngày bên trong sách.
 - Tết 1985 xác nhận qua bài Hoàng Xuân Hãn dẫn lịch in Hà Nội; Tết 2007 qua thông báo trên Cổng TTĐT Chính phủ và tin đương thời Tuổi Trẻ https://tuoitre.vn/sang-mai-20-2-2007-tuoi-tre-ra-so-tan-nien-187800.htm . Không coi các website lịch thương mại là nguồn độc lập.
 - Bản giao diện thử nghiệm trên nhánh riêng, noindex, không triển khai main. Chưa nghiệm thu lịch in gốc. Mô hình thời gian tương lai có bất định.
+
+## Giao diện I-A — bản thử nghiệm công khai
+Nhánh phát triển commit e08680585dedabb27d1be9f4fc5d286edd4a37bb: browser https://github.com/tracuu365/tracuu365.github.io/actions/runs/51556314697 (Chromium, Playwright 1.66.1, 360px và 1280px đều đạt). Audit https://github.com/tracuu365/tracuu365.github.io/actions/runs/51556314671 tất cả job success. Công bố bản thử nghiệm theo yêu cầu người dùng, chưa đủ lịch in gốc để nghiệm thu học thuật cuối cùng. Không index SEO bản thử nghiệm; không mở rộng tiết khí/Can Chi giờ. Không sửa bảng PyEphem.

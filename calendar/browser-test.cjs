@@ -2,8 +2,8 @@ const {chromium}=require('playwright');const assert=require('node:assert/strict'
 (async()=>{const b=await chromium.launch({headless:true});try{
 for(const width of [360,1280]){
 const p=await b.newPage({viewport:{width,height:800},timezoneId:'America/Los_Angeles'});const errors=[];p.on('pageerror',e=>errors.push(e.message));
-await p.goto('http://127.0.0.1:8765/calendar/');await p.locator('.day').first().waitFor();
-assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+await p.goto('http://127.0.0.1:8765/');await p.locator('.calendar-entry a').click();assert.match(p.url(),/\/calendar\/$/);await p.locator('.day').first().waitFor();
+assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));assert(await p.locator('.preview').innerText().then(t=>t.includes('chưa đối chiếu')));
 const today=await p.evaluate(()=>new Date(Date.now()+7*3600000).toISOString().slice(0,10));assert.equal(await p.locator('#solar').inputValue(),today);
 await p.locator('#solar').fill('1985-01-21');await p.locator('#solar-form button').click();assert.match(await p.locator('#solar-result').innerText(),/1\/1\/1985/);
 await p.locator('#lunar-year').selectOption('2033');await p.locator('#lunar-month').selectOption('11:1');await p.locator('#lunar-day').selectOption('1');await p.locator('#lunar-form button').click();assert.match(await p.locator('#lunar-result').innerText(),/22\/12\/2033/);assert(await p.locator('[data-date="2033-12-22"]').innerText().then(t=>t.includes('N')));

@@ -1,8 +1,8 @@
-name: Calendar I-A preview browser
+name: Calendar I-A public preview browser
 on:
   push:
-    branches: [feature/vietnam-lunar-calendar]
-    paths: ['calendar/**','.github/workflows/lunar-preview.yml']
+    branches: [main]
+    paths: ['calendar/**','index.html','home.css','.github/workflows/lunar-preview.yml']
 permissions:
   contents: read
 jobs:

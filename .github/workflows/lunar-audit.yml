@@ -1,7 +1,8 @@
 name: Vietnam lunar calendar audit
 on:
   push:
-    branches: [feature/vietnam-lunar-calendar]
+    branches: [main]
+    paths: ['calendar/**','.github/workflows/lunar-audit.yml']
   workflow_dispatch:
 permissions:
   contents: read
