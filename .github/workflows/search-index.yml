@@ -6,6 +6,7 @@ on:
     paths:
       - 'index.html'
       - 'tin-hoc.html'
+      - 'data/office-guides.js'
       - 'data/articles/**'
       - 'data/ai-guides.json'
       - 'data/ai-textbook-outline.json'

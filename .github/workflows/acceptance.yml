@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'tin-hoc.html'
+      - 'data/office-guides.js'
+      - 'office-library.js'
       - 'ai-hoc.html'
       - 'ai-hoc.js'
       - 'ai-hoc.css'
@@ -65,7 +67,7 @@ jobs:
           (async()=>{
             const browser=await chromium.launch();
             const base='http://127.0.0.1:8765/';
-            const source=fs.readFileSync('tin-hoc.html','utf8');
+            const source=fs.readFileSync('data/office-guides.js','utf8');
             const start=source.indexOf('const guides=')+13;
             const guides=JSON.parse(source.slice(start,source.indexOf('];',start)+1));
             assert(guides.length>=791); assert.equal(new Set(guides.map(g=>g.id)).size,guides.length);
@@ -393,3 +395,7 @@ jobs:
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
           node tests/ai-browser.cjs
+          git fetch --depth=1 origin 42201c63795c21c146127f26bdc0ead229970017
+          git show FETCH_HEAD:tin-hoc.html > bench-before.html
+          node tests/performance.cjs
+          rm bench-before.html

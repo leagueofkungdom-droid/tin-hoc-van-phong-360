@@ -221,7 +221,7 @@ def build_content_index(guides):
     print(f"Full-text search: {len(items)} articles, {sum(len(r['passages']) for r in items)} passages")
 
 def build():
-    html = (ROOT / "tin-hoc.html").read_text(encoding="utf-8")
+    html = (ROOT / "data/office-guides.js").read_text(encoding="utf-8")
     match = re.search(r"const guides\s*=\s*", html)
     if not match:
         raise ValueError("Missing office dataset")

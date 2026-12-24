@@ -38,7 +38,7 @@ def internal(p, path):
         if u.scheme or u.netloc or not u.path:continue
         target=(ROOT/path).parent/unquote(u.path)
         assert target.exists(), (path,href)
-raw=(ROOT/"tin-hoc.html").read_text(encoding="utf-8")
+raw=(ROOT/"data/office-guides.js").read_text(encoding="utf-8")
 guides,_=json.JSONDecoder().raw_decode(raw[raw.index("const guides=")+13:])
 index=json.loads((ROOT/"data/search-index.json").read_text())
 indexed={x["id"]:x for x in index}

@@ -3,6 +3,12 @@ on:
   push:
     paths:
       - index.html
+      - tin-hoc.html
+      - data/office-guides.js
+      - office-library.js
+      - search-hybrid.js
+      - data/search-index.json
+      - data/search-content.json
       - tests/**
       - .github/workflows/search-tests.yml
   pull_request:
