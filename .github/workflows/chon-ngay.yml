@@ -1,0 +1,37 @@
+name: Choose day beta browser acceptance
+on:
+  push:
+    branches: [main]
+    paths: ['chon-ngay*','calendar/chon-ngay*','calendar/test-chon-ngay.cjs','tests/chon-ngay-browser.cjs','.github/workflows/chon-ngay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node calendar/test-chon-ngay.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          python3 -m http.server 8765 >/tmp/cn-http.log 2>&1 &
+          node tests/chon-ngay-browser.cjs
+      - name: Public site after matching deployment
+        env:
+          CN_BASE_URL: https://tracuu365.github.io/
+        run: |
+          for i in $(seq 1 30); do
+            match=1
+            for file in chon-ngay.html chon-ngay.js chon-ngay.css calendar/chon-ngay.js calendar/chon-ngay-data.js ngay-gio-tuoi.html; do
+              if ! curl -fsSL --max-time 20 "$CN_BASE_URL/$file?iv-b=$GITHUB_SHA" -o /tmp/cn-public-file || ! cmp -s /tmp/cn-public-file "$file"; then
+                echo "Pending deployment asset: $file"; match=0; break
+              fi
+            done
+            if [ "$match" = 1 ]; then
+              node tests/chon-ngay-browser.cjs
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Deployment mismatch"; exit 1

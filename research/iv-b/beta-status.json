@@ -1,14 +1,19 @@
 {
-  "version": "beta-0.1",
-  "coverage": 180,
+  "version": "beta-0.2",
+  "coverage": 240,
   "total": 720,
   "activities": 7,
   "sourceMonths": [
     1,
+    2,
     11,
     12
   ],
   "sourcePages": {
+    "2": [
+      341,
+      367
+    ],
     "11": [
       598,
       624
@@ -20,7 +25,7 @@
   },
   "source": "HK-VI-T2 (user supplied; PDF page numbers); month Dần uses source-specific comparison already in repository",
   "disputedCells": 14,
-  "missing": 540,
+  "missing": 480,
   "independentFullVerification": false,
   "actualDateExceptionsImplemented": false
 }
