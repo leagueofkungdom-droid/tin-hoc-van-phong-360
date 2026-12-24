@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "addedObservedRules": 5,
+    "additionalViTerms": 3,
+    "totalCandidateRules": 119,
+    "observedHanCovered": 116,
+    "extraHanComparisons": 250,
+    "extraHanMatches": 250,
+    "extraHanMismatches": [],
+    "previousViDiscrepancies": 5,
+    "orthographicResolved": 3,
+    "unresolvedViComparisons": 2,
+    "tableRows": 11,
+    "tableCells": 66,
+    "tableNonempty": 38,
+    "activityRows": 60,
+    "activityComparisons": 420,
+    "baseExact": 162,
+    "partialPredictions": 129,
+    "partialExact": 129,
+    "partialUnresolved": 291,
+    "fullListReconstruction": 0,
+    "missingHanFacsimiles": 10,
+    "runtimeAllowed": false
+  },
+  "partialDiscrepancies": [],
+  "referencePolicy": "Han 50, Vietnamese 10; comparisons not independent proof",
+  "runtimeAllowed": false
+}

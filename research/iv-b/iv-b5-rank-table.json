@@ -1,0 +1,407 @@
+{
+  "source": "HK-VI-T1 (user-supplied)",
+  "pages": [
+    838,
+    839,
+    840,
+    841
+  ],
+  "printedPages": [
+    831,
+    832,
+    833,
+    834
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "withDe": "follow-yi",
+      "withoutDe": "follow-yi"
+    },
+    {
+      "level": 2,
+      "withDe": "follow-yi",
+      "withoutDe": "retain-yi-ji-then-resolve-overlap"
+    },
+    {
+      "level": 3,
+      "withDe": "follow-yi",
+      "withoutDe": "follow-ji"
+    },
+    {
+      "level": 4,
+      "withDe": "retain-yi-ji-then-resolve-overlap",
+      "withoutDe": "follow-ji"
+    },
+    {
+      "level": 5,
+      "withDe": "follow-ji",
+      "withoutDe": "general-not-recommended"
+    },
+    {
+      "level": 6,
+      "withDe": "general-not-recommended",
+      "withoutDe": "general-not-recommended"
+    }
+  ],
+  "rows": [
+    {
+      "term": "平日",
+      "pdfPage": 838,
+      "printedPage": 831,
+      "cells": [
+        {
+          "level": 1,
+          "condition": "Hợi: Tướng, Thời đức, Lục hợp"
+        },
+        {
+          "level": 2,
+          "condition": "Tỵ: Tướng, Lục hợp, Nguyệt hình"
+        },
+        {
+          "level": 3,
+          "condition": "Thân: Tướng, Nguyệt hại"
+        },
+        {
+          "level": 4,
+          "condition": "Dần: Tướng, Nguyệt hại, Nguyệt hình; Mão/Ngọ/Dậu: Thiên lại"
+        },
+        {
+          "level": 5,
+          "condition": "Thìn/Tuất/Sửu/Mùi: Nguyệt sát; Tý: Thiên lại, Nguyệt hình"
+        },
+        {
+          "level": 6,
+          "condition": null
+        }
+      ],
+      "status": "vi-first-reading-not-han-verified"
+    },
+    {
+      "term": "收日",
+      "pdfPage": 839,
+      "printedPage": 832,
+      "cells": [
+        {
+          "level": 1,
+          "condition": "Dần/Thân: Trường sinh, Lục hợp, Kiếp sát"
+        },
+        {
+          "level": 2,
+          "condition": null
+        },
+        {
+          "level": 3,
+          "condition": "Tỵ/Hợi: Trường sinh, Kiếp sát; Thìn/Mùi: Nguyệt hại"
+        },
+        {
+          "level": 4,
+          "condition": "Tý/Ngọ/Dậu: Đại thời; Sửu/Tuất: Nguyệt hình"
+        },
+        {
+          "level": 5,
+          "condition": "Mão: Nguyệt hình, Đại thời"
+        },
+        {
+          "level": 6,
+          "condition": null
+        }
+      ],
+      "status": "vi-first-reading-not-han-verified"
+    },
+    {
+      "term": "閉日",
+      "pdfPage": 839,
+      "printedPage": 832,
+      "cells": [
+        {
+          "level": 1,
+          "condition": null
+        },
+        {
+          "level": 2,
+          "condition": null
+        },
+        {
+          "level": 3,
+          "condition": null
+        },
+        {
+          "level": 4,
+          "condition": "Tý/Ngọ/Mão/Dậu: Vương; Thìn/Tuất/Sửu/Mùi: Quan, Thiên lại"
+        },
+        {
+          "level": 5,
+          "condition": "Dần/Thân/Tỵ/Hợi: Nguyệt sát"
+        },
+        {
+          "level": 6,
+          "condition": null
+        }
+      ],
+      "status": "vi-first-reading-not-han-verified"
+    },
+    {
+      "term": "劫煞",
+      "pdfPage": 839,
+      "printedPage": 832,
+      "cells": [
+        {
+          "level": 1,
+          "condition": "Dần/Thân: Trường sinh, Lục hợp, Thu"
+        },
+        {
+          "level": 2,
+          "condition": "Thìn/Tuất/Sửu/Mùi: Trừ, Tướng"
+        },
+        {
+          "level": 3,
+          "condition": "Tỵ/Hợi: Trường sinh, Nguyệt hại, Thu"
+        },
+        {
+          "level": 4,
+          "condition": "Tý/Ngọ/Mão/Dậu: Chấp"
+        },
+        {
+          "level": 5,
+          "condition": null
+        },
+        {
+          "level": 6,
+          "condition": null
+        }
+      ],
+      "status": "vi-first-reading-not-han-verified"
+    },
+    {
+      "term": "災煞",
+      "pdfPage": 839,
+      "printedPage": 832,
+      "cells": [
+        {
+          "level": 1,
+          "condition": null
+        },
+        {
+          "level": 2,
+          "condition": "Dần/Thân/Tỵ/Hợi: Khai"
+        },
+        {
+          "level": 3,
+          "condition": "Thìn/Tuất/Sửu/Mùi: Mãn, Dân"
+        },
+        {
+          "level": 4,
+          "condition": null
+        },
+        {
+          "level": 5,
+          "condition": "Tý/Ngọ: Phá"
+        },
+        {
+          "level": 6,
+          "condition": "Mão/Dậu: Nguyệt phá, Nguyệt yếm"
+        }
+      ],
+      "status": "vi-first-reading-not-han-verified"
+    },
+    {
+      "term": "月煞",
+      "pdfPage": 840,
+      "printedPage": 833,
+      "cells": [
+        {
+          "level": 1,
+          "condition": null
+        },
+        {
+          "level": 2,
+          "condition": "Mão/Dậu: Lục hợp, Nguy"
+        },
+        {
+          "level": 3,
+          "condition": null
+        },
+        {
+          "level": 4,
+          "condition": "Tý/Ngọ: Nguyệt hại, Nguy"
+        },
+        {
+          "level": 5,
+          "condition": "Dần/Thân/Tỵ/Hợi: Bế; Thìn/Tuất/Sửu/Mùi: Bình"
+        },
+        {
+          "level": 6,
+          "condition": null
+        }
+      ],
+      "status": "vi-first-reading-not-han-verified"
+    },
+    {
+      "term": "月刑",
+      "pdfPage": 840,
+      "printedPage": 833,
+      "cells": [
+        {
+          "level": 1,
+          "condition": null
+        },
+        {
+          "level": 2,
+          "condition": "Tỵ: Tướng, Lục hợp, Bình"
+        },
+        {
+          "level": 3,
+          "condition": null
+        },
+        {
+          "level": 4,
+          "condition": "Dần: Tướng, Bình, Nguyệt hại; Thìn/Dậu/Hợi: Kiến; Sửu/Tuất: Thu"
+        },
+        {
+          "level": 5,
+          "condition": "Tý: Bình, Thiên lại; Mão: Thu, Đại thời, Nguyệt phá; Mùi/Thân: Nguyệt kiến, Nguyệt yếm; Ngọ: Đức, Đại hội"
+        },
+        {
+          "level": 6,
+          "condition": null
+        }
+      ],
+      "status": "vi-first-reading-not-han-verified"
+    },
+    {
+      "term": "月害",
+      "pdfPage": 840,
+      "printedPage": 833,
+      "cells": [
+        {
+          "level": 1,
+          "condition": null
+        },
+        {
+          "level": 2,
+          "condition": "Mão/Dậu: Thu, Trừ; Sửu/Mùi: Chấp, Đại thời; Tỵ/Hợi: Thu, Kiếp sát; Thân: Tướng, Bình"
+        },
+        {
+          "level": 3,
+          "condition": "Tý/Ngọ: Nguyệt sát; Thìn/Tuất: Quan, Thiên lại, Bế; Dần: Tướng, Bình, Nguyệt hình"
+        },
+        {
+          "level": 4,
+          "condition": null
+        },
+        {
+          "level": 5,
+          "condition": null
+        },
+        {
+          "level": 6,
+          "condition": null
+        }
+      ],
+      "status": "vi-first-reading-not-han-verified"
+    },
+    {
+      "term": "月厭",
+      "pdfPage": 841,
+      "printedPage": 834,
+      "cells": [
+        {
+          "level": 1,
+          "condition": null
+        },
+        {
+          "level": 2,
+          "condition": null
+        },
+        {
+          "level": 3,
+          "condition": "Dần/Thân: Thành; Sửu/Mùi: Khai"
+        },
+        {
+          "level": 4,
+          "condition": "Thìn/Tuất: Định; Tỵ/Hợi: Mãn"
+        },
+        {
+          "level": 5,
+          "condition": "Tý: Nguyệt kiến, Đức, Đại hội; Ngọ: Nguyệt kiến, Nguyệt hình, Đức, Đại hội"
+        },
+        {
+          "level": 6,
+          "condition": "Mão/Dậu: Nguyệt phá, Tai sát"
+        }
+      ],
+      "status": "vi-first-reading-not-han-verified"
+    },
+    {
+      "term": "大時",
+      "pdfPage": 841,
+      "printedPage": 834,
+      "cells": [
+        {
+          "level": 1,
+          "condition": "Dần/Thân/Tỵ/Hợi: Trừ, Quan; Thìn/Tuất: Chấp, Lục hợp"
+        },
+        {
+          "level": 2,
+          "condition": null
+        },
+        {
+          "level": 3,
+          "condition": "Sửu/Mùi: Chấp, Nguyệt hại"
+        },
+        {
+          "level": 4,
+          "condition": "Tý/Ngọ/Dậu: Thu"
+        },
+        {
+          "level": 5,
+          "condition": "Mão: Thu, Nguyệt hình"
+        },
+        {
+          "level": 6,
+          "condition": null
+        }
+      ],
+      "status": "vi-first-reading-not-han-verified"
+    },
+    {
+      "term": "天吏",
+      "pdfPage": 841,
+      "printedPage": 834,
+      "cells": [
+        {
+          "level": 1,
+          "condition": null
+        },
+        {
+          "level": 2,
+          "condition": null
+        },
+        {
+          "level": 3,
+          "condition": "Dần/Thân/Tỵ/Hợi: Nguy"
+        },
+        {
+          "level": 4,
+          "condition": "Thìn/Tuất/Sửu/Mùi: Bế; Mão/Ngọ/Dậu: Bình"
+        },
+        {
+          "level": 5,
+          "condition": "Tý: Bình, Nguyệt hình"
+        },
+        {
+          "level": 6,
+          "condition": null
+        }
+      ],
+      "status": "vi-first-reading-not-han-verified"
+    }
+  ],
+  "notes": [
+    "Bản dịch bảng mức 4 gặp Đức ghi theo nghi không theo kỵ, khác Hán q10 34a (從宜亦從忌). Dùng Hán cho ngữ nghĩa mức 4, chưa sửa bản dịch.",
+    "Một số ô bảng Việt có dấu hiệu sai biệt so với văn giải thích q10 (ví dụ dòng Nguyệt hình tháng Mùi/Thân ghi Nguyệt kiến/Nguyệt yếm; văn Hán q10 44b nói Nguyệt phá). Giữ nguyên ghi nhận, chưa sử dụng máy.",
+    "Ô trắng là ô không có chữ trong bảng ảnh, không có nghĩa vô điều kiện."
+  ],
+  "runtimeAllowed": false
+}

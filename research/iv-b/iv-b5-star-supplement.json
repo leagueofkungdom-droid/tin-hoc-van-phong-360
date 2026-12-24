@@ -1,0 +1,271 @@
+{
+  "rules": [
+    {
+      "name": "八風",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "48b–50a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-pillar",
+        "values": [
+          "丁丑丁巳",
+          "甲申甲辰",
+          "丁未丁亥",
+          "甲戌甲寅"
+        ]
+      },
+      "pilot": [
+        "丁丑",
+        "丁巳"
+      ],
+      "note": "Theo đoạn 按 49b–50a, không theo danh sách lịch lệ mở đầu. Ngoài mùa xuân chưa kiểm bảng.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "月刑",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "17b; q3 52b–53b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "巳",
+          "子",
+          "辰",
+          "申",
+          "午",
+          "丑",
+          "寅",
+          "酉",
+          "未",
+          "亥",
+          "卯",
+          "戌"
+        ]
+      },
+      "pilot": [
+        "己巳",
+        "辛巳",
+        "癸巳",
+        "乙巳",
+        "丁巳"
+      ],
+      "note": "Quan hệ hình có hướng theo tháng; không thêm chiều ngược.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "血忌",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 6,
+        "folio": "2b,44b; q10 63a; q4 34b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_006.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-branch",
+        "values": [
+          "丑",
+          "未",
+          "寅",
+          "申",
+          "卯",
+          "酉",
+          "辰",
+          "戌",
+          "巳",
+          "亥",
+          "午",
+          "子"
+        ]
+      },
+      "pilot": [
+        "乙丑",
+        "丁丑",
+        "己丑",
+        "辛丑",
+        "癸丑"
+      ],
+      "note": "Ứng viên theo mục lục 續世(血忌) và bảng Tục thế, không coi mọi tháng là Trực Bế; quyển 10 chỉ rõ kỵ châm kim. Cần so bảng ảnh ngoài tháng Dần.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "陰錯",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 10,
+        "folio": "49a–49b; q4 63b–64a,69a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_010.txt"
+      },
+      "formula": {
+        "type": "month-specific-pilot-set",
+        "month": 1,
+        "values": [
+          "庚戌"
+        ]
+      },
+      "pilot": [
+        "庚戌"
+      ],
+      "note": "Nhãn nguyệt biểu tĩnh theo q10. Q4 mô tả thêm điều kiện nguyệt tú; không suy rằng nhãn tĩnh đủ để kết luận ngày thực.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "陽錯",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 10,
+        "folio": "48b–49a; q4 63a–63b,69a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_010.txt"
+      },
+      "formula": {
+        "type": "month-specific-pilot-set",
+        "month": 1,
+        "values": [
+          "甲寅"
+        ]
+      },
+      "pilot": [
+        "甲寅"
+      ],
+      "note": "Nhãn tĩnh q10, điều kiện nguyệt tú q4 chưa mô hình hóa.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "天赦",
+      "kind": "auspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "21b–22a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "season-lookup-day-pillar",
+        "values": [
+          "戊寅",
+          "甲午",
+          "戊申",
+          "甲子"
+        ]
+      },
+      "pilot": [
+        "戊寅"
+      ],
+      "note": "Mới thấy từ bản Việt 10 hàng, không nằm trong 116 nhãn Hán ban đầu.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "三陰",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 10,
+        "folio": "48b; q4 63a,69a",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_010.txt"
+      },
+      "formula": {
+        "type": "month-specific-pilot-set",
+        "month": 1,
+        "values": [
+          "辛酉"
+        ]
+      },
+      "pilot": [
+        "辛酉"
+      ],
+      "note": "Nhãn tĩnh từ q10; bản Việt mục 58 ghi Tam âm. Điều kiện nguyệt tú chưa mô hình.",
+      "status": "research-candidate",
+      "releaseAllowed": false
+    },
+    {
+      "name": "五墓",
+      "kind": "inauspiciousStars",
+      "source": {
+        "volume": 5,
+        "folio": "40b; q10 60b",
+        "url": "https://raw.githubusercontent.com/kanripo/KR3g0051/master/KR3g0051_005.txt"
+      },
+      "formula": {
+        "type": "month-lookup-day-pillar",
+        "values": [
+          "乙未",
+          "乙未",
+          "戊辰",
+          "丙戌",
+          "丙戌",
+          "戊辰",
+          "辛丑",
+          "辛丑",
+          "戊辰",
+          "壬辰",
+          "壬辰",
+          "戊辰"
+        ]
+      },
+      "pilot": [
+        "乙未"
+      ],
+      "status": "research-candidate",
+      "releaseAllowed": false,
+      "note": "Nhãn Ngũ mộ bản Việt, cần ảnh Hán."
+    }
+  ],
+  "sourceDiscrepancyReview": [
+    {
+      "term": "吉期",
+      "id": "M01-D39",
+      "pdfPage": 331,
+      "printedPage": 324,
+      "result": "transcription-label-mismatch",
+      "visible": "Cát kì",
+      "normalized": "Cát kỳ"
+    },
+    {
+      "term": "月厭",
+      "id": "M01-D22",
+      "pdfPage": 323,
+      "printedPage": 322,
+      "result": "orthographic-alias",
+      "visible": "Nguyệt yếm",
+      "normalized": "Nguyệt yếm / Nguyệt yểm"
+    },
+    {
+      "term": "月厭",
+      "id": "M01-D58",
+      "pdfPage": 339,
+      "printedPage": 338,
+      "result": "orthographic-alias",
+      "visible": "Nguyệt yếm",
+      "normalized": "Nguyệt yếm / Nguyệt yểm"
+    },
+    {
+      "term": "土府",
+      "id": "M01-D14",
+      "pdfPage": 320,
+      "printedPage": 319,
+      "result": "unresolved",
+      "visible": "Thổ phù (bản Việt)",
+      "note": "Công thức q4 cho Thổ phủ đồng Nguyệt kiến; q6 cho Thổ phù tháng Dần ngày Sửu, không đồng nghĩa."
+    },
+    {
+      "term": "土符",
+      "id": "M01-D14",
+      "pdfPage": 320,
+      "printedPage": 319,
+      "result": "unresolved",
+      "visible": "Thổ phù (bản Việt)",
+      "note": "Hai sai khác liên quan cùng một thuật ngữ; không tự đổi bản nguồn."
+    }
+  ],
+  "runtimeAllowed": false
+}
