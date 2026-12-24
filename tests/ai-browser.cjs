@@ -105,6 +105,28 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   await page.locator('#hits .search-excerpt').first().waitFor();
   assert(await page.locator('#hits .search-excerpt').first().textContent().then(x=>x.includes('Tám quái gồm ba hào')));
   await page.locator('#clear').click();assert(await page.locator('#browseHome').isVisible());
+  // Wikipedia is opt-in only, never on input, submit, or opening the homepage.
+  let wikiCalls=0, wikiFail=false, wikiDelay=false, wikiHold=null;
+  await page.route('https://vi.wikipedia.org/w/api.php?*',async route=>{
+    wikiCalls++;const u=new URL(route.request().url());
+    assert.equal(u.searchParams.get('origin'),'*');
+    if(wikiFail){await route.fulfill({status:503,body:'Unavailable',headers:{'access-control-allow-origin':'*'}});return}
+    if(wikiDelay)await new Promise(resolve=>{wikiHold=resolve});
+    const query=u.searchParams.has('list')?{search:[{pageid:42,title:'Chủ đề thử <b>không phải HTML</b>'}]}:{pages:[{pageid:42,title:'Chủ đề thử',extract:'Dữ liệu kiểm thử <script>không thực thi</script>.'}]};
+    try{await route.fulfill({status:200,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:JSON.stringify({query})})}catch{}
+  });
+  await page.locator('#query').fill('kinh dich');await page.locator('#search').click();await page.locator('#hits a[href="articles/kinh-dich-la-gi.html"]').waitFor();
+  assert.equal(wikiCalls,0);assert(await page.locator('#wikiPanel').isVisible());
+  assert(await page.evaluate(()=>document.getElementById('hits').compareDocumentPosition(document.getElementById('wikiPanel'))&Node.DOCUMENT_POSITION_FOLLOWING));
+  await page.locator('#wikiFind').click();await page.locator('.wiki-result h3').waitFor();
+  assert.equal(wikiCalls,1);assert((await page.locator('.wiki-result h3').textContent()).includes('<b>'));assert.equal(await page.locator('.wiki-result b').count(),0);
+  await page.locator('.wiki-result button').click();await page.locator('.wiki-extract').waitFor();assert.equal(wikiCalls,2);assert.equal(await page.locator('.wiki-result script').count(),0);
+  assert.equal(await page.locator('.wiki-source a').count(),2);assert((await page.locator('.wiki-source').textContent()).includes('CC BY-SA 4.0'));assert.equal(new URL(page.url()).origin,new URL(base).origin);await overflow();
+  await page.locator('.wiki-result button').click();await page.locator('.wiki-result button').click();await page.locator('.wiki-extract').waitFor();assert.equal(wikiCalls,2);
+  await page.locator('#query').fill('một chủ đề thử lỗi');wikiFail=true;await page.locator('#wikiFind').click();await page.waitForFunction(()=>document.getElementById('wikiStatus').textContent.includes('chưa phản hồi'));wikiFail=false;
+  await page.locator('#query').fill('chủ đề cũ');wikiDelay=true;await page.locator('#wikiFind').click();await page.waitForFunction(()=>document.getElementById('wikiStatus').textContent.includes('Đang tìm'));await page.locator('#query').fill('chủ đề mới');if(wikiHold)wikiHold();wikiDelay=false;
+  assert.equal(await page.locator('.wiki-result').count(),0);await page.locator('#clear').click();assert(!(await page.locator('#wikiPanel').isVisible()));
+  await page.unroute('https://vi.wikipedia.org/w/api.php?*');
   // Reading history and local backup round trip.
   await page.goto(base+'ai-bai/ai-so-sanh.html');assert(await page.locator('.sample-block.result').isVisible());await page.locator('.reading-progress').waitFor({state:'attached'});await page.evaluate(()=>window.scrollTo(0,document.documentElement.scrollHeight));await page.waitForFunction(()=>Number(document.querySelector('.reading-progress').style.transform.match(/scaleX\(([^)]+)\)/)?.[1])>.9);
   await page.locator('.article-feedback button').first().click();

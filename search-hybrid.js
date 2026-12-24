@@ -8,6 +8,10 @@ const raw=s=>norm(s).split(" ").filter(Boolean);
 const normalized=s=>raw(s).flatMap(w=>(aliases[w]||w).split(" ")).join(" ");
 const tokens=s=>[...new Set(normalized(s).split(" ").filter(w=>w&&!stop.has(w)))];
 const intents=[
+[/\b(?:noi|gop|ghep|hop nhat|merge)\b.*\bpdf\b|\bpdf\b.*\b(?:noi|gop|ghep|hop nhat|merge)\b/,"pdf ghep nhieu tep pdf"],
+[/\b(?:dong bang|freeze)\b.*\b(?:hang|dong|cot|pane|panes)\b|\bexcel\b.*\b(?:dong bang|freeze)\b/,"excel co dinh hang va cot khi cuon"],
+[/\b(?:copy|sao chep)\b.*\bvan ban\b.*\bword\b|\bword\b.*\b(?:copy|sao chep)\b.*\bvan ban\b/,"word sao chep cat va dan van ban"],
+[/\b(?:viet|tao|cach viet)\b.*\b(?:cau lenh|loi giao viec|yeu cau)\b.*\bai\b|\bai\b.*\b(?:viet|tao)\b.*\b(?:cau lenh|loi giao viec)\b/,"cau truc prompt"],
 [/\b(?:trang (?:cuoi|giua).*(?:thua|trong|trang)|(?:thua|trong|trang).*(?:trang cuoi)|trang (?:trang|trong).*(?:xoa|bo)|xoa.*trang (?:trang|trong))\b/,"word xoa trang trang thua"],
 [/\b(?:cuon|keo xuong|lan xuong|truot xuong).*(?:mat|khong thay|khong nhin|bien mat).*(?:tieu de|hang dau|dong dau|ten cot)\b/,"excel co dinh hang cot cuon"],
 [/\b(?:giu|khoa|co dinh).*(?:tieu de|hang dau|dong dau|ten cot)\b/,"excel co dinh hang cot cuon"],

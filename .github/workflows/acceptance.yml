@@ -21,6 +21,7 @@ on:
       - 'theme.js'
       - 'category.html'
       - 'home-search.js'
+      - 'wiki-search.js'
       - 'site-local.js'
       - 'site-motion.js'
       - 'site-backup.js'
