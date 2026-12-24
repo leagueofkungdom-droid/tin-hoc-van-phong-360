@@ -18,7 +18,7 @@ for y in range(1976,2101):
     for x,z in zip(t,k):
         local=x.ut1+7/24
         iso=(dt.datetime(1970,1,1)+dt.timedelta(days=float(local-2440587.5))).isoformat(timespec='seconds')
-        refs.append(dict(tt=float(x.tt),longitude=int(z)*15,local=iso,nearMidnight=abs(local+.5-round(local+.5))*86400<=120))
+        refs.append(dict(tt=float(x.tt),longitude=int(z)*15,local=iso,nearMidnight=bool(abs(local+.5-round(local+.5))*86400<=120)))
 assert len(actual)==len(refs)==3000
 diff=[]; date_diff=[]; angle_diff=[]; errors=[]
 for a,b in zip(actual,refs):
@@ -26,7 +26,7 @@ for a,b in zip(actual,refs):
     if a['longitude']!=b['longitude']:angle_diff.append([a,b])
     if a['local'][:10]!=b['local'][:10]:date_diff.append(dict(js=a,jpl=b,seconds=err))
     if err>60:diff.append(dict(js=a,jpl=b,seconds=err))
-report=dict(count=len(refs),max_error_seconds=max(errors),p95_seconds=float(np.percentile(errors,95)),over_60s=diff,date_differences=date_diff,longitude_differences=angle_diff,near_midnight=sum(x['nearMidnight'] for x in refs))
+report=dict(count=len(refs),max_error_seconds=max(errors),p95_seconds=float(np.percentile(errors,95)),over_60s=diff,date_differences=date_diff,longitude_differences=angle_diff,near_midnight=int(sum(x['nearMidnight'] for x in refs)))
 (root/'ib-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
 print('IB_DE440S',json.dumps(report,ensure_ascii=False))
 sys.exit(bool(diff or date_diff or angle_diff))
