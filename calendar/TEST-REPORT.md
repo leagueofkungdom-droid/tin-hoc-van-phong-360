@@ -13,3 +13,27 @@ Actions: https://github.com/tracuu365/tracuu365.github.io/actions/runs/515471600
 - Mô hình Delta T cho tương lai khác nhau và công thức Meeus xấp xỉ có thể góp phần gây sai lệch. Không đổi đáp án bằng ngoại lệ; chẩn đoán TT và Delta T bằng inspect-core.cjs, diagnose-de440s.py. UT1+7 là dự báo, không thể bảo đảm ngày UTC dân sự năm 2077/2085 ngay hôm nay.
 - Python ZIP do người dùng cung cấp cũng đã chạy lại tại môi trường cục bộ: 45.656 ngày, 0 lỗi. Không tính là kiểm chứng độc lập.
 - Giữ nguyên mã người dùng; không sửa main, không dựng giao diện. Chưa xác minh giấy phép tái phân phối chính thức. 
+
+## Chẩn đoán lần 2 (commit 973ce9ca2ac93e7b2e3cc0646fc54a61862cfa29)
+Actions: https://github.com/tracuu365/tracuu365.github.io/actions/runs/51547561688
+Job DE440s: 159311360077. Mã lõi không đổi.
+
+Đối chiếu cùng sự kiện thiên văn theo TT rồi quy đổi UT1:
+| Ngày sóc theo DE440s UTC+7 | ΔT JS (s) | ΔT Skyfield (s) | JS TT − JPL TT (s) | JS UT1 − JPL UT1 (s) |
+|---|---:|---:|---:|---:|
+| 2054-05-08 | 101.906 | 72.064 | -5.379 | -35.220 |
+| 2072-12-09 | 141.362 | 78.702 | +3.736 | -58.924 |
+| 2077-11-16 | 152.203 | 81.080 | -1.495 | -72.618 |
+| 2085-10-19 | 169.939 | 85.438 | -2.845 | -87.347 |
+
+Chênh lệch ΔT dự báo là nguyên nhân chính của hai lần đổi ngày; chỉ thay ΔT bằng giá trị Skyfield trong phép chẩn đoán (không sửa lõi), 25/25 ngày sóc sát nửa đêm khớp DE440s. Điều này không bảo đảm ΔT dự báo của Skyfield sẽ là giá trị thực tế trong tương lai.
+
+129 trung khí trong vòng ±60 phút: kiểm tra cung 30° tại 00:00 ngày sự kiện và ngày kế tiếp, tổng 258 lần; 255/258 khớp. Ba trường hợp JS chuyển cung sớm một ngày:
+- 1981-03-21: DE440s UT1 1981-03-20 17:02:50, JS cung [0,0], kỳ vọng [11,0].
+- 2073-06-21: DE440s UT1 2073-06-20 17:07:45, JS [3,3], kỳ vọng [2,3].
+- 2074-08-23: DE440s UT1 2074-08-22 17:01:20, JS [5,5], kỳ vọng [4,5].
+Không làm lệch nhãn tháng/tháng nhuận trong bộ đối chiếu này, nhưng phải xử lý trước khi mở rộng tiết khí. Chưa phân tách sai số kinh độ Mặt Trời và ΔT ở ba ca trung khí.
+
+Cổng phát hành vẫn KHÔNG ĐẠT. Chưa sửa lõi theo yêu cầu giữ nguyên logic; không sửa bảng PyEphem. Bước kỹ thuật tiếp theo: thống nhất mô hình ΔT có nguồn và phiên bản, đánh giá độ nhạy các mốc tương lai, cải thiện phép tính kinh độ Mặt Trời rồi kiểm lại toàn bộ; không dùng ngoại lệ hard-code. Không dựng giao diện.
+
+Nguồn bản quyền: bản gốc amlich-aa98.js ở Leipzig không truy cập được khi kiểm tra; một số bản sao ghi quyền dùng cá nhân/phi thương mại. Không lấy mã từ đó; tuyên bố nguồn gốc bản Claude do người dùng cung cấp chưa phải xác minh pháp lý độc lập.
