@@ -11,3 +11,6 @@
 @media(max-width:959px){.culture-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.culture-grid .culture{grid-column:auto;flex-direction:column;align-items:flex-start}.pick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pick-grid>a:last-child{grid-column:1/-1}}
 @media(max-width:650px){.topbar{gap:4px}.topbar nav{gap:6px 10px}.topbar nav a{font-size:.94rem;min-height:44px}.hero{padding-top:24px}.feature-grid,.culture-grid,.pick-grid{grid-template-columns:minmax(0,1fr)}.pick-grid>a:last-child{grid-column:auto}.feature .btn{max-width:100%;white-space:normal}.searchbox button{padding:8px 12px}.filter-row select{max-width:100%}.hero h1{font-size:1.8rem}}
 @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.feature:hover,.pick-grid>a:hover{transform:translateY(-2px)}}
+
+.topbar nav{min-width:0;max-width:100%}.topbar .tc-font-controls{flex:0 0 auto}.topbar .brand{white-space:normal;min-width:0}.search-panel .searchbox{min-width:0}.feature,.future-card,.culture{overflow-wrap:anywhere}
+@media(max-width:400px){.topbar nav{width:100%;gap:4px 10px}.topbar nav a{min-height:44px}.topbar .tc-font-controls{margin-left:0}.filter-row button,.filter-row select{min-height:44px}.search-panel{padding:12px}}
