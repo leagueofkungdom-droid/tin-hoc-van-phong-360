@@ -1,0 +1,46 @@
+name: Vietnam lunar calendar audit
+on:
+  push:
+    branches: [feature/vietnam-lunar-calendar]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  roundtrip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -o pipefail
+          for TZ in UTC Asia/Ho_Chi_Minh America/Los_Angeles Pacific/Kiritimati; do
+            TZ="$TZ" node calendar/test.cjs | tee "/tmp/lunar-${TZ//\//_}.log"
+          done
+          diff /tmp/lunar-UTC.log /tmp/lunar-Asia_Ho_Chi_Minh.log
+          diff /tmp/lunar-UTC.log /tmp/lunar-America_Los_Angeles.log
+          diff /tmp/lunar-UTC.log /tmp/lunar-Pacific_Kiritimati.log
+  de440s:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install skyfield==1.53
+      - run: python calendar/verify-de440s.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: de440s-report
+          path: calendar/de440s-report.json
+  usno:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 calendar/verify-usno.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: usno-report
+          path: calendar/usno-report.json
