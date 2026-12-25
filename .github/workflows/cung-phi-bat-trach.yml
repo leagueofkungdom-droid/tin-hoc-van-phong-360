@@ -1,0 +1,32 @@
+name: V Eight Mansions acceptance
+on:
+  push:
+    branches: [main]
+    paths: ['cung-phi-bat-trach*','calendar/cung-phi-bat-trach.js','calendar/doi-chieu-tuoi.js','calendar/am-lich.js','xem-tuoi-theo-muc-dich*','tests/cung-phi-bat-trach*','.github/workflows/cung-phi-bat-trach.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/cung-phi-bat-trach.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          python3 -m http.server 8765 >/tmp/bt-http.log 2>&1 &
+          node tests/cung-phi-bat-trach-browser.cjs
+      - name: Public deployment smoke
+        env:
+          BT_BASE_URL: https://tracuu365.github.io/
+        run: |
+          for i in $(seq 1 30); do
+            match=1
+            for file in cung-phi-bat-trach.html cung-phi-bat-trach.js cung-phi-bat-trach.css calendar/cung-phi-bat-trach.js xem-tuoi-theo-muc-dich.html; do
+              if ! curl -fsSL --max-time 20 "$BT_BASE_URL/$file?v=$GITHUB_SHA" -o /tmp/bt-file || ! cmp -s /tmp/bt-file "$file"; then match=0; break; fi
+            done
+            if [ "$match" = 1 ]; then node tests/cung-phi-bat-trach-browser.cjs; exit 0; fi
+            sleep 10
+          done
+          exit 1

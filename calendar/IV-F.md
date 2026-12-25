@@ -5,3 +5,5 @@ Dùng nguyên dữ liệu IV-B, IV-E assess cho tiêu chí năm âm theo ngày t
 IV-E 13/13 CI thành công 800f8e4570213c7e9f7f9814f39a5b8e83dca732, run 51691398909. IV-F test trực tiếp 1095 ngày ứng viên qua 12 tháng x 3 mục đích, 144 cặp chi, đối chiếu IV-E/IV-B, bộ lọc và ranh Tết. CI local/public Chromium và iPhone 13/SE mô phỏng WebKit được cấu hình; chưa xác nhận kết quả sau commit. Chưa thử thiết bị thật.
 
 Hậu kiểm hồi quy sau tích hợp: CI IV-F run 51692046563 thành công trên Chromium và WebKit mô phỏng iPhone, local/public. IV-E run 51692046527 lỗi bộ chọn CSS đếm cả thẻ ngày IV-F (32 thay vì 1), không phải sai số tiêu chí tuổi; sửa bộ chọn giới hạn trong #md-rows, giữ nguyên các giá trị kỳ vọng. Chạy trực tiếp lại test IV-F và mở rộng kiểm tra độc lập 13140 ngày, 78840 giờ hoàng đạo đối chiếu Lục xung trên cả 12 chi năm sinh, 3 mục đích. CI sau sửa cần xác minh lại.
+
+Kết thúc Giai đoạn IV về kỹ thuật: hồi quy IV-E 51692632527 thành công, 9/9 workflow tại 6adf8f7919f30cc21e0384aa16bd024cecbf8c11 đạt. Giữ giới hạn nguồn IV-B và iPhone mô phỏng. Chuyển V.
