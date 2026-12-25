@@ -1,0 +1,32 @@
+name: IV-F integrated age and date acceptance
+on:
+  push:
+    branches: [main]
+    paths: ['xem-tuoi-theo-muc-dich*','calendar/tuoi-ngay.js','calendar/doi-chieu-tuoi.js','calendar/xem-tuoi-theo-muc-dich.js','calendar/tam-tai-kim-lau-hoang-oc.js','calendar/chon-ngay*','calendar/am-lich.js','calendar/truc.js','calendar/ngay-gio-tuoi.js','tests/tuoi-ngay*','.github/workflows/tuoi-ngay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/tuoi-ngay.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          python3 -m http.server 8765 >/tmp/if-http.log 2>&1 &
+          node tests/tuoi-ngay-browser.cjs
+      - name: Public deployment smoke
+        env:
+          IF_BASE_URL: https://tracuu365.github.io/
+        run: |
+          for i in $(seq 1 30); do
+            match=1
+            for file in xem-tuoi-theo-muc-dich.html xem-tuoi-theo-muc-dich.js xem-tuoi-theo-muc-dich.css calendar/tuoi-ngay.js calendar/doi-chieu-tuoi.js calendar/chon-ngay.js calendar/chon-ngay-data.js; do
+              if ! curl -fsSL --max-time 20 "$IF_BASE_URL/$file?iv-f=$GITHUB_SHA" -o /tmp/if-file || ! cmp -s /tmp/if-file "$file"; then match=0; break; fi
+            done
+            if [ "$match" = 1 ]; then node tests/tuoi-ngay-browser.cjs; exit 0; fi
+            sleep 10
+          done
+          exit 1
