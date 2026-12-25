@@ -7,3 +7,5 @@ Giai đoạn IV: IV-F 51692046563 đạt local/public, hồi quy IV-E sửa sele
 
 ## Hậu kiểm I–V ngày 25/12/2026
 V workflow 51700993012 thành công Chromium/WebKit iPhone 13/SE local/public. Kiểm lại 64 ô theo Fengshui Zen và Baguame (đọc trực tiếp 25/12/2026), khớp hai bảng. Website acceptance 51700992961 lỗi vì bài test còn đòi 3 chuyên mục sắp ra mắt trong khi Phong thủy đã mở, sửa thành 2 và kiểm tên/link. Khóa Lập xuân trong panel làm nhà khi đầu vào chỉ là năm âm. Bổ sung tìm trực tiếp các công cụ IV-C/D/E/F, liên kết trên lịch pháp. Kiểm thử chéo trực tiếp đã chạy: 2.363 ngày đại diện 1976–2100, 280 liên kết sự kiện lễ, 250 trường hợp ngày Lập xuân theo giới tính, 357 ngày tích hợp. Kiểm thử browser và hồi quy bản sửa cuối chưa xác nhận. Không thử iPhone vật lý; giữ giới hạn đối chiếu nguồn IV-B.
+
+V-F/G: so sánh tối đa 30 năm âm bằng IV-E; quét cả năm âm bằng IV-F (14 tháng dương, lọc năm âm), 2100 thiếu phần sau 31/12. Phân trang 30 ngày, in kết quả đang hiển thị. Không thêm phép luận.
