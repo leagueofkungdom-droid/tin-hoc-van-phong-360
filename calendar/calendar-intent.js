@@ -15,7 +15,7 @@ const di=/\b(?:cung phi|menh quai|bat trach|dong tu menh|tay tu menh|huong nha|h
 const cmp=/\b(?:hop nhau|hop tuoi|co hop|doi chieu tuoi|so sanh tuoi|tuoi hop|xung nhau)\b/.test(n)&&!di;
 const han=/\b(?:tam tai|kim lau|hoang oc)\b/.test(n);
 const day=/\b(?:ngay nao|ngay dep|ngay tot|chon ngay|tim ngay|gio nao|gio tot|gio hoang dao|ngay hoang dao|ngay hac dao|12 truc|truc gi|can chi ngay)\b/.test(n);
-const cv=/\b(?:doi (?:ngay )?(?:am|duong)|am lich|duong lich|ngay am|ngay duong|ngay gi|thu may|tiet khi)\b/.test(n);
+const cv=/\b(?:doi (?:ngay )?(?:am|duong)|am sang duong|duong sang am|am lich|duong lich|ngay am|ngay duong|ngay gi|thu may|tiet khi)\b/.test(n);
 const pr=/\b(?:menh gi|menh nao|nap am|con giap|tuoi con gi|bao nhieu tuoi|may tuoi|tuoi mu|tuoi tron|can chi nam|tinh tuoi|thuoc menh)\b/.test(n);
 if(!di&&!cmp&&!han&&!day&&!cv&&!pr&&!a)return null;
 try{
