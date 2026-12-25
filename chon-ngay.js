@@ -4,7 +4,7 @@ const today=new Date(Date.now()+7*3600000).toISOString().slice(0,10);
 const initial=today<"1976-01-01"?"1976-01":today>"2100-12-31"?"2100-12":today.slice(0,7);
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
 N.activities.forEach((n,i)=>{const o=el("option",n);o.value=String(i);$("cn-activity").append(o)});
-$("cn-activity").value="2";$("cn-month").value=initial;
+const q=new URLSearchParams(location.search),qa=q.get("activity"),qm=q.get("month");$("cn-activity").value=/^[0-6]$/.test(qa??"")?qa:"2";$("cn-month").value=qm&&/^\d{4}-(0[1-9]|1[0-2])$/.test(qm)&&qm>="1976-01"&&qm<="2100-12"?qm:initial;
 const display=s=>s.split("-").reverse().join("/");
 function render(){const list=$("cn-days");list.replaceChildren();try{
  const value=$("cn-month").value;if(!/^\d{4}-\d{2}$/.test(value))throw Error("Hãy chọn tháng dương lịch.");

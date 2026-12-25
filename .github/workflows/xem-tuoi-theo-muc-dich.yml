@@ -1,0 +1,32 @@
+name: IV-E purpose age acceptance
+on:
+  push:
+    branches: [main]
+    paths: ['xem-tuoi-theo-muc-dich*','calendar/xem-tuoi-theo-muc-dich.js','calendar/doi-chieu-tuoi.js','calendar/tam-tai-kim-lau-hoang-oc.js','calendar/ngay-gio-tuoi.js','calendar/am-lich.js','chon-ngay*','tests/xem-tuoi-theo-muc-dich*','.github/workflows/xem-tuoi-theo-muc-dich.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/xem-tuoi-theo-muc-dich.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          python3 -m http.server 8765 >/tmp/md-http.log 2>&1 &
+          node tests/xem-tuoi-theo-muc-dich-browser.cjs
+      - name: Public deployment smoke
+        env:
+          MD_BASE_URL: https://tracuu365.github.io/
+        run: |
+          for i in $(seq 1 30); do
+            match=1
+            for file in xem-tuoi-theo-muc-dich.html xem-tuoi-theo-muc-dich.js xem-tuoi-theo-muc-dich.css calendar/xem-tuoi-theo-muc-dich.js calendar/doi-chieu-tuoi.js calendar/tam-tai-kim-lau-hoang-oc.js chon-ngay.js; do
+              if ! curl -fsSL --max-time 20 "$MD_BASE_URL/$file?iv-e=$GITHUB_SHA" -o /tmp/md-file || ! cmp -s /tmp/md-file "$file"; then match=0; break; fi
+            done
+            if [ "$match" = 1 ]; then node tests/xem-tuoi-theo-muc-dich-browser.cjs; exit 0; fi
+            sleep 10
+          done
+          exit 1
