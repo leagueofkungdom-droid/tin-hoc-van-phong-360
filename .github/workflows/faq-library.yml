@@ -1,0 +1,32 @@
+name: V-L knowledge library acceptance
+on:
+  push:
+    branches: [main]
+    paths: ['hoi-dap-phong-thuy*','calendar/faq-index.js','data/hoi-dap-phong-thuy.json','tests/faq-*','home-search.js','index.html','.github/workflows/faq-library.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/faq-library.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          python3 -m http.server 8765 >/tmp/faq.log 2>&1 &
+          node tests/faq-browser.cjs
+      - name: Public deployment smoke
+        env:
+          FAQ_BASE: https://tracuu365.github.io/
+        run: |
+          for i in $(seq 1 30); do
+            match=1
+            for file in hoi-dap-phong-thuy.html hoi-dap-phong-thuy.js hoi-dap-phong-thuy.css calendar/faq-index.js home-search.js index.html; do
+              if ! curl -fsSL --max-time 20 "$FAQ_BASE/$file?v=$GITHUB_SHA" -o /tmp/faq-file || ! cmp -s /tmp/faq-file "$file"; then match=0; break; fi
+            done
+            if [ "$match" = 1 ]; then node tests/faq-browser.cjs; exit 0; fi
+            sleep 10
+          done
+          exit 1
