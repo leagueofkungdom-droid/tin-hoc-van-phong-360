@@ -1,0 +1,32 @@
+name: I–V cross-module acceptance
+on:
+  push:
+    branches: [main]
+    paths: ['calendar/**','cung-phi-bat-trach*','xem-tuoi-theo-muc-dich*','home-search.js','index.html','lich-phap.html','tests/phase-i-v*','.github/workflows/phase-i-v.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/phase-i-v.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          python3 -m http.server 8765 >/tmp/phase.log 2>&1 &
+          node tests/phase-i-v-browser.cjs
+      - name: Public deployment
+        env:
+          PHASE_BASE: https://tracuu365.github.io/
+        run: |
+          for i in $(seq 1 30); do
+            match=1
+            for file in home-search.js cung-phi-bat-trach.js xem-tuoi-theo-muc-dich.html lich-phap.html; do
+              if ! curl -fsSL --max-time 20 "$PHASE_BASE/$file?audit=$GITHUB_SHA" -o /tmp/audit-file || ! cmp -s /tmp/audit-file "$file"; then match=0; break; fi
+            done
+            if [ "$match" = 1 ]; then node tests/phase-i-v-browser.cjs; exit 0; fi
+            sleep 10
+          done
+          exit 1

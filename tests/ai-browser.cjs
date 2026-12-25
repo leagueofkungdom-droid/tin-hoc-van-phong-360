@@ -16,7 +16,7 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'360px overflow at '+font);
    assert(await page.evaluate(()=>{const r=document.getElementById('query').getBoundingClientRect(),b=document.getElementById('search').getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight&&b.width>=44&&b.height>=44}),'Search below first screen at '+font);
    assert(!(await page.locator('.hero-art').isVisible()));assert.equal(await page.locator('.feature-art,.culture-art,.future-art').count(),6);
-   assert.equal(await page.locator('.future-card .tag').allTextContents().then(a=>a.filter(x=>x==='Sắp ra mắt').length),3);
+   assert.deepEqual(await page.locator('.future-card h3').allTextContents(),['Lịch sử','Địa lý']);assert.equal(await page.locator('.future-card .tag').allTextContents().then(a=>a.filter(x=>x==='Sắp ra mắt').length),2);assert.equal(await page.locator('.culture-grid a[href="cung-phi-bat-trach.html"]').count(),1);
    assert(await page.evaluate(()=>[...document.querySelectorAll('svg use')].every(u=>document.querySelector(u.getAttribute('href')))));
   }
   await context.close();console.log('Homepage artwork mobile: 360px, normal and 20px font, search above fold');
