@@ -1,0 +1,32 @@
+name: V-F–K planning and direction acceptance
+on:
+  push:
+    branches: [main]
+    paths: ['calendar/**','xem-tuoi-theo-muc-dich*','cung-phi-bat-trach*','home-search.js','tests/ke-hoach-lich*','tests/bat-trach-mo-rong*','tests/phase-v-extra*','.github/workflows/phase-v-extra.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/ke-hoach-lich.cjs && node tests/bat-trach-mo-rong.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          python3 -m http.server 8765 >/tmp/plan.log 2>&1 &
+          node tests/phase-v-extra-browser.cjs
+      - name: Public deployment
+        env:
+          PLAN_BASE: https://tracuu365.github.io/
+        run: |
+          for i in $(seq 1 30); do
+            match=1
+            for file in calendar/ke-hoach-lich.js calendar/bat-trach-mo-rong.js xem-tuoi-theo-muc-dich.html xem-tuoi-theo-muc-dich.js cung-phi-bat-trach.html cung-phi-bat-trach.js home-search.js; do
+              if ! curl -fsSL --max-time 20 "$PLAN_BASE/$file?audit=$GITHUB_SHA" -o /tmp/plan-file || ! cmp -s /tmp/plan-file "$file"; then match=0; break; fi
+            done
+            if [ "$match" = 1 ]; then node tests/phase-v-extra-browser.cjs; exit 0; fi
+            sleep 10
+          done
+          exit 1

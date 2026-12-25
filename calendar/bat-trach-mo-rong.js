@@ -1,0 +1,7 @@
+// V-H/I/J: reuse the personal direction matrix, not a new school of divination.
+(g=>{"use strict";const B=typeof module!=="undefined"?require("./cung-phi-bat-trach.js"):g.CungPhiBatTrach;
+function measure(degree){const index=B.directionFromDegree(degree),d=degree%360,offset=((d-index*45+540)%360)-180,distance=22.5-Math.abs(offset),neighbor=(index+(offset<0?7:1))%8;return {index,distance,near:distance<=3,neighbor,direction:B.dirs[index],neighborDirection:B.dirs[neighbor]};}
+function family(profiles){if(!Array.isArray(profiles)||profiles.length<1||profiles.length>6)throw RangeError("Đối chiếu từ 1 đến 6 người.");const persons=profiles.map(p=>({name:p.name,profile:p.profile,directions:B.directions(p.profile.number),alternative:p.profile.alternative?B.directions(p.profile.alternative.number):null}));const rows=B.dirs.map((direction,index)=>({direction,index,people:persons.map(p=>({name:p.name,...p.directions[index],alternative:p.alternative?.[index]?.label??null})),common:persons.every(p=>p.directions[index].favorable&&(!p.alternative||p.alternative[index].favorable)&&!p.profile.nearBoundary)}));return {persons,rows};}
+function orientation(number,index){if(!Number.isInteger(index)||index<0||index>7)throw RangeError("Chọn hướng hợp lệ.");return B.directions(number)[index];}
+const api={measure,family,orientation};if(typeof module!=="undefined")module.exports=api;else g.BatTrachMoRong=api;
+})(globalThis);
