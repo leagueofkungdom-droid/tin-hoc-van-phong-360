@@ -390,6 +390,7 @@ jobs:
               assert((await page.locator('#buildStatus').textContent()).includes('Hãy nhập nhiệm vụ'));
               assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
               await page.goto(base);
+              await page.locator('.portal-options summary').click();
               await page.locator('#domain').selectOption('ai');
               await page.locator('#query').fill('cấu trúc prompt');
               await page.locator('#hits a[href="ai-bai/ai-cau-truc.html"]').waitFor();

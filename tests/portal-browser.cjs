@@ -20,8 +20,15 @@ const base='http://127.0.0.1:8765/';
  if(!path){
  assert.equal(await page.locator('.portal-grid .portal-card').count(),4);
  assert(await page.evaluate(()=>document.querySelector('.portal-primary .portal-card').getBoundingClientRect().top<innerHeight),'First category not visible');
- assert(await page.evaluate(()=>document.querySelector('#search-panel').getBoundingClientRect().top>document.querySelector('.portal-grid').getBoundingClientRect().bottom),'Search above categories');
- if(width===1280)assert(await page.evaluate(()=>document.querySelector('.portal-grid .portal-card:last-child').getBoundingClientRect().bottom<=innerHeight),'Desktop categories below fold');
+ assert(await page.evaluate(()=>document.querySelector('#search-panel').getBoundingClientRect().bottom<=document.querySelector('.portal-grid').getBoundingClientRect().top),'Search must precede categories');
+ assert(await page.evaluate(()=>document.querySelector('main').firstElementChild.matches('.portal-search')&&document.querySelector('#search-panel').getBoundingClientRect().bottom<=document.querySelector('.hero').getBoundingClientRect().top),'Search must precede introduction');
+ assert(await page.evaluate(()=>document.querySelector('#query').getBoundingClientRect().top<160),'Search input too far down the page');
+ assert(await page.evaluate(()=>document.querySelector('#search-panel').getBoundingClientRect().height<=115),'Idle search is too tall');
+ assert.equal(await page.locator('#search').innerText(),'Hỏi đáp nhanh');
+ assert(await page.locator('#search').evaluate(e=>{const r=document.createRange();r.selectNodeContents(e);const text=r.getBoundingClientRect(),box=e.getBoundingClientRect();return text.left>=box.left&&text.right<=box.right&&text.top>=box.top&&text.bottom<=box.bottom&&getComputedStyle(e).whiteSpace==='nowrap'}),'Search label clipped or wrapped');
+ await page.locator('.portal-options summary').click();assert(await page.locator('#domain').isVisible());assert(await page.locator('#quickSearch button').first().isVisible());await page.locator('.portal-options summary').click();
+ await page.evaluate(()=>scrollTo(0,0));
+ if(width===1280){const positions=await page.locator('.portal-grid .portal-card .feature-heading h3').evaluateAll(es=>es.map(e=>({text:e.textContent,bottom:e.getBoundingClientRect().bottom})));assert(positions.every(e=>e.bottom<=900),'Desktop main category headings below fold: '+JSON.stringify(positions));}
  await page.locator('#home-lunar-today').scrollIntoViewIfNeeded();await page.waitForFunction(()=>document.getElementById('home-lunar-today').textContent.includes('Hôm nay'));await page.evaluate(()=>scrollTo(0,0));
  }
  await page.screenshot({path:'portal-screenshots/'+(path.replace('.html','')||'home')+'-'+width+'.png',animations:'disabled'});
