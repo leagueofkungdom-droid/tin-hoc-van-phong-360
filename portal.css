@@ -40,3 +40,8 @@
 @media(max-width:750px){.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.portal-home .portal-grid{grid-template-columns:minmax(0,1fr)}.portal-home .hero{padding-top:16px}.portal-home .portal-card .feature-heading{grid-template-columns:minmax(0,1fr) 74px}.portal-home .portal-card .feature-art{max-width:74px}.portal-home .portal-card{padding:13px}.portal-values>div{grid-template-columns:minmax(0,1fr);gap:0}.portal-link-grid{grid-template-columns:minmax(0,1fr)}.portal-home .topbar nav,.portal-culture .topbar nav{width:100%;gap:2px 9px}.portal-home .brand,.portal-culture .brand{font-size:1.22rem}.portal-home .topbar .tc-font-controls,.portal-culture .topbar .tc-font-controls{margin:0}.portal-home .portal-primary{margin-top:12px}.module-card{padding:10px}}
 @media(prefers-reduced-motion:reduce){.portal-card{transition:none!important;transform:none!important}}
+
+/* The demonstration moved from the dark masthead onto a white surface. */
+.ai-portal main .mini-request{background:var(--tc-soft)}
+.ai-portal main .mini-request span,.ai-portal main .mini-caption{color:var(--tc-muted)}
+.office-portal .module-start{padding-block:16px 12px}
