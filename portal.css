@@ -53,3 +53,22 @@
  .portal-home .topbar .tc-font-controls,.portal-culture .topbar .tc-font-controls{position:absolute;right:16px;top:8px}
  .portal-home .hero{padding-top:14px}
 }
+
+/* Compact search above the category grid. Keep filters and suggestions available on demand. */
+.portal-home .hero{padding-block:17px 4px}
+.portal-home .hero .lead{max-width:65rem}
+.portal-home .portal-search{margin:10px 0 8px}
+.portal-home .portal-search .search-panel{padding:0;border:0;background:transparent;box-shadow:none}
+.portal-home .portal-search .search-label{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.portal-home .portal-search .searchbox{background:var(--tc-surface);padding:3px;border-width:1px}
+.portal-home .portal-search .searchbox input,.portal-home .portal-search .searchbox button{min-height:44px}
+.portal-home .portal-search-tools{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+.portal-home .portal-options{flex:1;min-width:0}
+.portal-home .portal-options summary,.portal-home .portal-search-tools #clear{font-size:.875rem;color:var(--tc-brand);min-height:44px;padding:8px 0}
+.portal-home .portal-options summary{cursor:pointer;line-height:1.6}
+.portal-home .portal-search-tools #clear{border:0;background:none;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.portal-home .portal-search .filter-row{margin-top:0}
+.portal-home .portal-search .portal-hints,.portal-home .portal-search .quick{margin-top:4px}
+.portal-home .portal-search:has(#query:placeholder-shown):not(:has(#retrySearch:not([hidden]))) #status{position:absolute;width:1px;height:1px;min-height:0;margin:0;overflow:hidden;clip-path:inset(50%)}
+.portal-home .portal-primary{margin-top:8px}
+@media(max-width:600px){.portal-home .hero{padding-top:10px}.portal-home .portal-search{margin-top:9px}.portal-home .portal-search-tools{gap:6px}.portal-home .portal-options summary{overflow-wrap:anywhere}.portal-home .portal-search-tools #clear{flex-shrink:0}}
