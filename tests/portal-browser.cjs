@@ -27,6 +27,12 @@ const base='http://127.0.0.1:8765/';
  await page.screenshot({path:'portal-screenshots/'+(path.replace('.html','')||'home')+'-'+width+'.png',animations:'disabled'});
  }
  await page.goto(base);await page.locator('header a[href="#search-panel"]').click();await page.locator('#query').fill('vlokup');await page.locator('#hits a[href="excel-tra-cuu-du-lieu-bang-vlookup.html"]').first().waitFor();assert(!(await page.locator('#browseHome').isVisible()));await page.locator('#clear').click();assert(await page.locator('#browseHome').isVisible());
+ await page.goto(base+'excel-tra-cuu-du-lieu-bang-vlookup.html');
+ assert(await page.locator('#liveValue').textContent().then(t=>t.replace(/[^0-9]/g,'').includes('195000')));
+ await page.locator('[data-preset="space"]').click();assert((await page.locator('#liveValue').textContent()).includes('#N/A'));
+ await page.locator('[data-preset="ref"]').click();assert((await page.locator('#liveValue').textContent()).includes('#REF!'));
+ await page.locator('#resetBtn').click();assert(await page.locator('#liveValue').textContent().then(t=>t.replace(/[^0-9]/g,'').includes('195000')));
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'VLOOKUP overflow');
  assert.equal(errors.length,0,errors.join('; '));assert.equal(failed.length,0,failed.join('; '));
  console.log('Portal: '+width+'px, 4 pages, internal resources, search and clear passed');await context.close();
  }
