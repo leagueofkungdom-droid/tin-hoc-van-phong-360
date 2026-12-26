@@ -1,0 +1,42 @@
+name: Published portal smoke test
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/published-portal.yml'
+      - 'index.html'
+      - 'portal.css'
+      - 'van-hoa.html'
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check public GitHub Pages URL and portal content
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://tracuu365.github.io
+          ok=0
+          for attempt in {1..18}; do
+            if curl -fsSL --max-time 15 "$base/?smoke=${GITHUB_SHA}" -o /tmp/home.html && grep -q 'class="feature-grid portal-grid"' /tmp/home.html && curl -fsSL --max-time 15 "$base/van-hoa.html?smoke=${GITHUB_SHA}" -o /tmp/culture.html; then
+              ok=1
+              break
+            fi
+            sleep 5
+          done
+          test "$ok" = 1
+          grep -q 'id="home-lunar-today"' /tmp/home.html
+          grep -q 'href="tin-hoc.html"' /tmp/home.html
+          grep -q 'href="ai-hoc.html"' /tmp/home.html
+          grep -q 'href="van-hoa.html"' /tmp/home.html
+          grep -q 'href="lich-phap.html"' /tmp/culture.html
+          grep -q 'href="ngay-gio-tuoi.html"' /tmp/culture.html
+          for path in tin-hoc.html ai-hoc.html calendar/ lich-phap.html ngay-gio-tuoi.html portal.css home-search.js; do
+            curl -fsSL --max-time 15 -o /dev/null "$base/$path?smoke=${GITHUB_SHA}"
+            echo "LIVE PASS $path"
+          done
+          echo "LIVE PASS homepage and cultural portal; public HTML and navigation targets verified"
