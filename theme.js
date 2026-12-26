@@ -4,3 +4,13 @@ const host=document.querySelector(".topbar nav")||document.querySelector("header
 // Optional font service: no script, no search queries; local fallback remains usable.
 if(location.hostname==="tracuu365.github.io"){const l=document.createElement("link");l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=optional";l.media="print";l.onload=()=>{l.media="all"};document.head.append(l)}
 })();
+
+/* Optional audience measurement: no Google Analytics request before explicit consent. */
+(()=>{if(location.hostname!=="tracuu365.github.io"||window.__tcAnalytics)return;window.__tcAnalytics=true;
+const key="tc-analytics-consent-v1",id="G-XY26ETXM55";let active=false;
+function read(){try{return localStorage.getItem(key)}catch{return null}}
+function start(){if(active)return;active=true;window["ga-disable-"+id]=false;window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments)}gtag("js",new Date());gtag("config",id,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname,page_referrer:"",page_title:document.title});gtag("event","page_view",{page_location:location.origin+location.pathname,page_referrer:"",page_title:document.title});const s=document.createElement("script");s.async=true;s.referrerPolicy="no-referrer";s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.append(s)}
+function choose(v){try{localStorage.setItem(key,v)}catch{}if(v==="yes")start();else{window["ga-disable-"+id]=true;if(active)location.reload()} }
+function mount(){const host=document.querySelector("footer")||document.body;const b=document.createElement("button");b.type="button";b.textContent="Tùy chọn thống kê truy cập";host.append(b);const p=document.createElement("section");p.hidden=true;p.setAttribute("aria-label","Tùy chọn thống kê");const t=document.createElement("p");t.textContent="Bạn có đồng ý dùng Google Analytics để thống kê lượt truy cập? Không bắt buộc. Website vẫn hoạt động nếu từ chối.";const yes=document.createElement("button"),no=document.createElement("button");yes.type=no.type="button";yes.textContent="Đồng ý";no.textContent="Từ chối";yes.onclick=()=>{choose("yes");p.hidden=true};no.onclick=()=>{choose("no");p.hidden=true};b.onclick=()=>{p.hidden=!p.hidden};const a=document.createElement("a");a.href="/du-lieu-ca-nhan.html";a.textContent="Thông tin quyền riêng tư";p.append(t,yes,no,a);host.append(p);if(read()==="yes")start();else if(read()!=="no")p.hidden=false}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount,{once:true});else mount();
+})();
