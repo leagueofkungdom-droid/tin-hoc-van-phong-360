@@ -88,3 +88,8 @@
 /* Search comes first, immediately below the site header. */
 .portal-home .portal-search{margin:10px 0 0}
 .portal-home .hero{padding-top:10px}
+
+/* Keep the complete Vietnamese search action readable at narrow widths. */
+.portal-home .portal-search .searchbox button{flex:0 0 auto;white-space:nowrap;padding-inline:12px}
+.portal-home .portal-search .searchbox input{padding-inline:9px}
+@media(max-width:380px){.portal-home .portal-search .searchbox button{padding-inline:9px}.portal-home .portal-search .searchbox input{padding-inline:7px}}

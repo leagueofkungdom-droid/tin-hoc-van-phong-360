@@ -100,7 +100,7 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   await page.goto(base+'ai-hoc.html');await page.locator('#replayDemo').click();assert(await page.locator('.ai-mini-demo.replay').count());
   await page.emulateMedia({reducedMotion:'reduce'});await page.reload();await page.locator('#replayDemo').click();assert.equal(await page.locator('.ai-mini-demo.replay').count(),0);
   await page.goto(base);assert.equal(await page.locator('.hero').evaluate(e=>getComputedStyle(e).animationName),'none');
-  await page.locator('#query').focus();const placeholder=await page.locator('#query').getAttribute('placeholder');assert(placeholder.includes('câu hỏi')&&placeholder.includes('từ khóa'));
+  await page.locator('#query').focus();const placeholder=await page.locator('#query').getAttribute('placeholder');assert(placeholder.toLowerCase().includes('câu hỏi')&&placeholder.includes('từ khóa'));
   await page.emulateMedia({reducedMotion:'no-preference'});
   // Homepage search stays inline; no native suggestion popup, full-text fetch on demand.
   await page.goto(base);await page.waitForFunction(()=>document.getElementById('status').textContent.includes('nội dung bài viết'));
