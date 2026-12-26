@@ -14,12 +14,12 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
    await page.evaluate(font=>{localStorage.setItem('tracuu365-font-size-v1',font)},font);await page.reload();
    await page.waitForFunction(font=>document.documentElement.dataset.font===font,font);
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'360px overflow at '+font);
-   assert(await page.evaluate(()=>{const r=document.getElementById('query').getBoundingClientRect(),b=document.getElementById('search').getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight&&b.width>=44&&b.height>=44}),'Search below first screen at '+font);
-   assert(!(await page.locator('.hero-art').isVisible()));assert.equal(await page.locator('.feature-art,.culture-art,.future-art').count(),6);
-   assert.deepEqual(await page.locator('.future-card h3').allTextContents(),['Lịch sử','Địa lý']);assert.equal(await page.locator('.future-card .tag').allTextContents().then(a=>a.filter(x=>x==='Sắp ra mắt').length),2);assert.equal(await page.locator('.culture-grid a[href="cung-phi-bat-trach.html"]').count(),1);
+   assert(await page.evaluate(()=>{const r=document.querySelector('.portal-primary .portal-card').getBoundingClientRect();return r.top>=0&&r.top<innerHeight&&document.querySelector('header a[href="#search-panel"]')}),'First category not visible at '+font);
+   assert.equal(await page.locator('.portal-grid .portal-card').count(),4);assert.equal(await page.locator('.portal-grid .feature-art').count(),4);
+   assert.deepEqual(await page.locator('.future-card h3').allTextContents(),['Lịch sử','Địa lý']);assert.equal(await page.locator('.future-card .tag').allTextContents().then(a=>a.filter(x=>x==='Sắp ra mắt').length),2);assert.equal(await page.locator('.portal-grid a[href="van-hoa.html"]').count(),1);
    assert(await page.evaluate(()=>[...document.querySelectorAll('svg use')].every(u=>document.querySelector(u.getAttribute('href')))));
   }
-  await context.close();console.log('Homepage artwork mobile: 360px, normal and 20px font, search above fold');
+  await context.close();console.log('Homepage artwork mobile: 360px, normal and 20px font, category above fold');
  }
  for(const width of [390,1280]){
   const context=await browser.newContext({viewport:{width,height:844},permissions:['clipboard-read','clipboard-write'],acceptDownloads:true});
@@ -107,7 +107,7 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   assert.equal(await page.locator('datalist').count(),0);
   assert.equal(await page.locator('#browseHome').isVisible(),true);await overflow();
   assert.deepEqual(await page.locator('#domain option').evaluateAll(e=>e.map(x=>x.value)),['','tin-hoc','ai','kinh-dich','le-tet','lich-phap']);
-  assert.equal(await page.locator('.feature-grid .feature').count(),2);assert.equal(await page.locator('.culture-grid article').count(),4);assert.equal(await page.locator('.culture-grid article h3').count(),4);assert.equal(await page.locator('.office .all-office').count(),1);
+  assert.equal(await page.locator('.portal-grid .feature').count(),3);assert.equal(await page.locator('.portal-grid .portal-planned').count(),1);assert.equal(await page.locator('.portal-grid .office a.btn[href="tin-hoc.html"]').count(),1);
   const normal=await page.locator('html').evaluate(e=>parseFloat(getComputedStyle(e).fontSize));assert.equal(normal,width>=960?17:16);
   await page.getByRole('button',{name:'Tăng cỡ chữ'}).click();assert.equal(await page.locator('html').getAttribute('data-font'),'lg');await overflow();
   await page.getByRole('button',{name:'Tăng cỡ chữ'}).click();assert.equal(await page.locator('html').getAttribute('data-font'),'xl');await overflow();
@@ -147,10 +147,11 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   await page.unroute('https://vi.wikipedia.org/w/api.php?*');
   // Discovery: stable daily article, actual catalog destinations, no worker or automatic install prompt.
   await page.goto(base);await page.waitForFunction(()=>!document.getElementById('randomArticle').disabled);
-  const dailyHref=await page.locator('#dailyLink').getAttribute('href');assert(dailyHref&&fs.existsSync(dailyHref));assert.equal(await page.locator('.hero-art').isVisible(),width>=960);assert.equal(await page.locator('.pick-art').count(),3);assert.equal(await page.locator('.daily-art').count(),1);
+  const dailyHref=await page.locator('#dailyLink').getAttribute('href');assert(dailyHref&&fs.existsSync(dailyHref));assert.equal(await page.locator('.portal-picks .portal-link-grid a').count(),4);assert.equal(await page.locator('.daily-art').count(),1);
   await page.reload();await page.waitForFunction(()=>!document.getElementById('randomArticle').disabled);assert.equal(await page.locator('#dailyLink').getAttribute('href'),dailyHref);
   assert.equal(await page.evaluate(async()=>navigator.serviceWorker?(await navigator.serviceWorker.getRegistrations()).length:0),0);
   assert.equal(await page.locator('link[rel="manifest"]').count(),1);assert(await page.locator('#recentList a').count()<=5);await overflow();
+  await page.locator('#portalMore > summary').click();assert(await page.locator('#portalMore').evaluate(e=>e.open));
   await page.locator('.install-help summary').click();assert(await page.locator('.install-help').evaluate(e=>e.open));await overflow();
   await page.locator('#randomArticle').click();await page.waitForURL(url=>url.pathname!=='/');assert(fs.existsSync(new URL(page.url()).pathname.slice(1)));await overflow();
   // Reading history and local backup round trip.

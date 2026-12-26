@@ -51,6 +51,21 @@ steps=0
 for g in guides:
     path=g["id"]+".html";p=page(path)
     html=(ROOT/path).read_text(encoding="utf-8")
+    # VLOOKUP v4 is intentionally authored, not emitted from the generic template.
+    # Verify its richer contract instead of requiring the generic page's exact prose.
+    if g["id"] == "excel-tra-cuu-du-lieu-bang-vlookup":
+        assert "<!-- custom-guide:vlookup-v4 -->" in html, path
+        assert len(p.h1)==1 and "VLOOKUP" in p.h1[0], path
+        formula = re.search(r'<code[^>]*id="heroFormula"[^>]*>([^<]+)</code>', html)
+        assert formula and re.sub(r"\s+", "", formula.group(1)) == re.sub(r"\s+", "", g["key"]), path
+        assert {"lookupInput","lookupType","colInput","modeSelect","sepSelect","datasetSelect","colAType","sampleBody","liveValue","copyBtn","copyLiveBtn","resetBtn","saveGuide"}.issubset(p.ids), path
+        assert len(re.findall(r'data-preset="[^"]+"', html))==8, path
+        assert "downloads/vlookup-thuc-hanh.xlsx" in p.links and (ROOT/"downloads/vlookup-thuc-hanh.xlsx").read_bytes()[:4]==b"PK\x03\x04", path
+        assert g["source"] in p.links and p.canon==[BASE+path] and BASE+path in urls, path
+        assert indexed[g["id"]]["title"]==g["title"] and indexed[g["id"]]["category"]==g["cat"], path
+        assert all(x in "".join(p.text) for x in g.get("platform",[])+g.get("versions",[])), path
+        internal(p,path)
+        continue
     assert "Tóm tắt 30 giây" in html and "Đọc khoảng" in html, path
     if not g.get("updated"): assert "Cập nhật:" not in html, path
     assert p.h1==[g["title"]],path
@@ -75,4 +90,4 @@ for cat in cats:
     assert BASE+path in urls,path
 for path in ["index.html","tracuu360.html","tin-hoc.html","category.html","article.html"]:
     internal(page(path),path)
-print(json.dumps({"guide_pages":len(guides),"category_pages":len(cats),"steps_compared":steps,"examples_compared":len(guides),"notes_compared":len(guides),"source_links_present":len(guides),"distinct_source_urls":len({g["source"] for g in guides}),"index_records":len(index),"sitemap_urls":len(urls),"result":"PASS"},ensure_ascii=False))
+print(json.dumps({"guide_pages":len(guides),"category_pages":len(cats),"steps_compared":steps,"examples_compared":len(guides)-1,"notes_compared":len(guides)-1,"custom_guides_checked":1,"source_links_present":len(guides),"distinct_source_urls":len({g["source"] for g in guides}),"index_records":len(index),"sitemap_urls":len(urls),"result":"PASS"},ensure_ascii=False))
