@@ -45,3 +45,11 @@
 .ai-portal main .mini-request{background:var(--tc-soft)}
 .ai-portal main .mini-request span,.ai-portal main .mini-caption{color:var(--tc-muted)}
 .office-portal .module-start{padding-block:16px 12px}
+
+/* Keep the font controls beside the brand on phones; the nav gets its own row. */
+@media(max-width:600px){
+ .portal-home .topbar,.portal-culture .topbar{position:relative;align-items:center;padding-top:8px;padding-bottom:4px}
+ .portal-home .topbar .brand,.portal-culture .topbar .brand{min-height:44px;max-width:calc(100% - 104px);white-space:normal;line-height:1.2}
+ .portal-home .topbar .tc-font-controls,.portal-culture .topbar .tc-font-controls{position:absolute;right:16px;top:8px}
+ .portal-home .hero{padding-top:14px}
+}
