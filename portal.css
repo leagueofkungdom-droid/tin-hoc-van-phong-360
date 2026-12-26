@@ -84,3 +84,7 @@
  .portal-home .portal-card .feature-art{max-width:66px}
  .portal-home .portal-planned .future-card{padding:5px 0}
 }
+
+/* Search comes first, immediately below the site header. */
+.portal-home .portal-search{margin:10px 0 0}
+.portal-home .hero{padding-top:10px}

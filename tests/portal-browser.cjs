@@ -21,6 +21,8 @@ const base='http://127.0.0.1:8765/';
  assert.equal(await page.locator('.portal-grid .portal-card').count(),4);
  assert(await page.evaluate(()=>document.querySelector('.portal-primary .portal-card').getBoundingClientRect().top<innerHeight),'First category not visible');
  assert(await page.evaluate(()=>document.querySelector('#search-panel').getBoundingClientRect().bottom<=document.querySelector('.portal-grid').getBoundingClientRect().top),'Search must precede categories');
+ assert(await page.evaluate(()=>document.querySelector('main').firstElementChild.matches('.portal-search')&&document.querySelector('#search-panel').getBoundingClientRect().bottom<=document.querySelector('.hero').getBoundingClientRect().top),'Search must precede introduction');
+ assert(await page.evaluate(()=>document.querySelector('#query').getBoundingClientRect().top<160),'Search input too far down the page');
  assert(await page.evaluate(()=>document.querySelector('#search-panel').getBoundingClientRect().height<=115),'Idle search is too tall');
  await page.locator('.portal-options summary').click();assert(await page.locator('#domain').isVisible());assert(await page.locator('#quickSearch button').first().isVisible());await page.locator('.portal-options summary').click();
  await page.evaluate(()=>scrollTo(0,0));
