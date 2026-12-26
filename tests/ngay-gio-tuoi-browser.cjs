@@ -6,7 +6,7 @@ const {chromium,webkit,devices}=require('playwright'),assert=require('node:asser
  const baseURL=process.env.AGE_BASE_URL||'http://127.0.0.1:8765/';
  const waitValue=async(id,value)=>{await p.waitForFunction(({id,value})=>document.querySelector(id)?.value===value,{id,value},{timeout:15000});assert.equal(await p.locator(id).inputValue(),value)};
  const readyAge=async()=>{await p.waitForLoadState('load');await p.waitForFunction(()=>document.querySelector('#birth-year')?.options.length>100&&document.querySelectorAll('#hour-labels li').length===12,null,{timeout:15000})};
- await p.goto(baseURL);await p.locator('a[href="ngay-gio-tuoi.html"]').first().click();await readyAge();
+ await p.goto(baseURL);await p.locator('a[href="van-hoa.html"]').first().click();await p.locator('a[href="ngay-gio-tuoi.html"]').first().click();await readyAge();
  await p.locator('#birth').fill('2026-02-16');await p.locator('#age-asof').fill('2026-02-17');await submit();assert.match(await result(),/Tuổi mụ: 2/);assert.match(await detail(),/Phú Đăng Hỏa/);assert.match(await detail(),/Chưa nhập giờ sinh/);
  await p.locator('#birth').fill('2026-02-17');assert(await p.locator('#age-detail').isHidden());await submit();assert.match(await result(),/Tuổi mụ: 1/);assert.match(await detail(),/Thiên Hà Thủy/);
  await p.locator('#birth-kind').selectOption('lunar');assert(await p.locator('#solar-birth').isHidden());assert.equal(await p.locator('#birth-year').inputValue(),'');await submit();await expectAge(/Hãy chọn đủ năm, tháng và ngày sinh âm lịch/);assert(await p.locator('#age-detail').isHidden());
