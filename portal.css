@@ -93,3 +93,13 @@
 .portal-home .portal-search .searchbox button{flex:0 0 auto;white-space:nowrap;padding-inline:12px}
 .portal-home .portal-search .searchbox input{padding-inline:9px}
 @media(max-width:380px){.portal-home .portal-search .searchbox button{padding-inline:9px}.portal-home .portal-search .searchbox input{padding-inline:7px}}
+
+/* Compact idle Q&A: only the prompt and input are visible. Result tools appear after a query. */
+.portal-home .portal-search .search-label{position:static;width:auto;height:auto;margin:0 0 4px;padding:0;overflow:visible;clip-path:none;white-space:normal;font-size:.875rem;line-height:1.35;color:var(--tc-text)}
+.portal-home .portal-search .search-panel:has(#portalSearchTools[hidden]){display:block}
+.portal-home .portal-search #portalSearchTools[hidden],.portal-home .portal-search #status[hidden]{display:none!important}
+@media(min-width:960px){
+ .portal-home .portal-search .search-panel:not(:has(.portal-options[open])) .search-label{grid-column:1/-1;grid-row:1}
+ .portal-home .portal-search .search-panel:not(:has(.portal-options[open])) .searchbox{grid-row:2}
+ .portal-home .portal-search .search-panel:not(:has(.portal-options[open])) .portal-search-tools{grid-row:2}
+}

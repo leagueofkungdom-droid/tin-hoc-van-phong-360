@@ -113,7 +113,7 @@ const catalog=JSON.parse(fs.readFileSync('data/ai-guides.json','utf8'));
   await page.getByRole('button',{name:'Tăng cỡ chữ'}).click();assert.equal(await page.locator('html').getAttribute('data-font'),'xl');await overflow();
   await page.goto(base+'ai-hoc.html');await page.waitForFunction(()=>document.documentElement.dataset.font==='xl');assert.equal(await page.locator('html').evaluate(e=>getComputedStyle(e).fontSize),'20px');await overflow();
   await page.getByRole('button',{name:'Giảm cỡ chữ'}).click();await page.getByRole('button',{name:'Giảm cỡ chữ'}).click();await page.goto(base);await page.waitForFunction(()=>document.getElementById('status').textContent.includes('nội dung bài viết'));assert.equal(await page.locator('html').getAttribute('data-font'),'normal');
-  assert.equal(await page.locator('#quickSearch button').count(),4);
+  assert.equal(await page.locator('#quickSearch button').count(),4);assert(!(await page.locator('#portalSearchTools').isVisible()));
   await page.locator('#query').fill('Tám quái gồm ba hào');
   await page.locator('#hits a[href="articles/kinh-dich-la-gi.html"]').waitFor();
   await page.locator('#hits .search-excerpt').first().waitFor();
