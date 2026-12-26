@@ -248,7 +248,7 @@ def build():
     rows = [{"id": g["id"], "domain": "tin-hoc", "category": g["cat"],
              "title": g["title"], "keywords": " ".join(str(g.get(k, "")) for k in ("aliases", "key", "group")),
              "summary": g.get("when", ""), "url": (g["id"] + ".html" if g["id"] == "excel-tra-cuu-du-lieu-bang-vlookup" else "tin-hoc.html?q=" + quote(g["title"], safe=""))} for g in guides]
-    urls = ["", "tin-hoc.html", "gioi-thieu.html", "du-lieu-ca-nhan.html", "le-tet.html", "lich-phap.html", "ngay-gio-tuoi.html", "hoi-dap-phong-thuy.html"] + [g["id"]+".html" for g in guides] + [cat_slug(cat)+".html" for cat in {g["cat"] for g in guides}]
+    urls = ["", "tin-hoc.html", "van-hoa.html", "gioi-thieu.html", "du-lieu-ca-nhan.html", "le-tet.html", "lich-phap.html", "ngay-gio-tuoi.html", "hoi-dap-phong-thuy.html"] + [g["id"]+".html" for g in guides] + [cat_slug(cat)+".html" for cat in {g["cat"] for g in guides}]
     for path in sorted((ROOT / "data/articles").glob("*.json")):
         a = json.loads(path.read_text(encoding="utf-8"))
         if a["id"] != path.stem or not re.fullmatch(r"[a-z0-9-]+", a["id"]):

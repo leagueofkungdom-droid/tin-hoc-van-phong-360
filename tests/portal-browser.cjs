@@ -1,0 +1,34 @@
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const base='http://127.0.0.1:8765/';
+(async()=>{
+ fs.mkdirSync('portal-screenshots',{recursive:true});
+ const browser=await chromium.launch();
+ try{
+ for(const width of [360,1280]){
+ const context=await browser.newContext({viewport:{width,height:width===360?800:900},reducedMotion:'reduce'});
+ const page=await context.newPage();const errors=[],failed=[];
+ page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(r.url().startsWith(base)&&r.status()>=400)failed.push(r.url()+' '+r.status())});
+ for(const path of ['','tin-hoc.html','ai-hoc.html','van-hoa.html']){
+ const response=await page.goto(base+path);assert(response.ok(),path);
+ await page.locator('h1').waitFor();
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Overflow '+path+' '+width);
+ assert(await page.locator('header a[href="./"]').count(),'Home link '+path);
+ const hrefs=await page.locator('a[href],link[href],script[src],img[src]').evaluateAll(es=>[...new Set(es.map(e=>e.getAttribute('href')||e.getAttribute('src')).filter(Boolean))]);
+ for(const href of hrefs){if(/^(?:https?:|mailto:|tel:|data:|javascript:|#)/i.test(href))continue;const u=new URL(href,base+path);if(u.origin!==new URL(base).origin)continue;const local=decodeURIComponent(u.pathname.slice(1));assert(fs.existsSync(local.endsWith('/')||!local?local+'index.html':local),'Missing '+href+' in '+path)}
+ if(!path){
+ assert.equal(await page.locator('.portal-grid .portal-card').count(),4);
+ assert(await page.evaluate(()=>document.querySelector('.portal-primary .portal-card').getBoundingClientRect().top<innerHeight),'First category not visible');
+ assert(await page.evaluate(()=>document.querySelector('#search-panel').getBoundingClientRect().top>document.querySelector('.portal-grid').getBoundingClientRect().bottom),'Search above categories');
+ if(width===1280)assert(await page.evaluate(()=>document.querySelector('.portal-grid .portal-card:last-child').getBoundingClientRect().bottom<=innerHeight),'Desktop categories below fold');
+ await page.locator('#home-lunar-today').scrollIntoViewIfNeeded();await page.waitForFunction(()=>document.getElementById('home-lunar-today').textContent.includes('Hôm nay'));await page.evaluate(()=>scrollTo(0,0));
+ }
+ await page.screenshot({path:'portal-screenshots/'+(path.replace('.html','')||'home')+'-'+width+'.png',animations:'disabled'});
+ }
+ await page.goto(base);await page.locator('header a[href="#search-panel"]').click();await page.locator('#query').fill('vlokup');await page.locator('#hits a[href="excel-tra-cuu-du-lieu-bang-vlookup.html"]').first().waitFor();assert(!(await page.locator('#browseHome').isVisible()));await page.locator('#clear').click();assert(await page.locator('#browseHome').isVisible());
+ assert.equal(errors.length,0,errors.join('; '));assert.equal(failed.length,0,failed.join('; '));
+ console.log('Portal: '+width+'px, 4 pages, internal resources, search and clear passed');await context.close();
+ }
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});
