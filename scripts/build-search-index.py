@@ -97,7 +97,11 @@ def guide_page(g, guides):
 
 def sync_office(guides):
     for g in guides:
-        (ROOT / (g["id"] + ".html")).write_text(guide_page(g, guides), encoding="utf-8")
+        target = ROOT / (g["id"] + ".html")
+        # Preserve the reviewed interactive VLOOKUP lesson on index rebuilds.
+        if g["id"] == "excel-tra-cuu-du-lieu-bang-vlookup" and target.is_file() and "<!-- custom-guide:vlookup-v4 -->" in target.read_text(encoding="utf-8"):
+            continue
+        target.write_text(guide_page(g, guides), encoding="utf-8")
     categories = list(dict.fromkeys(g["cat"] for g in guides))
     for cat in categories:
         items = [g for g in guides if g["cat"] == cat]
@@ -243,7 +247,7 @@ def build():
     sync_office(guides)
     rows = [{"id": g["id"], "domain": "tin-hoc", "category": g["cat"],
              "title": g["title"], "keywords": " ".join(str(g.get(k, "")) for k in ("aliases", "key", "group")),
-             "summary": g.get("when", ""), "url": "tin-hoc.html?q=" + quote(g["title"], safe="")} for g in guides]
+             "summary": g.get("when", ""), "url": (g["id"] + ".html" if g["id"] == "excel-tra-cuu-du-lieu-bang-vlookup" else "tin-hoc.html?q=" + quote(g["title"], safe=""))} for g in guides]
     urls = ["", "tin-hoc.html", "gioi-thieu.html", "du-lieu-ca-nhan.html", "le-tet.html", "lich-phap.html", "ngay-gio-tuoi.html", "hoi-dap-phong-thuy.html"] + [g["id"]+".html" for g in guides] + [cat_slug(cat)+".html" for cat in {g["cat"] for g in guides}]
     for path in sorted((ROOT / "data/articles").glob("*.json")):
         a = json.loads(path.read_text(encoding="utf-8"))

@@ -1,6 +1,1094 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tra cứu dữ liệu bằng VLOOKUP – Excel | Tra Cứu 365</title><meta name="description" content="Cần dò thông tin theo mã ở cột đầu bảng danh mục."><link rel="canonical" href="https://tracuu365.github.io/excel-tra-cuu-du-lieu-bang-vlookup.html"><meta property="og:title" content="Tra cứu dữ liệu bằng VLOOKUP"><meta property="og:description" content="Cần dò thông tin theo mã ở cột đầu bảng danh mục."><meta property="og:type" content="article"><meta property="og:url" content="https://tracuu365.github.io/excel-tra-cuu-du-lieu-bang-vlookup.html"><meta property="og:image" content="https://tracuu365.github.io/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Tra Cứu 365 – Tra cứu nhanh, kiến thức dễ hiểu"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="tracuu360-icon.svg"><link rel="stylesheet" href="huong-dan.css"></head><body>
-<header class="article-top"><div class="wrap"><a class="site-brand" href="./">TRA CỨU 365</a><a class="home-action" href="tin-hoc.html">Tìm hướng dẫn khác</a></div></header>
-<main class="article-main"><nav class="crumbs" aria-label="Đường dẫn"><a href="./">Trang chủ</a> › <a href="tin-hoc.html">Tin học</a> › <a href="excel.html">Excel</a> › <span aria-current="page">Tra cứu dữ liệu bằng VLOOKUP</span></nav>
-<article class="article-body" data-guide-id="excel-tra-cuu-du-lieu-bang-vlookup"><div class="tag tc-article-meta">Excel · Công thức · Đọc khoảng 1 phút (ước tính)</div><h1>Tra cứu dữ liệu bằng VLOOKUP</h1><p>Cần dò thông tin theo mã ở cột đầu bảng danh mục.</p><section class="tc-reading-summary"><h2>Tóm tắt 30 giây</h2><p>Đặt mã cần tìm ở E2 Bảng tra cứu A2:C4 có mã ở cột A</p></section><p><strong>Nền tảng / phiên bản đã nêu:</strong> Windows. Nền tảng hướng dẫn dự kiến; đối chiếu menu và phiên bản thực tế.</p><div class="key-row"><code id="guideKey">=VLOOKUP(E2,$A$2:$C$4,2,FALSE)</code><button id="copyKey" type="button" hidden>Sao chép</button></div><h2>Các bước thực hiện</h2><ol><li>Đặt mã cần tìm ở E2</li><li>Bảng tra cứu A2:C4 có mã ở cột A</li><li>Nhập công thức =VLOOKUP(E2,$A$2:$C$4,2,FALSE) để lấy giá trị cột thứ hai</li><li>Nhấn Enter</li></ol><p class="quality-example"><strong>Ví dụ:</strong> =VLOOKUP(E2,$A$2:$C$4,2,FALSE) lấy tên theo mã ở E2.</p><div class="note"><strong>Lưu ý:</strong> FALSE tìm chính xác. Nếu mã trùng, hàm trả kết quả khớp đầu tiên. Kiểm tra kiểu dữ liệu và khoảng trắng nếu gặp #N/A. Nếu Excel dùng dấu chấm phẩy để phân cách đối số, thay dấu phẩy phân cách bằng dấu chấm phẩy.</div><p>Nguồn: <a href="https://support.microsoft.com/vi-vn/excel/excel-functions-alphabetical" target="_blank" rel="noopener noreferrer">Tài liệu tổng quan chính thức</a></p>
-<div class="article-actions"><button type="button" id="saveGuide" aria-pressed="false" hidden>♡ Lưu yêu thích</button><a class="article-btn" href="tin-hoc.html">Tra cứu vấn đề khác</a></div><section><h2>Hướng dẫn liên quan</h2><ul class="related-list"><li><a href="excel-tinh-tong-bang-sum.html">Tính tổng bằng SUM</a></li><li><a href="excel-tinh-trung-binh-bang-average.html">Tính trung bình bằng AVERAGE</a></li><li><a href="excel-dem-o-chua-so-bang-count.html">Đếm ô chứa số bằng COUNT</a></li><li><a href="excel-dem-o-khong-trong-bang-counta.html">Đếm ô không trống bằng COUNTA</a></li></ul></section><p><a href="excel.html">Xem tất cả hướng dẫn Excel</a></p></article><footer class="article-foot"><b>Tra Cứu 365</b><p>Hướng dẫn miễn phí bằng tiếng Việt. Menu và tính năng có thể khác tùy phiên bản phần mềm. Bài yêu thích lưu trên trình duyệt này.</p></footer></main>
-<script src="guide-actions.js" defer></script><script src="site-local.js" defer></script></body></html>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hàm VLOOKUP trong Excel – Thử công thức ngay | Tra Cứu 365</title>
+<!-- custom-guide:vlookup-v4 -->
+<meta name="description" content="Tra cứu dữ liệu bằng hàm VLOOKUP trong Excel: công thức, thực hành tương tác, xử lý lỗi và tệp Excel mẫu.">
+<link rel="canonical" href="https://tracuu365.github.io/excel-tra-cuu-du-lieu-bang-vlookup.html">
+<link rel="icon" href="tracuu360-icon.svg">
+<meta property="og:title" content="Hàm VLOOKUP trong Excel – Thử công thức ngay">
+<meta property="og:description" content="Công thức, thực hành tương tác, xử lý lỗi và tệp Excel mẫu.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://tracuu365.github.io/excel-tra-cuu-du-lieu-bang-vlookup.html">
+<meta property="og:image" content="https://tracuu365.github.io/assets/share.png">
+
+<style>
+  :root {
+    --bg: #FAF9F6;
+    --surface: #FFFFFF;
+    --border: #E4DFD5;
+    --text: #1F2937;
+    --muted: #5B6472;
+    --brand: #1E4E5F;
+    --brand-hover: #163B48;
+    --brand-soft: #EAF2F4;
+    --ok: #15803D;
+    --ok-soft: #DCFCE7;
+    --warn: #B45309;
+    --warn-soft: #FEF3C7;
+    --err: #B91C1C;
+    --err-soft: #FEE2E2;
+    --radius: 12px;
+    --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+    --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  .wrap { width: min(100% - 28px, 880px); margin: 0 auto; padding: 24px 0 56px; }
+  .crumb { font-size: 0.88rem; color: var(--muted); margin-bottom: 12px; }
+  .crumb a { color: var(--brand); text-decoration: none; }
+  h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(1.65rem, 4vw, 2.2rem);
+    line-height: 1.25;
+    margin: 0 0 10px;
+  }
+  h2 {
+    font-family: var(--font-serif);
+    font-size: 1.32rem;
+    margin: 32px 0 12px;
+  }
+  .lead { color: var(--muted); font-size: 1.01rem; margin: 0 0 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .chip {
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    background: var(--brand-soft);
+    color: var(--brand);
+  }
+  .chip--warn { background: var(--warn-soft); color: var(--warn); }
+
+  .formula-hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--brand);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    box-shadow: 0 2px 10px rgba(31,41,55,.04);
+  }
+  .formula-label {
+    font-size: 0.79rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--brand);
+    margin-bottom: 8px;
+  }
+  .formula-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    background: #F4F2EC;
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .formula-code {
+    font-family: var(--font-mono);
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: #0F172A;
+    word-break: break-word;
+  }
+  .btn, .btn-copy {
+    min-height: 44px;
+    padding: 0 16px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--brand);
+    color: #fff;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 180ms ease;
+    white-space: nowrap;
+  }
+  .btn:hover, .btn-copy:hover { background: var(--brand-hover); }
+  .btn--ghost {
+    background: var(--surface);
+    color: var(--brand);
+    border: 1px solid var(--border);
+  }
+  .btn--ghost:hover { background: var(--brand-soft); }
+  .btn-copy.copied { background: var(--ok); }
+  .btn-copy.failed { background: var(--err); }
+  .copy-status { font-size: 0.86rem; color: var(--muted); margin-top: 8px; min-height: 1.2em; }
+  .formula-note { margin: 8px 0 0; font-size: 0.9rem; color: var(--muted); }
+
+  .sandbox {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: 0 2px 12px rgba(31,41,55,.05);
+  }
+  .preset-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .preset-btn {
+    min-height: 36px;
+    padding: 4px 10px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+    font-size: 0.82rem;
+    cursor: pointer;
+  }
+  .preset-btn:hover { background: var(--brand-soft); border-color: var(--brand); color: var(--brand); }
+  .controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .ctrl label {
+    display: block;
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: 5px;
+  }
+  .ctrl input, .ctrl select {
+    width: 100%;
+    min-height: 44px;
+    padding: 0 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg);
+    font: inherit;
+    font-size: 0.93rem;
+    color: var(--text);
+  }
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+  .scroll-hint {
+    display: none;
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin: 0 0 6px;
+    text-align: right;
+  }
+  .toolbar-right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .toolbar-select {
+    min-height: 36px;
+    padding: 0 8px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg);
+    font: inherit;
+    font-size: 0.84rem;
+    color: var(--text);
+  }
+  .cell-a-wrap {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .cell-a-wrap input.cell-input { min-width: 72px; }
+  .btn-copy--sm {
+    min-height: 36px;
+    padding: 0 12px;
+    font-size: 0.82rem;
+  }
+  .table-scroll { overflow-x: auto; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    background: var(--surface);
+    min-width: 440px;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 6px 8px;
+    text-align: left;
+  }
+  th { background: #F4F2EC; font-weight: 700; color: #374151; }
+  td input.cell-input {
+    width: 100%;
+    min-height: 36px;
+    padding: 4px 6px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background: transparent;
+    font: inherit;
+    color: inherit;
+  }
+  td input.cell-input:focus {
+    outline: none;
+    border-color: var(--brand);
+    background: #fff;
+  }
+  .row-hit { background: var(--ok-soft) !important; }
+  .row-dup { background: #FEF9C3; }
+  .row-col-hit { background: #BBF7D0 !important; font-weight: 700; color: #14532D; }
+  .cell-ref { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); }
+  .type-badge {
+    font: inherit;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 2px 6px;
+    border: 1px solid #D1D5DB;
+    border-radius: 4px;
+    background: #E5E7EB;
+    color: #374151;
+    white-space: nowrap;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .type-badge.is-num { background: #DBEAFE; border-color: #93C5FD; color: #1E40AF; }
+  .type-badge.is-text { background: #F3E8FF; border-color: #D8B4FE; color: #6B21A8; }
+  .type-badge.is-empty { background: #FEF3C7; border-color: #FCD34D; color: #92400E; cursor: default; }
+  .result-bar {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: var(--brand-soft);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .result-bar.is-err { background: var(--err-soft); color: var(--err); }
+  .result-bar.is-warn { background: var(--warn-soft); color: var(--warn); }
+  .result-formula { font-family: var(--font-mono); font-size: 0.9rem; word-break: break-word; }
+  .result-val {
+    font-size: 1rem;
+    font-weight: 700;
+    background: #fff;
+    padding: 4px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(0,0,0,.08);
+    color: inherit;
+  }
+  .explain { margin: 10px 0 0; font-size: 0.91rem; color: var(--text); }
+
+  .args-list { display: grid; gap: 8px; }
+  .arg-item {
+    display: grid;
+    grid-template-columns: 155px 1fr;
+    gap: 10px;
+    padding: 11px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 0.94rem;
+  }
+  .arg-name { font-family: var(--font-mono); font-weight: 700; color: var(--brand); }
+  .err-tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.82rem;
+    padding: 2px 7px;
+    border-radius: 6px;
+    background: var(--err-soft);
+    color: var(--err);
+  }
+  .tip-box {
+    margin-top: 18px;
+    padding: 13px 15px;
+    border-radius: 10px;
+    background: var(--warn-soft);
+    border-left: 4px solid var(--warn);
+    font-size: 0.92rem;
+  }
+  .dl-box {
+    margin-top: 18px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .sources { font-size: 0.9rem; color: var(--muted); }
+  .sources a { color: var(--brand); }
+  footer {
+    margin-top: 34px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  @media (max-width: 600px) {
+    .arg-item { grid-template-columns: 1fr; gap: 4px; }
+    .sandbox { padding: 14px; }
+    .scroll-hint { display: block; }
+  }
+  .btn[hidden] { display: none; }
+  .article-feedback { margin-top: 24px; border-top: 1px solid var(--border); padding-top: 16px; }
+  .article-feedback button { min-height:44px; padding:0 14px; font:inherit; border:1px solid var(--border); border-radius:8px; background:var(--surface); color:var(--brand); }
+  .article-feedback button[aria-pressed="true"] { background:var(--brand-soft); border-color:var(--brand); }
+  .article-feedback small { display:block; color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap" data-guide-id="excel-tra-cuu-du-lieu-bang-vlookup">
+  <nav class="crumb" aria-label="Đường dẫn"><a href="index.html">Trang chủ</a> › <a href="tin-hoc.html">Tin học thực hành</a> › <a href="excel.html">Excel</a> › <span aria-current="page">Hàm VLOOKUP</span></nav>
+
+  <h1>Tra cứu dữ liệu nhanh bằng hàm VLOOKUP</h1>
+  <p class="lead">Tìm một giá trị ở <strong>cột đầu tiên</strong> của bảng và lấy thông tin cùng dòng ở cột bên phải.</p>
+
+  <div class="chips">
+    <span class="chip">Excel 2007–365</span>
+    <span class="chip">Google Sheets</span>
+    <span class="chip">Windows &amp; Mac</span>
+    <span class="chip chip--warn">Dấu , hoặc ; theo vùng máy</span>
+  </div>
+
+  <!-- 1. Công thức đầu bài cố định (không bị thay đổi bởi khung thực hành) -->
+  <section class="formula-hero" aria-label="Công thức chuẩn tìm chính xác">
+    <div class="formula-label">Công thức chuẩn (luôn tìm chính xác)</div>
+    <div class="formula-row">
+      <code class="formula-code" id="heroFormula">=VLOOKUP(E2, $A$2:$C$6, 3, FALSE)</code>
+      <button class="btn-copy" id="copyBtn" type="button">Sao chép</button>
+    </div>
+    <div class="copy-status" id="copyStatus" aria-live="polite"></div>
+    <p class="formula-note">Thay <code>E2</code> bằng ô chứa mã cần tìm, <code>$A$2:$C$6</code> bằng vùng bảng, <code>3</code> là thứ tự cột cần lấy. Giữ <strong>FALSE</strong> (hoặc <code>0</code>) để khớp chính xác; máy cài vùng Việt Nam có thể dùng <code>;</code> thay cho <code>,</code>.</p>
+  </section>
+
+  <!-- 2. Khung thực hành tương tác -->
+  <h2>Thử trực tiếp &amp; sửa bảng dữ liệu</h2>
+  <section class="sandbox" aria-label="Thực hành hàm VLOOKUP">
+    <div class="preset-row" aria-label="Tình huống thử nhanh">
+      <button class="preset-btn" type="button" data-preset="exact">Khớp thường (SP03)</button>
+      <button class="preset-btn" type="button" data-preset="case">Chữ thường (sp02)</button>
+      <button class="preset-btn" type="button" data-preset="space">Dư dấu cách (SP02␣)</button>
+      <button class="preset-btn" type="button" data-preset="dup">Mã trùng (SP01)</button>
+      <button class="preset-btn" type="button" data-preset="numtext">Số vs văn bản</button>
+      <button class="preset-btn" type="button" data-preset="value">Lỗi #VALUE!</button>
+      <button class="preset-btn" type="button" data-preset="ref">Lỗi #REF!</button>
+      <button class="preset-btn" type="button" data-preset="bracket">TRUE theo khoảng số</button>
+    </div>
+
+    <div class="controls">
+      <div class="ctrl">
+        <label for="lookupInput">Giá trị cần tìm (ô E2)</label>
+        <input id="lookupInput" type="text" value="SP03" autocomplete="off">
+      </div>
+      <div class="ctrl">
+        <label for="lookupType">Kiểu ô E2</label>
+        <select id="lookupType">
+          <option value="auto" selected>Tự nhận (giống nhập thường)</option>
+          <option value="text">Văn bản (có dấu ')</option>
+          <option value="number">Số (Number)</option>
+        </select>
+      </div>
+      <div class="ctrl">
+        <label for="colInput">Cột cần lấy (col_index_num)</label>
+        <input id="colInput" type="text" value="3" autocomplete="off">
+      </div>
+      <div class="ctrl">
+        <label for="modeSelect">Kiểu tìm kiếm</label>
+        <select id="modeSelect">
+          <option value="FALSE" selected>FALSE (0) — Chính xác</option>
+          <option value="TRUE">TRUE (1) — Gần đúng</option>
+        </select>
+      </div>
+      <div class="ctrl">
+        <label for="sepSelect">Dấu ngăn cách</label>
+        <select id="sepSelect">
+          <option value=", " selected>Dấu phẩy (,)</option>
+          <option value="; ">Dấu chấm phẩy (;)</option>
+        </select>
+      </div>
+      <div class="ctrl">
+        <label for="datasetSelect">Bảng mẫu</label>
+        <select id="datasetSelect">
+          <option value="products" selected>Mã sản phẩm (có sắp xếp)</option>
+          <option value="productsUnsorted">Mã sản phẩm (chưa sắp xếp)</option>
+          <option value="discount">Chiết khấu theo số lượng (TRUE)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <span>Bấm ô để sửa dữ liệu; gõ <code>'100</code> để ép kiểu văn bản.</span>
+      <div class="toolbar-right">
+        <label for="colAType">Kiểu cột A:</label>
+        <select id="colAType" class="toolbar-select">
+          <option value="auto" selected>Tự nhận (Excel)</option>
+          <option value="text">Văn bản (Text)</option>
+          <option value="number">Số (Number)</option>
+        </select>
+        <button class="btn btn--ghost" id="resetBtn" type="button">Khôi phục mặc định</button>
+      </div>
+    </div>
+
+    <div class="scroll-hint">← Vuốt ngang để xem đủ các cột →</div>
+    <div class="table-scroll">
+      <table aria-label="Bảng dữ liệu mẫu có thể chỉnh sửa">
+        <thead id="sampleHead"></thead>
+        <tbody id="sampleBody"></tbody>
+      </table>
+    </div>
+
+    <div class="result-bar" id="resultBar" aria-live="polite">
+      <code class="result-formula" id="liveFormula"></code>
+      <div class="toolbar-right">
+        <span class="result-val" id="liveValue"></span>
+        <button class="btn-copy btn-copy--sm" id="copyLiveBtn" type="button">Sao chép</button>
+      </div>
+    </div>
+    <div class="copy-status" id="copyLiveStatus" aria-live="polite"></div>
+    <p class="explain" id="liveExplain"></p>
+  </section>
+
+  <!-- 3. Ý nghĩa 4 tham số -->
+  <h2>4 thành phần trong cú pháp</h2>
+  <div class="args-list">
+    <div class="arg-item"><div class="arg-name">lookup_value</div><div>Giá trị cần tìm (nằm ở cột đầu tiên của bảng). Không phân biệt chữ HOA/thường.</div></div>
+    <div class="arg-item"><div class="arg-name">table_array</div><div>Vùng bảng gồm cả cột mã và cột kết quả. Khóa cố định trước khi kéo công thức: <code>F4</code> (Windows, một số laptop nhấn <code>Fn+F4</code>) hoặc <code>Cmd+T</code> (Mac).</div></div>
+    <div class="arg-item"><div class="arg-name">col_index_num</div><div>Số thứ tự cột cần lấy, tính từ cột đầu của <code>table_array</code> (bắt đầu từ 1).</div></div>
+    <div class="arg-item"><div class="arg-name">range_lookup</div><div><code>FALSE</code>/<code>0</code>: khớp chính xác. <code>TRUE</code>/<code>1</code> (hoặc bỏ trống): khớp gần đúng — <strong>bắt buộc cột đầu tăng dần</strong>.</div></div>
+  </div>
+
+  <!-- 4. Lỗi thường gặp -->
+  <h2>Các lỗi thường gặp</h2>
+  <div class="scroll-hint">← Vuốt ngang để xem đủ các cột →</div>
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr><th>Lỗi</th><th>Nguyên nhân</th><th>Cách sửa</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><span class="err-tag">#N/A</span></td><td>Không có mã, dư dấu cách, hoặc số khác kiểu văn bản.</td><td>Dùng <code>TRIM()</code> xóa khoảng trắng; đồng bộ định dạng số/chữ hai bên.</td></tr>
+        <tr><td><span class="err-tag">#REF!</span></td><td><code>col_index_num</code> lớn hơn số cột của <code>table_array</code>.</td><td>Đếm lại số cột hoặc mở rộng vùng bảng.</td></tr>
+        <tr><td><span class="err-tag">#VALUE!</span></td><td><code>col_index_num &lt; 1</code> hoặc không phải số.</td><td>Nhập số nguyên dương từ <code>1</code> đến số cột bảng.</td></tr>
+        <tr><td><strong>Trả sai dòng</strong></td><td>Có mã trùng (chỉ lấy dòng khớp <strong>đầu tiên</strong>) hoặc dùng <code>TRUE</code> khi bảng chưa sắp xếp.</td><td>Loại mã trùng; dùng <code>FALSE</code> cho mã ID.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="tip-box">
+    <strong>Phiên bản:</strong> <code>VLOOKUP</code> chạy từ Excel 2007 đến 365 và Google Sheets. Nếu chỉ làm trên Excel 365/2021+ hoặc Google Sheets, có thể dùng <code>XLOOKUP</code> (tìm được cả sang trái), nhưng gửi file cho người dùng <strong>Excel 2016/2019</strong> thì giữ <code>VLOOKUP</code> để tránh lỗi <code>#NAME?</code>.
+  </div>
+
+  <div class="dl-box">
+    <div>
+      <strong>Tệp thực hành Excel:</strong> <code>vlookup-thuc-hanh.xlsx</code> (dữ liệu mẫu, chiết khấu khoảng số, 5 bài tập và đáp án).
+    </div>
+    <a class="btn" href="downloads/vlookup-thuc-hanh.xlsx" download>Tải tệp XLSX</a>
+  </div>
+
+  <h2>Nguồn tham khảo chính thức</h2>
+  <ul class="sources">
+    <li>Microsoft Support: <a href="https://support.microsoft.com/vi-vn/excel/functions/vlookup-function" target="_blank" rel="noopener">Hàm VLOOKUP trong Excel</a></li>
+    <li>Google Tài liệu Trợ giúp: <a href="https://support.google.com/docs/answer/3093318?hl=vi" target="_blank" rel="noopener">Hàm VLOOKUP trong Google Sheets</a></li>
+  </ul>
+
+  <p><button class="btn" type="button" id="saveGuide" aria-pressed="false" hidden>♡ Lưu yêu thích</button> · <a href="excel.html">Xem tất cả hướng dẫn Excel</a></p>
+  <footer>
+    Mô phỏng chạy trực tiếp trên trình duyệt để minh họa quy tắc phổ biến của Excel/Google Sheets (không gửi dữ liệu ra ngoài). Ở chế độ <code>FALSE</code>, ký tự đại diện <code>*</code>, <code>?</code>, <code>~</code> chỉ áp dụng cho giá trị văn bản (không phân biệt hoa/thường). Hành vi <code>TRUE</code> trên bảng chưa sắp xếp có thể khác giữa các phiên bản Excel/Sheets — luôn sắp xếp tăng dần trước khi dùng.
+  </footer>
+</div>
+
+<script>
+const DEFAULT_DATASETS = {
+  products: {
+    headers: ['Mã SP (cột 1)', 'Tên sản phẩm (cột 2)', 'Đơn giá (cột 3)'],
+    rows: [
+      ['SP01', 'Bút bi xanh', '5000'],
+      ['SP01', 'Bút bi xanh (bản 2)', '6000'],
+      ['SP02', 'Sổ tay A5', '28000'],
+      ['SP03', 'Chuột không dây', '195000'],
+      ['SP04', 'Cáp USB-C', '85000']
+    ],
+    colTypes: ['auto', 'text', 'number']
+  },
+  productsUnsorted: {
+    headers: ['Mã SP (cột 1)', 'Tên sản phẩm (cột 2)', 'Đơn giá (cột 3)'],
+    rows: [
+      ['SP04', 'Cáp USB-C', '85000'],
+      ['SP01', 'Bút bi xanh', '5000'],
+      ['SP03', 'Chuột không dây', '195000'],
+      ['SP02', 'Sổ tay A5', '28000'],
+      ['SP05', 'Đế kê laptop', '240000']
+    ],
+    colTypes: ['auto', 'text', 'number']
+  },
+  discount: {
+    headers: ['Số lượng tối thiểu (cột 1)', 'Mức (cột 2)', 'Chiết khấu (cột 3)'],
+    rows: [
+      ['0', 'Bán lẻ', '0%'],
+      ['10', 'Sỉ nhỏ', '5%'],
+      ['50', 'Sỉ vừa', '10%'],
+      ['100', 'Đại lý', '15%'],
+      ['500', 'Nhà phân phối', '20%']
+    ],
+    colTypes: ['number', 'text', 'text']
+  }
+};
+
+let currentDatasetKey = 'products';
+let tableRows = cloneRows(DEFAULT_DATASETS.products.rows);
+let colTypes = [...DEFAULT_DATASETS.products.colTypes];
+let forceCellTypes = {}; // e.g. {'0': 'text'} for number-vs-text demo
+
+const el = {
+  heroFormula: document.getElementById('heroFormula'),
+  copyBtn: document.getElementById('copyBtn'),
+  copyStatus: document.getElementById('copyStatus'),
+  lookupInput: document.getElementById('lookupInput'),
+  lookupType: document.getElementById('lookupType'),
+  colInput: document.getElementById('colInput'),
+  modeSelect: document.getElementById('modeSelect'),
+  sepSelect: document.getElementById('sepSelect'),
+  datasetSelect: document.getElementById('datasetSelect'),
+  colAType: document.getElementById('colAType'),
+  resetBtn: document.getElementById('resetBtn'),
+  copyLiveBtn: document.getElementById('copyLiveBtn'),
+  copyLiveStatus: document.getElementById('copyLiveStatus'),
+  sampleHead: document.getElementById('sampleHead'),
+  sampleBody: document.getElementById('sampleBody'),
+  resultBar: document.getElementById('resultBar'),
+  liveFormula: document.getElementById('liveFormula'),
+  liveValue: document.getElementById('liveValue'),
+  liveExplain: document.getElementById('liveExplain')
+};
+
+function cloneRows(rows) {
+  return rows.map(r => [...r]);
+}
+
+function escapeExcelString(str) {
+  return String(str).replace(/"/g, '""');
+}
+
+function isNumericLiteral(str) {
+  return /^-?(?:\d+(?:\.\d*)?|\.\d+)$/.test(str);
+}
+
+function hasExcelWildcard(str) {
+  return /[*?~]/.test(str);
+}
+
+function wildcardToRegExp(pattern) {
+  let out = '^';
+  for (let i = 0; i < pattern.length; i++) {
+    const ch = pattern[i];
+    if (ch === '~' && i + 1 < pattern.length) {
+      const next = pattern[i + 1];
+      if (next === '*' || next === '?' || next === '~') {
+        out += next.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        i++;
+        continue;
+      }
+    }
+    if (ch === '*') {
+      out += '[\\s\\S]*';
+    } else if (ch === '?') {
+      out += '[\\s\\S]';
+    } else {
+      out += ch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }
+  }
+  out += '$';
+  return new RegExp(out, 'i');
+}
+
+function parseCellValue(raw, typeHint) {
+  const s = String(raw);
+  if (s === '') {
+    return { v: '', isNum: false, isEmpty: true, hadApostrophe: false };
+  }
+  if (typeHint === 'number') {
+    const trimmed = s.trim();
+    if (trimmed === '' || !isNumericLiteral(trimmed)) {
+      return { v: s, isNum: false, isEmpty: false, hadApostrophe: false };
+    }
+    return { v: Number(trimmed), isNum: true, isEmpty: false, hadApostrophe: false };
+  }
+  if (s.startsWith("'")) {
+    return { v: s.slice(1), isNum: false, isEmpty: false, hadApostrophe: true };
+  }
+  if (typeHint === 'text') {
+    return { v: s, isNum: false, isEmpty: false, hadApostrophe: false };
+  }
+  const trimmed = s.trim();
+  if (trimmed !== '' && isNumericLiteral(trimmed)) {
+    return { v: Number(trimmed), isNum: true, isEmpty: false, hadApostrophe: false };
+  }
+  return { v: s, isNum: false, isEmpty: false, hadApostrophe: false };
+}
+
+function excelEqual(a, b) {
+  if (a.isEmpty || b.isEmpty) return false;
+  if (a.isNum !== b.isNum) return false;
+  if (a.isNum) return a.v === b.v;
+  return String(a.v).toLowerCase() === String(b.v).toLowerCase();
+}
+
+function excelCompare(a, b) {
+  if (a.isNum && b.isNum) return a.v - b.v;
+  if (a.isNum && !b.isNum) return -1;
+  if (!a.isNum && b.isNum) return 1;
+  return String(a.v).toLowerCase().localeCompare(String(b.v).toLowerCase(), 'en');
+}
+
+function isFirstColSorted(rows) {
+  const nonEmpty = [];
+  for (let i = 0; i < rows.length; i++) {
+    const parsed = parseCellValue(rows[i][0], forceCellTypes[i] || colTypes[0]);
+    if (!parsed.isEmpty) nonEmpty.push(parsed);
+  }
+  for (let i = 1; i < nonEmpty.length; i++) {
+    if (excelCompare(nonEmpty[i - 1], nonEmpty[i]) > 0) return false;
+  }
+  return true;
+}
+
+function evaluateVlookup() {
+  const sep = el.sepSelect.value;
+  const rawLookup = el.lookupInput.value;
+  const lookup = parseCellValue(rawLookup, el.lookupType.value);
+  const rawCol = el.colInput.value.trim();
+  const mode = el.modeSelect.value;
+  const colCount = DEFAULT_DATASETS[currentDatasetKey].headers.length;
+  const lastRow = tableRows.length + 1;
+
+  const formulaTextVal = lookup.hadApostrophe ? lookup.v : rawLookup;
+  const displayArg = lookup.isNum ? String(lookup.v) : `"${escapeExcelString(formulaTextVal)}"`;
+  const colArg = rawCol === '' ? '""' : (isNumericLiteral(rawCol) ? rawCol : `"${escapeExcelString(rawCol)}"`);
+  const formula = `=VLOOKUP(${displayArg}${sep}$A$2:$C$${lastRow}${sep}${colArg}${sep}${mode})`;
+
+  if (!isNumericLiteral(rawCol)) {
+    return { formula, value: '#VALUE!', status: 'err', hitIdx: -1, dupIndices: [], colIdx: -1,
+      explain: 'col_index_num phải là số dương (1, 2, 3...). Chuỗi chữ hoặc ô trống sẽ gây lỗi #VALUE!.' };
+  }
+  const colNum = Number(rawCol);
+  const colIdx = Math.trunc(colNum);
+  const colTruncNote = colNum !== colIdx ? ` (Excel cắt phần thập phân của ${rawCol} thành cột ${colIdx})` : '';
+  if (colIdx < 1) {
+    return { formula, value: '#VALUE!', status: 'err', hitIdx: -1, dupIndices: [], colIdx,
+      explain: `col_index_num nhỏ hơn 1 sẽ gây lỗi #VALUE!${colTruncNote}.` };
+  }
+  if (colIdx > colCount) {
+    return { formula, value: '#REF!', status: 'err', hitIdx: -1, dupIndices: [], colIdx,
+      explain: `Vùng bảng chỉ có ${colCount} cột, nhưng công thức đang yêu cầu cột số ${colIdx}${colTruncNote}.` };
+  }
+
+  const parsedFirst = tableRows.map((r, i) => parseCellValue(r[0], forceCellTypes[i] || colTypes[0]));
+
+  if (mode === 'FALSE') {
+    const useWildcard = !lookup.isNum && !lookup.isEmpty && hasExcelWildcard(rawLookup);
+    const wildcardRe = useWildcard ? wildcardToRegExp(rawLookup) : null;
+    const dupIndices = [];
+    parsedFirst.forEach((cell, i) => {
+      if (cell.isEmpty) return;
+      if (useWildcard) {
+        if (!cell.isNum && wildcardRe.test(String(cell.v))) dupIndices.push(i);
+      } else if (excelEqual(cell, lookup)) {
+        dupIndices.push(i);
+      }
+    });
+
+    if (dupIndices.length === 0) {
+      let reason = `Không tìm thấy "${rawLookup}" khớp chính xác trong cột A.`;
+      if (lookup.isEmpty) {
+        reason = 'Giá trị tìm kiếm đang trống (""). Trong Excel, chuỗi rỗng "" không khớp ô trống hoàn toàn ở cột A nên trả về #N/A.';
+      } else if (rawLookup !== rawLookup.trim()) {
+        reason = 'Không khớp do dư dấu cách ở đầu hoặc cuối. Dùng TRIM() để làm sạch dữ liệu.';
+      } else if (useWildcard) {
+        reason = `Không có giá trị văn bản nào ở cột A khớp mẫu đại diện "${rawLookup}". Lưu ý: ký tự đại diện (*, ?, ~) không khớp ô kiểu số.`;
+      } else {
+        const textNumMismatch = parsedFirst.some(c =>
+          !c.isEmpty && c.isNum !== lookup.isNum && String(c.v).trim().toLowerCase() === String(lookup.v).trim().toLowerCase()
+        );
+        if (textNumMismatch) {
+          reason = 'Giá trị giống nhau nhưng khác kiểu (Số vs Văn bản). Trong Excel/Sheets, "100" (text) không khớp với 100 (số).';
+        }
+      }
+      return { formula, value: '#N/A', status: 'err', hitIdx: -1, dupIndices: [], colIdx, explain: reason };
+    }
+
+    const hitIdx = dupIndices[0];
+    const rawVal = tableRows[hitIdx][colIdx - 1];
+    const isEmptyResult = rawVal === '';
+    const value = isEmptyResult ? '0' : rawVal;
+    const emptyNote = isEmptyResult ? ' (ô kết quả đang trống, Excel trả về 0)' : '';
+    let explain = useWildcard
+      ? `Khớp ký tự đại diện (*, ?, ~) tại dòng ${hitIdx + 2} (chỉ áp dụng văn bản, không phân biệt hoa/thường), lấy cột ${String.fromCharCode(64 + colIdx)}${colTruncNote}${emptyNote}.`
+      : `Khớp chính xác tại dòng ${hitIdx + 2} (không phân biệt chữ HOA/thường), lấy cột ${String.fromCharCode(64 + colIdx)}${colTruncNote}${emptyNote}.`;
+    let status = isEmptyResult ? 'warn' : 'ok';
+    if (dupIndices.length > 1) {
+      status = 'warn';
+      explain = useWildcard
+        ? `Cột A có ${dupIndices.length} dòng văn bản khớp mẫu "${rawLookup}" (dòng ${dupIndices.map(i => i + 2).join(', ')}). VLOOKUP luôn trả về dòng khớp ĐẦU TIÊN (dòng ${hitIdx + 2})${colTruncNote}${emptyNote}.`
+        : `Cột A có ${dupIndices.length} dòng trùng "${rawLookup}" (dòng ${dupIndices.map(i => i + 2).join(', ')}). VLOOKUP luôn trả về dòng khớp ĐẦU TIÊN (dòng ${hitIdx + 2})${colTruncNote}${emptyNote}.`;
+    }
+    return { formula, value, status, hitIdx, dupIndices, colIdx, explain };
+  }
+
+  // TRUE (approximate match)
+  const hasBlankInFirst = parsedFirst.some(c => c.isEmpty);
+  if (hasBlankInFirst) {
+    return {
+      formula, value: 'Không đáng tin', status: 'warn', hitIdx: -1, dupIndices: [], colIdx,
+      explain: 'Cảnh báo: Cột A đang có ô trống. Khi dùng TRUE (tìm gần đúng), ô trống có thể làm sai lệch thứ tự tra cứu tùy phiên bản Excel/Google Sheets. Hãy điền đủ dữ liệu, sắp xếp cột A tăng dần hoặc chuyển sang FALSE.'
+    };
+  }
+  const sorted = isFirstColSorted(tableRows);
+  if (sorted) {
+    const dupIndices = [];
+    parsedFirst.forEach((cell, i) => {
+      if (excelEqual(cell, lookup)) dupIndices.push(i);
+    });
+    let hitIdx = -1;
+    for (let i = 0; i < parsedFirst.length; i++) {
+      if (parsedFirst[i].isNum === lookup.isNum && excelCompare(parsedFirst[i], lookup) <= 0) {
+        hitIdx = i;
+      }
+    }
+    if (hitIdx === -1) {
+      return { formula, value: '#N/A', status: 'err', hitIdx: -1, dupIndices: [], colIdx,
+        explain: 'Không có giá trị nào cùng kiểu và nhỏ hơn hoặc bằng giá trị cần tìm.' };
+    }
+    const exact = excelEqual(parsedFirst[hitIdx], lookup);
+    const rawVal = tableRows[hitIdx][colIdx - 1];
+    const isEmptyResult = rawVal === '';
+    const value = isEmptyResult ? '0' : rawVal;
+    const emptyNote = isEmptyResult ? ' (ô kết quả đang trống, Excel trả về 0)' : '';
+    return {
+      formula, value, status: exact && !isEmptyResult ? 'ok' : 'warn', hitIdx, dupIndices, colIdx,
+      explain: exact
+        ? `Khớp đúng tại dòng ${hitIdx + 2} trên bảng đã sắp xếp tăng dần${colTruncNote}${emptyNote}.`
+        : `Bảng đã sắp xếp: lấy mốc lớn nhất ≤ "${rawLookup}" là "${tableRows[hitIdx][0]}" (dòng ${hitIdx + 2})${colTruncNote}${emptyNote}. Đúng mục đích cho khoảng số như chiết khấu/điểm.`
+    };
+  }
+
+  // Unsorted table with TRUE: do NOT display a misleading guessed row or value
+  return {
+    formula,
+    value: 'Không đáng tin',
+    status: 'warn',
+    hitIdx: -1,
+    dupIndices: [],
+    colIdx,
+    explain: 'Cảnh báo: Cột A CHƯA sắp xếp tăng dần. Với TRUE (tìm gần đúng), Excel/Google Sheets có thể trả sai dòng hoặc #N/A tùy phiên bản nên mô phỏng không đưa ra giá trị giả định. Hãy sắp xếp cột A tăng dần hoặc dùng FALSE.'
+  };
+}
+
+function renderTable(res) {
+  // Build header safely via DOM API
+  el.sampleHead.textContent = '';
+  const hTr = document.createElement('tr');
+  const corner = document.createElement('th');
+  corner.textContent = '';
+  hTr.appendChild(corner);
+
+  DEFAULT_DATASETS[currentDatasetKey].headers.forEach((hText, cIdx) => {
+    const th = document.createElement('th');
+    th.textContent = `${String.fromCharCode(65 + cIdx)} — ${hText}`;
+    hTr.appendChild(th);
+  });
+  el.sampleHead.appendChild(hTr);
+
+  // Build rows safely via DOM API
+  el.sampleBody.textContent = '';
+  tableRows.forEach((row, rIdx) => {
+    const tr = document.createElement('tr');
+    if (rIdx === res.hitIdx && res.colIdx >= 1 && res.colIdx <= 3) {
+      tr.classList.add('row-hit');
+    } else if (res.dupIndices.includes(rIdx) && res.dupIndices.length > 1) {
+      tr.classList.add('row-dup');
+    }
+
+    const rowNumTd = document.createElement('td');
+    rowNumTd.className = 'cell-ref';
+    rowNumTd.textContent = String(rIdx + 2);
+    tr.appendChild(rowNumTd);
+
+    row.forEach((cellVal, cIdx) => {
+      const td = document.createElement('td');
+      if (rIdx === res.hitIdx && cIdx === res.colIdx - 1) {
+        td.classList.add('row-col-hit');
+      }
+      const inp = document.createElement('input');
+      inp.type = 'text';
+      inp.className = 'cell-input';
+      inp.value = cellVal;
+      inp.setAttribute('aria-label', `Ô ${String.fromCharCode(65 + cIdx)}${rIdx + 2}`);
+      inp.addEventListener('input', () => {
+        tableRows[rIdx][cIdx] = inp.value;
+        if (cIdx === 0) {
+          if (inp.value === '' || inp.value.startsWith("'")) {
+            delete forceCellTypes[rIdx];
+          } else if (forceCellTypes[rIdx] && !isNumericLiteral(inp.value.trim())) {
+            delete forceCellTypes[rIdx];
+          }
+        }
+        updateResultOnly();
+      });
+
+      if (cIdx === 0) {
+        const wrap = document.createElement('div');
+        wrap.className = 'cell-a-wrap';
+        wrap.appendChild(inp);
+        const badge = document.createElement('button');
+        badge.type = 'button';
+        badge.className = 'type-badge';
+        badge.addEventListener('click', () => {
+          const raw = tableRows[rIdx][0];
+          if (raw === '' || raw.startsWith("'") || !isNumericLiteral(raw.trim())) return;
+          const current = parseCellValue(raw, forceCellTypes[rIdx] || colTypes[0]);
+          forceCellTypes[rIdx] = current.isNum ? 'text' : 'number';
+          updateResultOnly();
+        });
+        wrap.appendChild(badge);
+        td.appendChild(wrap);
+        syncBadgeElement(badge, rIdx);
+      } else {
+        td.appendChild(inp);
+      }
+      tr.appendChild(td);
+    });
+    el.sampleBody.appendChild(tr);
+  });
+}
+
+function syncBadgeElement(badge, rIdx) {
+  const raw = tableRows[rIdx][0];
+  const parsed = parseCellValue(raw, forceCellTypes[rIdx] || colTypes[0]);
+  badge.classList.remove('is-num', 'is-text', 'is-empty');
+  if (parsed.isEmpty) {
+    badge.textContent = 'trống';
+    badge.classList.add('is-empty');
+    badge.title = 'Ô trống';
+  } else if (parsed.isNum) {
+    badge.textContent = 'số';
+    badge.classList.add('is-num');
+    badge.title = 'Kiểu số — bấm để đổi sang văn bản';
+  } else {
+    badge.textContent = 'text';
+    badge.classList.add('is-text');
+    badge.title = parsed.hadApostrophe
+      ? 'Kiểu văn bản do có dấu nháy đơn đầu chuỗi'
+      : 'Kiểu văn bản — bấm để đổi sang số (nếu là số)';
+  }
+}
+
+function syncHeroFormula() {
+  const sep = el.sepSelect.value;
+  el.heroFormula.textContent = `=VLOOKUP(E2${sep}$A$2:$C$6${sep}3${sep}FALSE)`;
+}
+
+function updateResultOnly() {
+  syncHeroFormula();
+  const res = evaluateVlookup();
+  el.liveFormula.textContent = res.formula;
+  el.liveValue.textContent = res.value;
+  el.liveExplain.textContent = res.explain;
+  el.resultBar.className = 'result-bar' + (res.status === 'err' ? ' is-err' : res.status === 'warn' ? ' is-warn' : '');
+
+  Array.from(el.sampleBody.children).forEach((tr, rIdx) => {
+    tr.className = '';
+    if (rIdx === res.hitIdx && res.colIdx >= 1 && res.colIdx <= 3) {
+      tr.classList.add('row-hit');
+    } else if (res.dupIndices.includes(rIdx) && res.dupIndices.length > 1) {
+      tr.classList.add('row-dup');
+    }
+    Array.from(tr.children).forEach((td, tdIdx) => {
+      if (tdIdx === 0) return;
+      td.classList.toggle('row-col-hit', rIdx === res.hitIdx && tdIdx === res.colIdx);
+      if (tdIdx === 1) {
+        const badge = td.querySelector('.type-badge');
+        if (badge) syncBadgeElement(badge, rIdx);
+      }
+    });
+  });
+}
+
+function renderAll() {
+  syncHeroFormula();
+  el.colAType.value = colTypes[0];
+  const res = evaluateVlookup();
+  renderTable(res);
+  el.liveFormula.textContent = res.formula;
+  el.liveValue.textContent = res.value;
+  el.liveExplain.textContent = res.explain;
+  el.resultBar.className = 'result-bar' + (res.status === 'err' ? ' is-err' : res.status === 'warn' ? ' is-warn' : '');
+}
+
+function loadDataset(key, customRows, customForceTypes) {
+  currentDatasetKey = key;
+  tableRows = customRows ? cloneRows(customRows) : cloneRows(DEFAULT_DATASETS[key].rows);
+  colTypes = [...DEFAULT_DATASETS[key].colTypes];
+  forceCellTypes = customForceTypes ? { ...customForceTypes } : {};
+  el.datasetSelect.value = key;
+}
+
+document.querySelectorAll('.preset-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const p = btn.dataset.preset;
+    el.lookupType.value = 'auto';
+    el.colInput.value = '3';
+    el.modeSelect.value = 'FALSE';
+
+    if (p === 'exact') {
+      loadDataset('products');
+      el.lookupInput.value = 'SP03';
+    } else if (p === 'case') {
+      loadDataset('products');
+      el.lookupInput.value = 'sp02';
+    } else if (p === 'space') {
+      loadDataset('products');
+      el.lookupInput.value = 'SP02 ';
+    } else if (p === 'dup') {
+      loadDataset('products');
+      el.lookupInput.value = 'SP01';
+    } else if (p === 'numtext') {
+      loadDataset('products', [
+        ['100', 'Bút bi xanh', '5000'],
+        ['200', 'Sổ tay A5', '28000'],
+        ['300', 'Chuột không dây', '195000'],
+        ['400', 'Cáp USB-C', '85000'],
+        ['500', 'Đế kê laptop', '240000']
+      ], { 0: 'text', 1: 'text', 2: 'text', 3: 'text', 4: 'text' });
+      el.lookupInput.value = '100';
+      el.lookupType.value = 'number';
+    } else if (p === 'value') {
+      loadDataset('products');
+      el.lookupInput.value = 'SP03';
+      el.colInput.value = '0';
+    } else if (p === 'ref') {
+      loadDataset('products');
+      el.lookupInput.value = 'SP03';
+      el.colInput.value = '4';
+    } else if (p === 'bracket') {
+      loadDataset('discount');
+      el.lookupInput.value = '75';
+      el.lookupType.value = 'number';
+      el.modeSelect.value = 'TRUE';
+    }
+    renderAll();
+  });
+});
+
+el.datasetSelect.addEventListener('change', () => {
+  loadDataset(el.datasetSelect.value);
+  if (el.datasetSelect.value === 'discount') {
+    el.lookupInput.value = '75';
+    el.lookupType.value = 'number';
+    el.modeSelect.value = 'TRUE';
+  }
+  renderAll();
+});
+
+el.colAType.addEventListener('change', () => {
+  colTypes[0] = el.colAType.value;
+  forceCellTypes = {};
+  updateResultOnly();
+});
+
+el.resetBtn.addEventListener('click', () => {
+  loadDataset('products');
+  el.lookupInput.value = 'SP03';
+  el.lookupType.value = 'auto';
+  el.colInput.value = '3';
+  el.modeSelect.value = 'FALSE';
+  el.sepSelect.value = ', ';
+  renderAll();
+});
+
+[el.lookupInput, el.lookupType, el.colInput, el.modeSelect, el.sepSelect].forEach(node => {
+  node.addEventListener('input', updateResultOnly);
+  node.addEventListener('change', updateResultOnly);
+});
+
+// Safe copy helper: only report success when copy actually succeeds
+async function copyTextWithFeedback(text, btn, statusEl, successMsg) {
+  btn.classList.remove('copied', 'failed');
+  let ok = false;
+
+  if (navigator.clipboard && window.isSecureContext) {
+    try {
+      await navigator.clipboard.writeText(text);
+      ok = true;
+    } catch {
+      ok = false;
+    }
+  }
+  if (!ok) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch {
+      ok = false;
+    }
+  }
+
+  if (ok) {
+    btn.textContent = 'Đã sao chép ✓';
+    btn.classList.add('copied');
+    statusEl.textContent = successMsg;
+  } else {
+    btn.textContent = 'Sao chép thất bại';
+    btn.classList.add('failed');
+    statusEl.textContent = 'Trình duyệt chặn tự sao chép. Hãy chọn công thức và nhấn Ctrl+C (Mac: Cmd+C).';
+  }
+  setTimeout(() => {
+    btn.textContent = 'Sao chép';
+    btn.classList.remove('copied', 'failed');
+  }, 2200);
+}
+
+el.copyBtn.addEventListener('click', () => {
+  const sepLabel = el.sepSelect.value.includes(';') ? 'dấu chấm phẩy (;)' : 'dấu phẩy (,)';
+  copyTextWithFeedback(el.heroFormula.textContent, el.copyBtn, el.copyStatus, `Đã sao chép công thức chuẩn (${sepLabel}) vào bộ nhớ tạm.`);
+});
+
+el.copyLiveBtn.addEventListener('click', () => {
+  const sepLabel = el.sepSelect.value.includes(';') ? 'dấu chấm phẩy (;)' : 'dấu phẩy (,)';
+  copyTextWithFeedback(el.liveFormula.textContent, el.copyLiveBtn, el.copyLiveStatus, `Đã sao chép công thức thực hành (${sepLabel}) vào bộ nhớ tạm.`);
+});
+
+renderAll();
+</script>
+<script src="guide-actions.js" defer></script>
+<script src="site-local.js" defer></script>
+</body>
+</html>

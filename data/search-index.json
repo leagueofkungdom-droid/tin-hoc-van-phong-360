@@ -625,9 +625,9 @@
     "domain": "tin-hoc",
     "category": "Excel",
     "title": "Tra cứu dữ liệu bằng VLOOKUP",
-    "keywords": "Tra cứu dữ liệu bằng VLOOKUP Công thức Excel =VLOOKUP(E2,$A$2:$C$4,2,FALSE) Công thức Excel",
-    "summary": "Cần dò thông tin theo mã ở cột đầu bảng danh mục.",
-    "url": "tin-hoc.html?q=Tra%20c%E1%BB%A9u%20d%E1%BB%AF%20li%E1%BB%87u%20b%E1%BA%B1ng%20VLOOKUP"
+    "keywords": "Tra cứu dữ liệu bằng VLOOKUP Công thức Excel hàm dò tìm thực hành VLOOKUP lỗi #N/A #REF! #VALUE! TRUE FALSE =VLOOKUP(E2,$A$2:$C$6,3,FALSE) Công thức Excel",
+    "summary": "Tra cứu mã sản phẩm, lấy dữ liệu ở cột bên phải; thử công thức trực tiếp và tải tệp Excel thực hành.",
+    "url": "excel-tra-cuu-du-lieu-bang-vlookup.html"
   },
   {
     "id": "excel-lay-ky-tu-ben-trai-bang-left",
