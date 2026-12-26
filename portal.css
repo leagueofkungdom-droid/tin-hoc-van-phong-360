@@ -72,3 +72,15 @@
 .portal-home .portal-search:has(#query:placeholder-shown):not(:has(#retrySearch:not([hidden]))) #status{position:absolute;width:1px;height:1px;min-height:0;margin:0;overflow:hidden;clip-path:inset(50%)}
 .portal-home .portal-primary{margin-top:8px}
 @media(max-width:600px){.portal-home .hero{padding-top:10px}.portal-home .portal-search{margin-top:9px}.portal-home .portal-search-tools{gap:6px}.portal-home .portal-options summary{overflow-wrap:anywhere}.portal-home .portal-search-tools #clear{flex-shrink:0}}
+
+/* Desktop: single search row, compact category overview. */
+@media(min-width:960px){
+ .portal-home .portal-search .search-panel:not(:has(.portal-options[open])){display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;align-items:center}
+ .portal-home .portal-search .search-panel:not(:has(.portal-options[open])) .searchbox{grid-column:1;grid-row:1}
+ .portal-home .portal-search .search-panel:not(:has(.portal-options[open])) .portal-search-tools{grid-column:2;grid-row:1;gap:14px}
+ .portal-home .portal-search .search-panel:not(:has(.portal-options[open])) :is(#status,#hits,#wikiPanel,#retrySearch,noscript){grid-column:1/-1}
+ .portal-home .portal-card{padding:12px}
+ .portal-home .portal-card .feature-heading{grid-template-columns:minmax(0,1fr) 66px;margin-bottom:5px}
+ .portal-home .portal-card .feature-art{max-width:66px}
+ .portal-home .portal-planned .future-card{padding:5px 0}
+}
